@@ -203,6 +203,34 @@ def _should_keep_distinct_reaction(curr_stamp: str, overlap: ReactionOverlap) ->
     return not _has_high_reaction_overlap(overlap)
 
 
+_MUSIC_PREFIX_RE = re.compile(r"^\d{2}:\d{2}:\d{2}\s*-\s*\[Music\]\s*(?:เปิดเพลง|ร้องเพลง|ฟังเพลง)?\s*")
+_MUSIC_STOPWORDS = {"ของ", "และ", "เวอร์ชัน", "โลฟิ", "เพลง"}
+
+
+def _extract_song_sig(stamp: str) -> tuple[set[str], set[str]]:
+    body = _MUSIC_PREFIX_RE.sub("", stamp).strip()
+    tokens = {t.lower() for t in re.findall(r"[A-Za-z0-9]+|[\u0E00-\u0E7F]{3,}", body)} - _MUSIC_STOPWORDS
+    return tokens, _char_ngrams(body)
+
+
+def _has_recent_same_song(result: List[str], curr_stamp: str, curr_sec: int, max_gap: int) -> bool:
+    """Return True if [Music] curr_stamp repeats a song stamped within max_gap seconds."""
+    if "[Music]" not in curr_stamp:
+        return False
+    curr_tok, curr_grams = _extract_song_sig(curr_stamp)
+    for prev in reversed(result):
+        prev_sec = parse_ts(prev[:8])
+        if prev_sec is None or (curr_sec - prev_sec) > max_gap:
+            break
+        if "[Music]" not in prev:
+            continue
+        prev_tok, prev_grams = _extract_song_sig(prev)
+        denom = min(len(prev_grams), len(curr_grams))
+        if len(curr_tok & prev_tok) >= 2 or (denom > 0 and len(prev_grams & curr_grams) / denom >= 0.55):
+            return True
+    return False
+
+
 def deduplicate_consecutive_timestamps(
     stamps: List[str],
     min_gap_sec: int = DEDUP_MIN_GAP_SEC,
@@ -287,6 +315,9 @@ def deduplicate_consecutive_timestamps(
         clean_prev = prev_desc.split("อีก")[0].strip()
         clean_curr = curr_desc.split("อีก")[0].strip()
         if clean_prev and clean_curr and clean_prev == clean_curr:
+            continue
+
+        if _has_recent_same_song(result, curr_stamp, curr_sec, max_dedup_gap_sec):
             continue
 
         # Exception: Don't drop Boss / Victory / Gacha / Donation / Highlight / Ending milestones unless < 2 mins apart

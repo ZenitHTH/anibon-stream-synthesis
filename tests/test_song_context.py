@@ -166,6 +166,25 @@ class TestSongMetadataAndContext(unittest.TestCase):
         deduped = deduplicate_consecutive_timestamps(stamps, ensure_no_gaps=True)
         self.assertEqual(deduped, stamps)
 
+    def test_deduplicate_merges_continuous_same_song_but_keeps_different_song(self) -> None:
+        from common.timestamps import deduplicate_consecutive_timestamps
+
+        stamps = [
+            "04:25:34 - [Music] เปิดเพลง ต้นไม้ของพ่อ ของ เบิร์ด ธงไชย",
+            "04:28:36 - [Talk] ทดสอบระบบโดเนทผ่าน TrueMoney",
+            "04:33:41 - [Music] เปิดเพลง ต้นไม้ของพ่อ ของเบิร์ด ธงไชย เวอร์ชันโลฟิ",
+            "04:38:00 - [Music] เปิดเพลง ลมหนาว ของ Tea For Three",
+        ]
+        deduped = deduplicate_consecutive_timestamps(stamps, ensure_no_gaps=True)
+        self.assertEqual(
+            deduped,
+            [
+                "04:25:34 - [Music] เปิดเพลง ต้นไม้ของพ่อ ของ เบิร์ด ธงไชย",
+                "04:28:36 - [Talk] ทดสอบระบบโดเนทผ่าน TrueMoney",
+                "04:38:00 - [Music] เปิดเพลง ลมหนาว ของ Tea For Three",
+            ],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
