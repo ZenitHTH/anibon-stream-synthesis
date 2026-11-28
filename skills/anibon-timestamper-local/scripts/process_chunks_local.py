@@ -198,6 +198,7 @@ def build_argument_parser() -> argparse.ArgumentParser:
     ap.add_argument("--live-chat", action="store_true", help="Download and align live chat replay into livechat/ chunks")
     ap.add_argument("--enrich", dest="enrich", action="store_true", default=True, help="Run pre-chunk storyboard/audio/webcam/Shazam prep before timestamping (default: on)")
     ap.add_argument("--no-enrich", dest="enrich", action="store_false", help="Skip pre-chunk enrichment prep stage")
+    ap.add_argument("--no-lyrics-search", action="store_true", help="Skip LM-gated lyrics search on unresolved stem_rms anchors")
     ap.add_argument("--api-key", default=os.environ.get("TOKENME_API_KEY") or os.environ.get("LM_API_KEY"))
     return ap
 
@@ -318,25 +319,42 @@ def _load_or_discover_glossary(
         return {}
 
 
+_HUMAN_VERIFIED_SOURCES = frozenset(
+    {"human", "human-verified", "human_verified", "manual", "manual-verified", "manual_verified", "verified"}
+)
+
+
+def _is_human_verified_source(workspace: Path) -> bool:
+    """Return True only when metadata explicitly marks transcript_source as human/manual verified."""
+    for name in ("info.json", "video_info.json", "transcript_source.json"):
+        meta_path = Path(workspace) / name
+        if not meta_path.is_file():
+            continue
+        try:
+            src = str(json.loads(meta_path.read_text(encoding="utf-8")).get("transcript_source", "")).strip().lower()
+        except Exception:
+            continue
+        if src in _HUMAN_VERIFIED_SOURCES:
+            return True
+    return False
+
+
 def _prepare_transcript_mappings(workspace: Path) -> Tuple[list, list, bool]:
     """Detect transcript source and prepare phonetic mappings and garbled dictionaries."""
-    is_yt_auto = is_youtube_auto_transcript(workspace)
     src_label = detect_transcript_source(workspace)
-
-    if is_yt_auto:
-        log_info("transcript", "source=YouTube Auto-Transcript -> garbled collector enabled")
+    clean_enabled = not _is_human_verified_source(workspace)
+    if clean_enabled:
+        log_info("transcript", f"source={src_label} -> garbled collector enabled")
         garbled = load_garbled_replacements()
     else:
-        log_info("transcript", f"source={src_label.capitalize()}/clean -> garbled collector skipped")
+        log_info("transcript", "source=human/manual-verified -> garbled collector skipped")
         garbled = []
-
     mappings = load_mappings()
     if garbled:
         log_info("knowledge", f"loaded {len(garbled)} garbled replacements (garbled_replacements.json)")
     if mappings:
         log_info("knowledge", f"loaded {len(mappings)} phonetic mappings (default_mappings.json)")
-
-    return garbled + mappings, garbled, is_yt_auto
+    return garbled + mappings, garbled, clean_enabled
 
 
 def _print_run_header(args: argparse.Namespace, model: str, total_chunks: int) -> None:
@@ -440,6 +458,19 @@ class _PipelineContext:
     world_identity_dir: Optional[Path]
 
 
+def _run_lyrics_resolution(workspace: Path, model: str, args: argparse.Namespace) -> None:
+    """Resolve unresolved stem_rms music anchors via LM + lyrics search before Stage 2 prep."""
+    if getattr(args, "no_lyrics_search", False) or not (workspace / "music_anchors.json").is_file():
+        return
+    try:
+        from process.music.lyrics_resolver import LyricsResolveConfig, resolve_workspace_lyrics
+        cfg = LyricsResolveConfig(args.endpoint, model, api_key=getattr(args, "api_key", None))
+        stats = resolve_workspace_lyrics(workspace, cfg)
+        log_info("lyrics", f"blocks={stats['blocks']} resolved={stats['resolved']} bgm_speech={stats['speech_bgm']} unresolved={stats['unresolved']}")
+    except Exception as exc:
+        log_warn("lyrics", f"auto-lyrics resolution skipped: {exc}")
+
+
 def _run_active_pipeline(ctx: _PipelineContext) -> None:
     """Execute pre-timestamp prep first, then mappings, signals, glossary, and Pass 1 runner."""
     configure_lm_think_logging(
@@ -448,11 +479,12 @@ def _run_active_pipeline(ctx: _PipelineContext) -> None:
     )
     write_worker_pid(ctx.workspace)
     try:
+        _run_lyrics_resolution(ctx.workspace, ctx.model, ctx.args)
         _run_prep_stage(ctx.workspace, ctx.args)
         if getattr(ctx.args, "enrich", True):
             _assert_prep_complete(ctx.workspace, ctx.chunk_files)
-        mappings, _, is_yt_auto = _prepare_transcript_mappings(ctx.workspace)
-        if is_yt_auto:
+        mappings, _, clean_enabled = _prepare_transcript_mappings(ctx.workspace)
+        if clean_enabled:
             clean_workspace_chunks(ctx.workspace)
         signals_map = _load_or_detect_signals(ctx.workspace)
         glossary = _load_or_discover_glossary(

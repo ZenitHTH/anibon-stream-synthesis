@@ -189,12 +189,36 @@ def _build_enrichment_payload(
     }
 
 
+def _find_stem_anchor_state(anchors: list, chunk: dict) -> Tuple[str, Optional["SongRecoveryResult"]]:
+    """Return ('resolved', SongRecoveryResult), ('skip', None), or ('scan', None) for overlapping stem anchors."""
+    from process.music.chunk_scanner import SongRecoveryResult, _chunk_bounds
+    lo, hi = _chunk_bounds(chunk)
+    stem_seen = False
+    for a in anchors:
+        if not isinstance(a, dict):
+            continue
+        start = float(a.get("offset_ms", a.get("start_ms", 0)) or 0) / 1000.0
+        dur = max(0.0, float(a.get("duration_sec", 0.0) or 0.0))
+        if not (start < hi and start + dur > lo if dur > 0 else lo <= start < hi):
+            continue
+        src = str(a.get("source") or "").strip()
+        title = str(a.get("title") or "").strip()
+        if src == "lyrics_search" and title:
+            return "resolved", SongRecoveryResult(title, str(a.get("artist") or "").strip(), ())
+        if src in {"stem_rms", "stem_bgm_speech", "lyrics_search"}:
+            stem_seen = True
+    return ("skip", None) if stem_seen else ("scan", None)
+
+
 def _maybe_recover_chunk_song(chunk: dict, cid: str, cfg: ChunkEnrichConfig) -> Optional["SongRecoveryResult"]:
     """Scan and recover background song + speaker speech when audio source and triggers match."""
     if not cfg.audio_source:
         return None
     from process.music.chunk_scanner import SongScanRequest, SongTriggerInput
     chat_lines, anchors = _load_chat_and_anchors(cfg.workspace, cid)
+    state, resolved = _find_stem_anchor_state(anchors, chunk)
+    if state != "scan":
+        return resolved
     scratch = cfg.workspace / "enrichment" / "scratch" / cid
     if cfg.force:
         (scratch / "vocals_16k.json").unlink(missing_ok=True)
