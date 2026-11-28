@@ -97,12 +97,16 @@ def format_song_prompt_section(songs: list[dict]) -> str:
     """Format overlapping songs into a concise Thai/English prompt block."""
     if not songs:
         return ""
+    has_titled = any(str(s.get("title", "") or "").strip() for s in songs)
     lines = ["## เพลงที่ตรวจพบในช่วงนี้ (Detected Songs / BGM)"]
     lines.extend(_format_song_entry(s) for s in songs)
-    lines.append(
-        "คำแนะนำ: หากเพลงเกี่ยวข้องกับบรรยากาศช่วงนี้ให้ระบุชื่อเพลง/แนวเพลง/ธีมสั้นๆ "
-        "และอย่าสับสนเนื้อร้องกับคำพูดของสตรีมเมอร์ (do not confuse lyrics with streamer speech)."
+    guidance = (
+        "คำแนะนำ: เมื่อมีเพลงที่ระบุชื่อได้ในช่วงนี้ ให้ออก 1 timestamp แท็ก [Music] ที่จังหวะเริ่มเปิดหรือพูดถึงเพลง "
+        "(เช่น เปิดเพลง <ชื่อเพลง> ของ <ศิลปิน>) และอย่าสับสนเนื้อร้องกับคำพูดของสตรีมเมอร์หรือเกม (do not confuse lyrics with streamer speech)."
+        if has_titled
+        else "คำแนะนำ: หากเพลงเกี่ยวข้องกับบรรยากาศช่วงนี้ให้ระบุแนวเพลง/ธีมสั้นๆ และอย่าสับสนเนื้อร้องกับคำพูดของสตรีมเมอร์ (do not confuse lyrics with streamer speech)."
     )
+    lines.append(guidance)
     return "\n".join(lines)
 
 

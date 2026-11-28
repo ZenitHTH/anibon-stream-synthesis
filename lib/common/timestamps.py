@@ -21,7 +21,7 @@ from common.config import (
 TAGS = (
     "[Intro]", "[Greeting]", "[Ending]", "[Talk]", "[News]", "[Chat]", "[Donation]",
     "[Gameplay]", "[Gacha]", "[Boss]", "[Death]", "[Victory]",
-    "[WatchParty]", "[Reaction]", "[Story]", "[Lore]", "[Review]", "[Tierlist]",
+    "[WatchParty]", "[Reaction]", "[Story]", "[Lore]", "[Review]", "[Tierlist]", "[Music]",
 )
 
 _ALLOWED_TAGS = {t.strip("[]") for t in TAGS} | {"Highlight"}
@@ -67,6 +67,9 @@ TAG_REMAP = {
     "กาชา": "Gacha",
     "เปิดกาชา": "Gacha",
     "สู้บอส": "Boss",
+    "เพลง": "Music",
+    "เปิดเพลง": "Music",
+    "ร้องเพลง": "Music",
 }
 
 
@@ -288,7 +291,7 @@ def deduplicate_consecutive_timestamps(
 
         # Exception: Don't drop Boss / Victory / Gacha / Donation / Highlight / Ending milestones unless < 2 mins apart
         # Note: Death is excluded to prevent boss fight retry loops
-        is_milestone = bool(re.search(r"\[(Boss|Victory|Gacha|Donation|Highlight|Ending)\]", curr_stamp))
+        is_milestone = bool(re.search(r"\[(Boss|Victory|Gacha|Donation|Highlight|Ending|Music)\]", curr_stamp))
 
         # Filter out superficial reactions/off-hand micro-stamps (< 2.5 min apart from previous talk)
         # unless it is a distinct reaction beat >= REACTION_MIN_GAP_SEC with low overlap.

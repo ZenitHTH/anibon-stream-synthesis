@@ -1,7 +1,9 @@
 """Timestamp pruning and gap filling for Pass 2 summarizer."""
 from __future__ import annotations
 
-from typing import List, Optional, Tuple
+import difflib
+import re
+from typing import Iterable, List, Optional, Tuple
 
 from common.config import (
     DEFAULT_TEMPERATURE,
@@ -51,27 +53,61 @@ def fill_pruned_gaps(
 def _build_prune_prompt(stamps: List[str], target: int) -> str:
     """Build pruning instruction prompt for local LLM."""
     return f"""Below are {len(stamps)} livestream timestamps. Select ONLY AT MOST {target} most essential ones:
-topic starts/pivots, official news/releases, EVERY [Boss] encounter and [Victory] clear, major conclusions, the stream ending.
-Drop repeats of the same talking point, casual banter, minor retries, and micro-talk (e.g. offhand remarks lasting a few sentences).
+topic starts/pivots, official news/releases, EVERY [Boss] encounter, [Victory] clear, and [Music] song play, major conclusions, and ALWAYS keep the final [Ending] line.
+Drop repeats of the same talking point, casual banter, minor retries, repetitive [Reaction] filler (consecutive ชะงักนิ่ง/โวยลั่น without a distinct gameplay outcome), and micro-talk (e.g. offhand remarks lasting a few sentences).
 Wrap/favor consolidated topic pivots rather than fragmented steps; target <= {target} lines strictly.
 Copy selected lines EXACTLY, one per line, chronological, nothing else.
 
 {"\n".join(stamps)}"""
 
 
-def _extract_kept_stamps(content: str, source_set: set) -> List[str]:
-    """Parse verbatim timestamps returned by LLM against source timestamps."""
-    kept_lines = []
-    seen = set()
+_BULLET_PREFIX_RE = re.compile(r"^\s*(?:[-*•]+|\d+[.)])\s*")
+_STAMP_PREFIX_RE = re.compile(r"^(\d{2}:\d{2}:\d{2})\s*-\s*(?:\[[^\]]+\]\s*)?(.+)$")
+
+
+def _normalize_stamp_line(line: str) -> str:
+    """Strip markdown bullets and collapse internal whitespace."""
+    return re.sub(r"\s+", " ", _BULLET_PREFIX_RE.sub("", line)).strip()
+
+
+def _match_canonical_stamp(
+    cleaned: str, source_set: set, norm_map: dict, ts_map: dict
+) -> Optional[str]:
+    """Resolve exact, bullet-normalized, or timestamp+similarity anchored source stamp."""
+    if cleaned in source_set:
+        return cleaned
+    if cleaned in norm_map:
+        return norm_map[cleaned]
+    m = _STAMP_PREFIX_RE.match(cleaned)
+    if not m:
+        return None
+    cand = ts_map.get(m.group(1))
+    if not cand:
+        return None
+    cm = _STAMP_PREFIX_RE.match(cand)
+    if not cm:
+        return None
+    ratio = difflib.SequenceMatcher(None, m.group(2), cm.group(2)).ratio()
+    return cand if ratio >= 0.5 else None
+
+
+def _extract_kept_stamps(content: str, source_stamps: Iterable[str]) -> List[str]:
+    """Parse timestamps returned by LLM against canonical source timestamps."""
+    source_list = list(source_stamps)
+    source_set = set(source_list)
+    norm_map = {_normalize_stamp_line(s): s for s in source_list}
+    ts_map = {s[:8]: s for s in source_list if len(s) >= 8}
+    kept_lines, seen = [], set()
     for line in content.splitlines():
-        l = line.strip()
-        if l in source_set and l not in seen:
-            seen.add(l)
-            kept_lines.append(l)
+        cleaned = _normalize_stamp_line(line)
+        canonical = _match_canonical_stamp(cleaned, source_set, norm_map, ts_map)
+        if canonical and canonical not in seen:
+            seen.add(canonical)
+            kept_lines.append(canonical)
     return kept_lines
 
 
-_MILESTONE_TAGS = ("[Ending]", "[Boss]", "[Victory]")
+_MILESTONE_TAGS = ("[Ending]", "[Boss]", "[Victory]", "[Music]")
 
 
 def _ensure_bookend_stamps(kept_lines: List[str], stamps: List[str]) -> List[str]:
@@ -105,9 +141,10 @@ def prune_essential(
     log_info("prune", f"pruning {len(stamps)} timestamps -> ~{target} essential")
     try:
         content = caller(endpoint, model, prompt, PRUNE_MAX_TOKENS, temperature, timeout=PRUNE_TIMEOUT_SEC)
-        kept_lines = _extract_kept_stamps(content, set(stamps))
-        if len(kept_lines) < target // 2:
-            log_warn("prune", f"returned {len(kept_lines)} valid (< target {target}); keeping full list")
+        kept_lines = _extract_kept_stamps(content, stamps)
+        min_anchors = max(12, target // 3)
+        if len(kept_lines) < min_anchors:
+            log_warn("prune", f"returned {len(kept_lines)} valid (< min {min_anchors}); keeping full list")
             return stamps
         kept_lines = _ensure_bookend_stamps(kept_lines, stamps)
         result = sorted(fill_pruned_gaps(kept_lines, stamps, max_gap_sec=600), key=lambda l: parse_ts(l[:8]))
