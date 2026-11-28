@@ -13,10 +13,7 @@ import urllib.request
 FetchFn = Callable[[str, float], str]
 
 _HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
-    ),
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36",
     "Accept-Language": "th-TH,th;q=0.9,en;q=0.8",
 }
 _YT_DATA_RE = re.compile(r"ytInitialData\s*=\s*")
@@ -120,37 +117,29 @@ def _hit_from_lrclib(item: Any) -> SearchHit | None:
     return SearchHit("lrclib", title, artist, lyrics[:300], hit_url)
 
 
-def search_lrclib(
-    query: str, cfg: LyricsSearchConfig, fetch_fn: FetchFn | None = None
-) -> list[SearchHit]:
+def search_lrclib(query: str, cfg: LyricsSearchConfig, fetch_fn: FetchFn | None = None) -> list[SearchHit]:
     clean = query.strip()
     if not clean:
         return []
-    url = f"https://lrclib.net/api/search?q={urllib.parse.quote_plus(clean)}"
-    raw = _fetch_text(url, cfg, fetch_fn)
+    raw = _fetch_text(f"https://lrclib.net/api/search?q={urllib.parse.quote_plus(clean)}", cfg, fetch_fn)
     try:
         items = json.loads(raw) if raw else []
     except json.JSONDecodeError:
         return []
     if not isinstance(items, list):
         return []
-    hits = [h for item in items if (h := _hit_from_lrclib(item)) is not None]
-    return hits[: cfg.max_hits_per_query]
+    return [h for item in items if (h := _hit_from_lrclib(item)) is not None][: cfg.max_hits_per_query]
 
 
-def search_youtube(
-    query: str, cfg: LyricsSearchConfig, fetch_fn: FetchFn | None = None
-) -> list[SearchHit]:
+def search_youtube(query: str, cfg: LyricsSearchConfig, fetch_fn: FetchFn | None = None) -> list[SearchHit]:
     clean = query.strip()
     if not clean:
         return []
-    url = f"https://www.youtube.com/results?search_query={urllib.parse.quote_plus(clean)}"
-    html = _fetch_text(url, cfg, fetch_fn)
+    html = _fetch_text(f"https://www.youtube.com/results?search_query={urllib.parse.quote_plus(clean)}", cfg, fetch_fn)
     data = _extract_yt_json(html) if html else None
     if not data:
         return []
-    hits = [h for v in _iter_yt_renderers(data) if (h := _hit_from_yt(v)) is not None]
-    return hits[: cfg.max_hits_per_query]
+    return [h for v in _iter_yt_renderers(data) if (h := _hit_from_yt(v)) is not None][: cfg.max_hits_per_query]
 
 def _search_ddgs(query: str, cfg: LyricsSearchConfig) -> list[SearchHit]:
     try:
@@ -163,12 +152,32 @@ def _search_ddgs(query: str, cfg: LyricsSearchConfig) -> list[SearchHit]:
         for r in (results or []) if (t := str(r.get("title") or "").strip())
     ]
 
-def _dedupe_extend(dest: list[SearchHit], seen: set[tuple[str, str]], hits: list[SearchHit]) -> None:
-    for hit in hits:
-        key = (hit.title.strip().lower(), hit.artist.strip().lower())
-        if key[0] and key not in seen:
-            seen.add(key)
-            dest.append(hit)
+def _collect_query_hits(
+    query: str, conf: LyricsSearchConfig, fetch_fn: FetchFn | None
+) -> list[SearchHit]:
+    hits = search_lrclib(query, conf, fetch_fn)
+    if fetch_fn is None:
+        hits.extend(_search_ddgs(f"{query} เนื้อเพลง", conf))
+    if conf.delay_sec > 0:
+        time.sleep(conf.delay_sec)
+    hits.extend(search_youtube(query, conf, fetch_fn))
+    return hits
+
+
+def _interleave_hits(buckets: list[list[SearchHit]]) -> list[SearchHit]:
+    results: list[SearchHit] = []
+    seen: set[tuple[str, str]] = set()
+    max_len = max((len(b) for b in buckets), default=0)
+    for pos in range(max_len):
+        for bucket in buckets:
+            if pos >= len(bucket):
+                continue
+            hit = bucket[pos]
+            key = (hit.title.strip().lower(), hit.artist.strip().lower())
+            if key[0] and key not in seen:
+                seen.add(key)
+                results.append(hit)
+    return results
 
 
 def search_lyrics_candidates(
@@ -178,15 +187,9 @@ def search_lyrics_candidates(
 ) -> list[SearchHit]:
     conf = cfg or LyricsSearchConfig()
     clean_queries = [q.strip() for q in queries if q and q.strip()]
-    results: list[SearchHit] = []
-    seen: set[tuple[str, str]] = set()
+    buckets: list[list[SearchHit]] = []
     for idx, query in enumerate(clean_queries):
         if idx > 0 and conf.delay_sec > 0:
             time.sleep(conf.delay_sec)
-        _dedupe_extend(results, seen, search_lrclib(query, conf, fetch_fn))
-        if conf.delay_sec > 0:
-            time.sleep(conf.delay_sec)
-        _dedupe_extend(results, seen, search_youtube(query, conf, fetch_fn))
-        if fetch_fn is None:
-            _dedupe_extend(results, seen, _search_ddgs(query, conf))
-    return results
+        buckets.append(_collect_query_hits(query, conf, fetch_fn))
+    return _interleave_hits(buckets)

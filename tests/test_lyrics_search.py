@@ -149,3 +149,18 @@ class TestLyricsSearch(unittest.TestCase):
         self.assertEqual(len(hits), 2)
         self.assertEqual(search_lrclib("   ", cfg, fetch_fn=lambda u, t: payload), [])
         self.assertEqual(search_lyrics_candidates(["", "  "], cfg, fetch_fn=lambda u, t: payload), [])
+
+    def test_interleaves_hits_across_queries_and_providers(self):
+        yt_q1 = _yt_html([{"videoId": f"q1v{i}", "title": {"runs": [{"text": f"Q1 Hit {i}"}]}, "ownerText": {"runs": [{"text": "A"}]}} for i in range(5)])
+        yt_q2 = _yt_html([{"videoId": "q2v0", "title": {"runs": [{"text": "Q2 Exact Match"}]}, "ownerText": {"runs": [{"text": "B"}]}}])
+
+        def fake_fetch(url: str, timeout: float) -> str:
+            if "lrclib.net" in url:
+                return "[]"
+            return yt_q1 if "q1" in url else yt_q2
+
+        with patch("process.music.lyrics_search._search_ddgs", return_value=[]):
+            hits = search_lyrics_candidates(["q1", "q2"], LyricsSearchConfig(delay_sec=0.0, max_hits_per_query=5), fetch_fn=fake_fetch)
+        top_titles = [h.title for h in hits[:3]]
+        self.assertIn("Q1 Hit 0", top_titles)
+        self.assertIn("Q2 Exact Match", top_titles)

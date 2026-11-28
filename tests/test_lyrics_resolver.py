@@ -124,5 +124,105 @@ class TestLyricsResolver(unittest.TestCase):
         self.assertIn("เพลงเฉลิมพระเกียรติ/รักพ่อ", sec)
 
 
+    def test_prompts_retain_midblock_lyrics_and_prioritize_music_chat_hints(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            anchors = [{"source": "stem_rms", "rms": 0.04, "offset_ms": 0, "duration_sec": 90.0, "title": "", "artist": ""}]
+            (ws / "music_anchors.json").write_text(json.dumps(anchors), encoding="utf-8")
+            segs = [{"start": float(i), "text": f"คุยเล่นบรรทัด {i}"} for i in range(25)]
+            segs.append({"start": 40.0, "text": "จากรอยที่พ่อตั้งใจ"})
+            (ws / "raw_transcript.json").write_text(json.dumps(segs), encoding="utf-8")
+            (ws / "livechat").mkdir()
+            chat = [f"[00:00:{i:02d}] u{i}: 55555" for i in range(15)] + ["[00:00:50] fan: เพลงดี สมัยพี่เบิร์ด ธงชัย"]
+            (ws / "livechat" / "livechat_chunk_00.txt").write_text("\n".join(chat), encoding="utf-8")
+            captured: list[str] = []
+
+            def spy_lm(**kw):
+                captured.append(kw["prompt"])
+                return '{"is_song": false, "queries": [], "theme": ""}'
+
+            resolve_workspace_lyrics(ws, LyricsResolveConfig("http://local", "gemma"), search_fn=lambda q: [], lm_fn=spy_lm)
+            self.assertEqual(len(captured), 1)
+            self.assertIn("จากรอยที่พ่อตั้งใจ", captured[0])
+            self.assertIn("พี่เบิร์ด ธงชัย", captured[0])
+
+    def test_rerank_promotes_multi_phrase_lyric_match_above_decoy(self):
+        from process.music.lyrics_blocks import MusicBlock
+        from process.music.lyrics_resolver import _rerank_hits
+
+        block = MusicBlock(
+            start_sec=60.0, end_sec=180.0, max_rms=0.05, anchor_indices=(0,),
+            transcript_lines=("พ่อเป็นคำที่ช่างยิ่งใหญ่", "จะเดินตามคำสอนพ่อ", "ไม่อยากให้พ่อเหนื่อย"),
+            chat_lines=("เพลงดีมาก",),
+        )
+        decoy = SearchHit("youtube", "คำสอนของพ่อ", "เบิ้ล ปทุมราช", "แต่งเองให้พ่อ")
+        real = SearchHit("ddgs", "เนื้อเพลง ไม่อยากให้พ่อเหนื่อย", "พิสุทธิ์", "พ่อเป็นคำที่ช่างยิ่งใหญ่ จะเดินตามคำสอนพ่อ ไม่อยากให้พ่อเหนื่อย")
+        ranked = _rerank_hits(block, [decoy, real])
+        self.assertEqual(ranked[0].title, real.title)
+
+    def test_deduplicates_identical_gate_queries(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            self._seed_workspace(ws)
+            seen: list = []
+            resolve_workspace_lyrics(
+                ws, LyricsResolveConfig("http://local", "gemma"),
+                search_fn=lambda q: seen.append(list(q)) or [],
+                lm_fn=lambda **kw: '{"is_song": true, "queries": ["ไม่อยากให้พ่อเหนื่อย", "ไม่อยากให้พ่อเหนื่อย"], "theme": "พ่อ"}',
+            )
+            self.assertEqual(seen, [["ไม่อยากให้พ่อเหนื่อย"]])
+
+    def test_rerank_scores_lyrics_not_chat_artist_spam(self):
+        from process.music.lyrics_blocks import MusicBlock
+        from process.music.lyrics_resolver import _rerank_hits
+
+        block = MusicBlock(
+            start_sec=100.0, end_sec=200.0, max_rms=0.04, anchor_indices=(0,),
+            transcript_lines=("ต้องสวยต้องงดงาม จากรอยที่พ่อ",),
+            chat_lines=("โลฟิ ของแทร่ พี่เบิร์ด ธงชัย สุดยอด",),
+        )
+        chat_spam = SearchHit("youtube", "รวมฮิต พี่เบิร์ด ธงชัย โลฟิ ของแทร่", "พี่เบิร์ด ธงชัย", "โลฟิ ของแทร่ สุดยอด")
+        lyric_hit = SearchHit("youtube", "ต้นไม้ของพ่อ", "GMM", "ต้องสวยต้องงดงาม")
+        self.assertEqual(_rerank_hits(block, [chat_spam, lyric_hit])[0].title, "ต้นไม้ของพ่อ")
+
+    def test_includes_repeated_chorus_hook_in_search_queries(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            self._seed_workspace(ws)
+            segs = [
+                {"start": 65.0, "text": "ไม่อยากให้พ่อเหนื่อย"},
+                {"start": 80.0, "text": "ขอทำทุกอย่าง"},
+                {"start": 95.0, "text": "ไม่อยากให้พ่อเหนื่อย"},
+            ]
+            (ws / "raw_transcript.json").write_text(json.dumps(segs), encoding="utf-8")
+            seen: list = []
+            resolve_workspace_lyrics(
+                ws, LyricsResolveConfig("http://local", "gemma"),
+                search_fn=lambda q: seen.append(list(q)) or [],
+                lm_fn=lambda **kw: '{"is_song": true, "queries": ["พ่อเป็นคำที่ช่างยิ่งใหญ่", "ลูกจะเป็นคนดี"], "theme": "พ่อ"}',
+            )
+            self.assertEqual(len(seen), 1)
+            self.assertIn("ไม่อยากให้พ่อเหนื่อย", seen[0])
+
+    def test_repeated_hook_skips_covered_and_prefers_concise_chorus(self):
+        from process.music.lyrics_resolver import _unique_queries
+
+        lines = (
+            "ขอทำทุกอย่าง",
+            "ขอทำทุกอย่าง",
+            "ขอทำทุกอย่าง เพื่อลูกได้เสมอ",
+            "พ่อเป็นคำที่ช่างยิ่งใหญ่",
+            "พ่อเป็นคำที่ช่างยิ่งใหญ่",
+            "พ่อนัดเหนื่อยมาเท่าไร",
+            "พ่อนัดเหนื่อยมาเท่าไร",
+            "ไม่อยากให้พ่อเหนื่อย",
+            "ไม่อยากให้พ่อเหนื่อย",
+            "และพ่อ ไม่อยากให้พ่อเหนื่อย",
+        )
+        qs = _unique_queries(["พ่อเป็นคำที่ช่างยิ่งใหญ่", "ลูกจะเป็นคนดีของพ่อ"], lines)
+        self.assertEqual(qs[0], "ไม่อยากให้พ่อเหนื่อย")
+        self.assertEqual(len(qs), 3)
+
+
 if __name__ == "__main__":
     unittest.main()
