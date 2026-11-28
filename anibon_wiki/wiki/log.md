@@ -50,3 +50,52 @@
 - Verified `origin/main..dev` has `0` commits; all changes sit in the `dev` working tree (`44` modified tracked files, `17` untracked files), with `215` streams already ingested.
 - Snapshotted working-tree engineering diff in `raw/code-changes/code-change-stage5-guards-fgo-np-2026-11-25.md` and [[code-change-stage5-guards-fgo-np-2026-11-25]].
 - Added [[domain-db-and-fgo-py]] (`fetch_fgo_db.py --with-np`, `domain_db.py`) and updated [[prompts-py]], [[process-chunks-local-py]], [[audit-gaps-and-check-sections]], [[prep-first-full-context-48k]], and [[overview]] (`16 -> 17` engineering docs).
+
+## [2026-11-25] ingest | Acquired & ingested `LCw3zGMRCHU` (Bleach TYBW Ep 43) & `gKUt2ek_4GY` (Zeztz #49 + Omegahorn #3) (215 -> 217)
+- Acquired raw snapshots (`raw/streams/`) and created enriched source pages (`wiki/sources/`) for [[stream-lcw3zgmrchu]] (`2026-08-09`, `31` curated stamps) and [[stream-gkut2ek_4gy]] (`2026-08-24`, `47` curated stamps).
+- Updated [[anime-manga-cinema]], [[kamen-rider-zeztz]], [[tokusatsu-watch-party]], [[variety-and-indie-games]], [[vlogs-hardware-and-personal-life]], and [[overview]] (`215 -> 217` streams).
+- Rebuilt `wiki/index.md` via `build_index.py`, appended relations to `infranodus/full-wiki-ontology.md`, and verified `wiki_tool.py lint` (0 broken links, 0 orphans, 0 unindexed).
+
+## [2026-11-26] ingest & learn | Ingested `GPN1Xljs72M` (Bleach / Endfield CC / ZZZ / Pokémon Champions) & synced `/learn` hardening (217 -> 218)
+- Acquired raw snapshot (`raw/streams/stream-gpn1xljs72m.md`) and created enriched source page [[stream-gpn1xljs72m]] (`2026-06-21`, `62` curated stamps across `6` macro parts after Stage 5 visual & DB verification; added *Pokémon* nicknames to `Pokemon_PvP.md` and `5` phonetic rules to `garbled_replacements.json`).
+- Updated `10` stream wiki pages: [[pokemon]], [[zenless-zone-zero]], [[arknights]], [[wuthering-waves]], [[deadlock]], [[variety-and-indie-games]], [[miyabi]], [[hoyoverse]], [[anime-manga-cinema]], and [[gacha-business-and-endgame-philosophy]].
+- Documented `/learn` engineering hardening in [[prep-first-full-context-48k]] and [[update-garbled-dictionary-py]] (`--add` append fix, `garbled_collector.py` remote log & `verbose=True`, `context_length <= 65536` guard, Stage 5 even-gap & frame disambiguation rules).
+- Updated [[overview]], rebuilt `wiki/index.md` via `build_index.py`, and verified `wiki_tool.py lint` in pure Markdown-only mode.
+
+## [2026-11-26] ingest | Acquired & ingested `PnCHj_cBzOo` (MAPPA 15th Anniversary) & updated pipeline ledger (218 -> 219)
+- Acquired `~/youtube_PnCHj_cBzOo_workspace` → `raw/streams/stream-pnchj_cbzoo.md` and synthesized [[stream-pnchj_cbzoo]] (`2026-06-19`, `60` curated stamps, Stage 5 audited with 33 visual frames + full dedup transcript).
+- Updated [[mappa]], [[anime-manga-cinema]], [[gacha-business-and-endgame-philosophy]], and [[overview]] (`218 -> 219` streams), and recorded `/learn` pipeline fixes (`whisper_dispatcher.py` Pre-Roll anchor offset guard & `prune.py` bullet/timestamp matching) in [[assembly-py]].
+- Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint` clean.
+
+
+## [2026-11-26] ingest | Acquired & ingested `ptXPPnCBRu0` (Limbus Company Intervallo 9.5: Mnestic Experience) (219 -> 220)
+- Acquired `~/youtube_ptXPPnCBRu0_workspace` → `raw/streams/stream-ptxppncbru0.md` and created [[stream-ptxppncbru0]] (`2026-06-25`, `88` curated stamps across `7` parts, Stage 5 audited with 31 visual frames + full dedup transcript + livechat).
+- Updated [[limbus-company]], [[project-moon]], [[faust]], [[yi-sang]], [[don-quixote]], and [[overview]] (`219 -> 220` streams).
+- Updated `skills/anibon-world-identity/references/Limbus_Company.md` with verified Intervallo 9.5 entities/events and reverted `7` broken auto-imported entries in `resources/garbled_replacements.json`.
+- Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint` clean.
+
+
+## [2026-11-27] ingest | Acquired & ingested `R9h_wKty-B8` (Azur Promilia JP Live Play) (220 -> 221)
+- Acquired `~/youtube_R9h_wKty-B8_workspace` → `raw/streams/stream-r9h_wkty-b8.md` and created [[stream-r9h_wkty-b8]] (`2026-11-26`, `47` curated stamps across `5` parts covering *Azur Promilia* JP server live play, guaranteed gacha, 3v3 TFT card mode, Parry +150%, farm/Pokedex 200+, and *Limbus Company* KR Schemacraft drama).
+- Updated `8` wiki pages: [[azur-promilia]], [[limbus-company]], [[arknights]], [[wuthering-waves]], [[variety-and-indie-games]], [[project-moon]], [[gacha-business-and-endgame-philosophy]], [[vlogs-hardware-and-personal-life]], plus [[overview]] (`220 -> 221` streams).
+- Updated `skills/anibon-world-identity/references/Azur_Promilia.md` (with `R9h_wKty-B8` JP live play chronicle, characters *Luluka*/*Lily*/*Tela*/*Luria*, and game-only mechanics) and added `4` phonetic rules (`อซิฟพูีย`, `อาศิฟพรุมีเลีย`, `พอลเวิล`, `อนิimo`) to `resources/garbled_replacements.json`.
+- Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint` clean.
+
+
+## [2026-11-27] ingest | Acquired & ingested `ALK-CfK3Sbw` (Limbus Company Schemacraft Beta) (221 -> 222)
+- Acquired `~/youtube_ALK-CfK3Sbw_workspace` → `raw/streams/stream-alk-cfk3sbw.md` and created [[stream-alk-cfk3sbw]] (`2026-11-26`, `41` curated stamps across `4` parts after full TX/LC sweep + `9`-frame verification).
+- Updated `5` wiki pages: [[limbus-company]], [[project-moon]], [[faust]], [[yi-sang]], [[gacha-business-and-endgame-philosophy]], plus [[overview]] (`221 -> 222` streams).
+- Updated `skills/anibon-world-identity/references/Limbus_Company.md` (with `ALK-CfK3Sbw` 5-dimension play chronicle + ASR phonetics) and added `6` verified phonetic drifts (`Contempt, Awe`, `Smoke War`, `Heishou`, `Lei Heng`, `Rodion` ×2) to `resources/garbled_replacements.json`.
+- Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint` clean.
+
+
+## [2026-11-28] ingest | Acquired & ingested `VryPQgcdRjE`, `Yo0JhFJQvNA` & `z_trtD0BUDk` (222 -> 225)
+- Acquired `~/youtube_{VryPQgcdRjE,Yo0JhFJQvNA,z_trtD0BUDk}_workspace` → `raw/streams/stream-{vrypqgcdrje,yo0jhfjqvna,z_trtd0budk}.md` and created [[stream-vrypqgcdrje]] (`2026-06-17`, `69` curated stamps across `6` parts), [[stream-yo0jhfjqvna]] (`2026-06-19`, `32` curated stamps across `4` parts), and [[stream-z_trtd0budk]] (`2026-06-23`, `86` curated stamps across `7` parts).
+- Updated `9` wiki pages: [[pokemon]], [[honkai-star-rail]], [[zenless-zone-zero]], [[genshin-impact]], [[wuthering-waves]], [[gacha-business-and-endgame-philosophy]], [[thai-politics-and-economy]], [[vlogs-hardware-and-personal-life]], [[anime-manga-cinema]], plus [[overview]] (`222 -> 225` streams, updated Pokémon/HSR/ZZZ/Genshin/WuWa counts).
+- Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint` clean.
+
+## [2026-11-29] ingest | Stream `_jQjve5alBg` (Family Time) & Auto-Lyrics / Vocal Separation Pipeline (225 -> 226)
+- Acquired `~/youtube__jQjve5alBg_workspace` → `raw/streams/stream-_jqjve5albg.md` and git range `2a6c938..HEAD` → `raw/code-changes/code-change-auto-lyrics-and-music-tags-2026-11-29.md`.
+- Created [[stream-_jqjve5albg]], [[code-change-auto-lyrics-and-music-tags-2026-11-29]], and [[auto-lyrics-and-music-pipeline]] (documenting `b74d399`–`5196233`, `[Music]` milestone handling, and Option A `MossFormer2_SS_16K` vs. Option B `ERes2Net` separation benchmarks).
+- Updated [[variety-and-indie-games]], [[vlogs-hardware-and-personal-life]], [[prep-first-full-context-48k]], and [[overview]] (`225 -> 226` streams, `17 -> 18` engineering docs).
+- Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint` clean.

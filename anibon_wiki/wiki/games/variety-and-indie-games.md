@@ -1,9 +1,9 @@
 ---
 title: "เกมจิปาถะ อินดี้ ทดลองเดโม และเกมนอกกระแส (Variety & One-Off Games)"
 category: "game"
-updated: "2026-11-24"
+updated: "2026-11-29"
 tags: ["game", "variety", "indie", "demo", "sandbox", "tgs-2026", "one-off"]
-sources: ["[[stream-j7wp7eexlv4]]", "[[stream-o_h8stlw-g0]]", "[[stream-tarxqe-d4ui]]", "[[stream-leevgshuxek]]", "[[stream-aukf6rlyt04]]", "[[stream-swtn-x-raz4]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]"]
+sources: ["[[stream-j7wp7eexlv4]]", "[[stream-o_h8stlw-g0]]", "[[stream-tarxqe-d4ui]]", "[[stream-lcw3zgmrchu]]", "[[stream-leevgshuxek]]", "[[stream-aukf6rlyt04]]", "[[stream-swtn-x-raz4]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-gpn1xljs72m]]", "[[stream-r9h_wkty-b8]]", "[[stream-_jqjve5albg]]"]
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 - ***Burning Sword: Death Sun*** (`2026-11-19` [[stream-j7wp7eexlv4]] `01:46:34`–`03:12:47`): แฟนคลับโดเนทคีย์ให้ลองเล่นเกมแอ็กชันกำลังภายในฝีมือคนไทย หลังเคยเลื่อนเพราะคิวตรวจ Steam และกระแส AI Slop (`00:05:09` [[stream-0otxy2_ti5u]]); ปะทะบอส *เกา เทียนฉี (Gao Tianqi)*, ลองวิชาร่อนตัว/ดูดลมปราณ และระบบเลือกบอสสไตล์ *Mega Man*.
 - ***Trees Hate You*** (`2026-11-19` [[stream-j7wp7eexlv4]] `04:27:18`–`06:43:22`): เกมอินดี้สายปั่นหัวร้อนที่เจ้าตัวเทียบความโหดของกับดักเวียดกงกับ *Kaizo Mario* พร้อมขำระบบ Skill Tree สายดักโง่.
 - ***Valor Mortis*** (`2026-11-13` [[stream-b810i3ozh5g]] `00:26:01`–`03:20:26`): เกม Soulslike ธีมยุคสงครามนโปเลียน (`00:32:44` เริ่มฉากเปิดตัวนโปเลียน, `00:45:17` ทดสอบค่า Posture, และแนะนำให้สาย Soulslike ลอง).
-- ***Beast of Reincarnation*** (`2026-08-06` [[stream-jvmsti2xqre]], `2026-08-07` [[stream-r1zeoqqkttk]], `2026-08-09` [[stream-tarxqe-d4ui]]): เกมแอ็กชันจากค่าย **Game Freak** ที่ปู่โบ๊ตเล่นจบยันปลดล็อก New Game Plus แล้วสับยับในพาร์ทสุดท้าย (`03:31:50` จวกล็อกปุ่มสกิปคัตซีน บอสซ้ำ แจกคะแนน **4/10** และตั้งชื่อไลฟ์ว่า *"Beast of Reincarnation เป็นเกมกาก"*).
+- ***Beast of Reincarnation*** (`2026-08-06` [[stream-jvmsti2xqre]], `2026-08-07` [[stream-r1zeoqqkttk]], `2026-08-09` [[stream-lcw3zgmrchu]] `00:04:55` / `01:04:33` -> [[stream-tarxqe-d4ui]]): เกมแอ็กชันจากค่าย **Game Freak** ที่ปู่โบ๊ตแวะบ่นในไลฟ์ *Bleach* EP 43 ก่อนพักกินข้าวแล้วไปเล่นจบ New Game Plus แล้วสับยับในพาร์ทสุดท้าย (`03:31:50` จวกล็อกปุ่มสกิปคัตซีน บอสซ้ำ แจกคะแนน **4/10** และตั้งชื่อไลฟ์ว่า *"Beast of Reincarnation เป็นเกมกาก"*).
 - ***Echoes of Aincrad*** (`2026-07-10` [[stream-o_h8stlw-g0]] `00:28:48`): เกมแนว SAO (Sword Art Online) ที่สร้างตัวละครชื่อ `"เทพซ่า 007"` แล้วเปิดความยากระดับสูงสุดเล่นเทียบกับ *Fractured Daydream*.
 - ***Dinoblade*** (`2026-07-28` [[stream-dchunu4fbxq]]): ลองเล่นเกมแอ็กชันไดโนเสาร์ถือดาบใหญ่.
 - ***DragonSword: Awakening*** (`2026-10-04` [[stream-swtn-x-raz4]]): ลองเล่นเกมแอ็กชัน RPG ใหม่.
@@ -29,6 +29,7 @@ status: "active"
 
 ## 2. เกมเอาชีวิตรอด คราฟต์ของ ฟาร์มชีวิต & Simulation (สายชิล / ปั่นสังคม)
 - ***Palworld 1.0*** (`2026-07-11` [[stream-leevgshuxek]], `2026-07-21` [[stream-ereif-uygkw]], `2026-07-22` [[stream-eks7vrlwyyw]], `2026-08-03` [[stream-njn2zwndkeu]]): กลับมาลุยอัปเดต *1.0* ตั้งแต่ตั้งฐาน จับ Cattiva/Foxparks จับโจรเป็นแรงงาน ยันคราฟต์ดาบแมว *Meowmere* จากคอสโอเวอร์ *Terraria* (`05:54:00` [[stream-eks7vrlwyyw]]).
+- ***Family Time*** (`2026-11-27` [[stream-_jqjve5albg]] `00:07:32`–`07:46:32`): เกมแนวเอาชีวิตรอด/สร้างชุมชนพอเพียงที่ต้องเลี้ยงและสั่งแรงงานลูกหมาป่า (*"อัพปี้"*), ทำฟาร์มฟักทอง/หมู (`Animal Husbandry`), ทดลองสร้างเขื่อนและกังหันน้ำแปรรูปไม้ (`03:43:51`–`04:46:31`), และหัวร้อนกับฟิสิกส์น้ำที่ทำลูกหมาป่าติดหน้าผาและบันไดจนถึงด่านทำแกงส้ม (`07:33:04`).
 - ***One in 8 Billion*** (`2026-10-19` [[stream-j9ctwzw-ysk]], `2026-10-24` [[stream-xbtocdurz_y]]): เกมจำลองชีวิตแบบสุ่มเกิด ("1 ชีวิต ณ กรุงเทพฯ" / สุ่มเกิดครอบครัวยากจน) ที่ทั้งฮาและสะท้อนสังคม.
 - ***The Lands*** (`2026-10-29` [[stream-4wtekzrpkm4]] `00:50:49`) · ***Heartopia*** (`2026-01-19` [[stream-aayd6tu9puy]]) · ***The Sims 1 Legacy Edition*** (`2026-07-31` [[stream-n8jsfrxhkru]]): ดูรายละเอียดเพิ่มเติมใน [[heartopia]] และ [[the-sims]].
 - ***Roblox RP & Variety Maps*** (`2026-09-15` [[stream-vwu3sjkfx6g]]): เล่นแมพจิปาถะยาวเกือบ 5 ชม. ตั้งแต่สภาจำลอง รถไฟไทย แห่นาค ยัน *Twisted* — ดู [[roblox]].
@@ -40,8 +41,8 @@ status: "active"
 - ***Deadlock*** (`18` สตรีมหลัก — ดู [[deadlock]]) & ***LEGO Fortnite / Fortnite*** (`2026-08-21` [[stream-qmbnyszoeku]] `02:20:39` โหมดโซน Sonic, `2026-10-16` [[stream-o8d4bpcva9s]]).
 - ***RoV (Arena of Valor)*** (`2025-10-13` [[stream-3_-zytbrnj8]] `01:48:00`–`03:36:01`): เล่น Tel'Annas เจอเพื่อน AFK 4v5 และฟาร์มเงินในร้านค้าซื้อฮีโร่ *Marja*.
 - ***Arena Breakout: Infinite*** (`2025-11-13` [[stream-7-4jzpb0nok]] `05:55:40`–`06:33:05`, `2025-11-14` [[stream-uc2g_ceenca]] `08:29:40`–`09:10:14`): แต่งปืนลง Dark Zone แมพ Farm เล่นสไตล์หนูรอรวยคู่กับผู้ชม.
-- ***Yu-Gi-Oh! Master Duel*** (`2026-07-03` [[stream-2scoaderiu4]] `08:22:52`, `2026-07-10` [[stream-pchy1_k4eku]] `03:25:27`, `2026-08-19` [[stream-p4rjb3403jw]] `03:14:24`, `2026-08-23` [[stream-jjlklxm2mwq]] `02:13:41`, `2026-11-21` [[stream-f_p0qclmfzi]] `04:01:13`–`04:06:17`): เล่นเด็ค *Branded*, *D/D/D* (เผลอคลิกขวาแคนเซิลเอฟเฟกต์ปะทะ *DPE* จนแพ้), และแฮนด์แทรปในแรงก์ทั้งบน PC และ Nintendo Switch 2.
-- ***Wixoss TCG*** (`2026-11-22` [[stream-soc6jzfd_j8]] `04:19:04`): เล่าข่าวการปิดตัวลงของการ์ดเกม *Wixoss TCG*.
+- ***Yu-Gi-Oh! Master Duel*** (`2026-06-21` [[stream-gpn1xljs72m]] `01:21:23`–`01:51:41`, `05:28:23`–`05:51:27`, `2026-07-03` [[stream-2scoaderiu4]] `08:22:52`, `2026-07-10` [[stream-pchy1_k4eku]] `03:25:27`, `2026-08-19` [[stream-p4rjb3403jw]] `03:14:24`, `2026-08-23` [[stream-jjlklxm2mwq]] `02:13:41`, `2026-11-21` [[stream-f_p0qclmfzi]] `04:01:13`–`04:06:17`): ชำแหละ Banlist OCG แบน *Called by the Grave* / การ์ด *Toon Mind Scan*, เปิดแพ็กได้ Full Art *Dominus Impulse*, เล่นเด็ค *Branded*, *D/D/D Zero Doom Queen Machinex* คู่ *Purrely* (เผลอคลิกขวาแคนเซิลเอฟเฟกต์ปะทะ *DPE* จนแพ้) และแฮนด์แทรปทั้งบน PC และ Switch 2.
+- ***Shadowverse: Worlds Beyond*** (`2026-06-21` [[stream-gpn1xljs72m]] `02:51:00`, `2026-11-26` [[stream-r9h_wkty-b8]] `03:50:41`) & ***Wixoss TCG*** (`2026-11-22` [[stream-soc6jzfd_j8]] `04:19:04`): บ่นความเงียบเหงาของ *Shadowverse: Worlds Beyond* นอกญี่ปุ่น, ถกปมดราม่าและการปั่นกระแสบน X (`03:50:41` [[stream-r9h_wkty-b8]]), และข่าวปิดตัว *Wixoss TCG*; ส่วน *Digimon Alysion* ประกาศเลื่อนเปิด (`04:17:26` [[stream-r9h_wkty-b8]]).
 - ***CookieRun: OvenSmash*** (`2026-07-19` [[stream-7sdukdnlwj0]] `00:22:36`–`00:30:47`): ลองเล่นผ่าน LDPlayer โหมด Battle Royale พร้อมวิจารณ์โมเดลตัวละครฟรีในเกม PvP.
 
 ---

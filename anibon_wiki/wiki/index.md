@@ -8,7 +8,7 @@ status: "active"
 
 # Anibon Stream & Engineering Wiki — Master Index
 
-- **Total Knowledge Base**: `215` Livestreams | `30` Games | `25` Entities | `6` Topics | `17` Engineering Docs | `2` Code Snapshots
+- **Total Knowledge Base**: `226` Livestreams | `30` Games | `25` Entities | `6` Topics | `18` Engineering Docs | `3` Code Snapshots
 - **High-Level Synthesis**: [[overview]]
 - **Operation Log**: [[log]]
 - **Schema & Rules**: [CLAUDE.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/CLAUDE.md) | [AGENTS.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/AGENTS.md)
@@ -82,8 +82,9 @@ status: "active"
 - [[talulah]] — ทาลูลาห์ (Talulah)
 - [[yi-sang]] — อี้ซัง (Yi Sang)
 
-## 4. Python Scripts, Pipelines & Post-Mortems (`wiki/engineering/` — 17)
+## 4. Python Scripts, Pipelines & Post-Mortems (`wiki/engineering/` — 18)
 ### Pipelines
+- [[auto-lyrics-and-music-pipeline]] — Auto-Lyrics Detection & Boat/Singer Separation Pipeline
 - [[prep-first-full-context-48k]] — Prep-First & Full-Context 48K Pipeline Architecture
 ### Post-Mortems
 - [[post-mortem-scrutinize-cqll7dq35bw]] — Post-Mortem: Scrutinize Audit of Stream cQlL7DQ35bw & Prep-First Webcam Pipeline
@@ -104,14 +105,18 @@ status: "active"
 - [[update-garbled-dictionary-py]] — update_garbled_dictionary.py (skills/cleaning-auto-transcripts/scripts/update_garbled_dictionary.py)
 - [[webcam-storyboard-py]] — webcam_storyboard.py (lib/video/webcam_storyboard.py)
 
-## 5. Engineering Source Snapshots (`wiki/sources/` — 2)
+## 5. Engineering Source Snapshots (`wiki/sources/` — 3)
+- [[code-change-auto-lyrics-and-music-tags-2026-11-29]] — Code Change: Auto-Lyrics Identification, [Music] Preservation & Vocal Separation Research
 - [[code-change-prep-first-48k]] — Code Change: Prep-First & Full-Context 48K Pipeline Overhaul (3a5a039..2dce04d)
 - [[code-change-stage5-guards-fgo-np-2026-11-25]] — Code Change: Stage 5 Guards, FGO --with-np & Wiki Search (dev vs origin/main 532fdee)
 
-## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 215, Newest First)
+## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 226, Newest First)
 
 | Upload Date | Wiki Page | Stream Title |
 | :---: | :--- | :--- |
+| `2026-11-27` | [[stream-_jqjve5albg]] | Stream _jQjve5alBg — พอเพียง ใน Family Time |
+| `2026-11-26` | [[stream-r9h_wkty-b8]] | Stream R9h_wKty-B8 — ปู่โบ๊ต ลองเล่น Azur Promilia |
+| `2026-11-26` | [[stream-alk-cfk3sbw]] | Stream ALK-CfK3Sbw — เกิดอะไรขึ้นกับ Schemacraft ? |
 | `2026-11-23` | [[stream-7tpofoiphog]] | Stream 7TPOFoipHog — ไปเรื่อย ไม่มีแผน Ver. Black Magic 🪄 + เมาท์มอย การเมืองไทยช่วงนี้ |
 | `2026-11-22` | [[stream-uql-sexvuve]] | Stream uQl-SEXvUVE — วายร้ายใหม่ ภัยอันตรายที่ซ่อนอยู่ ของ 3 โทคุ + Watch Party - Tokusatsu - สัปดาห์ที่ 22 พฤศจิกา 2026 |
 | `2026-11-22` | [[stream-soc6jzfd_j8]] | Stream soc6jzFD_j8 — ไปเรื่อย ไม่มีแผน Ver. ประเด็น ดีไซน์ ตลค. ใน Endfield และ กาชาอื่นๆ , อัพเดท วาไรตี้ เรื่อยเปื่อย |
@@ -220,6 +225,7 @@ status: "active"
 | `2026-08-26` | [[stream-wsonitq1iqm]] | Stream wSOniTQ1iQM — สดหลังเกม บอลไทย vs เวียดนาม และเจาะลึกคลิปแถลงหนัง 2122 Armageddon War ทรนง ศรีเชื้อ \| ANIBON |
 | `2026-08-25` | [[stream-vusxnct6ur8]] | Stream vuSXNcT6uR8 — Gamescom 2024 Recap \| ANIBON |
 | `2026-08-25` | [[stream-b5fp0s6pqpk]] | Stream B5fP0s6PQpk — รีแอคโหนกระแส ดราม่า ต้า-ยัต ChaiSolo ปมฟ้องร้อง 20 ล้าน และปิดฉากมิตรภาพ Fedfe \| ANIBON |
+| `2026-08-24` | [[stream-gkut2ek_4gy]] | Stream gKUt2ek_4GY — สุดท้าย จะดี หรือ จะดิ่ง กับไรเดอร์แห่งความฝัน กันนะ ?! + Watch Party - Zeztz #49 และ Omegahorn #3 |
 | `2026-08-23` | [[stream-jjlklxm2mwq]] | Stream JjLkLxM2mWQ — พักผ่อน เล่นเกม ดราม่า อ่านข่าว \| ANIBON |
 | `2026-08-22` | [[stream-bv5ywlad1nc]] | Stream BV5YWLAD1nc — ปู่โบ๊ต ลองเล่น Zelda: Breath of the Wild \| ANIBON |
 | `2026-08-22` | [[stream-_i66r2bk5pa]] | Stream _I66R2bK5pA — LIVE 🔴 Reaction - ตอนที่ 5 ของ Bleach: TYBW - The Calamity - รายงานอนิเมะ Summer 2026 Ver. ปกป้อง 🛡️ \| ANIBON |
@@ -237,6 +243,7 @@ status: "active"
 | `2026-08-11` | [[stream-nb5ddz5xfse]] | Stream nb5dDz5xFsE — ใช้งาน ออก้า 😩 ฟาร์มเนื้อเรื่อง FGO ก่อนอีเว้นท์ว่ายน้ำ 🧑🏻‍🌾 \| ANIBON |
 | `2026-08-10` | [[stream-uzr_uziyh84]] | Stream UZr_UZIyh84 — 🐀 เปิดตัว โปรเจค Super Hero Time Thailand ! 📢 + Watch Party - Teo #6 - Omegahorn #1 และ Zeztz #47 \| ANIBON |
 | `2026-08-09` | [[stream-tarxqe-d4ui]] | Stream TARXqe-D4uI — Beast of Reincarnation เป็นเกมกาก \| ANIBON |
+| `2026-08-09` | [[stream-lcw3zgmrchu]] | Stream LCw3zGMRCHU — LIVE 🔴 Reaction - ตอนที่ 3 ของ Bleach: TYBW - The Calamity - รายงานอนิเมะ Summer 2026 Ver. หนาว 🥶 |
 | `2026-08-08` | [[stream-cnrfi4c99ae]] | Stream CNRFI4c99AE — เกมหมาของโบ๊ต \| ANIBON |
 | `2026-08-08` | [[stream-5zirxojsj8i]] | Stream 5ZIrXojsj8I — เกมที่ผม (แอบ) เกลียดที่สุดในปี 2026 \| ANIBON |
 | `2026-08-07` | [[stream-r1zeoqqkttk]] | Stream r1ZeoqQktTk — ANIBON - Beast of Reincarnation Live |
@@ -296,9 +303,15 @@ status: "active"
 | `2026-06-28` | [[stream-787pxcgt30y]] | Stream 787PXCGt30Y — 📌 โดดเข้าเรียน: เริ่มสตรีม, สภาพอากาศ, โค้งสุดท้ายและการจัดการเลือกตั้งของ กกต. - Part 1 |
 | `2026-06-27` | [[stream-7s_ruz81rls]] | Stream 7s_RUZ81Rls — พรุ่งนี้ #เลือกตั้งผู้ว่ากทม69 ... แต่เรื่องวุ่นวาย เพียบเลย ... |
 | `2026-06-26` | [[stream-y2yrzz33qnk]] | Stream Y2yRZZ33QNk — ตื่นมาคายส้ม 🤮🍊 เพื่อมาตาม #เลือกตั้งผู้ว่ากทม69 |
+| `2026-06-25` | [[stream-ptxppncbru0]] | Stream ptXPPnCBRu0 — ดำดิ่งค้นหาความทรงจำ ปรมาจารย์ แห่ง Blade Lineage ใน Limbus Company บทที่ 9.5 - Mnestic Experience - |
+| `2026-06-23` | [[stream-z_trtd0budk]] | Stream z_trtD0BUDk — 👨‍🌾 ทำ นา เพื่อ Yao Guang 🌱 |
 | `2026-06-22` | [[stream-rp8ahwoixti]] | Stream rP8AHWOIXtI — เปิดตัว Kakuseihunter Omegahorn 🦖 โทคุลำดับที่ 2 ของ PROJECT R.E.D. 🔴 + Watch Party : Zeztz #40 |
+| `2026-06-21` | [[stream-gpn1xljs72m]] | Stream GPN1Xljs72M — ไปเรื่อย ไม่มีแผน Ver. ข่าวลือ BLEACH , ลองเล่น CC Endfield , ทรมานใน ZZZ , เอาพรี่ Smart ไต่แรงค์ |
 | `2026-06-20` | [[stream-00z94nk_7ok]] | Stream 00z94nk_7Ok — ทำนา 🧑🏻‍🌾 ฟาร์มทุกอย่าง 🌾 กับ Zenless Zone Zero \| ANIBON |
+| `2026-06-19` | [[stream-yo0jhfjqvna]] | Stream Yo0JhFJQvNA — ปู่โบ๊ต ติดเกม Pokémon Champions |
+| `2026-06-19` | [[stream-pnchj_cbzoo]] | Stream PnCHj_cBzOo — ครบรอบ 15 ปี 🟢 สตูดิโอ MAPPA 🟢 - งานประกาศ , สถานการณ์ปัจจุบัน , โปรเจคอนาคต และ ข่าวอนิเมะใหม่ - |
 | `2026-06-18` | [[stream-hcyqx3l3dk0]] | Stream HCyQX3L3DK0 — ไปเรื่อย ไม่มีแผน Ver. เปิดกาชา ด่ากาชา แซะกาชา ตามอัพเดทกาชา และ น้ำเดินเพื่อ Sandrone จัง ~ 😘💖 \| ANIBON |
+| `2026-06-17` | [[stream-vrypqgcdrje]] | Stream VryPQgcdRjE — ปู่โบ๊ต ลองเล่น Pokémon Champions |
 | `2026-05-23` | [[stream-i7opp2rmfsg]] | Stream i7oPp2RmfSg — รางวัลอนิเมะ ' ถูกลืม ' มากที่สุดแห่งปี 2025 |
 | `2026-04-28` | [[stream-vhsf4ov5mnm]] | Stream VHsF4Ov5MnM — ไปเรื่อย มีแต่กาชา Ver. ไล่ตามข่าว เกมต่างๆ , DRIP ใหม่ของ ZZZ , ทรมานใน FGO , 7 ปี ของ Arknights \| ANIBON |
 | `2026-04-24` | [[stream-2curilieeng]] | Stream 2CURiliEeng — 📌 ส่วนที่ 1: Genshin & ZZZ News and Gameplay |

@@ -1,7 +1,7 @@
 ---
 title: "Prep-First & Full-Context 48K Pipeline Architecture"
 category: "engineering-pipeline"
-updated: "2026-11-25"
+updated: "2026-11-29"
 tags: ["engineering", "pipeline", "lm-studio", "p100", "vlm", "prep-first", "stage5"]
 sources: ["[[code-change-prep-first-48k]]", "[[code-change-stage5-guards-fgo-np-2026-11-25]]", "[[stream-cqll7dq35bw]]"]
 status: "active"
@@ -42,4 +42,11 @@ flowchart LR
 See [[code-change-stage5-guards-fgo-np-2026-11-25]]:
 - **Pipeline Guards & Telemetry**: Non-Thai BGM chunk short-circuit (`_is_non_thai_bgm_chunk`, `_short_circuit_bgm_chunk` in `lib/process/runners/recursive.py`), donor handle & domain-switch guards in [[prompts-py]], Thai `[Tag]` normalization (`normalize_tag` in `lib/common/timestamps.py`), leaked-timestamp header checks in [[audit-gaps-and-check-sections]], and `prompt_tokens` / `total_tok_per_sec` reporting in [[process-chunks-local-py]].
 - **Optional FGO NP Lookup**: `--with-np` / `servant_np` SQLite table in [[domain-db-and-fgo-py]] (`fetch_fgo_db.py`, `domain_db.py`).
-- **World Identity & Skill Hardening**: Updated `skills/anibon-timestamper-local/{SKILL.md, references/hardware-and-endpoints.md, references/stage5-audit-checklist.md}` and World Identity references (`Annihilated.md`, `Loop_Hero.md`, `Bleach.md`, `Arknights_Endfield.md`, `Blue_Archive.md`, `Tokusatsu_Project_RED.md`, `INDEX.md`, `thai_phonetic_bridge.json`).
+- **World Identity & Skill Hardening**: Updated `skills/anibon-timestamper-local/{SKILL.md, references/hardware-and-endpoints.md, references/stage5-audit-checklist.md}` and World Identity references (`Annihilated.md`, `Loop_Hero.md`, `Bleach.md`, `Arknights_Endfield.md`, `Blue_Archive.md`, `Tokusatsu_Project_RED.md`, `Pokemon_PvP.md`, `INDEX.md`, `thai_phonetic_bridge.json`).
+- **2026-11-26 (`/learn` Session Fixes from `gKUt2ek_4GY` & `GPN1Xljs72M`)**:
+  - `update_garbled_dictionary.py`: switched `--add` to repeatable `action="append"` (`gKUt2ek_4GY` fix) so multi-word dictionary imports do not silently drop earlier `--add` arguments.
+  - [garbled_collector.py:74-88](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/garbled_collector.py#L74-L88): logs actual `WHISPER_ENDPOINT` vs local fallback and enables `verbose=True` for Stage 3 visibility.
+  - [hardware-and-endpoints.md:10-14](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-timestamper-local/references/hardware-and-endpoints.md#L10-L14) & [stage5-audit-checklist.md:53-72](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-timestamper-local/references/stage5-audit-checklist.md#L53-L72): added LM Studio resident `ctx <= 65536` guard (`262144` JIT hang trap), detached log hygiene, single-frame active-window checks (`ZZZ` vs `WuWa`, `Endfield`, Pokémon nicknames), and balanced `<10m` / `<=3500B` Stage 5 curation rules.
+
+## 4. Auto-Lyrics Detection, `[Music]` Milestones & Separation Research (`2026-11-29`)
+- Implemented in [[auto-lyrics-and-music-pipeline]] ([[code-change-auto-lyrics-and-music-tags-2026-11-29]]): adds LM-gated lyrics search (`lyrics_blocks.py`, `lyrics_search.py`, `lyrics_resolver.py`), `[Music]` tag whitelisting/deduplication, and benchmark results comparing `ERes2Net` routing vs `MossFormer2_SS_16K` waveform separation.
