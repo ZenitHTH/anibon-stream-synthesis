@@ -132,8 +132,9 @@ def load_world_identity_context(
 
     cands = signal.get("candidates") or []
     top_prob = max((float(c.get("prob", 0.0) or 0.0) for c in cands if isinstance(c, dict)), default=0.0)
+    has_conf = ("confidence" in signal) or bool(cands)
     conf = max(float(signal.get("confidence", 0.0) or 0.0), top_prob)
-    if conf < 0.28 and not signal.get("special_keywords") and not signal.get("weighted_files"):
+    if has_conf and conf < 0.28 and not signal.get("special_keywords") and not signal.get("weighted_files"):
         return ""
 
     limit = _cfg.WI_SNIPPET_LIMIT

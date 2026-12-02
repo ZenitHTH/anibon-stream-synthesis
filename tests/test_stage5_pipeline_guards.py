@@ -43,10 +43,12 @@ class TestStage5PipelineGuards(unittest.TestCase):
 
     def test_non_thai_bgm_chunk_short_circuits_preroll_and_afk_breaks(self) -> None:
         bgm_chunk = {"items": [{"text": "世界諦めてやる何せ呼吸"}, {"text": "마다 도 빵빵"}]}
+        noisy_thai_chunk = {"items": [{"text": "la ก la ข la ค la ง la จ la"}]}
         thai_chunk = {"items": [{"text": "สวัสดีทุกคนนะครับ ยินดีต้อนรับ"}]}
         recovered_thai = {"recovered_items": [{"text": "เดี๋ยวผมขอไปห้องน้ำแป๊บนึงนะครับ"}]}
 
         self.assertTrue(_is_non_thai_bgm_chunk(bgm_chunk, None))
+        self.assertTrue(_is_non_thai_bgm_chunk(noisy_thai_chunk, None))
         self.assertFalse(_is_non_thai_bgm_chunk(thai_chunk, None))
         self.assertFalse(_is_non_thai_bgm_chunk(bgm_chunk, recovered_thai))
 

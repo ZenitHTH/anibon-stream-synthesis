@@ -347,7 +347,7 @@ class TestReactionVerifyTask5(unittest.TestCase):
         from process.assembly import _prune_and_verify_timestamps
 
         order = []
-        args = argparse.Namespace(vision_verify=False, reaction_verify=True)
+        args = argparse.Namespace(vision_verify=False, reaction_verify=True, post_reaction_verify=True)
         with tempfile.TemporaryDirectory() as tmp:
             with patch("process.assembly.prune_essential", side_effect=lambda *a, **kw: (order.append("prune"), ["00:01:00 - [Reaction] x"])[1]):
                 with patch("process.assembly.apply_reaction_verify", side_effect=lambda s, w, r: (order.append("reaction"), s)[1]):

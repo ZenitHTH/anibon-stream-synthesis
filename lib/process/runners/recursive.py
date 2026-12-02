@@ -451,9 +451,13 @@ def _is_non_thai_bgm_chunk(chunk: dict, enrichment: Optional[dict]) -> bool:
     rec = (enrichment or {}).get("recovered_items") or []
     rec_text = " ".join(str(it.get("text") or "") for it in rec if isinstance(it, dict))
     combined = (text + " " + rec_text).strip()
+    has_song = bool((enrichment or {}).get("song"))
+    if not has_song and len(combined) < 8:
+        return False
     if len(_THAI_CHAR_RE.findall(combined)) < 5:
-        return bool((enrichment or {}).get("song")) or len(combined) >= 8 or len(_THAI_WORD_RE.findall(combined)) == 0
-    return len(_THAI_WORD_RE.findall(combined)) < 2
+        return True
+    thai_runs = _THAI_WORD_RE.findall(combined)
+    return len(thai_runs) < 2 and sum(len(w) for w in thai_runs) < 8
 
 
 def _short_circuit_bgm_chunk(

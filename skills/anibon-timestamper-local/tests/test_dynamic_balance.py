@@ -111,7 +111,7 @@ class TestDynamicBalance(unittest.TestCase):
                 return [("00:01:40", ws / "sheet.jpg", "CC==", "WEBCAM STORYBOARD")]
             with patch.object(dc, "sample_chunk_webcam_frames", side_effect=fake_wc):
                 sb_hot, wc_hot, tier_hot = dc._balance_dynamic_chunk_frames(ws, chunk, hot_tiles, vid, args)
-            self.assertLessEqual(len(sb_hot), 6)
+            self.assertEqual(len(sb_hot), 10)
             self.assertEqual(len(wc_hot), 1)
             self.assertEqual(captured, [12])
             self.assertTrue(tier_hot.startswith("high("))

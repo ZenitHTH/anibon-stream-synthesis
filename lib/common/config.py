@@ -248,7 +248,7 @@ def _reload_reaction_config() -> None:
     FACE_POSE_THRESHOLD = cfg_float("face_pose_threshold", 0.075)
     FACE_MAX_FRAMES = cfg_int("face_max_frames", 9)
     REACTION_STORYBOARD_FRAMES = cfg_int("reaction_storyboard_frames", 4)
-    PASS1_WEBCAM_FRAMES = cfg_int("pass1_webcam_frames", 6)
+    PASS1_WEBCAM_FRAMES = cfg_int("pass1_webcam_frames", 9)
     WEBCAM_CORNER = cfg_str("webcam_corner", "auto")
     AUDIO_RMS_Z_THRESHOLD = cfg_float("audio_rms_z_threshold", 2.5)
     REACTION_VERIFY = cfg_bool("reaction_verify", False)
