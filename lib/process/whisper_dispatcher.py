@@ -483,6 +483,64 @@ def get_youtube_stream_url(video_url: str) -> Optional[str]:
     return None
 
 
+def _extract_opening_speech_ref(events: List[Dict], max_scan_sec: float = 600.0) -> Tuple[str, float]:
+    """Extract reference speech window, preferring earliest Thai speech to skip Pre-Roll BGM."""
+    thai_re = re.compile(r"[\u0e00-\u0e7f]")
+    anchor_sec: Optional[float] = None
+    ref_parts: List[str] = []
+    fallback_parts: List[str] = []
+    fallback_sec = 0.0
+    for ev in events:
+        t = ev.get("tStartMs", 0) / 1000.0
+        if t > max_scan_sec:
+            break
+        txt = "".join(s.get("utf8", "") for s in ev.get("segs", [])).strip()
+        if not txt or txt.startswith("["):
+            continue
+        if t <= 30.0:
+            fallback_sec = fallback_sec or t
+            fallback_parts.append(txt)
+        if anchor_sec is None and thai_re.search(txt):
+            anchor_sec = t
+        if anchor_sec is not None:
+            if t > anchor_sec + 30.0:
+                break
+            ref_parts.append(txt)
+    if anchor_sec is not None:
+        return "".join(c for c in "".join(ref_parts) if c.isalnum()), anchor_sec
+    return "".join(c for c in "".join(fallback_parts) if c.isalnum()), fallback_sec
+
+
+def _cleanup_temp_probe(prefix: str) -> None:
+    """Remove temporary WAV and JSON probe files if present."""
+    for ext in (".wav", ".json"):
+        p = f"{prefix}{ext}"
+        if os.path.exists(p):
+            try:
+                os.remove(p)
+            except OSError:
+                pass
+
+
+def _probe_direct_sync(
+    audio_source: str, anchor_sec: float, ref_clean: str,
+    whisper_bin: str, model_bin: str, threads: int, device_id: Optional[int]
+) -> bool:
+    """Verify whether audio and transcript are directly aligned at anchor_sec (0s offset)."""
+    import difflib
+    import tempfile
+    probe_prefix = os.path.join(tempfile.gettempdir(), "_sync_probe_0")
+    _cleanup_temp_probe(probe_prefix)
+    probe_start = max(0, int(anchor_sec) - 2)
+    if not slice_audio(audio_source, probe_start, 25, f"{probe_prefix}.wav"):
+        return False
+    txt0, _ = run_whisper_slice(whisper_bin, model_bin, f"{probe_prefix}.wav", threads=threads, device_id=device_id)
+    _cleanup_temp_probe(probe_prefix)
+    t0_c = "".join(c for c in txt0 if c.isalnum())
+    m0 = difflib.SequenceMatcher(None, t0_c, ref_clean, autojunk=False).find_longest_match(0, len(t0_c), 0, len(ref_clean)).size
+    return m0 >= 15
+
+
 def detect_audio_transcript_offset(
     audio_source: str,
     raw_th_orig_path: str,
@@ -492,10 +550,9 @@ def detect_audio_transcript_offset(
     device_id: Optional[int] = None
 ) -> float:
     """Detect standby/intro time offset between raw Google transcript and actual audio stream.
-    
-    Uses multi-anchor longest-substring matching to robustly distinguish actual speech
-    from false matches during background standby or pre-stream countdowns.
-    Returns offset in seconds (audio_time = transcript_time + offset).
+
+    Probes direct alignment on earliest Thai/spoken speech first (skipping Pre-Roll BGM)
+    before falling back to standby silence search. Returns offset in seconds.
     """
     import difflib
     import tempfile
@@ -508,45 +565,14 @@ def detect_audio_transcript_offset(
     except Exception:
         return 0.0
 
-    # Build reference text from opening 30 seconds of transcript
-    speech_ref = ""
-    first_speech_sec = 0.0
-    for ev in events:
-        t = ev.get("tStartMs", 0) / 1000.0
-        if t <= 30.0:
-            for s in ev.get("segs", []):
-                txt = s.get("utf8", "")
-                if txt.strip() and not first_speech_sec and not txt.strip().startswith("["):
-                    first_speech_sec = t
-                speech_ref += txt
-    ref_clean = "".join(c for c in speech_ref if c.isalnum())
+    ref_clean, first_speech_sec = _extract_opening_speech_ref(events)
     if not ref_clean:
         return 0.0
 
-    tmp_dir = tempfile.gettempdir()
-    # 1. Quick probe 0s (verify if video audio and transcript start in sync)
-    test_wav0 = os.path.join(tmp_dir, "_sync_probe_0.wav")
-    for ext in [".wav", ".json"]:
-        p = os.path.join(tmp_dir, f"_sync_probe_0{ext}")
-        if os.path.exists(p):
-            try:
-                os.remove(p)
-            except OSError:
-                pass
-    if slice_audio(audio_source, 0, 20, test_wav0):
-        txt0, _ = run_whisper_slice(whisper_bin, model_bin, test_wav0, threads=threads, device_id=device_id)
-        t0_c = "".join(c for c in txt0 if c.isalnum())
-        m0 = difflib.SequenceMatcher(None, t0_c, ref_clean).find_longest_match(0, len(t0_c), 0, len(ref_clean)).size
-        for ext in [".wav", ".json"]:
-            p = os.path.join(tmp_dir, f"_sync_probe_0{ext}")
-            if os.path.exists(p):
-                try:
-                    os.remove(p)
-                except OSError:
-                    pass
-        if m0 >= 15:
-            return 0.0
+    if _probe_direct_sync(audio_source, first_speech_sec, ref_clean, whisper_bin, model_bin, threads, device_id):
+        return 0.0
 
+    tmp_dir = tempfile.gettempdir()
     # 2. Fast silence detection to identify candidate standby exits
     silence_ends = []
     try:
@@ -567,33 +593,21 @@ def detect_audio_transcript_offset(
     best_sec = 0
     best_len = 0
     for cand in candidates:
-        wav = os.path.join(tmp_dir, f"_cand_probe_{cand}.wav")
-        for ext in [".wav", ".json"]:
-            p = os.path.join(tmp_dir, f"_cand_probe_{cand}{ext}")
-            if os.path.exists(p):
-                try:
-                    os.remove(p)
-                except OSError:
-                    pass
-        if not slice_audio(audio_source, cand, 25, wav):
+        cand_prefix = os.path.join(tmp_dir, f"_cand_probe_{cand}")
+        _cleanup_temp_probe(cand_prefix)
+        if not slice_audio(audio_source, cand, 25, f"{cand_prefix}.wav"):
             continue
-        txt, _ = run_whisper_slice(whisper_bin, model_bin, wav, threads=threads, device_id=device_id)
-        for ext in [".wav", ".json"]:
-            p = os.path.join(tmp_dir, f"_cand_probe_{cand}{ext}")
-            if os.path.exists(p):
-                try:
-                    os.remove(p)
-                except OSError:
-                    pass
+        txt, _ = run_whisper_slice(whisper_bin, model_bin, f"{cand_prefix}.wav", threads=threads, device_id=device_id)
+        _cleanup_temp_probe(cand_prefix)
         tc = "".join(c for c in txt if c.isalnum())
         m = difflib.SequenceMatcher(None, tc, ref_clean, autojunk=False).find_longest_match(0, len(tc), 0, len(ref_clean)).size
         if m > best_len:
             best_len = m
             best_sec = cand
-        if m >= 12:
+        if m >= 25:
             break
 
-    if best_len < 4:
+    if best_len < 10:
         return 0.0
 
     # 3. Fine alignment via single JSON slice around best_sec
@@ -661,6 +675,22 @@ def detect_audio_transcript_offset(
 # 5. Dispatcher Pipeline
 # ==============================================================================
 
+def _resolve_local_audio_source(
+    workspace: str,
+    audio_file: Optional[str] = None,
+    video_file: Optional[str] = None,
+) -> Optional[str]:
+    """Return existing local audio or video track in priority order before network fetch."""
+    for direct in (audio_file, video_file):
+        if direct and os.path.isfile(direct) and os.path.getsize(direct) > 0:
+            return direct
+    for cand_name in ("audio.opus", "audio.m4a", "audio.wav", "audio.mp3", "video_720p.mp4", "video_1080p.mp4", "video.mp4", "video_360p.mp4"):
+        candidate = os.path.join(workspace, cand_name)
+        if os.path.isfile(candidate) and os.path.getsize(candidate) > 0:
+            return candidate
+    return None
+
+
 def dispatch_verification(
     workspace: str,
     raw_notes_dir: str,
@@ -672,7 +702,8 @@ def dispatch_verification(
     output_json: Optional[str] = None,
     workers_override: Optional[int] = None,
     offset_sec: Optional[float] = None,
-    verbose: bool = False
+    verbose: bool = False,
+    video_file: Optional[str] = None,
 ) -> int:
     profile = HardwareProfile()
     if verbose:
@@ -700,14 +731,8 @@ def dispatch_verification(
     slices_dir = os.path.join(workspace, "audio_slices")
     os.makedirs(slices_dir, exist_ok=True)
 
-    # Resolve audio source if needed
-    audio_source = audio_file
-    if not audio_source:
-        for cand_name in ["audio.opus", "audio.m4a", "audio.wav", "audio.mp3"]:
-            p = os.path.join(workspace, cand_name)
-            if os.path.isfile(p) and os.path.getsize(p) > 0:
-                audio_source = p
-                break
+    # Resolve audio source if needed (local audio/video first, remote stream only as fallback)
+    audio_source = _resolve_local_audio_source(workspace, audio_file=audio_file, video_file=video_file)
 
     if not audio_source:
         if stream_url:
@@ -927,8 +952,12 @@ def main():
         help="Path to full audio track (default: <workspace>/audio.opus)"
     )
     parser.add_argument(
+        "--video-file",
+        help="Path to local downloaded video file (default: <workspace>/video_360p.mp4)"
+    )
+    parser.add_argument(
         "--video-url", "-u",
-        help="YouTube video URL. If audio track is missing, fetches direct Android stream URL to slice clusters on-the-fly."
+        help="YouTube video URL. If local audio/video is missing, fetches direct stream URL to slice clusters."
     )
     parser.add_argument(
         "--stream-url",
@@ -972,6 +1001,7 @@ def main():
         workspace=ws,
         raw_notes_dir=raw_dir,
         audio_file=args.audio_file,
+        video_file=args.video_file,
         video_url=args.video_url,
         stream_url=args.stream_url,
         whisper_bin=args.whisper_bin,

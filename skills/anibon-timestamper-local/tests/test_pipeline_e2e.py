@@ -154,8 +154,7 @@ class TestPipelineE2E(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             ws = Path(tmp)
             (ws / "raw_transcript.th-orig.json3").write_text('{"events":[]}', encoding="utf-8")
-            with patch("process.assembly.run_mood_validation", side_effect=lambda *a, **k: events.append("validate_mood")), \
-                 patch("process.assembly.run_garbled_collector", side_effect=lambda *a, **k: events.append("garbled_collecting")), \
+            with patch("process.assembly.run_garbled_collector", side_effect=lambda *a, **k: events.append("garbled_collecting")), \
                  patch("process.assembly.run_local_summarizer_pass", side_effect=lambda *a, **k: (events.append("summary_timestamp"), None)[1]), \
                  patch("process.assembly.run_parity_gates", side_effect=lambda *a, **k: events.append("limit_and_gates")):
                 finalize_and_assemble_timestamps(
@@ -169,7 +168,7 @@ class TestPipelineE2E(unittest.TestCase):
                 )
         self.assertEqual(
             events,
-            ["validate_mood", "garbled_collecting", "summary_timestamp", "limit_and_gates"],
+            ["garbled_collecting", "summary_timestamp", "limit_and_gates"],
         )
 
     def test_audit_tokenizes_multiword_glossary_and_preserves_discord(self):

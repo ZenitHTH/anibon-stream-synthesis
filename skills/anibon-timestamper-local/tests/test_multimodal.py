@@ -284,20 +284,22 @@ class TestMultimodal(unittest.TestCase):
             res = sample_chunk_keyframes(0, 50, slides_dir, out_dir, text_tokens=3000)
             self.assertEqual(len(res), 1)
 
-    def test_download_storyboard_falls_back_to_144p_ffmpeg_tiling_when_sb_missing(self):
+    def test_download_storyboard_synthesizes_960x540_tiles_from_720p_and_falls_back_to_sb(self):
         import tempfile
         from download.ytdlp import download_storyboard
         with tempfile.TemporaryDirectory() as tmp:
             ws = Path(tmp)
             clean_dir = ws / "frames" / "slides_clean"
+            seen_vf = []
 
             def fake_run(cmd, **kwargs):
-                if "sb0/sb1/sb2/sb3" in cmd:
-                    return MagicMock(returncode=1)
-                if "video_144p.mp4" in " ".join(str(c) for c in cmd) and "yt-dlp" in str(cmd[0]):
-                    (ws / "frames" / "video_144p.mp4").write_bytes(b"mp4")
+                joined = " ".join(str(c) for c in cmd)
+                if "yt-dlp" in str(cmd[0]) and "video_720p.mp4" in joined:
+                    (ws / "video_720p.mp4").write_bytes(b"mp4")
                     return MagicMock(returncode=0)
                 if "ffmpeg" in str(cmd[0]):
+                    if "-vf" in cmd:
+                        seen_vf.append(cmd[cmd.index("-vf") + 1])
                     clean_dir.mkdir(parents=True, exist_ok=True)
                     (clean_dir / "slide_0001.jpg").write_bytes(b"jpg")
                     return MagicMock(returncode=0)
@@ -307,6 +309,21 @@ class TestMultimodal(unittest.TestCase):
                 result = download_storyboard("https://www.youtube.com/watch?v=XBtoCdurZ_Y", ws)
                 self.assertEqual(result, clean_dir)
                 self.assertTrue((clean_dir / "slide_0001.jpg").is_file())
+                self.assertTrue(any("scale=960:540,tile=3x3" in vf for vf in seen_vf), seen_vf)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ws2 = Path(tmp)
+            (ws2 / "frames").mkdir(parents=True, exist_ok=True)
+
+            def fake_sb_fallback(cmd, **kwargs):
+                if "sb0/sb1/sb2/sb3" in cmd:
+                    (ws2 / "frames" / "storyboard.mhtml").write_bytes(b"mhtml")
+                    return MagicMock(returncode=0)
+                return MagicMock(returncode=1)
+
+            with patch("subprocess.run", side_effect=fake_sb_fallback):
+                res_fb = download_storyboard("https://www.youtube.com/watch?v=XBtoCdurZ_Y", ws2)
+                self.assertEqual(res_fb, ws2 / "frames" / "storyboard.mhtml")
 
     def test_call_multimodal_sets_reasoning_none_and_retries_400(self):
         import urllib.error
@@ -387,6 +404,40 @@ class TestMultimodal(unittest.TestCase):
         ])
         self.assertIn("WEBCAM ONLY (peak_delta)", c_mix[1]["text"])
         self.assertIn("STORYBOARD SCREEN (peak_delta)", c_mix[3]["text"])
+
+    def test_sample_chunk_keyframes_crops_960x540_tiles_from_2880x1620_sheet(self):
+        import subprocess, tempfile
+        from process.multimodal import sample_chunk_keyframes, Image
+        with tempfile.TemporaryDirectory() as tmp:
+            slides_dir = Path(tmp) / "slides"
+            out_dir = Path(tmp) / "tiles"
+            slides_dir.mkdir()
+            slide_file = slides_dir / "slide_0001.jpg"
+            if Image is not None:
+                slide = Image.new("RGB", (2880, 1620), (20, 20, 20))
+                slide.paste(Image.new("RGB", (960, 540), (240, 20, 20)), (960, 0))
+                slide.save(slide_file)
+            else:
+                subprocess.run([
+                    "ffmpeg", "-v", "error", "-y", "-f", "lavfi",
+                    "-i", "color=c=0x141414:s=2880x1620",
+                    "-vf", "drawbox=x=960:y=0:w=960:h=540:color=red@1.0:t=fill",
+                    "-frames:v", "1", str(slide_file),
+                ], check=True)
+
+            res = sample_chunk_keyframes(0, 20, slides_dir, out_dir, scene_dedup=True, delta_threshold=0.06, text_tokens=3000)
+            self.assertGreaterEqual(len(res), 2)
+            tile_path = res[0][1]
+            if Image is not None:
+                with Image.open(tile_path) as ti:
+                    dims = f"{ti.width}x{ti.height}"
+            else:
+                probe = subprocess.run([
+                    "ffprobe", "-v", "error", "-select_streams", "v:0",
+                    "-show_entries", "stream=width,height", "-of", "csv=s=x:p=0", str(tile_path),
+                ], capture_output=True, text=True, check=True)
+                dims = probe.stdout.strip()
+            self.assertEqual(dims, "960x540")
 
 
 if __name__ == "__main__":

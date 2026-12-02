@@ -83,6 +83,22 @@ class TestKnowledgeReader(unittest.TestCase):
             self.assertIn("Pikachu", enriched)
             self.assertEqual(enriched["Pikachu"]["th"], "พิคาชู")
 
+    def test_enrich_with_ygo_sqlite_database(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "ygo_cards.db"
+            conn = sqlite3.connect(db_path)
+            conn.execute("CREATE TABLE cards (name TEXT, type TEXT, archetype TEXT, race TEXT)")
+            conn.execute(
+                "INSERT INTO cards VALUES (?, ?, ?, ?)",
+                ("Elder Entity Norden", "Fusion Monster", "Elder Entity", "Fairy"),
+            )
+            conn.commit()
+            conn.close()
+            signals_map = {"chunk_00": {"best_file": "Yu_Gi_Oh.md", "weighted_files": []}}
+            enriched = enrich_with_sqlite_databases({}, signals_map, ygo_db=db_path)
+            self.assertIn("Elder Entity Norden", enriched)
+            self.assertEqual(enriched["Elder Entity Norden"]["source"], "ygo_cards.db")
+
     def test_extract_entity_glossary_with_version_and_canto_columns(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)
@@ -236,6 +252,13 @@ class TestKnowledgeReader(unittest.TestCase):
         self.assertIn("Ninu", g)
         self.assertIn("James Gunn", g)
         self.assertIn("Kamen Rider My-Th", g)
+
+    def test_parse_markdown_entities_extracts_backtick_asr_traps(self):
+        from process.knowledge.reader import parse_markdown_entities
+        md = "| **Back Mode Main Story** | Official AI catch-up | `Black Mod Story`, `Gold Main Story` |\n"
+        ents = parse_markdown_entities(md)
+        self.assertIn("Back Mode Main Story", ents)
+        self.assertEqual(ents["Back Mode Main Story"].get("asr_traps"), ["Black Mod Story", "Gold Main Story"])
 
 
 if __name__ == "__main__":

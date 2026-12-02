@@ -18,8 +18,10 @@ Single-GPU local pipeline for generating YouTube timestamps and summaries from l
 ## Companion Skills
 
 - **`anibon-world-identity` (MANDATORY)**: Verify names, Pokémon (`ชื่อไทย (English Name)`), and lore against `references/*.md`, `atlas_fgo.db`, `pokemon.db`, `garbled_replacements.json`.
+- **`anibon-search` / `anibon_wiki` (Cross-Stream Grounding & `/llm-wiki`)**: Query `anibon_wiki/scripts/wiki_tool.py search "<YYYY-MM-DD>"` when resolving unlabeled cross-stream callbacks. When paired with `/llm-wiki`, run `anibon_wiki/scripts/acquire_streams.py` -> update `wiki/sources/` + category pages + `wiki/index.md`/`overview.md`/`log.md` -> `wiki_tool.py lint` (pure Markdown, no InfraNodus required), then feed resolved context back to refine final timestamps before archiving.
 - **`anibon-livechat-analysis`**, **`whisper-corruption-recovery`**, **`anibon-local-transcription`**: LiveChat/OCR pulses (`mood_555.json`), Whisper loop re-render, local `whisper.cpp` ASR.
 - **`masking-royal-news` (ON TRIGGER)**: When royals/monarchy/112-royal context appears, mask timestamps & headers in `anibon_timestamps.md` and `all_timestamps.txt`.
+- **`anibon-local-prompt-fixer` (Subagent — ON OUTPUT ERRORS)**: When local outputs show format drift, wrong summaries, or hallucinated names, dispatch `anibon-local-prompt-fixer` (`agents/anibon-local-prompt-fixer.md`) to audit `chunk_NN` + `raw_transcript` + `signals.json` + `lm_think_trace.jsonl` and fix Format Rules (`prompts.py`) vs. Missing Context (`MISSING_CONTEXT`) vs. Wrong/Poisoned Context Injection (`WRONG_CONTEXT`) in one verified pass.
 
 ## Pipeline Stages
 
@@ -49,7 +51,7 @@ python3 scripts/prepare_video.py "https://www.youtube.com/watch?v=<VIDEO_ID>" \
 yt-dlp --extractor-args "youtube:player_client=android" -f 18 -o ~/youtube_<VIDEO_ID>_workspace/video_360p.mp4 "https://www.youtube.com/watch?v=<VIDEO_ID>"
 ```
 
-> **No `detect_signals.py` on `--format txt`**: It targets `.xml` and writes `chunks_processed: 0`, skipping detection. Let `process_chunks_local.py` generate `signals.json`. Use `--overlap 20` for walking vlogs.
+> **No `detect_signals.py` on `--format txt`**: Targets `.xml` (`chunks_processed: 0`); let `process_chunks_local.py` build `signals.json` (`--overlap 20` vlogs). If YouTube lacks captions or ASR loops, run `batch_transcribe_slices.py` + `fix_hallucinations.py` ([`references/troubleshooting.md`](references/troubleshooting.md)).
 
 ### 2. Verify Model Resident in VRAM (MANDATORY)
 
@@ -78,8 +80,8 @@ python3 -X utf8 skills/anibon-timestamper-local/scripts/process_chunks_local.py 
   --video-file ~/youtube_<VIDEO_ID>_workspace/video_360p.mp4 \
   --video-url "https://www.youtube.com/watch?v=<VIDEO_ID>"
 
-# Detached background (macOS/Linux; Windows scripts in hardware-and-endpoints.md):
-bash skills/anibon-timestamper-local/scripts/launch_local.sh ~/youtube_<VIDEO_ID>_workspace 100.115.25.30 auto th
+# End-to-end launcher (accepts <VIDEO_ID>, URL, or workspace; scans yt-dlp player_client; runs prepare -> process -> gates):
+bash skills/anibon-timestamper-local/scripts/launch_local.sh <VIDEO_ID> 100.115.25.30 auto th
 
 # Cooperative pause / status / continue (NEVER kill/SIGTERM worker PID or write timestamper.log):
 python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtube_<VIDEO_ID>_workspace pause
@@ -108,24 +110,24 @@ python3 scripts/check_sections.py ~/youtube_<VIDEO_ID>_workspace/anibon_timestam
 |---|---|
 | Loading LM Studio VRAM, `12b` vs `26b` benchmark, TokenMe remote API (`HTTP 400`, 8-image cap), `config.json`/env overrides, `--eval-batch-size` frame math, `--reaction-verify` triggers/mid-stream switch, Windows commands, pause checkpoint internals | [`references/hardware-and-endpoints.md`](references/hardware-and-endpoints.md) |
 | **Mandatory before final delivery**: LiveChat `[t-30s, t+90s]` cross-check, full-stream timing/boundary rewind, Dual-Track Desync, conciseness/verb saturation (`<=20%`, `วิพากษ์`), FGO/Tokusatsu/Yuri traps, `reaction_verify_log.json`, knowledge harvesting | [`references/stage5-audit-checklist.md`](references/stage5-audit-checklist.md) |
-| Manual 4-step LiveChat or visual OCR fallback, manual Whisper/garbled commands, text→multimodal workspace backup, missing storyboards (`-f 160`), selective cache wipe, runtime errors (`mmproj`, `88.94s` drift, `call_local`, Tailscale CLI) | [`references/troubleshooting.md`](references/troubleshooting.md) |
+| Manual LiveChat/OCR/Whisper/garbled fallbacks, workspace backup, missing storyboards (`-f 160`), cache wipe, `lm_think_trace.jsonl` / `analyze_lm_think.py` probing, runtime errors (`mmproj`, `88.94s`, `call_local`, Tailscale) | [`references/troubleshooting.md`](references/troubleshooting.md) |
 | Channel-exclusive YouTube emote IDs (`:_CunnyBoat:`, `:_BoatSOM:`, etc.) and mood pulse weights | [`references/anibon_emoji_dictionary.md`](references/anibon_emoji_dictionary.md) |
 | Saving/resuming `anibon_timestamper_state.json` across fresh sessions on context exhaustion (load *after* this skill) | [`references/timestamper-handoff.md`](references/timestamper-handoff.md) |
 
 ## Discipline & Red Flags
 
-**Global Invariants**: Follow `GEMINI.md` rules for streamer identity (`ปู่โบ๊ต`), anti-guessing, Caveman timestamp style (no leading `'ปู่โบ๊ต'`, varied opening verbs), line-count part splitting (15–20 lines/part, max 25), essential curation (40–60 stamps), garbled regex safety, and post-stream knowledge harvesting.
+**Global Invariants**: Follow `GEMINI.md` (`ปู่โบ๊ต`, anti-guessing, Caveman style, 15–20 lines/part max 25, 40–60 stamps, garbled safety, knowledge harvesting).
 
 **Iron Rule**: `NEVER TIME-LOCK TOPICS TO ARBITRARY MINUTE BOUNDARIES`
 
 | Rationalization | Reality | Counter-Measure |
 |---|---|---|
-| *"Single chunk is faster to run."* | Emits 35+ noisy micro-stamps. | Use `--mode recursive` with rolling summaries. |
-| *"I can invent tags like `[วิเคราะห์]`."* | Breaks comment parsers & benchmarks. | Normalizer remaps to whitelisted tags (`[Talk]`). |
-| *"Summarize the whole 3h transcript in 1 prompt."* | Exceeds single-pass output attention and degrades entity recall. | Process chunk-by-chunk with full chunk evidence (storyboard + webcam crops + audio/song + full transcript) and rolling state-machine. |
-| *"Write a custom Python script to go faster."* | Breaks state, resume logic, and UTF-8. | Use `process_chunks_local.py` flags only. |
-| *"Kill the worker PID to pause, relaunch later."* | Aborts active chunk and risks duplicate PIDs. | Run `control_chunks_local.py <ws> pause` / `continue` (pass `--timeout 0` if urgent). |
-| *"Output looks good without World Identity check."* | Hallucinates games or drops Thai Pokémon names. | Run `anibon-world-identity` + `stage5-audit-checklist.md`. |
+| *"Single chunk is faster."* | Emits 35+ micro-stamps. | Use `--mode recursive`. |
+| *"Invent `[วิเคราะห์]` tag."* | Breaks parsers. | Remap to `[Talk]`. |
+| *"1-prompt whole 3h VOD."* | Degrades attention & recall. | Chunk-by-chunk multimodal + rolling state. |
+| *"Custom Python is faster."* | Breaks resume & UTF-8. | Use `process_chunks_local.py` flags. |
+| *"Kill PID to pause."* | Risks duplicate PIDs. | `control_chunks_local.py <ws> pause` / `continue` (`--timeout 0`). |
+| *"Skip World Identity."* | Hallucinates names. | Run `anibon-world-identity` + `stage5-audit-checklist.md`. |
 
 **Red Flags — STOP and Reset:**
 - Delivering timestamps without completing `anibon-world-identity` and [`references/stage5-audit-checklist.md`](references/stage5-audit-checklist.md).

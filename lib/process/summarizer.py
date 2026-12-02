@@ -117,12 +117,14 @@ def _render_summarized_parts(matches: list, stamps: List[str]) -> Optional[str]:
         return None
     border, rendered, curr_num = "═" * 57, [], 1
     for idx, (p_num, p_start, p_summary) in enumerate(matches):
-        start_sec = parse_ts(p_start)
+        first_ts = stamps[0][:8] if stamps else p_start
+        effective_start = first_ts if idx == 0 else p_start
+        start_sec = 0 if idx == 0 else parse_ts(effective_start)
         next_sec = parse_ts(matches[idx + 1][1]) if idx + 1 < len(matches) else 999999
         part_stamps = [s for s in stamps if start_sec <= parse_ts(s[:8]) < next_sec]
         if not part_stamps:
             continue
-        header = f" ส่วนที่ {curr_num}: {clean_caveman_text(p_summary)} (⏱ เริ่ม: {p_start})"
+        header = f" ส่วนที่ {curr_num}: {clean_caveman_text(p_summary)} (⏱ เริ่ม: {effective_start})"
         cleaned_stamps = [clean_caveman_text(s) for s in part_stamps]
         rendered.append(f"{border}\n{header}\n{border}\n" + "\n".join(cleaned_stamps))
         curr_num += 1

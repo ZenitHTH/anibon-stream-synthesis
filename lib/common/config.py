@@ -213,6 +213,8 @@ EVAL_BATCH_SIZE: int = 49152
 TOKENS_PER_IMAGE: int = 260
 SCENE_DELTA_THRESHOLD: float = 0.12
 MAX_CHUNK_FRAMES: int = 24
+STORYBOARD_TILE_WIDTH: int = 960
+STORYBOARD_TILE_HEIGHT: int = 540
 PASS1_WEBCAM_FRAMES: int = 9
 COMPACT_CHUNK_MAX_LINES: int = 0
 LIVECHAT_MAX_LINES: int = 0
@@ -263,6 +265,7 @@ def reload_config() -> None:
     global DEFAULT_GROUP_SIZE, DEFAULT_BLOCK_SIZE, BYTE_CAP_LIMIT, LINE_CAP_LIMIT, LINE_WARN_LIMIT
     global DEFAULT_MULTIMODAL_CHUNKS, EVAL_BATCH_SIZE, TOKENS_PER_IMAGE, SCENE_DELTA_THRESHOLD, MAX_CHUNK_FRAMES, COMPACT_CHUNK_MAX_LINES
     global LIVECHAT_MAX_LINES, WI_SNIPPET_LIMIT, ENTITY_MAX_COUNT
+    global STORYBOARD_TILE_WIDTH, STORYBOARD_TILE_HEIGHT
 
     PRIMARY_HOST = cfg_str("primary_host", "100.115.25.30")
     DEFAULT_PORT = cfg_int("port", 1234)
@@ -305,6 +308,8 @@ def reload_config() -> None:
     TOKENS_PER_IMAGE = cfg_int("tokens_per_image", 260)
     SCENE_DELTA_THRESHOLD = cfg_float("scene_delta_threshold", 0.12)
     MAX_CHUNK_FRAMES = cfg_int("max_chunk_frames", 24)
+    STORYBOARD_TILE_WIDTH = cfg_int("storyboard_tile_width", 960)
+    STORYBOARD_TILE_HEIGHT = cfg_int("storyboard_tile_height", 540)
     COMPACT_CHUNK_MAX_LINES = cfg_int("compact_chunk_max_lines", 0)
     LIVECHAT_MAX_LINES = cfg_int("livechat_max_lines", 0)
     WI_SNIPPET_LIMIT = cfg_int("wi_snippet_limit", 0)

@@ -7,8 +7,10 @@ Load this reference when provisioning LM Studio / remote APIs, sizing VRAM on 16
 `/v1/models` lists models on disk, not those resident in VRAM. If inference starts without an active loaded model, calls time out after 60s or return `"Model is unloaded."`. Check resident models first:
 
 ```bash
-curl -s --max-time 8 http://100.115.25.30:1234/api/v1/models | jq '.models[] | select(.loaded_instances | length > 0) | .key'
+curl -s --max-time 8 http://100.115.25.30:1234/api/v1/models | jq '.models[] | select(.loaded_instances | length > 0) | {key, ctx: [.loaded_instances[].config.context_length]}'
 ```
+
+> **Resident Context Guard (`262144` Hang Trap) & Duplicate `:2` Instance Guard**: Even after a desktop wake or auto-JIT reload, LM Studio may silently keep `"context_length": 262144`, spilling KV cache out of P100 16GB VRAM and hanging multimodal chunks (e.g. `chunk_04`). Conversely on resume, a short `--max-time 8` curl can return empty while the host is busy; blindly calling `POST /api/v1/models/load` then spawns a duplicate `:2` instance (`gemma-4-12b-it-qat@q4_k_xl:2`) doubling VRAM/RAM. Always check HTTP 200 + retry once before calling `/models/load`, verify single resident `ctx <= 65536`, and immediately `POST /api/v1/models/unload` with `{"instance_id": "<key>:2"}` if a `:2` copy appears.
 
 > **LM Studio Unreachable vs. Ollama `*:cloud` Trap**: If `100.115.25.30:1234` refuses or times out, check Tailscale status (an empty 5–8s probe reply can be UDP wake-up — retry once if `active`). If the desktop host is idle, ask the user to start LM Studio before falling back. **Never** point `process_chunks_local.py` at local Ollama `*:cloud` tags (e.g. `gemma4:cloud`): `HTTP 402: Payment Required` forces `lib/common/lmstudio.py` into blackout-recovery retries.
 
@@ -97,18 +99,18 @@ python3 skills/anibon-timestamper-local/scripts/process_chunks_local.py ~/youtub
 **Windows (PowerShell / CMD):**
 
 ```powershell
-python scripts\prepare_video.py "https://www.youtube.com/watch?v=<VIDEO_ID>" --workspace "$HOME\youtube_<VIDEO_ID>_workspace" --format txt --block 150 --overlap 15 --live-chat
-python -X utf8 skills\anibon-timestamper-local\scripts\process_chunks_local.py "$HOME\youtube_<VIDEO_ID>_workspace" --mode recursive --lang th
-powershell -ExecutionPolicy Bypass -File "skills\anibon-timestamper-local\scripts\launch_local.ps1" -Workspace "$HOME\youtube_<VIDEO_ID>_workspace" -Endpoint "100.115.25.30"
+# One-command end-to-end (accepts <VIDEO_ID>, URL, or -Workspace; scans yt-dlp player_client; runs prepare -> process -> gates):
+powershell -ExecutionPolicy Bypass -File "skills\anibon-timestamper-local\scripts\launch_local.ps1" <VIDEO_ID> -Endpoint "100.115.25.30"
 ```
 
-Add `--vision-verify` to inspect `[?]` / deictic markers when a local `video_360p.mp4` / `video.mp4` or `--video-file` is present.
+Add `--vision-verify` (via `-AdditionalArgs "--vision-verify"`) to inspect `[?]` / deictic markers when a local `video_360p.mp4` / `video.mp4` is present.
 
 ```cmd
-skills\anibon-timestamper-local\scripts\launch_local.bat "%USERPROFILE%\youtube_<VIDEO_ID>_workspace" 100.115.25.30 auto th
+skills\anibon-timestamper-local\scripts\launch_local.bat <VIDEO_ID> 100.115.25.30 auto th
 ```
 
 **Pause Control Mechanics (`control_chunks_local.py`, `lib/chunk/pause.py`):**
 - `pause` (default `--timeout 180`, pass `--timeout 0` for non-blocking): verifies live `timestamper.pid` first (exits `1` without writing `.pause` if dead/stale), creates `<workspace>/.pause`, and waits for `"phase": "paused"` in `anibon_timestamper_state.json`. Pressing `Ctrl-C` during `pause` exits `0` while keeping `.pause` armed.
 - **Checkpoints**: Parks cleanly after active chunk (`recursive`), active group (`group`), inside `_wait_for_network_recovery`, or `before assembly`, polling every `1.0s` with zero GPU/HTTP traffic.
-- **Guards & Scope**: Only the worker prints `[pause]`/`[resume]` to `timestamper.log`. `launch_local.sh` refuses if already running while paused. PID liveness (`os.kill(pid, 0)`) targets POSIX active loops (`--summarize-only` runs one-shot without PID/pause tracking).
+- **Guards & Scope**: Only the worker prints `[pause]`/`[resume]` to stdout. `launch_local.sh` and `launch_local.ps1` refuse if `timestamper.pid` is already live. PID liveness (`os.kill(pid, 0)`) targets POSIX active loops (`--summarize-only` runs one-shot without PID/pause tracking).
+- **Logs & Re-Attach Visibility**: Foreground `launch_local.*` streams progress directly to the terminal (or redirect/nohup `> <workspace>/timestamper.log 2>&1` for 50+ chunk VODs so logs survive Antigravity host restarts; inspect `ps` + `timestamper.pid` before relaunching).

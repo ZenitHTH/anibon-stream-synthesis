@@ -16,6 +16,7 @@ from common.resources import plugin_root
 _ROOT = plugin_root()
 DEFAULT_FGO_DB = _ROOT / "skills" / "reference" / "FGO and DATA" / "atlas_fgo.db"
 DEFAULT_POKEMON_DB = _ROOT / "skills" / "anibon-world-identity" / "references" / "Pokemon DATA" / "pokemon.db"
+DEFAULT_YGO_DB = _ROOT / "skills" / "reference" / "Yu-Gi-Oh DATA" / "ygo_cards.db"
 
 ENTITY_STOPWORDS: Set[str] = {
     "สมาชิก", "กลไก", "เกลือ", "หลุดเรท", "โรล", "ตู้", "การันตี", "เพชร", "เหรียญ",
@@ -24,6 +25,7 @@ ENTITY_STOPWORDS: Set[str] = {
     "บอส", "solo", "parry", "dodge", "dash", "ultimate", "ult", "สกิล", "ท่าไม้ตาย",
     "normal mode", "hard mode", "abyss", "challenge", "floor", "tier list",
     "guild", "clan", "party", "coop", "pvp", "pve", "event", "banner",
+    "visual signature",
 }
 
 DUPE_TIER_RE = re.compile(
@@ -35,12 +37,25 @@ DUPE_TIER_RE = re.compile(
 def _is_entity_stopword(val: str) -> bool:
     if not val:
         return False
-    v = val.strip().lower()
-    if v in ENTITY_STOPWORDS or val.strip() in ENTITY_STOPWORDS:
+    stripped = val.strip().rstrip(":").strip()
+    v = stripped.lower()
+    if v in ENTITY_STOPWORDS or stripped in ENTITY_STOPWORDS:
         return True
     if DUPE_TIER_RE.fullmatch(val.strip()):
         return True
     return False
+
+
+def _extract_asr_traps(raw_attr: str) -> List[str]:
+    """Extract backtick-quoted ASR trap strings (>=4 chars with letters) from markdown columns."""
+    if not raw_attr or "`" not in raw_attr:
+        return []
+    traps = []
+    for tok in re.findall(r"`([^`]+)`", raw_attr):
+        cleaned = tok.strip()
+        if len(cleaned) >= 4 and re.search(r"[a-zA-Z\u0E00-\u0E7F]{3,}", cleaned):
+            traps.append(cleaned)
+    return traps
 
 
 def parse_markdown_entities(text: str) -> Dict[str, Dict[str, Any]]:
@@ -121,13 +136,17 @@ def parse_markdown_entities(text: str) -> Dict[str, Dict[str, Any]]:
         if _is_entity_stopword(key) or _is_entity_stopword(raw_name) or _is_entity_stopword(en_clean) or _is_entity_stopword(th_clean):
             continue
         if key and len(key) >= 3:
-            entities[key] = {
+            entry: Dict[str, Any] = {
                 "en": en_clean,
                 "th": th_clean,
                 "class": role,
                 "role": role,
                 "attribute": attr.strip(),
             }
+            traps = _extract_asr_traps(attr)
+            if traps:
+                entry["asr_traps"] = traps
+            entities[key] = entry
 
     # 2. Bullets: - **Name (Alias)** [:—-] desc
     for line in text.splitlines():
@@ -193,6 +212,8 @@ def resolve_reference_file(
         plugin_dir / "references",
         plugin_dir / "skills" / "anibon-world-identity" / "references",
         plugin_dir / "skills" / "reference",
+        plugin_dir / "anibon_wiki" / "wiki" / "games",
+        plugin_dir / "anibon_wiki" / "wiki" / "entities",
     ]
     for d in standard_dirs:
         if d.is_dir() and d not in candidates:
@@ -307,11 +328,35 @@ def _has_keyword_or_signal(signals_map: Dict[str, Any], keys: List[str]) -> bool
     return False
 
 
+def _enrich_ygo_db(glossary: Dict[str, Any], signals_map: Dict[str, Any], ygo_db: Optional[Path]) -> None:
+    """Populate Yu-Gi-Oh! card entries when card-game signals match."""
+    actual_ygo = Path(ygo_db) if ygo_db else DEFAULT_YGO_DB
+    ygo_keys = ["yugioh", "yu-gi-oh", "yu_gi_oh", "ygo", "ยูกิ", "master duel"]
+    if not (actual_ygo.exists() and _has_keyword_or_signal(signals_map, ygo_keys)):
+        return
+    try:
+        conn = sqlite3.connect(actual_ygo)
+        for name, card_type, archetype, race in conn.execute("SELECT name, type, archetype, race FROM cards"):
+            if name and name not in glossary:
+                glossary[name] = {
+                    "en": name,
+                    "th": "",
+                    "class": card_type or "",
+                    "archetype": archetype or "",
+                    "race": race or "",
+                    "source": "ygo_cards.db",
+                }
+        conn.close()
+    except Exception:
+        pass
+
+
 def enrich_with_sqlite_databases(
     glossary: Dict[str, Any],
     signals_map: Dict[str, Any],
     fgo_db: Optional[Path] = None,
     pokemon_db: Optional[Path] = None,
+    ygo_db: Optional[Path] = None,
 ) -> Dict[str, Any]:
     """Enrich glossary with local SQLite database entries if corresponding franchise signals match."""
     # FGO Servant database lookup
@@ -355,5 +400,6 @@ def enrich_with_sqlite_databases(
         except Exception:
             pass
 
+    _enrich_ygo_db(glossary, signals_map, ygo_db)
     return glossary
 

@@ -70,6 +70,7 @@ rm -f anibon_timestamper_state.json all_timestamps.txt anibon_timestamps.md time
 | `[multimodal] fallback to text-only for chunk_XX: The read operation timed out` | Remote latency spiked past `multimodal_timeout_sec` | Non-fatal: pipeline falls back to text-only for that single chunk and resumes multimodal on subsequent chunks. |
 | Past hour 4, `tile_XXXXXX.jpg` shows events 5–7 min ahead of transcript/livechat | `lib/process/multimodal.py` defaults `sec_per_slide=88.94` vs MHTML `X.yt-dlp.Duration: 89.959916` (`+1.15%` drift) | Cross-check the burned-in LiveChat clock or `livechat/*.txt` inside tiles past hour 4 instead of trusting `tile_XXXXXX` seconds alone. |
 | macOS `_wait_for_network_recovery` falsely treats remote host as down | Unconfigured Homebrew `tailscale` CLI vs Tailscale GUI app | Query `/Applications/Tailscale.app/Contents/MacOS/Tailscale status`. |
+| `yt-dlp` hangs silently on macOS or fails `en` captions with `HTTP 429` | `--cookies-from-browser` triggers macOS Keychain modal prompt; YouTube throttles `en` auto-subs | Never pass `--cookies-from-browser` in non-interactive macOS shells; use `--extractor-args "youtube:player_client=android"` and rely on `th-orig`/`th` + `live_chat`. |
 
 **144p (`-f 160`) Fallback Storyboard Synthesis** (when `sb0..sb3` unavailable):
 
@@ -79,3 +80,21 @@ mkdir -p "$WORKSPACE/frames/slides_clean"
 # Interval ~ total_duration_sec / (350 * 9) or ~1 frame every 10s:
 ffmpeg -i "$WORKSPACE/frames/video_144p.mp4" -vf "fps=1/10,scale=320:180,tile=3x3" -q:v 3 "$WORKSPACE/frames/slides_clean/slide_%04d.jpg"
 ```
+
+## 5. LM Studio Think Trace Analysis & Prompt Probe
+
+`process_chunks_local.py` logs full LM Studio thinking (`reasoning_content` / `<think>`), `prompt_meta`, token counts, and error flags (`THINK_OVERFLOW`, `REPETITION_LOOP`, `EMPTY_CONTENT`, `TRUNCATED_LENGTH`) to `<workspace>/lm_think_trace.jsonl`. `scripts/analyze_lm_think.py` uses `resolve_endpoint()` (defaults to Tailscale `100.115.25.30:1234`, falls back to `127.0.0.1:1234`, or pass `--endpoint`).
+
+```bash
+# Rank worst thinking/prompt failures in a completed or active workspace:
+python3 scripts/analyze_lm_think.py analyze ~/youtube_<VIDEO_ID>_workspace/lm_think_trace.jsonl --top 5
+
+# Live-test a prompt (or A/B compare two prompts) against Tailscale LM Studio:
+python3 scripts/analyze_lm_think.py probe --prompt prompt_a.txt --compare prompt_b.txt --system system.txt
+```
+
+## 6. No-Auto-Captions Fallback & Whisper Loop Gate
+
+When `prepare_video.py` exits `1` (`no automatic captions`, common on brand-new VODs):
+1. Download `video_360p.mp4` (`yt-dlp --extractor-args "youtube:player_client=android" -f 18 ...`) and run `scripts/batch_transcribe_slices.py` (`--endpoint http://100.115.25.30:8082/inference -j 1`) → writes `raw_transcript.json`.
+2. **Mandatory Loop Recovery**: Never spot-check only `chunk_00`/final chunk. Run `skills/whisper-corruption-recovery/scripts/fix_hallucinations.py` (`--endpoint http://100.115.25.30:8082/inference --audiocpp-url http://100.115.25.30:8080/v1/tasks/run -w 2`) before `prepare_video.py` chunks the transcript.

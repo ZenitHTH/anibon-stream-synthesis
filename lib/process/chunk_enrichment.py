@@ -131,9 +131,13 @@ def _extract_cue_webcam_entries(chunk: dict, cues: Tuple[AudioWebcamCue, ...], c
     """Crop webcam closeups at expanded audio/silence/deictic timestamps and return paths + sheet metadata."""
     if not cues or not cfg.video_source:
         return [], []
+    from process.runners.corner_consensus import make_segment_layout_fn
+    from process.runners.dynamic_chunk import _rank_active_corners
     secs = _expand_cue_target_secs(chunk, cues)
     box = _resolve_prep_webcam_box(chunk, list(sb_frames), cfg)
-    req = ChunkWebcamRequest(cfg.workspace, cfg.video_source, chunk, secs, cfg.webcam_corner, max_frames=max(len(secs), _cfg.PASS1_WEBCAM_FRAMES), webcam_box=box)
+    sb_tuples = [(str(f.get("ts") or ""), Path(str(f.get("path") or "")), "", "STORYBOARD SCREEN") for f in sb_frames if isinstance(f, dict) and f.get("path")]
+    layout_fn = make_segment_layout_fn(sb_tuples, _rank_active_corners, preferred_box=box) if sb_tuples else None
+    req = ChunkWebcamRequest(cfg.workspace, cfg.video_source, chunk, secs, cfg.webcam_corner, max_frames=max(len(secs), _cfg.PASS1_WEBCAM_FRAMES), webcam_box=box, layout_fn=layout_fn)
     rendered = sample_chunk_webcam_frames(req)
     paths = [str(f[1]) for f in rendered if len(f) >= 2]
     sheets = [{"ts": str(f[0]), "path": str(f[1]), "label": str(f[3]) if len(f) > 3 else "WEBCAM CLOSEUP"} for f in rendered if len(f) >= 2]

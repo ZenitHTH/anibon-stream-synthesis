@@ -6,11 +6,14 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from common.config import STORYBOARD_TILE_HEIGHT, STORYBOARD_TILE_WIDTH
 from common.time import fmt_ts
 
 DEFAULT_SUB_LANGS = "th-orig,en-orig,th,en"
 _SUB_PRIORITY = ("th-orig", "en-orig", "th", "en")
 _METADATA_KEYS = ("id", "title", "upload_date", "release_timestamp", "duration", "channel", "uploader", "webpage_url")
+_VIDEO_FORMAT_720P = "bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height<=720][ext=mp4]/18/best[ext=mp4]"
+_LOCAL_VIDEO_CANDIDATES = ("video_720p.mp4", "video_1080p.mp4", "video.mp4", "video_360p.mp4")
 
 
 def ytdlp_cmd() -> list[str]:
@@ -60,63 +63,83 @@ def save_metadata(url: str, workspace: Path) -> Path | None:
     return info_path
 
 
-def _download_144p_video(url: str, video_path: Path) -> bool:
+def _find_local_video(workspace: Path) -> Path | None:
+    """Return first non-empty local video candidate in workspace or frames dir."""
+    for parent in (Path(workspace), Path(workspace) / "frames"):
+        for name in _LOCAL_VIDEO_CANDIDATES:
+            cand = parent / name
+            if cand.is_file() and cand.stat().st_size > 0:
+                return cand
+    return None
+
+
+def _download_video_720p(url: str, video_path: Path) -> bool:
+    """Download <=720p mp4 stream into video_path unless already populated."""
     if video_path.is_file() and video_path.stat().st_size > 0:
         return True
-    fmt = "160/bestvideo[height<=240][ext=mp4]/worst[ext=mp4]"
-    cmd = [*ytdlp_cmd(), "-f", fmt, "-o", str(video_path), url]
+    cmd = [*ytdlp_cmd(), "-f", _VIDEO_FORMAT_720P, "--merge-output-format", "mp4", "-o", str(video_path), url]
     res = subprocess.run(cmd, capture_output=True, check=False)
-    return res.returncode == 0 and video_path.is_file()
+    return res.returncode == 0 and video_path.is_file() and video_path.stat().st_size > 0
 
 
-def _tile_video_to_slides(video_path: Path, clean_dir: Path) -> Path | None:
+def _tile_video_to_slides(
+    video_path: Path,
+    clean_dir: Path,
+    tile_width: int = STORYBOARD_TILE_WIDTH,
+    tile_height: int = STORYBOARD_TILE_HEIGHT,
+) -> Path | None:
+    """Slice 10s keyframes scaled per tile and pack directly into 3x3 JPEG sheets."""
     clean_dir.mkdir(parents=True, exist_ok=True)
     out_pattern = str(clean_dir / "slide_%04d.jpg")
-    vf = "fps=1/10,scale=320:180,tile=3x3"
-    cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(video_path), "-vf", vf, "-q:v", "3", out_pattern]
+    vf = f"fps=1/10,scale={tile_width}:{tile_height},tile=3x3"
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(video_path), "-vf", vf, "-q:v", "2", out_pattern]
     res = subprocess.run(cmd, capture_output=True, check=False)
     return clean_dir if res.returncode == 0 and any(clean_dir.glob("slide_*.jpg")) else None
 
 
-def _synthesize_slides_from_144p(url: str, frames_dir: Path) -> Path | None:
-    video_path = frames_dir / "video_144p.mp4"
-    clean_dir = frames_dir / "slides_clean"
-    try:
-        if not _download_144p_video(url, video_path):
-            return None
-        return _tile_video_to_slides(video_path, clean_dir)
-    except Exception as e:
-        print(f"[!] Failed to synthesize 144p storyboard: {e}", file=sys.stderr)
-        return None
+def _download_sb_mhtml(url: str, frames_dir: Path) -> Path | None:
+    """Fallback to YouTube MHTML storyboard formats if direct video fetch fails."""
+    subprocess.run(
+        [*ytdlp_cmd(), "-P", str(frames_dir), "-f", "sb0/sb1/sb2/sb3", "--ignore-no-formats-error", "-o", "storyboard.%(ext)s", url],
+        capture_output=True, check=False, timeout=360,
+    )
+    for m in (frames_dir / "storyboard.mhtml", frames_dir / "sb0.mhtml", frames_dir / "sb1.mhtml"):
+        if m.is_file():
+            return m
+    found = list(frames_dir.glob("*.mhtml"))
+    return found[0] if found else None
 
 
 def download_storyboard(url: str, workspace: Path) -> Path | None:
-    frames_dir = Path(workspace) / "frames"
+    """Build 960x540-per-tile 3x3 slides from local/720p video, or fallback to YouTube sb."""
+    ws = Path(workspace)
+    frames_dir = ws / "frames"
     frames_dir.mkdir(parents=True, exist_ok=True)
-    for p in [frames_dir / "storyboard.mhtml", frames_dir / "sb0.mhtml"]:
-        if p.is_file():
-            return p
     clean_dir = frames_dir / "slides_clean"
     if clean_dir.is_dir() and any(clean_dir.glob("slide_*.jpg")):
         return clean_dir
+    for p in (frames_dir / "storyboard.mhtml", frames_dir / "sb0.mhtml"):
+        if p.is_file():
+            return p
 
-    print("[*] Downloading storyboard via yt-dlp...", file=sys.stderr)
+    local_vid = _find_local_video(ws)
+    if local_vid is not None:
+        return _tile_video_to_slides(local_vid, clean_dir)
+
+    print("[*] Building 960x540-per-tile storyboard from 720p video...", file=sys.stderr)
     try:
-        subprocess.run(
-            [*ytdlp_cmd(), "-P", str(frames_dir), "-f", "sb0/sb1/sb2/sb3", "--ignore-no-formats-error", "-o", "storyboard.%(ext)s", url],
-            capture_output=True, check=False, timeout=360,
-        )
-        for m in [frames_dir / "storyboard.mhtml", frames_dir / "sb0.mhtml", frames_dir / "sb1.mhtml"]:
-            if m.is_file():
-                return m
-        found = list(frames_dir.glob("*.mhtml"))
-        return found[0] if found else _synthesize_slides_from_144p(url, frames_dir)
+        video_out = ws / "video_720p.mp4"
+        if _download_video_720p(url, video_out):
+            slides = _tile_video_to_slides(video_out, clean_dir)
+            if slides is not None:
+                return slides
+        return _download_sb_mhtml(url, frames_dir)
     except Exception as e:
-        print(f"[!] Failed to download storyboard: {e}", file=sys.stderr)
+        print(f"[!] Failed to prepare storyboard: {e}", file=sys.stderr)
         return None
 
 
-def download_video(url: str, output: Path, format_spec: str = "bestvideo[height<=480][ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best") -> Path | None:
+def download_video(url: str, output: Path, format_spec: str = _VIDEO_FORMAT_720P) -> Path | None:
     output = Path(output)
     if output.exists():
         return output

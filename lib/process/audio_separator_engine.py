@@ -29,21 +29,31 @@ class SeparationResult:
     duration_sec: float
 
 
-def ensure_44k_stereo_wav(input_path: Path, output_path: Path) -> Path:
-    """Resample to 44.1kHz stereo WAV required by HTDemucs in audio.cpp."""
+def _resample_stereo_wav(input_path: Path, output_path: Path, sample_rate: int) -> Path:
+    """Resample audio to stereo 16-bit PCM WAV at the requested sample rate."""
     if input_path.resolve() == output_path.resolve():
         tmp_target = output_path.with_name(f"{output_path.stem}_tmp.wav")
-        ensure_44k_stereo_wav(input_path, tmp_target)
+        _resample_stereo_wav(input_path, tmp_target, sample_rate)
         tmp_target.replace(output_path)
         return output_path
 
     cmd = [
         "ffmpeg", "-y", "-i", str(input_path),
-        "-ar", "44100", "-ac", "2", "-c:a", "pcm_s16le",
+        "-ar", str(sample_rate), "-ac", "2", "-c:a", "pcm_s16le",
         str(output_path),
     ]
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     return output_path
+
+
+def ensure_44k_stereo_wav(input_path: Path, output_path: Path) -> Path:
+    """Resample to 44.1kHz stereo WAV required by HTDemucs in audio.cpp."""
+    return _resample_stereo_wav(input_path, output_path, 44100)
+
+
+def ensure_48k_stereo_wav(input_path: Path, output_path: Path) -> Path:
+    """Resample to 48kHz stereo 16-bit PCM WAV for Whisper/Shazam standardization."""
+    return _resample_stereo_wav(input_path, output_path, 48000)
 
 
 def mix_instrumental_stems(drums: Path, bass: Path, other: Path, out_path: Path) -> Path:
@@ -171,10 +181,9 @@ def recover_speech_from_mixed_audio(
     output_dir: Path,
     model_name: str = DEFAULT_MODEL,
 ) -> SeparationResult:
+    """Separate stems and transcribe separated vocals directly via Whisper."""
     voc, inst = run_stem_separation(mixed_audio, output_dir, model_name)
-    target_16k = output_dir / f"{voc.stem}_16k.wav"
-    convert_audio_to_16k_mono(voc, target_16k)
-    transcript = run_whisper_transcription(target_16k)
+    transcript = run_whisper_transcription(voc)
     duration = calculate_audio_duration(mixed_audio)
     return SeparationResult(
         vocals_path=voc,

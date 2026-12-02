@@ -12,6 +12,7 @@ from typing import List, Optional
 BATCH_SIZE = 10
 MIN_PURE_THAI_LEN = 4
 MIN_GARBLED_LEN = 2
+MIN_MIXED_GARBLED_LEN = 4
 MAX_GARBLED_LEN = 40
 MIN_CANONICAL_TARGET_LEN = 3
 MIN_ASCII_GARBLED_LEN = 5
@@ -52,6 +53,14 @@ def strip_filler_prefix(garbled: str) -> str:
     return cleaned
 
 
+def starts_with_thai_combining_mark(text: str) -> bool:
+    """Return True when text begins with a Thai dependent vowel or tone mark."""
+    if not text:
+        return False
+    ch = text[0]
+    return "\u0e31" == ch or "\u0e34" <= ch <= "\u0e3a" or "\u0e47" <= ch <= "\u0e4e"
+
+
 def has_non_thai_script(text: str) -> bool:
     """Return True if text contains Latin, CJK, or Kana/Hangul characters."""
     return bool(re.search(r"[A-Za-z\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]", text))
@@ -61,32 +70,38 @@ def is_valid_candidate_token(garbled: str) -> bool:
     """Check if a garbled token is safe to consider for regex replacement."""
     if not (MIN_GARBLED_LEN <= len(garbled) <= MAX_GARBLED_LEN):
         return False
-    if "[" in garbled or "]" in garbled:
+    if starts_with_thai_combining_mark(garbled) and len(garbled) < MIN_MIXED_GARBLED_LEN:
         return False
-    if garbled in BLOCKED_THAI_WORDS:
+    if "[" in garbled or "]" in garbled or garbled in BLOCKED_THAI_WORDS:
         return False
     if garbled.isascii() and len(garbled) < MIN_ASCII_GARBLED_LEN:
         return False
     if not has_non_thai_script(garbled):
         return False
+    if not garbled.isascii() and len(garbled) < MIN_MIXED_GARBLED_LEN:
+        return False
     return True
 
 
-def is_safe_replacement(garbled: str, correct: Optional[str]) -> bool:
+def is_safe_replacement(
+    garbled: str,
+    correct: Optional[str],
+    canonical_keys: Optional[frozenset[str] | set[str]] = None,
+) -> bool:
     """Validate that a resolved (garbled -> correct) pair will not cause false cascades."""
     if not correct or not isinstance(correct, str):
         return False
     target = correct.strip()
-    if len(target) < MIN_CANONICAL_TARGET_LEN:
-        return False
-    if target.lower() in UNSAFE_TARGET_KEYWORDS:
+    if len(target) < MIN_CANONICAL_TARGET_LEN or target.lower() in UNSAFE_TARGET_KEYWORDS:
         return False
     if garbled.lower() == target.lower() or not is_valid_candidate_token(garbled):
         return False
-    if garbled.lower() in target.lower():
+    if garbled.lower() in target.lower() or _is_ascii_subset(garbled, target):
         return False
-    if _is_ascii_subset(garbled, target):
-        return False
+    if canonical_keys:
+        canon_lowers = {c.lower() for c in canonical_keys}
+        if garbled.lower() in canon_lowers and target.lower() not in canon_lowers:
+            return False
     return True
 
 

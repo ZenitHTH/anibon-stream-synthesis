@@ -17,7 +17,7 @@ from process.audit import audit_timestamps_against_glossary
 from process.byte_cap import enforce_byte_cap, enforce_line_cap
 from process.caveman import clean_caveman_text
 from process.garbled_collector import run_garbled_collector
-from process.parity_gates import run_mood_validation, run_parity_gates
+from process.parity_gates import run_parity_gates
 from process.summarizer import (
     assemble_parts,
     prune_essential,
@@ -68,6 +68,7 @@ def _collect_and_clean_garbled(
 
     run_garbled_collector(
         workspace=workspace,
+        video_file=getattr(args, "video_file", None) if args else None,
         video_url=getattr(args, "video_url", None) if args else None,
         whisper_bin=getattr(args, "whisper_bin", None) if args else None,
         whisper_model=getattr(args, "whisper_model", None) if args else None,
@@ -132,13 +133,12 @@ def finalize_and_assemble_timestamps(
     glossary: Optional[dict] = None,
     byte_cap: bool = False,
 ) -> Tuple[Path, List[str]]:
-    """Validate mood, collect garbled words, summarize, enforce limits, and run parity gates."""
+    """Collect garbled words, summarize, enforce limits, and run parity gates."""
     if args and getattr(args, "byte_cap", False):
         byte_cap = True
 
     deduped = sorted(list(dict.fromkeys(all_timestamps)), key=ts_to_sec)
-    raw_ts = _write_raw_timestamps(workspace, deduped)
-    run_mood_validation(workspace, raw_ts)
+    _write_raw_timestamps(workspace, deduped)
     deduped = _collect_and_clean_garbled(workspace, deduped, endpoint, model, args)
 
     deduped = _prune_and_verify_timestamps(

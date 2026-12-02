@@ -8,6 +8,7 @@ from typing import Callable, List, Optional, Tuple
 
 from common.config import PASS1_WEBCAM_FRAMES, WEBCAM_CORNER
 from common.time import fmt_ts
+from video.face_detector import check_afk_room_cues, is_dark_blank_jpeg, verify_rendered_crop_has_face
 from video.face_motion import _export_vf, _render_single_jpeg
 from video.motion_types import FaceBox, LayoutSegment, WindowBounds
 from video.obs_layout import detect_obs_layout
@@ -49,12 +50,17 @@ def _select_fallback_seconds(items: list, max_frames: int) -> List[int]:
 
 
 def _load_or_render_wc(req: ChunkWebcamRequest, sec: int, vf: str) -> Optional[Tuple[str, Path, str, str]]:
-    """Return cached or freshly rendered 256x256 webcam frame 4-tuple."""
+    """Return cached or freshly rendered 320x320 webcam frame 4-tuple, skipping blank frames."""
     out_jpg = Path(req.workspace) / "frames" / "webcam_chunk" / f"wc_{sec:06d}.jpg"
     out_jpg.parent.mkdir(parents=True, exist_ok=True)
+    if out_jpg.is_file() and is_dark_blank_jpeg(out_jpg):
+        out_jpg.unlink(missing_ok=True)
     if not out_jpg.is_file() or out_jpg.stat().st_size == 0:
         ok = (req.render_fn or _render_single_jpeg)((str(req.source), vf), out_jpg, float(sec))
         if not ok or not out_jpg.is_file():
+            return None
+        if is_dark_blank_jpeg(out_jpg):
+            out_jpg.unlink(missing_ok=True)
             return None
     b64 = base64.b64encode(out_jpg.read_bytes()).decode("ascii")
     return (fmt_ts(sec), out_jpg, b64, "WEBCAM CLOSEUP")
@@ -75,6 +81,19 @@ def _chunked_sheets(frames: list, ws: Path, ch_idx: int) -> List[Tuple[str, Path
     return sheets
 
 
+def _filter_verified_webcam_frames(frames: list) -> list:
+    """Keep face+mic+sticker frames or empty-desk AFK room frames; drop zero-face UI garbage."""
+    if not frames:
+        return frames
+    face_ok = [f for f in frames if verify_rendered_crop_has_face(Path(f[1]), require_cues=False)]
+    cue_ok = [f for f in face_ok if verify_rendered_crop_has_face(Path(f[1]), require_cues=True)]
+    afk_ok = [f for f in frames if f not in cue_ok and check_afk_room_cues(Path(f[1]))]
+    if cue_ok or afk_ok:
+        cue_set = {id(f) for f in (cue_ok + afk_ok)}
+        return [f for f in frames if id(f) in cue_set]
+    return face_ok
+
+
 def sample_chunk_webcam_frames(req: ChunkWebcamRequest) -> List[Tuple[str, Path, str, str]]:
     """Sample cropped HD webcam closeup JPEGs and pack as storyboard sheet(s) for Pass 1."""
     if not _is_valid_media(req.source) or req.max_frames <= 0:
@@ -92,6 +111,7 @@ def sample_chunk_webcam_frames(req: ChunkWebcamRequest) -> List[Tuple[str, Path,
     frames = [f for sec in secs if (f := _load_or_render_wc(req, sec, vf)) is not None]
     from video.chunk_webcam_reprobe import ReprobePlan, reprobe_switched_frames
     frames = reprobe_switched_frames(req, frames, ReprobePlan(secs, box, lambda b: _export_vf(b, _WC_EXPORT_SIZE), _load_or_render_wc))
+    frames = _filter_verified_webcam_frames(frames)
     return _chunked_sheets(frames, Path(req.workspace), int(req.chunk.get("_idx", 0) or 0))
 
 

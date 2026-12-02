@@ -14,6 +14,7 @@ from common.lmstudio import call_local, resolve_endpoint, resolve_model
 from common.log import log_ok, log_warn
 from process.garbled_grounding import (
     GroundingContext,
+    canonicalize_target,
     is_grounded_target,
     load_grounding_context,
     select_batch_domain_hint,
@@ -47,8 +48,7 @@ def _build_resolution_prompt(batch: List[dict], domain_hint: str) -> str:
         f"{domain_hint}\n\n"
         "Align each `garbled` token in `google` with the spoken word in `whisper` (acoustic ground truth).\n"
         "Rules:\n"
-        "1. Map `garbled` to its exact canonical English/proper-noun spelling "
-        "(e.g. 'Blue Archive', 'Nexon', 'Yostar', 'Twitter', 'Snowbreak', 'Heaven Burns Red').\n"
+        "1. Map `garbled` to its exact canonical English/proper-noun spelling matching `whisper` and the active domain hint.\n"
         "2. Output null if `whisper` is repetitive/inconclusive, if `garbled` is a normal Thai word/profanity, or if uncertain.\n"
         "3. Return ONLY a valid JSON object mapping each `garbled` string to its canonical string or null.\n\n"
         f"Candidates:\n{items_txt}\n\nJSON:"
@@ -74,11 +74,13 @@ def _extract_grounded_replacements(
     whisper_map = {item.get("garbled", ""): item.get("whisper_segment", "") for item in batch}
     results: Dict[str, str] = {}
     for garbled, target in llm_map.items():
-        if not target or not is_safe_replacement(garbled, target):
+        if not target or not is_safe_replacement(
+            garbled, target, canonical_keys=context.known_canonical_terms
+        ):
             continue
         whisper = whisper_map.get(garbled, "")
         if is_grounded_target(target, whisper, context, garbled=garbled):
-            results[garbled] = target.strip()
+            results[garbled] = canonicalize_target(target, context)
     return results
 
 
@@ -120,6 +122,8 @@ def _resolve_candidate_batches(
 
 def _is_eligible_pending(note: dict, seen: set[str], raw_compact: str) -> bool:
     garbled = note.get("garbled", "")
+    if not str(note.get("whisper_segment", "")).strip():
+        return False
     if note.get("correct") or not is_valid_candidate_token(garbled) or garbled in seen:
         return False
     if raw_compact and re.sub(r"\s+", "", garbled).lower() not in raw_compact:

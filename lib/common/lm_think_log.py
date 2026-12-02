@@ -133,10 +133,11 @@ def _write_trace_line(path: Path, entry: Dict[str, Any]) -> None:
 
 
 def _build_trace_entry(
-    res: LmThinkAnalysis, call_type: str, model: str, elapsed_s: float
+    res: LmThinkAnalysis, call_type: str, model: str, elapsed_s: float,
+    prompt_meta: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """Build JSON-serializable trace record for JSONL telemetry output."""
-    return {
+    entry: Dict[str, Any] = {
         "ts": datetime.now().isoformat(timespec="seconds"), "call_type": call_type, "model": model,
         "elapsed_s": round(elapsed_s, 3), "finish_reason": res.finish_reason,
         "prompt_tokens": res.prompt_tokens, "completion_tokens": res.completion_tokens,
@@ -144,16 +145,18 @@ def _build_trace_entry(
         "content_chars": len(res.clean_content), "errors": list(res.errors),
         "think": res.think_text, "content_preview": res.clean_content[:400],
     }
-
+    if prompt_meta:
+        entry["prompt_meta"] = prompt_meta
+    return entry
 
 def record_lm_response(
-    data: Dict[str, Any], call_type: str, model: str, elapsed_s: float
+    data: Dict[str, Any], call_type: str, model: str, elapsed_s: float,
+    prompt_meta: Optional[Dict[str, Any]] = None,
 ) -> LmThinkAnalysis:
     """Analyze LM response, append JSONL telemetry, and surface think errors/logs."""
     res = analyze_lm_response(data)
-    trace_path = _active_trace_path()
-    if trace_path is not None:
-        _write_trace_line(trace_path, _build_trace_entry(res, call_type, model, elapsed_s))
+    if (trace_path := _active_trace_path()) is not None:
+        _write_trace_line(trace_path, _build_trace_entry(res, call_type, model, elapsed_s, prompt_meta))
     tok = f"tok={res.prompt_tokens}+{res.completion_tokens}(think={res.reasoning_tokens})"
     snip = _format_snippet(res.think_text)
     if res.errors:
@@ -161,7 +164,6 @@ def record_lm_response(
     elif _VERBOSE_THINK or os.environ.get("ANIBON_LOG_THINK") == "1":
         log_info("lm-think", f"{call_type} | {elapsed_s:.1f}s | {tok}{snip}")
     return res
-
 
 def _read_trace_rows(trace_path: Path) -> List[Dict[str, Any]]:
     """Read valid JSONL records from trace_path."""

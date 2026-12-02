@@ -57,37 +57,56 @@ EMOJI_CODEPOINTS = (
     "\U0001F525" "\U0001F5A4" "\U0001F451" "\U0001F44D"
 )
 EMOJI_MARKER_RE = re.compile(
-    rf"([{re.escape(EMOJI_CODEPOINTS)}\u2620]|:[A-Za-z_][A-Za-z0-9_]*:|\+1)"
+    rf"([{re.escape(EMOJI_CODEPOINTS)}\u2620]|:[A-Za-z_][A-Za-z0-9_-]*:|\+1)"
 )
+_EMOTE_TOKEN_RE = re.compile(r":[A-Za-z0-9_-]+:")
 TS_RE = re.compile(r"\[(\d{2}):(\d{2}):(\d{2})\]")
 
 
-def _load_emoji_dictionary(path: Optional[Path] = None) -> Dict[str, bool]:
-    """Load emote->laugh-intent map from resources/emoji_dictionary.json.
-
-    Returns {emote_code: is_laugh_marker}. Missing/absent file degrades to an
-    empty map (no named emote counts as a laugh marker).
-    """
+def _load_raw_emoji_dict(path: Optional[Path] = None) -> dict:
+    """Read raw JSON from resources/emoji_dictionary.json safely."""
     res = path or (Path(__file__).resolve().parent.parent / "resources" / "emoji_dictionary.json")
     try:
         with open(res, encoding="utf-8") as f:
             data = json.load(f)
+        return data if isinstance(data, dict) else {}
     except (OSError, ValueError):
         return {}
-    return {code: info.get("laugh", False)
-            for code, info in data.get("emotes", {}).items()}
 
 
-# emote_code -> is_laugh (case-sensitive as authored in the dictionary)
+def _load_emoji_dictionary(path: Optional[Path] = None) -> Dict[str, bool]:
+    """Load emote->laugh-intent map from resources/emoji_dictionary.json."""
+    data = _load_raw_emoji_dict(path)
+    return {code: bool(info.get("laugh", False)) for code, info in data.get("emotes", {}).items()}
+
+
+def _load_emote_specs(path: Optional[Path] = None) -> Dict[str, dict]:
+    """Load lowercase-keyed full emote specs (code, mood, weight, laugh, meaning, masking)."""
+    data = _load_raw_emoji_dict(path)
+    specs: Dict[str, dict] = {}
+    for code, info in data.get("emotes", {}).items():
+        if not isinstance(info, dict):
+            continue
+        specs[code.lower()] = {
+            "code": code,
+            "mood": str(info.get("mood") or ""),
+            "weight": float(info.get("weight", 1.0) or 1.0),
+            "laugh": bool(info.get("laugh", False)),
+            "meaning": str(info.get("meaning") or ""),
+            "masking": bool(info.get("masking", False)),
+        }
+    return specs
+
+
+# emote_code -> is_laugh (matched case-insensitively at runtime)
 LAUGH_EMOTES: Dict[str, bool] = _load_emoji_dictionary()
+EMOTE_SPECS: Dict[str, dict] = _load_emote_specs()
 
 
 def _is_laugh_emote(message: str) -> bool:
     """True if the message contains any dictionary-confirmed laugh emote."""
-    for code, laugh in LAUGH_EMOTES.items():
-        if laugh and code in message:
-            return True
-    return False
+    msg_lower = message.lower()
+    return any(laugh and code.lower() in msg_lower for code, laugh in LAUGH_EMOTES.items())
 
 
 @dataclass(frozen=True)
@@ -118,26 +137,48 @@ class ChatStats:
     n_messages: int = 0
     # (window_start_sec, window_end_sec, marker_count) desc by marker count
     peak_windows: List[Tuple[int, int, int]] = field(default_factory=list)
+    emote_counts: Dict[str, int] = field(default_factory=dict)
+    emote_mood_scores: Dict[str, float] = field(default_factory=dict)
+    masking_triggers: List[str] = field(default_factory=list)
 
 
 def to_sec(hh: str, mm: str, ss: str) -> int:
     return int(hh) * 3600 + int(mm) * 60 + int(ss)
 
 
+def _record_line_emotes(line: str, stats: ChatStats) -> None:
+    """Count known Anibon/YouTube emotes in one chat line case-insensitively."""
+    for tok in _EMOTE_TOKEN_RE.findall(line):
+        spec = EMOTE_SPECS.get(tok.lower())
+        if not spec:
+            continue
+        code = spec["code"]
+        stats.emote_counts[code] = stats.emote_counts.get(code, 0) + 1
+        mood = spec["mood"]
+        if mood:
+            stats.emote_mood_scores[mood] = stats.emote_mood_scores.get(mood, 0.0) + spec["weight"]
+        if spec["masking"] and code not in stats.masking_triggers:
+            stats.masking_triggers.append(code)
+
+
 def parse_chat(path: Path) -> ChatStats:
-    """Stage 2a: time-window the log and count 555/laugh markers + all msgs."""
+    """Stage 2a: time-window the log and count 555/laugh markers + emotes + all msgs."""
     marker_secs: List[int] = []
     all_secs: List[int] = []
+    stats = ChatStats()
     with open(path, encoding="utf-8") as f:
         for line in f:
             m = TS_RE.search(line)
             if not m:
                 continue
             all_secs.append(to_sec(*m.groups()))
+            _record_line_emotes(line, stats)
             if _is_laugh(line):
                 marker_secs.append(to_sec(*m.groups()))
-    return ChatStats(n_markers=len(marker_secs), n_messages=len(all_secs),
-                     peak_windows=_find_peaks(marker_secs))
+    stats.n_markers = len(marker_secs)
+    stats.n_messages = len(all_secs)
+    stats.peak_windows = _find_peaks(marker_secs)
+    return stats
 
 
 def _is_laugh(line: str) -> bool:
@@ -242,6 +283,26 @@ def fmt_ts(sec: int) -> str:
     return f"{h:02d}:{m:02d}:{s:02d}"
 
 
+def _summarize_emotes(stats: ChatStats) -> Tuple[List[dict], str]:
+    """Return top 3 counted emotes and dominant emote mood (threshold >= 3.0)."""
+    ranked = sorted(stats.emote_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:3]
+    top_emotes = []
+    for code, count in ranked:
+        spec = EMOTE_SPECS.get(code.lower(), {})
+        top_emotes.append({
+            "code": code,
+            "count": count,
+            "mood": spec.get("mood", ""),
+            "meaning": spec.get("meaning", ""),
+        })
+    dom_mood = ""
+    if stats.emote_mood_scores:
+        best_mood, best_score = max(stats.emote_mood_scores.items(), key=lambda kv: (kv[1], kv[0]))
+        if best_score >= 3.0:
+            dom_mood = best_mood
+    return top_emotes, dom_mood
+
+
 def serialize(stats: ChatStats, verdict: Verdict, cfg: Config,
               speaker: Optional[SpeakerStats] = None) -> dict:
     """Build the on-disk JSON record for one chunk (schema for validate_mood.py)."""
@@ -252,6 +313,7 @@ def serialize(stats: ChatStats, verdict: Verdict, cfg: Config,
         if c >= cfg.pulse_threshold
     ]
     sp = speaker or SpeakerStats()
+    top_emotes, emote_mood = _summarize_emotes(stats)
     return {
         "density": round(density, 3),
         "n_markers": stats.n_markers,
@@ -261,6 +323,10 @@ def serialize(stats: ChatStats, verdict: Verdict, cfg: Config,
         "mood": verdict.mood,
         "tone": TONE_HINTS.get(verdict.verdict, TONE_HINTS["QUIET"]),
         "peak_windows": peak_windows,
+        "top_emotes": top_emotes,
+        "emote_mood": emote_mood,
+        "masking_required": bool(stats.masking_triggers),
+        "masking_emotes": sorted(set(stats.masking_triggers)),
         "speaker_swears": sp.n_swears,
         "speaker_frust": sp.n_frust,
         "speaker_rage_quit": sp.n_rage_quit,

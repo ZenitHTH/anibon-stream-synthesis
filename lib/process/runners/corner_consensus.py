@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Callable, List, Optional, Sequence, Tuple
 
 from video.pixel_tones import face_tone_fraction
+from video.face_detector import detect_face_box_for_window
 from video.live_corner_score import (
     is_fullscreen_live,
     is_live_webcam_stats,
@@ -136,6 +137,9 @@ def make_segment_layout_fn(
     def _resolve(source: Path | str, bounds: WindowBounds, preferred: str = "auto") -> LayoutSegment:
         if preferred != "auto":
             return detect_obs_layout(source, bounds, preferred=preferred)
+        face_box = detect_face_box_for_window(source, bounds, preferred=preferred)
+        if face_box is not None:
+            return LayoutSegment(face_box.name, face_box, face_box.derive_tight_face())
         center = (bounds.start_sec + bounds.end_sec) / 2.0
         res = _probe_ranked_corner(source, int(center), (sb_frames, rank_fn, preferred_box))
         if res is not None:

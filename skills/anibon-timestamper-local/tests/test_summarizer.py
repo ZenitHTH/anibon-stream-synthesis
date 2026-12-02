@@ -359,6 +359,58 @@ class TestSummarizer(unittest.TestCase):
         for broken in ("เทคนิคการถ่", "ไคจูและทฤ", "วิพากษ์วิจ", "และเทคนิค", "และทฤษ"):
             self.assertNotIn(broken, summary)
 
+    @patch("process.summarizer.call_local")
+    def test_prune_accepts_bullet_prefixed_and_minor_trimmed_stamps(self, mock_call):
+        from process.summarizer import prune_essential
+        stamps = [f"{i//60:02d}:{i%60:02d}:00 - [Talk] หัวข้อทดสอบยาวๆ หมายเลข {i}" for i in range(100)] + [
+            "01:45:00 - [Ending] ขอบคุณผู้ชมและกล่าวปิดสตรีม"
+        ]
+        # Model prepends "- " / "1. " bullets and slightly shortens a few lines (~20 valid anchors)
+        reply = [f"- {s}" for s in stamps[5:20]] + [
+            f"1. {s[:28]} หมายเลข {i}" for i, s in zip(range(25, 31), stamps[25:31])
+        ]
+        mock_call.return_value = "\n".join(reply)
+        out = prune_essential("http://127.0.0.1:1234", "test-model", stamps)
+        self.assertLess(len(out), len(stamps))
+        self.assertIn(stamps[5], out)
+        self.assertIn(stamps[-1], out)
+
+    @patch("process.summarizer.call_local")
+    def test_prune_accepts_bracket_index_selection_fast(self, mock_call):
+        from process.summarizer import prune_essential
+        stamps = [f"{i//60:02d}:{i%60:02d}:00 - [Talk] หัวข้อ {i}" for i in range(100)] + [
+            "01:45:00 - [Ending] ขอบคุณผู้ชมและกล่าวปิดสตรีม"
+        ]
+        mock_call.return_value = ", ".join(f"[{i:03d}]" for i in range(1, 76, 3))
+        out = prune_essential("http://127.0.0.1:1234", "test-model", stamps)
+        self.assertIn(stamps[0], out)
+        self.assertIn(stamps[3], out)
+        self.assertIn(stamps[-1], out)
+
+    def test_fill_pruned_gaps_prefers_gameplay_gacha_over_reaction(self):
+        from process.summarizer import fill_pruned_gaps
+        all_stamps = [
+            "00:00:00 - [Intro] เปิดไลฟ์",
+            "00:07:00 - [Gameplay] สลับมาเล่น Digimon Alysion",
+            "00:07:30 - [Reaction] หัวเราะ",
+            "00:15:00 - [Ending] ปิดสตรีม",
+        ]
+        filled = fill_pruned_gaps([all_stamps[0], all_stamps[-1]], all_stamps, max_gap_sec=600)
+        self.assertIn("00:07:00 - [Gameplay] สลับมาเล่น Digimon Alysion", filled)
+
+    def test_render_summarized_parts_includes_leading_intro_before_part1_ts(self):
+        from process.summarizer import _render_summarized_parts
+        stamps = [
+            "00:00:00 - [Intro] เปิดไลฟ์รอผู้ชม",
+            "00:05:00 - [Talk] คุยข่าวเกม",
+            "00:20:00 - [Gameplay] เล่นเกมหลัก",
+        ]
+        matches = [("1", "00:05:00", "เปิดไลฟ์คุยข่าวเกม"), ("2", "00:20:00", "เล่นเกมหลัก")]
+        md = _render_summarized_parts(matches, stamps)
+        self.assertIsNotNone(md)
+        self.assertIn("00:00:00 - [Intro] เปิดไลฟ์รอผู้ชม", md)
+        self.assertIn("⏱ เริ่ม: 00:00:00", md)
+
 
 if __name__ == "__main__":
     unittest.main()

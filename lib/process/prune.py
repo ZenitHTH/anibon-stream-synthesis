@@ -18,6 +18,17 @@ from common.log import log_info, log_ok, log_warn
 from common.time import parse_ts
 
 
+_CANDIDATE_PRIORITY_TAGS = ("[Gameplay]", "[Gacha]", "[WatchParty]", "[Talk]", "[Boss]", "[Victory]")
+
+
+def _score_gap_candidate(dist: int, stamp: str) -> Tuple[int, int]:
+    """Rank gap-fill candidate favoring substantive topic/gameplay openers over chatter."""
+    has_priority = any(tag in stamp for tag in _CANDIDATE_PRIORITY_TAGS)
+    is_reaction = "[Reaction]" in stamp
+    tier = 0 if has_priority else (2 if is_reaction else 1)
+    return (tier, dist)
+
+
 def _find_gap_candidate(
     sorted_ts: List[int], all_tuples: List[Tuple[int, str]], selected: dict, max_gap: int
 ) -> Optional[Tuple[int, str]]:
@@ -26,7 +37,7 @@ def _find_gap_candidate(
         t1, t2 = sorted_ts[i], sorted_ts[i + 1]
         if t2 - t1 > max_gap:
             mid = (t1 + t2) // 2
-            cands = [(abs(t - mid), t, s) for t, s in all_tuples if t1 < t < t2 and t not in selected]
+            cands = [(_score_gap_candidate(abs(t - mid), s), t, s) for t, s in all_tuples if t1 < t < t2 and t not in selected]
             if cands:
                 cands.sort(key=lambda x: x[0])
                 return cands[0][1], cands[0][2]
@@ -51,18 +62,23 @@ def fill_pruned_gaps(
 
 
 def _build_prune_prompt(stamps: List[str], target: int) -> str:
-    """Build pruning instruction prompt for local LLM."""
-    return f"""Below are {len(stamps)} livestream timestamps. Select ONLY AT MOST {target} most essential ones:
-topic starts/pivots, official news/releases, EVERY [Boss] encounter, [Victory] clear, and [Music] song play, major conclusions, and ALWAYS keep the final [Ending] line.
-Drop repeats of the same talking point, casual banter, minor retries, repetitive [Reaction] filler (consecutive ชะงักนิ่ง/โวยลั่น without a distinct gameplay outcome), and micro-talk (e.g. offhand remarks lasting a few sentences).
-Wrap/favor consolidated topic pivots rather than fragmented steps; target <= {target} lines strictly.
-Copy selected lines EXACTLY, one per line, chronological, nothing else.
+    """Build index-based curation prompt preserving game/activity transitions and milestones."""
+    numbered = "\n".join(f"[{i + 1:03d}] {s}" for i, s in enumerate(stamps))
+    return f"""Below are {len(stamps)} chronological livestream timestamps ([001]..[{len(stamps):03d}]).
+Select AT MOST {target} essential indices covering ALL distinct game/activity segments:
+- KEEP: [001] opening, EVERY first stamp switching to a new game/WatchParty/talk block, official news/releases, EVERY [Boss]/[Victory]/[Music] milestone, distinct [Gacha] pulls & key reactions, major analytical conclusions, and ALWAYS keep the final [Ending] line.
+- DROP: repeated talk loops on the same topic, casual mid-grind banter, minor retries, and repetitive [Reaction] filler.
+- Do NOT erase a short game session (keep at least 1-2 anchor stamps per distinct game played or reviewed).
 
-{"\n".join(stamps)}"""
+Reply ONLY with the selected indices in chronological order (e.g. [001], [004], [012]), nothing else:
+
+{numbered}"""
 
 
 _BULLET_PREFIX_RE = re.compile(r"^\s*(?:[-*•]+|\d+[.)])\s*")
 _STAMP_PREFIX_RE = re.compile(r"^(\d{2}:\d{2}:\d{2})\s*-\s*(?:\[[^\]]+\]\s*)?(.+)$")
+_INDEX_TOKEN_RE = re.compile(r"\[(\d{1,4})\]")
+_HHMMSS_ANY_RE = re.compile(r"\d{2}:\d{2}:\d{2}")
 
 
 def _normalize_stamp_line(line: str) -> str:
@@ -91,9 +107,33 @@ def _match_canonical_stamp(
     return cand if ratio >= 0.5 else None
 
 
+def _extract_index_selections(content: str, source_list: List[str]) -> List[str]:
+    """Resolve [NNN] or bare integer index selections into canonical source timestamps."""
+    kept, seen = [], set()
+    for m in _INDEX_TOKEN_RE.finditer(content):
+        idx = int(m.group(1)) - 1
+        if 0 <= idx < len(source_list) and source_list[idx] not in seen:
+            seen.add(source_list[idx])
+            kept.append(source_list[idx])
+    if kept:
+        return kept
+    for line in content.splitlines():
+        if _HHMMSS_ANY_RE.search(line):
+            continue
+        for tok in re.findall(r"\b\d{1,4}\b", line):
+            idx = int(tok) - 1
+            if 0 <= idx < len(source_list) and source_list[idx] not in seen:
+                seen.add(source_list[idx])
+                kept.append(source_list[idx])
+    return kept
+
+
 def _extract_kept_stamps(content: str, source_stamps: Iterable[str]) -> List[str]:
-    """Parse timestamps returned by LLM against canonical source timestamps."""
+    """Parse timestamps or [NNN] index selections returned by LLM against canonical sources."""
     source_list = list(source_stamps)
+    idx_hits = _extract_index_selections(content, source_list)
+    if idx_hits and not _HHMMSS_ANY_RE.search(content):
+        return idx_hits
     source_set = set(source_list)
     norm_map = {_normalize_stamp_line(s): s for s in source_list}
     ts_map = {s[:8]: s for s in source_list if len(s) >= 8}
@@ -104,10 +144,10 @@ def _extract_kept_stamps(content: str, source_stamps: Iterable[str]) -> List[str
         if canonical and canonical not in seen:
             seen.add(canonical)
             kept_lines.append(canonical)
-    return kept_lines
+    return kept_lines or idx_hits
 
 
-_MILESTONE_TAGS = ("[Ending]", "[Boss]", "[Victory]", "[Music]")
+_MILESTONE_TAGS = ("[Intro]", "[Ending]", "[Boss]", "[Victory]", "[Music]")
 
 
 def _ensure_bookend_stamps(kept_lines: List[str], stamps: List[str]) -> List[str]:

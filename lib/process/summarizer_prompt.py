@@ -24,41 +24,38 @@ def _normalize_summary_connectors(summary: str) -> str:
 
 
 def build_summarizer_prompt(stamps: List[str]) -> str:
-    """Construct prompt for local LLM part partitioning and summary generation."""
+    """Construct activity-period-first prompt for local LLM part partitioning."""
     n = len(stamps)
     numbered_list = "\n".join(f"[{i+1:03d}] {s}" for i, s in enumerate(stamps))
-    min_parts = max(4, math.ceil(n / 18)) if n > 0 else 4
-    max_parts = max(6, math.ceil(n / 12)) if n > 0 else 6
+    min_parts = 4 if n >= 16 else max(1, min(4, n))
+    max_parts = max(6, math.ceil(n / 10)) if n > 0 else 6
     first_ts = stamps[0][:8] if stamps else "00:00:00"
     return f"""\
 You are an expert livestream editor for Anibon Official.
 Below are {n} chronological timestamps (indexed [001] to [{n:03d}]) from a livestream by Pu Boat.
 
-Divide these {n} timestamps into {min_parts} to {max_parts} cohesive macro-thematic Parts.
+Divide these {n} timestamps into {min_parts} to {max_parts} cohesive macro-thematic Parts grouped by **ACTUAL ACTIVITY PERIOD** (not uniform line count).
 
-PART BOUNDARY & SIZE CONTRACT (REQUIRED):
-1. Target Part Count: {min_parts} to {max_parts} Parts total.
-2. Line Count Per Part: Every Part MUST enclose between 4 and 18 timestamps (strictly <= 20 lines per part).
-   - Part 1 MUST start at [001] ({first_ts}) and enclose at least the first 4 timestamps (do NOT start Part 2 at [002], which leaves Part 1 as a 1-line orphan).
-   - Group related episodes/discussions of a series (e.g. Lanterns Series review, DC), gaming sessions, or political critiques together within the <= 20 lines per part cap.
-   - SAME-FRANCHISE TAIL GROUPING: Keep closing news, project announcements, or wrap-up remarks of the same franchise/topic (เช่น ข่าวต่อเนื่องหรือประกาศท้ายเรื่องของแฟรนไชส์เดียวกัน) at the END of that Part. Start Part K+1 at the opening break of the NEXT franchise/topic (never strand the last stamp of Topic X as `[start]` of Topic Y's Part).
-3. Header-Content Alignment (STRICT BOUNDARY FENCE): The Summary for Part K MUST describe ONLY the timestamps enclosed within Part K's own `Range: [start]-[end]`. NEVER peek across the fence into Part K+1 or Part K-1 or pull a topic/game name from an adjacent Part into Part K's header!
-4. Sequential Integer Numbering: Number parts sequentially as integers ONLY (Part 1, Part 2, Part 3...).
+ACTIVITY-PERIOD & BOUNDARY RULES (CRITICAL):
+1. GROUP BY ACTIVITY PERIOD: Keep one continuous talk topic/drama, one game session (e.g. Limbus Company, Digimon Alysion, Yu-Gi-Oh! Master Duel), or one WatchParty block together in the SAME Part — NEVER split an ongoing game session in half or merge two different games + unrelated chatter just to equalize line counts.
+2. HARD BREAKS TO SPLIT A NEW PART: Split ONLY when the stream makes a real activity break (opening/talk -> first major drama block; drama -> game session; Game A -> Game B; variety talk -> closing games/Ending). Keep <= 20 lines per part only when a session truly grows huge, and keep closing `[Ending]` remarks (1–2 lines) attached to the final game/talk Part instead of creating a tiny trailing Part.
+3. START AT [001] ({first_ts}): Part 1 MUST begin at [001] ({first_ts}). Keep closing wrap-ups of Topic X at the END of Part K, and start Part K+1 at the true opening stamp of Topic Y — a transition line such as `"เตรียมสลับไปเล่น <Game B>"` or `"เตรียมชม <Show B>"` OPENS Part K+1 (never leave it at the tail of Part K).
+4. STRICT BOUNDARY FENCE: Part K's `Summary:` MUST describe ONLY timestamps inside Part K's `Range: [start]-[end]` (never peek across Parts or invent unmentioned topics).
+5. Sequential integer numbering ONLY (Part 1, Part 2, Part 3...).
 
-CAVEMAN SUMMARY HEADER RECIPE (8-15 words / under 80 Thai characters):
-`<Primary Activity/Topic 1>, <Secondary Topic 2> และ <Key Highlight/Takeaway>`
-- Start directly with the action verb or topic noun (ห้ามขึ้นต้นหัวข้อสรุปด้วยคำว่า 'ปู่โบ๊ต').
-- Keep specific proper nouns (game titles, character names, series names); never use vague pronouns ("เกมนี้", "เรื่องนั้น").
-- PURE THAI OUTPUT ONLY: Output ONLY the Thai summary text on the `Summary:` line. NEVER append English translations in parentheses (e.g. `(Analyze ...)`), reasoning notes, or self-evaluation grades (`- Good.`, `- OK.`).
+CAVEMAN SUMMARY HEADER RECIPE (8-16 words / <= 95 Thai characters):
+- Summarize the **2–3 most representative topics or game titles MAX** (never write generic fluff like "เล่าเรื่องทั่วไป" or "พูดคุยหลายเรื่อง" when named games/topics exist).
+- Start directly with a Thai action verb or exact topic noun (ห้ามขึ้นต้นด้วยคำว่า 'ปู่โบ๊ต'). Keep exact game/character proper nouns.
+- PURE THAI SUMMARY TEXT ONLY (no English translations in parentheses, no `- Good.`, no `[Tag]`).
 
 Format strictly as:
 Part 1: {first_ts}
 Range: [001]-[010]
-Summary: [Short Thai Summary 1 concise sentence on one line]
+Summary: [Concise Thai summary covering 2-3 key topics/games inside Range]
 
 Part 2: HH:MM:SS
 Range: [011]-[025]
-Summary: [Short Thai Summary 1 concise sentence on one line]
+Summary: [Concise Thai summary covering 2-3 key topics/games inside Range]
 
 TIMESTAMPS:
 {numbered_list}

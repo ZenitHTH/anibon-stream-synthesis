@@ -92,6 +92,7 @@ class TestPrompts(unittest.TestCase):
         self.assertIn("ปู่โบ๊ต", group_prompt)
         self.assertIn("ห้ามสะกดว่า 'ปู่บอท'", group_prompt)
         self.assertIn("ห้ามแปลคำทับศัพท์ภาษาไทยเป็นภาษาอังกฤษโดยพลการ", group_prompt)
+        self.assertIn("STREAM TITLE ARC PRIORITY", group_prompt)
 
         rec_prompt = build_recursive_prompt(
             chunk=chunks[0],
@@ -102,6 +103,7 @@ class TestPrompts(unittest.TestCase):
         self.assertIn("ปู่โบ๊ต", rec_prompt)
         self.assertIn("ห้ามสะกดว่า 'ปู่บอท'", rec_prompt)
         self.assertIn("ห้ามแปลคำทับศัพท์ภาษาไทยเป็นภาษาอังกฤษโดยพลการ", rec_prompt)
+        self.assertIn("STREAM TITLE ARC PRIORITY", rec_prompt)
 
     def test_build_recursive_prompt_injects_candidate_weights_and_standing_word_guard(self):
         chunk = {
@@ -345,6 +347,233 @@ class TestPrompts(unittest.TestCase):
             ],
         )
         self.assertIn("WEBCAM STORYBOARD (panels read left-to-right top-to-bottom)", with_wc)
+
+    def test_coalesce_collapses_asr_loops_and_prompt_guards_hallucinations(self):
+        from process.prompts import coalesce_chunk_items
+        from process.prune import _build_prune_prompt
+
+        loop_items = [
+            {"start": i * 2, "timestamp": f"04:34:{i*2:02d}", "text": "ต้องหัดงาน"}
+            for i in range(6)
+        ] + [{"start": 20, "timestamp": "04:34:20", "text": "ขุดเขื่อนต่อ"}]
+        lines = coalesce_chunk_items(loop_items)
+        self.assertEqual(len(lines), 2)
+        self.assertIn("[ASR_LOOP x6", lines[0])
+        self.assertIn("ขุดเขื่อนต่อ", lines[1])
+
+        rec = build_recursive_prompt(
+            chunk={"_idx": 2, "items": loop_items},
+            current_topic="เปิดไลฟ์",
+            rolling_summary="ช่วงพรีโรล",
+            keyframes=[("00:05:10", Path("s.jpg"), "AA==")],
+        )
+        self.assertIn("CRITICAL PRE-ROLL CHECK", rec)
+        self.assertIn("BROWSER/DESKTOP VS GAMEPLAY", rec)
+        self.assertIn("NO HALLUCINATED MENUS", rec)
+        self.assertIn("NEVER invent 'ชะงักนิ่งเมื่อเกิดความเงียบกริบ'", rec)
+        self.assertIn("NEVER copy `[ASR_LOOP ...]`", rec)
+
+        prune_p = _build_prune_prompt(["00:00:00 - [Intro] เปิดไลฟ์", "07:46:33 - [Ending] ปิดไลฟ์"], 40)
+        self.assertIn("ALWAYS keep the final [Ending] line", prune_p)
+        self.assertIn("repetitive [Reaction] filler", prune_p)
+
+    def test_build_recursive_prompt_injects_song_and_mood_context_from_workspace(self):
+        import json
+        from process.mood_context import load_chunk_mood_context
+        from process.music.song_context import format_song_prompt_section, load_chunk_songs
+
+        ws = Path(self.tmp_dir.name)
+        (ws / "music_anchors.json").write_text(
+            json.dumps([
+                {
+                    "title": "Bling-Bang-Bang-Born",
+                    "artist": "Creepy Nuts",
+                    "genre": "Hip-Hop/Rap",
+                    "about": "Mashle OP2 high-energy rap anthem",
+                    "offset_ms": 60000,
+                    "duration_sec": 120.0,
+                }
+            ], ensure_ascii=False),
+            encoding="utf-8",
+        )
+        (ws / "mood_555.json").write_text(
+            json.dumps({
+                "chunk_01": {
+                    "verdict": "ANGRY_TILT_PULSE",
+                    "tone": "หัวร้อนเดือดจัด",
+                    "verbs": ["หัวร้อน", "เดือดจัด", "โวย"],
+                }
+            }, ensure_ascii=False),
+            encoding="utf-8",
+        )
+
+        song_ctx = format_song_prompt_section(load_chunk_songs(ws, 0.0, 300.0, "chunk_01"))
+        mood_ctx = load_chunk_mood_context(ws, "chunk_01")
+        chunk = {
+            "_idx": 1,
+            "start_sec": 0,
+            "end_sec": 300,
+            "items": [{"timestamp": "00:01:10", "start": 70.0, "text": "เพลงนี้มันส์มากแต่บอสตีแรงเกิน"}],
+        }
+        prompt = build_recursive_prompt(
+            chunk=chunk,
+            current_topic="สู้บอส",
+            rolling_summary="ลองรอบสอง",
+            lang="th",
+            mood="ANGRY_TILT_PULSE",
+            song_context=song_ctx,
+            mood_context=mood_ctx,
+        )
+        self.assertIn("Bling-Bang-Bang-Born", prompt)
+        self.assertIn("Creepy Nuts", prompt)
+        self.assertIn("Hip-Hop/Rap", prompt)
+        self.assertIn("Mashle OP2 high-energy rap anthem", prompt)
+        self.assertIn("CHAT ATMOSPHERE", prompt)
+        self.assertIn("หัวร้อนเดือดจัด", prompt)
+        self.assertIn("เดือดจัด", prompt)
+        self.assertNotIn("Viewer Reaction: ANGRY_TILT_PULSE", prompt)
+
+        grp = build_group_prompt(
+            chunks=[chunk],
+            group_idx=0,
+            prev_tail="",
+            lang="th",
+            signals_map={},
+            workspace=ws,
+            song_context=song_ctx,
+            mood_context=mood_ctx,
+        )
+        self.assertIn("Bling-Bang-Bang-Born", grp)
+        self.assertIn("CHAT ATMOSPHERE", grp)
+
+    def test_low_conf_empty_signal_skips_world_identity_and_fgo_knowledge_switches(self):
+        from process.prompts import _build_game_switch_hint
+        ctx = load_world_identity_context({"best_file": "Honkai_Star_Rail.md", "confidence": 0.18}, self.ref_dir)
+        self.assertEqual(ctx, "")
+        hint = _build_game_switch_hint({"primary_topic": "Fgo Knowledge", "confidence": 0.8}, "Limbus Company", "")
+        self.assertIn("Fgo Knowledge", hint)
+
+    def test_multi_topic_secondary_world_identity_per_candidate_keywords_and_asr_traps(self):
+        from process.prompts import build_candidate_weights_block
+        (self.ref_dir / "Limbus_Company.md").write_text("# Limbus Company\nSchemacraft mode", encoding="utf-8")
+        (self.ref_dir / "Heaven_Burns_Red.md").write_text("# Heaven Burns Red\nBack Mode Main Story", encoding="utf-8")
+        signal = {
+            "best_file": "Limbus_Company.md",
+            "confidence": 0.53,
+            "special_keywords": ["โคโรกูโม", "heaven ber", "minecraft", "fgo"],
+            "candidates": [
+                {"file": "Limbus_Company.md", "weight": 27.5, "prob": 0.53, "keywords": ["โคโรกูโม"]},
+                {"file": "Heaven_Burns_Red.md", "weight": 11.8, "prob": 0.23, "keywords": ["heaven ber"]},
+                {"file": "Minecraft.md", "weight": 5.9, "prob": 0.11, "keywords": ["minecraft"]},
+            ],
+            "weighted_files": [
+                {"file": "Limbus_Company.md", "score": 21.5},
+                {"file": "Heaven_Burns_Red.md", "score": 11.8},
+                {"file": "Minecraft.md", "score": 5.9},
+            ],
+        }
+        wi = load_world_identity_context(signal, self.ref_dir)
+        self.assertIn("WORLD IDENTITY REFERENCE: Limbus_Company", wi)
+        self.assertIn("SECONDARY WORLD IDENTITY REFERENCE: Heaven_Burns_Red", wi)
+        self.assertNotIn("Minecraft", wi)
+
+        weights_block = build_candidate_weights_block(signal)
+        self.assertIn("Limbus Company: weight=27.5 (53%) [matched special words: โคโรกูโม]", weights_block)
+        self.assertIn("Heaven Burns Red: weight=11.8 (23%) [matched special words: heaven ber]", weights_block)
+        self.assertNotIn("Minecraft", weights_block)
+        self.assertNotIn("fgo", weights_block.lower())
+
+        glossary = {
+            "Back Mode Main Story": {
+                "en": "Back Mode Main Story",
+                "th": "",
+                "asr_traps": ["Black Mod Story", "Gold Main Story"],
+                "source_file": "Heaven_Burns_Red.md",
+                "sources": ["Heaven_Burns_Red.md"],
+            }
+        }
+        entity_ctx = build_chunk_entity_context(
+            "จะเพิ่ม FGO Black Mod Gold Main Story ด้วย AI",
+            glossary,
+            allowed_sources={"Heaven_Burns_Red.md"},
+        )
+        self.assertIn("Back Mode Main Story", entity_ctx)
+
+    def test_pokemon_entities_format_thai_first_and_allow_pokemon_db(self):
+        glossary = {
+            "Shaymin": {"en": "Shaymin", "th": "เชมิน", "source_file": "Pokemon_Names.md", "sources": ["Pokemon_Names.md"]},
+            "Phanpy": {"en": "Phanpy", "th": "โกมาโซ", "source": "pokemon.db", "sources": ["pokemon.db"]},
+        }
+        ctx = build_chunk_entity_context(
+            "Shaymin กับ Phanpy",
+            glossary,
+            allowed_sources={"Pokemon_PvP.md"},
+        )
+        self.assertIn("- โกมาโซ (Phanpy)", ctx)
+        self.assertIn("- เชมิน (Shaymin)", ctx)
+
+    def test_prompts_stay_free_of_hardcoded_game_asr_trivia(self):
+        chunk = {"_idx": 1, "items": [{"timestamp": "01:00:00", "start": 3600.0, "text": "คุยทั่วไป"}]}
+        rec = build_recursive_prompt(chunk=chunk, current_topic="Talk", rolling_summary="ok")
+        grp = build_group_prompt(
+            chunks=[chunk], group_idx=0, prev_tail="", lang="th",
+            signals_map={}, workspace=Path(self.tmp_dir.name),
+        )
+        for p in (rec, grp):
+            for trivia in ("Heaven Ber", "พี่เวบ", "มาโฮโย", "Trickcal", "Where Winds Meet", "บัวใคร", "MP4"):
+                self.assertNotIn(trivia, p)
+
+    def test_prompts_include_positive_hype_verbs_and_self_correction_guard(self):
+        chunk = {"_idx": 1, "items": [{"timestamp": "01:00:00", "start": 3600.0, "text": "เอาว่ะตรงเรท"}]}
+        rec = build_recursive_prompt(chunk=chunk, current_topic="Gacha", rolling_summary="ok")
+        grp = build_group_prompt(
+            chunks=[chunk], group_idx=0, prev_tail="", lang="th",
+            signals_map={}, workspace=Path(self.tmp_dir.name),
+        )
+        for p in (rec, grp):
+            for verb in ("เฮลั่น", "ร้องเฮลั่น", "ดีใจลั่น", "ฮือฮา"):
+                self.assertIn(verb, p)
+            self.assertIn("SELF-CORRECTION GUARD", p)
+
+    def test_ygo_db_signal_resolves_yugioh_markdown_and_domain_entities(self):
+        (self.ref_dir / "Yu_Gi_Oh.md").write_text("# Yu-Gi-Oh!\nSelection Pack = ไม่หลุดเรท", encoding="utf-8")
+        signal = {
+            "best_file": "../anibon-world-identity/references/Yu-Gi-Oh DATA/ygo_cards.db",
+            "confidence": 0.85,
+            "candidates": [{"file": "../anibon-world-identity/references/Yu-Gi-Oh DATA/ygo_cards.db", "prob": 0.85}],
+        }
+        wi = load_world_identity_context(signal, self.ref_dir)
+        self.assertIn("WORLD IDENTITY REFERENCE: Yu_Gi_Oh", wi)
+        self.assertIn("Selection Pack = ไม่หลุดเรท", wi)
+
+        glossary = {
+            "Elder Entity Norden": {
+                "en": "Elder Entity Norden",
+                "th": "",
+                "source_file": "Yu_Gi_Oh.md",
+                "sources": ["Yu_Gi_Oh.md"],
+            },
+            "The Chaotic Phantasmal Sacred Beasts": {
+                "en": "The Chaotic Phantasmal Sacred Beasts",
+                "th": "",
+                "source": "ygo_cards.db",
+                "sources": ["ygo_cards.db"],
+            },
+        }
+        ctx = build_chunk_entity_context(
+            "ได้ Elder Entity Norden กับ The Chaotic Phantasmal Sacred Beasts",
+            glossary,
+            allowed_sources={"ygo_cards.db"},
+        )
+        self.assertIn("Elder Entity Norden", ctx)
+        self.assertIn("The Chaotic Phantasmal Sacred Beasts", ctx)
+
+    def test_resolve_next_topic_title_ignores_new_title_on_continuation(self):
+        from process.runners.recursive import _resolve_next_topic_title
+        res = {"is_continuation": True, "new_topic_title": "หัวข้อเปลี่ยนกลางคัน", "chunk_summary": "สรุปเดิม"}
+        self.assertEqual(_resolve_next_topic_title(res, "ข่าว Dawn of War IV"), "ข่าว Dawn of War IV")
+        shift = {"is_continuation": False, "new_topic_title": "สลับไปเล่น Digimon Alysion", "chunk_summary": "เปิดเกม"}
+        self.assertEqual(_resolve_next_topic_title(shift, "ข่าว Dawn of War IV"), "สลับไปเล่น Digimon Alysion")
 
 
 if __name__ == "__main__":

@@ -103,7 +103,10 @@ def _swap_if_better(
     fresh_path = Path(fresh[1])
     if old_rgb and fresh_path.is_file() and fresh_path.read_bytes()[:2] == b"\xff\xd8":
         new_rgb = decode_tile_box(fresh_path, _FULL_CROP_BOX)
-        if new_rgb and tight_crop_live_quality(new_rgb) <= tight_crop_live_quality(old_rgb) + 0.02:
+        if not new_rgb or is_suspect_tight_crop(new_rgb, _BLANK_FACE_TONE_CEIL):
+            bak_path.replace(old_path)
+            return None
+        if tight_crop_live_quality(new_rgb) <= tight_crop_live_quality(old_rgb) + 0.02:
             if green_chat_fraction(old_rgb) < _CHAT_GREEN_MAX_FLOOR or green_chat_fraction(new_rgb) >= _CHAT_GREEN_MAX_FLOOR:
                 bak_path.replace(old_path)
                 return None
@@ -172,7 +175,7 @@ def _apply_segment_reprobes(
     for lo, hi in to_check:
         mid_sec = float(frame_secs[(lo + hi) // 2])
         layout = layout_fn(req.source, WindowBounds(max(0.0, mid_sec - 2.0), mid_sec + 4.0), preferred="auto")
-        new_box = layout.webcam_box if layout else None
+        new_box = layout.webcam_box if (layout and layout.layout not in ("auto-tracked", "none")) else None
         if new_box is not None and not _same_box(new_box, plan.initial_box):
             _rerender_segment(req, updated, _RerenderTarget(frame_secs, (lo, hi), plan.vf_fn(new_box)), (plan, bufs))
     return updated

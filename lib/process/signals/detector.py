@@ -377,10 +377,11 @@ def discover_workspace_chunks(chunks_dir: Path) -> list[dict]:
 
 
 _ASCII_KW_RE_CACHE: dict[str, re.Pattern[str]] = {}
+_THAI_KW_RE_CACHE: dict[str, re.Pattern[str]] = {}
 
 
 def _count_keyword_hits(text: str, kw_l: str) -> int:
-    """Count keyword matches using ASCII-boundary guards for short pure-ASCII keywords."""
+    """Count keyword matches with boundary guards for short ASCII and short Thai tokens."""
     if not kw_l or not text:
         return 0
     if len(kw_l) <= 4 and kw_l.isascii() and kw_l.isalnum():
@@ -388,6 +389,12 @@ def _count_keyword_hits(text: str, kw_l: str) -> int:
         if pat is None:
             pat = re.compile(rf"(?<![a-z0-9]){re.escape(kw_l)}(?![a-z0-9])")
             _ASCII_KW_RE_CACHE[kw_l] = pat
+        return len(pat.findall(text))
+    if len(kw_l) <= 5 and not kw_l.isascii() and kw_l[-1] not in "\u0E30\u0E31\u0E32\u0E33\u0E34\u0E35\u0E36\u0E37\u0E38\u0E39\u0E47\u0E48\u0E49\u0E4A\u0E4B\u0E4C\u0E4D\u0E4E":
+        pat = _THAI_KW_RE_CACHE.get(kw_l)
+        if pat is None:
+            pat = re.compile(rf"{re.escape(kw_l)}(?![\u0E30-\u0E3A\u0E47-\u0E4E])")
+            _THAI_KW_RE_CACHE[kw_l] = pat
         return len(pat.findall(text))
     return text.count(kw_l)
 
@@ -459,18 +466,36 @@ def _score_chunk_keywords(
     return raw_scores, matched, special_kws
 
 
+def _collect_file_keywords(matched_kws: Optional[dict[str, dict]]) -> dict[str, list[str]]:
+    """Group matched domain keywords by their target reference file."""
+    if not matched_kws:
+        return {}
+    by_file: dict[str, list[str]] = {}
+    for kw, info in matched_kws.items():
+        f_ref = info.get("file")
+        if not f_ref or info.get("kind") not in SPECIFIC_KINDS or is_rule_doc(Path(f_ref)):
+            continue
+        by_file.setdefault(f_ref, []).append(kw)
+    return by_file
+
+
 def _rank_chained_candidates(
     chained_weights: dict[str, float],
+    matched_kws: Optional[dict[str, dict]] = None,
 ) -> tuple[list[dict], Optional[str], float, str]:
     """Rank active candidate files, calculate probabilities, and determine best file and primary topic."""
     active = [(f, w) for f, w in chained_weights.items() if w > 0.01]
     sorted_cand = sorted(active, key=lambda x: x[1], reverse=True)
     total_w = sum(w for _, w in sorted_cand)
+    file_kws = _collect_file_keywords(matched_kws)
 
     ranked = []
     for f_name, w_val in sorted_cand:
         prob = round(w_val / total_w, 4) if total_w > 0 else 0.0
-        ranked.append({"file": f_name, "weight": round(w_val, 4), "prob": prob})
+        entry: dict = {"file": f_name, "weight": round(w_val, 4), "prob": prob}
+        if matched_kws is not None:
+            entry["keywords"] = file_kws.get(f_name, [])
+        ranked.append(entry)
 
     best_cand = ranked[0] if ranked else None
     best_file = best_cand["file"] if best_cand else None
@@ -498,16 +523,26 @@ def _evaluate_single_chunk_signal(
         chunk["filtered_text"], entries, df_counts, idf_weights
     )
 
-    # Propagate temporal chaining weights across chunks: W_t = alpha * W_{t-1} + S_t
+    # Propagate temporal chaining weights across chunks; decay stale non-matching games faster
+    has_direct_game = bool(raw_scores)
     all_candidate_files = set(chained_weights.keys()) | set(raw_scores.keys())
     for f in all_candidate_files:
         prev = chained_weights.get(f, 0.0)
         curr = raw_scores.get(f, 0.0)
-        chained_weights[f] = chain_decay * prev + curr
+        effective_decay = chain_decay * 0.55 if (has_direct_game and curr <= 0.0) else (chain_decay * 0.78 if not has_direct_game else chain_decay)
+        updated = effective_decay * prev + curr
         if meta_anchors and f in meta_anchors:
-            chained_weights[f] = max(chained_weights[f], meta_anchors[f])
+            updated = max(updated, meta_anchors[f])
+        elif not has_direct_game and updated < 3.0:
+            updated = 0.0
+        if updated > 0.01:
+            chained_weights[f] = updated
+        else:
+            chained_weights.pop(f, None)
 
-    ranked_cands, best_file, confidence, primary_topic = _rank_chained_candidates(chained_weights)
+    ranked_cands, best_file, confidence, primary_topic = _rank_chained_candidates(
+        chained_weights, matched_kws
+    )
 
     # Compute ranked weighted files from direct chunk matches
     file_weighted = {}
@@ -556,12 +591,14 @@ def detect_signals_for_chunks(
     df_counts, idf_weights = compute_chunk_idf_weights(loaded_chunks, entries)
     meta_signals = extract_metadata_signals(workspace)
     chained_weights = seed_metadata_chained_weights(meta_signals, entries)
+    # Apply metadata anchors only during opening chunks so title games don't hijack late-stream pivots
     meta_anchors = {f: w * 0.4 for f, w in chained_weights.items()}
 
     signals = {}
-    for chunk in loaded_chunks:
+    for idx, chunk in enumerate(loaded_chunks):
+        active_anchors = meta_anchors if idx < 5 else None
         signals[chunk["id"]] = _evaluate_single_chunk_signal(
-            chunk, entries, df_counts, idf_weights, chained_weights, chain_decay, meta_anchors
+            chunk, entries, df_counts, idf_weights, chained_weights, chain_decay, active_anchors
         )
 
     return signals

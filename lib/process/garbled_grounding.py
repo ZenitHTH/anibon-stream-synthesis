@@ -6,10 +6,10 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from difflib import SequenceMatcher
 from pathlib import Path
-from typing import List, Set
+from typing import Dict, List, Mapping, Set
 
 from common.resources import resource_path
 
@@ -20,29 +20,38 @@ class GroundingContext:
     known_canonical_terms: frozenset[str]
     stream_title: str = ""
     domain_hint: str = ""
+    canonical_case_map: Mapping[str, str] = field(default_factory=dict)
 
 
-def _extract_dictionary_keys() -> Set[str]:
+def _extract_dictionary_case_map() -> Dict[str, str]:
     dict_path = resource_path("garbled_replacements.json")
     if not dict_path.is_file():
-        return set()
+        return {}
     try:
         data = json.loads(dict_path.read_text(encoding="utf-8"))
         mappings = data.get("mappings", data)
-        return {str(k).lower().strip() for k in mappings.keys() if str(k).strip()}
+        return {
+            str(k).lower().strip(): str(k).strip()
+            for k in mappings.keys()
+            if str(k).strip()
+        }
     except Exception:
-        return set()
+        return {}
 
 
-def _extract_glossary_terms(workspace: Path) -> Set[str]:
+def _extract_glossary_case_map(workspace: Path) -> Dict[str, str]:
     glossary_path = workspace / "entity_glossary.json"
     if not glossary_path.is_file():
-        return set()
+        return {}
     try:
         gloss = json.loads(glossary_path.read_text(encoding="utf-8"))
-        return {str(k).lower().strip() for k in gloss.keys() if len(str(k).strip()) >= 3}
+        return {
+            str(k).lower().strip(): str(k).strip()
+            for k in gloss.keys()
+            if len(str(k).strip()) >= 3
+        }
     except Exception:
-        return set()
+        return {}
 
 
 def _extract_stream_title(workspace: Path) -> str:
@@ -65,6 +74,10 @@ def _build_domain_hint(title: str, names: List[str]) -> str:
     return "\n".join(parts)
 
 
+def _extract_glossary_terms(workspace: Path) -> Set[str]:
+    return set(_extract_glossary_case_map(workspace).keys())
+
+
 def load_domain_hint(workspace: Path) -> str:
     """Build compact domain proper-noun hint from info.json title and entity_glossary.json."""
     title = _extract_stream_title(workspace)
@@ -74,16 +87,23 @@ def load_domain_hint(workspace: Path) -> str:
 
 def load_grounding_context(workspace: Path) -> GroundingContext:
     """Load canonical dictionary keys, workspace glossary terms, and stream title."""
-    terms = _extract_dictionary_keys()
+    case_map = _extract_glossary_case_map(workspace)
+    case_map.update(_extract_dictionary_case_map())
     glossary = _extract_glossary_terms(workspace)
-    terms.update(glossary)
     title = _extract_stream_title(workspace)
     hint = _build_domain_hint(title, sorted(list(glossary)))
     return GroundingContext(
-        known_canonical_terms=frozenset(terms),
+        known_canonical_terms=frozenset(case_map.keys()),
         stream_title=title,
         domain_hint=hint,
+        canonical_case_map=case_map,
     )
+
+
+def canonicalize_target(target: str, context: GroundingContext) -> str:
+    """Snap target casing to canonical dictionary/glossary key when matched case-insensitively."""
+    stripped = target.strip()
+    return context.canonical_case_map.get(stripped.lower(), stripped)
 
 
 def _trigrams(text: str) -> Set[str]:

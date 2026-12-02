@@ -96,7 +96,7 @@ def _calibration_rules() -> str:
         "slump_on_desk, show_prop_to_cam, praying_bow) or getting up to lie_on_bed = physical_act (accepted; truthful Thai). "
         "If chair AND bed are empty with no gag = empty_chair_afk (never fabricate [Reaction]).\n"
         "5) Expressive gestures while explaining builds, lore, or farming = keep Draft tag (Talk/Gameplay/Review) and concrete entities; use [Reaction] only when an acute gasp/rage/shock is primary.\n"
-        "6) Webcam speaker is ALWAYS Pu Boat ('ปู่โบ๊ต') — never attribute emotions to game characters, never invent unrelated people/nouns from noisy ASR, and snap to earliest shock/audio onset rather than later explanation."
+        "6) Webcam speaker is ALWAYS Pu Boat ('ปู่โบ๊ต') — start Thai description with a verb (never start with 'ปู่โบ๊ต'), write Pokémon as 'ชื่อไทย (English Name)', never invent ungrounded names/subtitles from noisy ASR, and snap to earliest shock/audio onset rather than later explanation."
     )
 
 

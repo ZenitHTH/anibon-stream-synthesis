@@ -112,15 +112,33 @@ _EXACT_BLOCKED_PATTERNS = {
 }
 
 
-def is_blocked_pattern(target: str, pattern: str) -> tuple[bool, str]:
-    """Check if a pattern is a real game title or common phrase that shouldn't be overwritten."""
-    p_lower = pattern.lower().strip()
+def _starts_thai_combining_mark(text: str) -> bool:
+    if not text:
+        return False
+    ch = text[0]
+    return ch == "\u0e31" or "\u0e34" <= ch <= "\u0e3a" or "\u0e47" <= ch <= "\u0e4e"
+
+
+def is_blocked_pattern(
+    target: str,
+    pattern: str,
+    canonical_keys: set[str] | frozenset[str] | None = None,
+) -> tuple[bool, str]:
+    """Check if a pattern is unsafe, too short, inverted canonical, or a real brand."""
+    p_clean = pattern.strip()
+    p_lower = p_clean.lower()
     if p_lower in _EXACT_BLOCKED_PATTERNS:
         return True, "matches blocked common phrase / false positive"
     if p_lower in target.lower() and len(p_lower) < len(target.strip()):
         return True, f"pattern '{pattern}' is a substring of target '{target}'"
-    if pattern.strip().isascii() and len(pattern.strip()) < 5:
+    if p_clean.isascii() and len(p_clean) < 5:
         return True, f"pure-ASCII pattern '{pattern}' is shorter than 5 chars"
+    if _starts_thai_combining_mark(p_clean) and len(p_clean) < 4:
+        return True, f"combining-mark prefix '{pattern}' shorter than 4 chars"
+    if not p_clean.isascii() and len(p_clean) < 3 and "\\b" not in p_clean:
+        return True, f"mixed/non-ASCII pattern '{pattern}' shorter than 3 chars"
+    if canonical_keys and p_lower in canonical_keys and target.strip().lower() not in canonical_keys:
+        return True, f"pattern '{pattern}' is already a canonical key (inverted rule)"
     for bs in _BLOCKED_SUBSTRINGS:
         if bs.lower() in p_lower and bs.lower() not in target.lower():
             return True, f"contains protected game/brand name '{bs}'"
@@ -182,29 +200,42 @@ def save_dictionary(mappings: dict[str, list[str]], description: str = "") -> No
         print(f"[+] Synchronized {target_path} ({len(clean_mappings)} words, {total_patterns} patterns)")
 
 
-def add_patterns(mappings: dict[str, list[str]], target: str, patterns: list[str]) -> int:
+def add_patterns(
+    mappings: dict[str, list[str]],
+    target: str,
+    patterns: list[str],
+    canonical_keys: set[str] | frozenset[str] | None = None,
+) -> int:
     """Add new patterns to a target canonical word. Returns count of newly added patterns."""
     target = target.strip()
     if not target:
         return 0
-    if target not in mappings:
-        mappings[target] = []
+    canon = canonical_keys if canonical_keys is not None else {k.lower().strip() for k in mappings}
     added = 0
     for p in patterns:
         p_clean = p.strip()
-        if p_clean and p_clean not in mappings[target]:
+        if not p_clean:
+            continue
+        blocked, reason = is_blocked_pattern(target, p_clean, canonical_keys=canon)
+        if blocked:
+            print(f"[!] Blocked unsafe pattern '{p_clean}' -> '{target}' ({reason}) - Skipping", file=sys.stderr)
+            continue
+        if target not in mappings:
+            mappings[target] = []
+        if p_clean not in mappings[target]:
             mappings[target].append(p_clean)
             added += 1
     return added
 
 
 def import_from_notes_json(mappings: dict[str, list[str]], notes_file: Path) -> int:
-    """Import confirmed rules from a garbled_notes.json file."""
+    """Import confirmed rules from a garbled_notes.json file with anti-poison checks."""
     if not notes_file.is_file():
         print(f"[!] Notes file not found: {notes_file}", file=sys.stderr)
         return 0
     data = json.loads(notes_file.read_text(encoding="utf-8"))
     notes = data.get("notes", [])
+    canon = {k.lower().strip() for k in mappings}
     added = 0
     for item in notes:
         if not isinstance(item, dict):
@@ -212,7 +243,7 @@ def import_from_notes_json(mappings: dict[str, list[str]], notes_file: Path) -> 
         correct = item.get("correct")
         garbled = item.get("garbled")
         if correct and garbled:
-            added += add_patterns(mappings, correct, [garbled])
+            added += add_patterns(mappings, correct, [garbled], canonical_keys=canon)
     return added
 
 
@@ -263,8 +294,8 @@ def parse_raw_notes_dir(raw_dir: Path) -> tuple[list[dict], dict[str, list[str]]
 
 def main():
     parser = argparse.ArgumentParser(description="Update and sync garbled English replacement dictionary.")
-    parser.add_argument("--add", nargs="+", metavar=("TARGET", "PATTERN"),
-                        help="Add one or more patterns to a target canonical word: --add 'Target' 'pattern1' 'pattern2'")
+    parser.add_argument("--add", action="append", nargs="+", metavar=("TARGET", "PATTERN"),
+                        help="Repeatable. Add one or more patterns to a target: --add 'Target' 'p1' ['p2' ...]")
     parser.add_argument("--from-notes", type=Path, help="Path to garbled_notes.json to import")
     parser.add_argument("--from-raw-dir", type=Path, help="Path to garbled_notes_raw directory")
     parser.add_argument("--workspace", type=Path, help="Workspace directory to save consolidated garbled_notes.json")
@@ -278,9 +309,11 @@ def main():
 
     modified = False
 
-    if args.add:
-        target = args.add[0]
-        patterns = args.add[1:]
+    for group in args.add or []:
+        if len(group) < 2:
+            print(f"[!] Skipping incomplete --add entry (need TARGET and >=1 PATTERN): {group}", file=sys.stderr)
+            continue
+        target, patterns = group[0], group[1:]
         added = add_patterns(mappings, target, patterns)
         print(f"[*] Added {added} pattern(s) for target '{target}'")
         modified = True

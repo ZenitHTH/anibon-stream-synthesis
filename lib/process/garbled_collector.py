@@ -4,6 +4,7 @@ anibon.garbled_collector — Whisper audio verification and garbled dictionary s
 
 from __future__ import annotations
 
+import os
 import subprocess
 import sys
 from dataclasses import dataclass
@@ -33,6 +34,7 @@ _has_garbled_candidates = has_garbled_candidates
 @dataclass(frozen=True)
 class GarbledCollectorOptions:
     """Configuration options for garbled collector pipeline."""
+    video_file: Optional[str] = None
     video_url: Optional[str] = None
     whisper_bin: Optional[str] = None
     whisper_model: Optional[str] = None
@@ -60,6 +62,7 @@ def _coerce_collector_options(
     if options is not None:
         return options
     return GarbledCollectorOptions(
+        video_file=kwargs.get("video_file"),
         video_url=kwargs.get("video_url"),
         whisper_bin=kwargs.get("whisper_bin"),
         whisper_model=kwargs.get("whisper_model") or kwargs.get("model"),
@@ -73,15 +76,18 @@ def _run_whisper_dispatch(
 ) -> int:
     from process.whisper_dispatcher import dispatch_verification
 
-    log_info("garbled", "running whisper_dispatcher.py via local whisper.cpp")
+    endpoint = os.environ.get("WHISPER_ENDPOINT", "").strip()
+    mode_desc = f"remote server ({endpoint})" if endpoint else "local whisper.cpp"
+    log_info("garbled", f"running whisper_dispatcher.py via {mode_desc}")
     return dispatch_verification(
         workspace=str(workspace),
         raw_notes_dir=str(workspace / "garbled_notes_raw"),
+        video_file=opts.video_file,
         video_url=opts.video_url,
         whisper_bin=opts.whisper_bin,
         model_bin=opts.whisper_model,
         output_json=str(notes_json),
-        verbose=False,
+        verbose=True,
     )
 
 

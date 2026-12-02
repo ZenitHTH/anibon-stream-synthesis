@@ -203,8 +203,83 @@ class TestSignalDetector(unittest.TestCase):
             self.assertIsNone(signals["chunk_00"]["best_file"])
             self.assertEqual(signals["chunk_00"]["candidates"], [])
 
+    def test_thai_substring_and_homophone_routing_accuracy(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            (chunks / "chunk_00.txt").write_text(
+                "อยากให้โคโรคูโมะกับทีมเฮโซ ชีชุนกลับมา", encoding="utf-8"
+            )
+            (chunks / "chunk_01.txt").write_text(
+                "ภาพยนตร์มาโฮโย ราตรีจอมเวท มีภาคต่อแน่ๆ", encoding="utf-8"
+            )
+            (chunks / "chunk_02.txt").write_text(
+                "Heaven Ber จะเพิ่ม Back Mode ของอาจารย์ไมดาจุนจบในบท 6", encoding="utf-8"
+            )
+            (chunks / "chunk_03.txt").write_text(
+                "เปิด Digimon Alysion แล้วลงเววูฟ Imperial Drมอน ต่อด้วย Yu-Gi-Oh! Master Duel Exซอ",
+                encoding="utf-8",
+            )
+            signals = detect_signals_for_chunks(ws)
+            c0_files = [w["file"].lower() for w in signals["chunk_00"]["weighted_files"]]
+            c1_files = [w["file"].lower() for w in signals["chunk_01"]["weighted_files"]]
+            c2_files = [w["file"].lower() for w in signals["chunk_02"]["weighted_files"]]
+            c3_files = [w["file"].lower() for w in signals["chunk_03"]["weighted_files"]]
+            self.assertIn("limbus_company", (signals["chunk_00"]["best_file"] or "").lower())
+            self.assertFalse(any("deadlock" in f or "zelda" in f for f in c0_files))
+            self.assertTrue(any("fate_grand_order" in f or "fgo-knowledge" in f for f in c1_files))
+            self.assertFalse(any("honkai_star_rail" in f for f in c1_files))
+            self.assertTrue(any("heaven_burns_red" in f for f in c2_files))
+            self.assertTrue(any("digimon_alysion" in f for f in c3_files))
+            self.assertTrue(any("ygo_cards" in f for f in c3_files))
+            self.assertFalse(any("wuthering_waves" in f for f in c3_files))
 
+    def test_all_knowledge_docs_registered_in_special_words_and_knowledge_json(self):
+        from common.resources import plugin_root, resource_path
+        from process.signals.constants import GAME_SPECIAL_WORDS
+        root = plugin_root()
+        refs = [p.name for p in (root / "skills/anibon-world-identity/references").glob("*.md") if p.name.upper() not in ("INDEX.MD", "README.MD")]
+        stream_k = ["references/stream/" + p.name for p in (root / "references/stream").glob("*-knowledge.md")]
+        all_docs = refs + stream_k
+        missing_gsw = [d for d in all_docs if d not in GAME_SPECIAL_WORDS]
+        kj = json.loads(Path(resource_path("knowledge.json")).read_text(encoding="utf-8"))["entries"]
+        kj_files = {Path(v["file"]).name for v in kj.values() if isinstance(v, dict) and v.get("file")}
+        missing_kj = [d for d in all_docs if Path(d).name not in kj_files]
+        self.assertEqual(missing_gsw, [])
+        self.assertEqual(missing_kj, [])
 
+    def test_llm_wiki_games_and_entities_route_special_words(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            (chunks / "chunk_00.txt").write_text("เปิด Roblox โรบล็อกซ์ เล่นกับผู้ชม", encoding="utf-8")
+            (chunks / "chunk_01.txt").write_text("ดูตัวอย่าง GTA 6 จีทีเอ 6 และ สาวม้า Uma Musume", encoding="utf-8")
+            (chunks / "chunk_02.txt").write_text("ชิสะ ตัวใหม่ WuWa และ ทาลูลาห์ แคสทอเรีย เซสซึ", encoding="utf-8")
+            signals = detect_signals_for_chunks(ws)
+            self.assertIn("roblox.md", (signals["chunk_00"]["best_file"] or "").lower())
+            c1_files = [w["file"].lower() for w in signals["chunk_01"]["weighted_files"]]
+            self.assertTrue(any("gta-6.md" in f for f in c1_files))
+            self.assertTrue(any("uma-musume.md" in f for f in c1_files))
+            c2_files = [w["file"].lower() for w in signals["chunk_02"]["weighted_files"]]
+            self.assertTrue(any("wuthering_waves.md" in f for f in c2_files))
+            self.assertTrue(any("arknights.md" in f for f in c2_files))
+            self.assertTrue(any("fate_grand_order.md" in f for f in c2_files))
+            self.assertTrue(any("tokusatsu_project_red.md" in f for f in c2_files))
+
+    def test_candidates_carry_isolated_per_file_keywords(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            (chunks / "chunk_00.txt").write_text("เปิด Roblox แล้วก็สลับไป Heaven Burns Red เลย", encoding="utf-8")
+            signals = detect_signals_for_chunks(ws)
+            cands = {Path(c["file"]).name: c["keywords"] for c in signals["chunk_00"]["candidates"]}
+            self.assertIn("roblox.md", cands)
+            self.assertIn("Heaven_Burns_Red.md", cands)
+            self.assertNotIn("heaven burns red", [k.lower() for k in cands["roblox.md"]])
+            self.assertNotIn("roblox", [k.lower() for k in cands["Heaven_Burns_Red.md"]])
 
 
 if __name__ == "__main__":

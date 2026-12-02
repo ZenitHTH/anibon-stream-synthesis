@@ -141,6 +141,35 @@ class TestObsLayout(unittest.TestCase):
         self.assertEqual(seg.layout, "auto-tracked")
         self.assertIsNotNone(seg.face_box)
 
+    def test_face_detector_fullscreen_then_corner_centering(self) -> None:
+        from video.face_detector import FaceDetection, classify_faces_to_webcam_box
+        full = classify_faces_to_webcam_box([FaceDetection(0.375, 0.192, 0.241, 0.429, 0.82)])
+        self.assertIsNotNone(full)
+        self.assertEqual(full.name, "fullscreen")
+        self.assertTrue(0.15 < full.x < 0.35 and 0.40 < full.w < 0.65)
+
+        bl = classify_faces_to_webcam_box([FaceDetection(0.077, 0.670, 0.050, 0.090, 0.75)])
+        self.assertIsNotNone(bl)
+        self.assertIn(bl.name, ("lower-left", "bottom-left"))
+        cx = bl.x + bl.w * 0.5
+        cy = bl.y + bl.h * 0.5
+        self.assertAlmostEqual(cx, 0.102, delta=0.02)
+        self.assertAlmostEqual(cy, 0.72, delta=0.03)
+
+        self.assertIsNone(classify_faces_to_webcam_box([FaceDetection(0.45, 0.45, 0.05, 0.09, 0.8)]))
+
+    def test_face_detector_prefers_mic_and_sticker_over_larger_actor(self) -> None:
+        from video.face_detector import FaceDetection, classify_faces_to_webcam_box
+        actor_center = FaceDetection(0.35, 0.15, 0.25, 0.45, conf=0.95, mic=0.0, red=0.0, red_frac=0.0)
+        red_ui_char = FaceDetection(0.207, 0.432, 0.131, 0.23, conf=0.65, mic=0.39, red=103.0, red_frac=0.34)
+        streamer_corner = FaceDetection(0.841, 0.048, 0.062, 0.110, conf=0.82, mic=0.67, red=4.0, red_frac=0.06)
+        chosen = classify_faces_to_webcam_box([actor_center, red_ui_char, streamer_corner])
+        self.assertIsNotNone(chosen)
+        self.assertGreater(chosen.x, 0.70)
+        self.assertLess(chosen.y, 0.20)
+        self.assertIsNone(classify_faces_to_webcam_box([actor_center], require_cues=True))
+        self.assertIsNone(classify_faces_to_webcam_box([red_ui_char], require_cues=True))
+
 
 if __name__ == "__main__":
     unittest.main()

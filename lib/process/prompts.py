@@ -38,67 +38,119 @@ def _chunk_range(items: list, chunk: Optional[dict] = None) -> Tuple[str, str]:
     return fmt_ts(start), fmt_ts(end)
 
 
-def load_world_identity_context(
-    signal: Optional[dict],
-    world_identity_dir: Optional[Path] = None,
-) -> str:
-    """Return a World Identity reference snippet for the detected game domain."""
-    ref_dir = world_identity_dir or WORLD_IDENTITY_DIR
-    if not ref_dir or not signal:
-        return ""
+def _resolve_search_dirs(world_identity_dir: Optional[Path]) -> list[Path]:
+    """Build ordered search directories for World Identity references."""
+    dirs = [world_identity_dir] if (world_identity_dir and Path(world_identity_dir).is_dir()) else []
+    if WORLD_IDENTITY_DIR and WORLD_IDENTITY_DIR.is_dir() and WORLD_IDENTITY_DIR not in dirs:
+        dirs.append(WORLD_IDENTITY_DIR)
+    return dirs
 
-    candidate_files = []
-    if signal.get("best_file"):
-        candidate_files.append(signal["best_file"])
-    for wf in signal.get("weighted_files", []):
-        f = wf.get("file") if isinstance(wf, dict) else wf
-        if f and f not in candidate_files:
-            candidate_files.append(f)
 
-    if not candidate_files:
-        return ""
-
-    from process.knowledge.reader import resolve_reference_file
-
-    search_dirs = [world_identity_dir] if (world_identity_dir and Path(world_identity_dir).is_dir()) else []
-    if WORLD_IDENTITY_DIR and WORLD_IDENTITY_DIR.is_dir() and WORLD_IDENTITY_DIR not in search_dirs:
-        search_dirs.append(WORLD_IDENTITY_DIR)
-
-    candidate = None
-    for target in candidate_files:
-        c = resolve_reference_file(target, search_dirs)
-        if c and c.is_file():
-            candidate = c
-            break
-
-    if not candidate or not candidate.exists():
-        return ""
-
+def _format_reference_snippet(candidate: Path, ref_dir: Path, char_limit: int) -> str:
+    """Read, clip, and format a World Identity reference snippet."""
     try:
         text = candidate.read_text(encoding="utf-8")
     except Exception:
         return ""
+    if text.startswith("---"):
+        text = re.sub(r"^---\r?\n.*?\r?\n---(?:\r?\n)*", "", text, count=1, flags=re.DOTALL)
+    snippet = text[:char_limit] if char_limit > 0 else text
+    if len(snippet) < len(text):
+        snippet += "\n... (truncated)"
+    if "pokemon" not in candidate.stem.lower():
+        return snippet
+    pokemon_db = ref_dir / "Pokemon DATA" / "pokemon.db"
+    if not pokemon_db.exists():
+        return snippet
+    return (
+        f"{snippet}\n> **Pokémon DB**: `{pokemon_db}` — cross-check Thai/EN names before writing.\n"
+        "> Thai name MUST come first: แบกซ์แคลิเบอร์ (Baxcalibur), not bare English.\n"
+    )
 
-    limit = _cfg.WI_SNIPPET_LIMIT
+
+def _pick_secondary_target(signal: dict, primary_target: str) -> Optional[str]:
+    """Return a strong secondary candidate (>=15% with direct chunk hit) for multi-topic chunks."""
+    direct_files = {
+        wf.get("file") if isinstance(wf, dict) else wf
+        for wf in signal.get("weighted_files", [])
+    }
+    for cand in signal.get("candidates", []):
+        if not isinstance(cand, dict):
+            continue
+        f_ref = cand.get("file")
+        if not f_ref or f_ref == primary_target:
+            continue
+        if cand.get("prob", 0.0) >= 0.15 and f_ref in direct_files:
+            return f_ref
+    return None
+
+
+_DB_TO_WI_MARKDOWN: Dict[str, str] = {
+    "ygo_cards.db": "Yu_Gi_Oh.md",
+    "atlas_fgo.db": "Fate_Grand_Order.md",
+    "pokemon.db": "Pokemon_Names.md",
+}
+
+
+def _resolve_wi_reference(target: Optional[str], search_dirs: list[Path]) -> Optional[Path]:
+    """Resolve World Identity markdown file, mapping SQLite DB targets to companion markdown."""
+    from process.knowledge.reader import resolve_reference_file
+
+    if not target:
+        return None
+    mapped = _DB_TO_WI_MARKDOWN.get(Path(str(target).replace("\\", "/")).name.lower())
+    if mapped:
+        resolved = resolve_reference_file(mapped, search_dirs)
+        if resolved and resolved.is_file():
+            return resolved
+    resolved = resolve_reference_file(target, search_dirs)
+    if resolved and resolved.is_file() and resolved.suffix.lower() in (".md", ".txt"):
+        return resolved
+    return None
+
+
+def load_world_identity_context(
+    signal: Optional[dict],
+    world_identity_dir: Optional[Path] = None,
+) -> str:
+    """Return World Identity reference snippet(s) for active detected game domains."""
+    ref_dir = world_identity_dir or WORLD_IDENTITY_DIR
+    if not ref_dir or not signal:
+        return ""
+    candidate_files = [f for f in [signal.get("best_file")] if f]
+    for wf in signal.get("weighted_files", []):
+        f = wf.get("file") if isinstance(wf, dict) else wf
+        if f and f not in candidate_files:
+            candidate_files.append(f)
+    if not candidate_files:
+        return ""
+
+    search_dirs = _resolve_search_dirs(world_identity_dir)
+    primary = next((c for t in candidate_files if (c := _resolve_wi_reference(t, search_dirs)) and c.is_file()), None)
+    if not primary:
+        return ""
+
     cands = signal.get("candidates") or []
     top_prob = max((float(c.get("prob", 0.0) or 0.0) for c in cands if isinstance(c, dict)), default=0.0)
     conf = max(float(signal.get("confidence", 0.0) or 0.0), top_prob)
+    if conf < 0.28 and not signal.get("special_keywords") and not signal.get("weighted_files"):
+        return ""
+
+    limit = _cfg.WI_SNIPPET_LIMIT
     if limit <= 0 and 0.0 < conf < 0.65:
         limit = 4000
-    snippet = text[:limit] if limit > 0 else text
-    if len(snippet) < len(text):
-        snippet += "\n... (truncated)"
+    snippet = _format_reference_snippet(primary, ref_dir, limit)
+    if not snippet:
+        return ""
 
-    extra = ""
-    if "pokemon" in candidate.stem.lower():
-        pokemon_db = ref_dir / "Pokemon DATA" / "pokemon.db"
-        if pokemon_db.exists():
-            extra = (
-                f"\n> **Pokémon DB**: `{pokemon_db}` — cross-check Thai/EN names before writing.\n"
-                "> Thai name MUST come first: แบกซ์แคลิเบอร์ (Baxcalibur), not bare English.\n"
-            )
-
-    return f"## WORLD IDENTITY REFERENCE: {candidate.stem}\n{snippet}{extra}"
+    out = f"## WORLD IDENTITY REFERENCE: {primary.stem}\n{snippet}"
+    sec_target = _pick_secondary_target(signal, signal.get("best_file") or str(primary))
+    sec_file = _resolve_wi_reference(sec_target, search_dirs) if sec_target else None
+    if sec_file and sec_file.is_file() and sec_file.resolve() != primary.resolve():
+        sec_snippet = _format_reference_snippet(sec_file, ref_dir, min(limit or 1500, 1500))
+        if sec_snippet:
+            out += f"\n\n## SECONDARY WORLD IDENTITY REFERENCE: {sec_file.stem}\n{sec_snippet}"
+    return out
 
 
 def build_candidate_weights_block(signal: Optional[dict]) -> str:
@@ -114,7 +166,11 @@ def build_candidate_weights_block(signal: Optional[dict]) -> str:
 
     if candidates:
         lines.append("Active candidate games ranked by temporal chaining weight:")
-        for cand in candidates[:3]:
+        significant = [c for c in candidates if float(c.get("prob", 0.0) or 0.0) >= 0.15][:3]
+        if not significant:
+            significant = candidates[:1]
+        has_per_cand_kws = any("keywords" in c for c in significant)
+        for cand in significant:
             file_name = cand.get("file", "")
             topic = cand.get("topic")
             if not topic:
@@ -122,13 +178,16 @@ def build_candidate_weights_block(signal: Optional[dict]) -> str:
                 topic = stem.replace("-", " ").replace("_", " ").title()
             w = cand.get("weight", 0.0)
             prob_pct = int(round(cand.get("prob", 0.0) * 100))
-            kws = cand.get("keywords") or special_kws
+            kws = cand["keywords"] if "keywords" in cand else ([] if len(significant) > 1 else special_kws)
             kw_str = f" [matched special words: {', '.join(kws)}]" if kws else ""
             lines.append(f"- {topic}: weight={w} ({prob_pct}%){kw_str}")
     elif signal.get("primary_topic"):
         lines.append(f"- {signal['primary_topic']}: confidence={int(round(signal.get('confidence', 0.0)*100))}%")
+        has_per_cand_kws = False
+    else:
+        has_per_cand_kws = False
 
-    if special_kws and not any("matched special words" in l for l in lines):
+    if special_kws and not has_per_cand_kws and not any("matched special words" in l for l in lines):
         lines.append(f"- Detected Special Words: {', '.join(special_kws)}")
 
     lines.append("")
@@ -145,6 +204,51 @@ def build_candidate_weights_block(signal: Optional[dict]) -> str:
         lines.append(f"   - (Detected in this chunk: {', '.join(standing_kws)})")
 
     return "\n".join(lines)
+
+
+_SOURCE_STEM_TO_DOMAINS: Dict[str, Set[str]] = {
+    "chaos_zero_nightmare": {"czn"},
+    "blue_archive": {"bluearchive"},
+    "limbus_company": {"limbus"},
+    "heaven_burns_red": {"hbr", "heaven_burns_red"},
+    "fate_grand_order": {"fgo", "typemoon"},
+    "fgo-knowledge": {"fgo", "typemoon"},
+    "honkai_star_rail": {"hsr"},
+    "zenless_zone_zero": {"zzz"},
+    "genshin_impact": {"genshin"},
+    "wuthering_waves": {"wuwa"},
+    "arknights": {"arknights"},
+    "arknights_endfield": {"endfield", "arknights"},
+    "honkai_impact_3": {"hi3"},
+    "honkai_impact_3_part2": {"hi3"},
+    "phantom_blade_zero": {"pbz"},
+    "tokusatsu_project_red": {"tokusatsu"},
+    "yu_gi_oh": {"yugioh"},
+    "ygo_cards": {"yugioh"},
+    "pokemon_names": {"pokemon"},
+    "pokemon_pvp": {"pokemon"},
+    "pokemon_radical_red": {"pokemon"},
+}
+
+_DB_SOURCE_TO_DOMAINS: Dict[str, Set[str]] = {
+    "pokemon.db": {"pokemon"},
+    "pokemon_names.md": {"pokemon"},
+    "atlas_fgo.db": {"fgo", "typemoon"},
+    "ygo_cards.db": {"yugioh"},
+    "yu_gi_oh.md": {"yugioh"},
+}
+
+
+def _sources_to_domains(allowed_sources: Optional[Set[str]]) -> Optional[Set[str]]:
+    """Map allowed reference filenames to phonetic_bridge domain identifiers."""
+    if allowed_sources is None:
+        return None
+    domains: Set[str] = {"game", "channel", "news", "stream"}
+    for src in allowed_sources:
+        stem = Path(src).stem.lower()
+        domains.add(stem)
+        domains.update(_SOURCE_STEM_TO_DOMAINS.get(stem, ()))
+    return domains
 
 
 def build_chunk_entity_context(
@@ -165,6 +269,7 @@ def build_chunk_entity_context(
     max_count = _cfg.ENTITY_MAX_COUNT or 10**9
 
     text_lower = chunk_text.lower()
+    allowed_domains = _sources_to_domains(allowed_sources)
     matched_lines = []
     seen = set()
 
@@ -173,15 +278,21 @@ def build_chunk_entity_context(
             continue
 
         matching_source = None
+        source_candidates: list[str] = []
         if allowed_sources is not None:
             raw_sources = meta.get("sources")
             if not raw_sources:
                 single = meta.get("source_file") or meta.get("file") or meta.get("source")
                 raw_sources = [single] if single else []
             source_candidates = [Path(s).name for s in raw_sources if s]
-            if not source_candidates or not any(s in allowed_sources for s in source_candidates):
+            direct_hit = next((s for s in source_candidates if s in allowed_sources), None)
+            db_hit = next(
+                (s for s in source_candidates if allowed_domains and (_DB_SOURCE_TO_DOMAINS.get(s.lower(), set()) & allowed_domains)),
+                None,
+            )
+            if not direct_hit and not db_hit:
                 continue
-            matching_source = next((s for s in source_candidates if s in allowed_sources), None)
+            matching_source = direct_hit or db_hit
 
         active_meta = meta
         if matching_source and "variants" in meta and matching_source in meta["variants"]:
@@ -190,16 +301,15 @@ def build_chunk_entity_context(
         en = str(active_meta.get("en") or (name if not re.search(r"[\u0E00-\u0E7F]", name) else "")).strip()
         th = str(active_meta.get("th") or (name if re.search(r"[\u0E00-\u0E7F]", name) else "")).strip()
         alias_th = str(active_meta.get("alias_th", "")).strip()
+        asr_traps = active_meta.get("asr_traps") or ()
 
-        hit = False
-        if en and len(en) >= 3 and en.lower() in text_lower:
-            hit = True
-        elif th and len(th) >= 3 and th.lower() in text_lower:
-            hit = True
-        elif alias_th and len(alias_th) >= 3 and alias_th.lower() in text_lower:
-            hit = True
-        elif name and len(name) >= 3 and name.lower() in text_lower:
-            hit = True
+        hit = (
+            (en and len(en) >= 3 and en.lower() in text_lower)
+            or (th and len(th) >= 3 and th.lower() in text_lower)
+            or (alias_th and len(alias_th) >= 3 and alias_th.lower() in text_lower)
+            or (name and len(name) >= 3 and name.lower() in text_lower)
+            or any(len(t) >= 4 and t.lower() in text_lower for t in asr_traps if isinstance(t, str))
+        )
 
         if hit:
             key_id = en or th or name
@@ -207,7 +317,12 @@ def build_chunk_entity_context(
                 continue
             seen.add(key_id)
 
-            label = f"{en} ({th})" if (en and th) else (en or th or name)
+            is_pokemon = (
+                "pokemon" in str(active_meta.get("source", "")).lower()
+                or any("pokemon" in s.lower() for s in source_candidates)
+                or "pokemon" in str(active_meta.get("source_file", "")).lower()
+            )
+            label = (f"{th} ({en})" if is_pokemon else f"{en} ({th})") if (en and th) else (en or th or name)
             role = active_meta.get("role") or active_meta.get("class")
             desc = active_meta.get("description", "")
             extra = f" [{role}]" if role else (f" - {desc}" if desc else "")
@@ -216,10 +331,13 @@ def build_chunk_entity_context(
             if len(matched_lines) >= max_count:
                 break
 
-    # Always resolve JIT domain entities (phonetic bridge + SQLite) from actual chunk text
+    # Always resolve JIT domain entities (phonetic bridge + SQLite) scoped to allowed_sources
     try:
         from process.knowledge.domain_db import resolve_entities_for_chunk
-        jit_entities = resolve_entities_for_chunk(chunk_text, max_entities=15)
+        allowed_domains = _sources_to_domains(allowed_sources)
+        jit_entities = resolve_entities_for_chunk(
+            chunk_text, max_entities=15, allowed_domains=allowed_domains
+        )
         for entity_label in jit_entities:
             if entity_label not in seen:
                 seen.add(entity_label)
@@ -331,6 +449,11 @@ def _format_previous_topic_section(
         f"Active Topic: {current_topic}",
         f"Rolling Context Chain (last 15m): {rolling_summary}",
     ]
+    if chunk_idx <= 4:
+        lines.append(
+            "CRITICAL PRE-ROLL CHECK: If the transcript has ONLY [ASR_LOOP]/music/noise and NO coherent Thai greeting "
+            "from Pu Boat yet, output is_continuation=true and timestamps=[] — even if STORYBOARD SCREEN shows game trailer footage (no live webcam)."
+        )
     ts_block = _format_recent_timestamps(recent_timestamps, chunk_start_ts=chunk_start_ts)
     if ts_block:
         lines.append(ts_block.strip())
@@ -365,7 +488,7 @@ def _build_game_switch_hint(signal: Optional[dict], current_topic: str, rolling_
         return ""
     primary = (signal.get("primary_topic") or "").strip()
     conf = float(signal.get("confidence", 0.0) or 0.0)
-    if not primary or conf < 0.65 or "Knowledge" in primary:
+    if not primary or conf < 0.65:
         return ""
     prev_text = f"{current_topic} {rolling_summary}".lower()
     if primary.lower() in prev_text:
@@ -395,12 +518,48 @@ def _build_chunk_media_block(chunk: dict, livechat: str = "") -> str:
     )
 
 
+_STUTTER_RE = re.compile(r"(.{2,10}?)\1{3,}")
+
+
+def _normalize_loop_key(txt: str) -> str:
+    """Normalize ASR text to detect identical lines and repeated syllable stutters."""
+    compact = re.sub(r"\s+", "", txt)
+    if _STUTTER_RE.search(compact):
+        m = _STUTTER_RE.search(compact)
+        if m and len(m.group(0)) >= len(compact) * 0.6:
+            return f"__STUTTER__:{m.group(1)}"
+    return txt
+
+
+def _collapse_asr_loops(clean: List[Tuple[str, str]], min_run: int = 3) -> List[Tuple[str, str]]:
+    """Collapse >= min_run consecutive Whisper loop/stutter lines into one summary cue."""
+    if not clean:
+        return []
+    collapsed: List[Tuple[str, str]] = []
+    i = 0
+    while i < len(clean):
+        key_i = _normalize_loop_key(clean[i][1])
+        j = i + 1
+        while j < len(clean) and _normalize_loop_key(clean[j][1]) == key_i:
+            j += 1
+        run_len = j - i
+        if run_len >= min_run or key_i.startswith("__STUTTER__:"):
+            first_ts, last_ts = clean[i][0], clean[j - 1][0]
+            label = key_i.split(":", 1)[1] if key_i.startswith("__STUTTER__:") else clean[i][1][:20]
+            collapsed.append((first_ts, f"[ASR_LOOP x{run_len} ({first_ts}-{last_ts}): {label}]"))
+        else:
+            collapsed.extend(clean[i:j])
+        i = j
+    return collapsed
+
+
 def coalesce_chunk_items(items: list, max_lines: Optional[int] = None) -> List[str]:
     """Merge adjacent ASR fragments to reduce line count without dropping spoken words."""
-    clean = [
+    raw_clean = [
         (it.get("timestamp", fmt_ts(it.get("start", 0))), it.get("text", "").strip())
         for it in items if it.get("text", "").strip()
     ]
+    clean = _collapse_asr_loops(raw_clean)
     max_lines = _cfg.COMPACT_CHUNK_MAX_LINES if max_lines is None else max_lines
     if not clean or max_lines <= 0 or len(clean) <= max_lines:
         return [f"({ts}) {txt}" for ts, txt in clean]
@@ -430,6 +589,8 @@ def _format_keyframe_section(keyframes: list) -> str:
         + "\nIMAGE RULES:\n"
         + "- Deictic speech ('อันนี้', 'ตัวนี้', 'ดูนี่', 'ในจอ'): name the on-screen subject from the matching frame; use that frame's timestamp.\n"
         + "- Pure visual event -> frame timestamp. Spoken topic shift -> first spoken sentence.\n"
+        + "- BROWSER/DESKTOP VS GAMEPLAY: If STORYBOARD SCREEN shows a browser, X/Twitter, Facebook, Steam store, or news page (even about a game), tag [Talk] — NEVER [Gameplay].\n"
+        + "- NO HALLUCINATED MENUS: NEVER claim 'เมนูหลัก', 'เลือกโหมด', or 'เข้าสู่หน้าจอ Episode N' unless actual menu buttons (New Game, Continue, Options, Episode) are visibly legible on screen; in-game HUD = active [Gameplay].\n"
         + "- Showcase/livestream chapter or season titles belong to the showcased game. Confirm game via player title/channel badge.\n"
         + "- STRICT VISUAL HUD & BOSS NAME GROUNDING: copy legible on-screen text exactly (weapon cards, banners, boss HP bars, e.g. Rapier, Lothaire, Slaughtermill). Never invent names."
         + wc_rule
@@ -453,6 +614,8 @@ def build_recursive_prompt(
     keyframes: Optional[list] = None,
     recent_timestamps: Optional[List[str]] = None,
     enrichment: Optional[dict] = None,
+    song_context: str = "",
+    mood_context: str = "",
 ) -> str:
     """Build prompt for recursive rolling summary state-machine."""
     items = chunk.get("items", [])
@@ -494,8 +657,12 @@ def build_recursive_prompt(
     context_extras = []
     if keyframes:
         context_extras.append(_format_keyframe_section(keyframes))
-    if mood:
+    if mood_context:
+        context_extras.append(mood_context)
+    elif mood:
         context_extras.append(f"Viewer Reaction: {mood}")
+    if song_context:
+        context_extras.append(song_context)
     if activity:
         context_extras.append(f"Screen/Webcam State: {activity}")
     if vision_context:
@@ -538,36 +705,38 @@ Analyze Chunk {chunk.get('_idx', 0):02d} ({start_ts} - {end_ts}) against the Pre
 
 2. timestamps:
    - TOPIC START ANCHOR (LEAD-IN RULE - CRITICAL): HH:MM:SS = the first sentence where Pu Boat starts the new topic ("เดี๋ยวพูดเรื่อง...", "มาดู...", "อีกเรื่องนึง..."). Scan backward from the keyword; never stamp mid-discussion.
-   - BUDGET: 1 per chunk by default, 2 max.
+   - BUDGET: 0 stamps on ongoing continuation (unless GAP PREDICATE is shown above -> emit 1 stamp); 1 stamp on a real topic shift (2 max only for two distinct shifts).
    - GAP RULE: if GAP PREDICATE is shown above -> emit exactly 1 stamp (tactical shift, boss phase, progress, or new sub-angle). Otherwise, if this is an ongoing continuation -> [].
    - WORTH A STAMP only if: (a) Pu Boat dwells on it > 1-2 min, or (b) a milestone happens (boss start, victory/defeat, gacha, donation). Passing remarks (< 30s, chat reads, 1-3 sentence mentions) -> skip. Same-thread points -> wrap into one stamp.
-   - REACTION VISUAL ONSET: keep separate `[Reaction]` lines when distinct reveals, crashes, physical camera gags (leaning into camera, slumping on desk, showing items, or getting up to lie on the bed behind the chair), or emotional swings occur even 45–120s apart. When a webcam frame captures acute jaw-drop/startle matching a sudden vocal exclamation or audio peak, anchor `HH:MM:SS` directly on that shock onset rather than the follow-up explanation 20–30s later; match genuine anger (`หัวร้อน`/`เดือดจัด`/`สับแหลก`) vs stunned silence (`ชะงักนิ่ง`) vs playful camera/bed acting (`แซว`/`ขำ`/`เล่นกล้อง`/`ลงไปนอนเตียง`).
+   - REACTION VISUAL ONSET: keep separate `[Reaction]` lines when distinct reveals, crashes, physical camera gags (leaning into camera, slumping on desk, showing items, or getting up to lie on the bed behind the chair), or emotional swings occur even 45–120s apart. When a webcam frame captures acute jaw-drop/startle matching a sudden vocal exclamation or audio peak, anchor `HH:MM:SS` directly on that shock onset rather than the follow-up explanation 20–30s later; match genuine anger (`หัวร้อน`/`เดือดจัด`/`สับแหลก`) vs stunned silence (`ชะงักนิ่ง`) vs playful camera/bed acting (`แซว`/`ขำ`/`เล่นกล้อง`/`ลงไปนอนเตียง`). Always open with a Thai verb (e.g. 'ชะงักนิ่งเมื่อ...', 'โวยลั่นเมื่อ...') — never 'ปู่โบ๊ตแสดงอาการอ้าปากค้าง...'. NEVER invent 'ชะงักนิ่งเมื่อเกิดความเงียบกริบ' or 'เห็นเหตุการณ์บางอย่าง' from `[ASR_LOOP]` or silent ASR; during quiet building/grinding with GAP PREDICATE, emit `[Gameplay]` grounded in visible HUD counters and LiveChat Highlights.
    - BOSS FIGHTS / VICTORY GUARD (STRICT): stamp boss start ([Boss] ปะทะบอส <Name>), major weapon/phase change, and final outcome only. No stamps for repeated deaths/retries. '[Victory]', 'จนจบการต่อสู้', 'เอาชนะสำเร็จ' require explicit proof (victory banner, reward drop, leaving arena); until then use [Boss]/[Gameplay].
-   - Tags: {tags_list} (allowed tags only).
+   - Tags: {tags_list} (allowed tags only). TAG ROUTING: use [Gameplay] whenever active play, gacha pulls, team building, dungeon/endgame runs, or PvP combat drives the chunk; use [Talk] only for pure commentary/chat/news unrelated to on-screen play.
    - HEADLINE RECIPE (3 REQUIRED SLOTS IN ORDER — 8-16 words (50-95 Thai characters)):
-     `HH:MM:SS - [Tag] <Verb> <Specific entity> <Concrete takeaway>`
-     * Verb: rotate. STRICT VERB DIVERSITY: never repeat the previous stamp's opening verb.
-       - Neutral/playful: ส่อง, ชำแหละ, เจาะลึก, เม้าท์มอย, ถกประเด็น, เทียบ, แซว, ทดสอบ, ปะทะ, สำรวจ, วิพากษ์
-       - EMOTIONAL TONE MATCHING (CRITICAL): if Pu Boat is genuinely angry, swearing, tilted, or rage-quitting, use หัวร้อน, เดือดจัด, สับแหลก, โวย, บ่นยับ, จวก, หัวเสีย, อารมณ์เสีย, ฟิวส์ขาด, เทเกม — never แซว/เม้าท์มอย/ถกประเด็น/เจาะลึก.
+     `HH:MM:SS - [Tag] <Verb> <Specific entity> <Concrete takeaway>` (Slot 1 MUST be a Thai verb; NEVER start with 'แสดงอาการ'.)
+     * Verb: rotate. STRICT VERB DIVERSITY: never reuse any opening verb from the last 3 stamps in Recent Timestamps (avoid overusing วิพากษ์ / บ่นยับ).
+       - Neutral/playful: ส่อง, ชำแหละ, เจาะลึก, เม้าท์มอย, ถกประเด็น, เทียบ, แซว, ทดสอบ, ปะทะ, สำรวจ, เล่า
+       - EMOTIONAL TONE MATCHING (CRITICAL): match genuine excitement, luck, or hype with positive verbs (เฮลั่น, ร้องเฮลั่น, ดีใจลั่น, ฮือฮา — NEVER angry verbs like โวยลั่น); if Pu Boat is genuinely angry, swearing, tilted, or rage-quitting, use หัวร้อน, เดือดจัด, สับแหลก, โวย, บ่นยับ, จวก, หัวเสีย, อารมณ์เสีย, ฟิวส์ขาด, เทเกม — never แซว/เม้าท์มอย/ถกประเด็น/เจาะลึก.
      * Entity: the exact weapon/item/boss/location/character/topic (e.g. พัดขนนกยูง, หุ่น 21). Character + power together; both titles when comparing two works. No pronouns ("เกมนี้", "ค่ายนี้").
      * Takeaway: the outcome or critique (e.g. 'ปะทะบอส Red Archer พร้อมจับจังหวะแพร์รี่และหลบธนูไฟ').
      * Plain line: no 'ใน <ActiveGame>' suffix, NEVER prepend 'เฝ้า <Game/Action> พร้อม...', no filler ('เรื่องการ...', 'พร้อมกับ...'), no inner brackets.
    - FULL LIST REVEAL: describe multi-item reveals accurately across chunks; don't truncate counts.
-   - ACTIVE GAME & WATCHPARTY GROUND TRUTH (CRITICAL): the active game/show comes from Active Topic, CANDIDATE DOMAIN WEIGHTS, and WORLD IDENTITY REFERENCE. A passing comparison or joke about another title (Sekiro, Where Winds Meet, Ultraman) is NOT a switch — keep the active title as subject.
+   - ACTIVE GAME & WATCHPARTY GROUND TRUTH (CRITICAL): the active game/show comes from Active Topic, CANDIDATE DOMAIN WEIGHTS, and WORLD IDENTITY REFERENCE. A passing comparison or joke about another title is NOT a switch — keep the active title as subject.
+   - VISUAL SIGNATURE CHECK: verify `Visual Signature` (`Art`, `HUD`, `Trap`) in WORLD IDENTITY REFERENCE against storyboard frames before naming a game.
    - BROADCAST HIATUS VS. STREAMER SCHEDULE GUARD: 'งดฉาย'/'งดออกอากาศ' = show broadcast break -> 'แจ้งข่าวการงดฉาย...'. Only 'งดไลฟ์'/'งดสตรีม' = Pu Boat's schedule.
-   - GROUNDING: every name, chapter/Canto number, and entity must appear in the transcript or WORLD IDENTITY REFERENCE (watch ASR phonetic ghosts/homophones — e.g. `"MP"/"MP4"` when discussing skill charge in combat games = `NP`/`NP4`, truncated names/words must never be emitted half-cut, and phonetic noise must never become unrelated names). Attribute quotes to the named speaker. Names after 'ขอบคุณ / donate / ซุป ... คุณ <Name>' (e.g. คุณ The Foundation) are viewer/donor handles — NEVER treat them as game factions or characters. Unsure -> [Talk] + plain description.
+   - GROUNDING: every name, chapter/Canto number, and entity must appear in the transcript or WORLD IDENTITY REFERENCE (cross-check phonetic ASR homophones against WORLD IDENTITY REFERENCE and VERIFIED DOMAIN ENTITIES; never let half-cut syllables or unrelated franchises override the active context). STREAM TITLE ARC PRIORITY: if the stream title/dialogue names an earlier chapter/Intervallo (e.g. `บทที่ 9.5 - Mnestic Experience`), anchor labels to that active arc and NEVER backfill a later `Current Live Patch` / `Current Main Story` chapter from WORLD IDENTITY unless discussing future teasers. Attribute quotes to the named speaker. Names after 'ขอบคุณ / donate / ซุป ... คุณ <Name>' (e.g. คุณ The Foundation) are viewer/donor handles — NEVER treat them as game factions or characters. Mentions of EasyDonate/TrueMoney/โดเนทไม่ขึ้น = donation alert troubleshooting (not general internet outage); keep Thai gaming slang exact ('มอบ' = ยอมแพ้/GG, 'อัพปี้'/uppies = อุ้ม/ยกขึ้น, not upgrade). Unsure -> [Talk] + plain description.
+   - SELF-CORRECTION GUARD: if the speaker corrects an initial slip or accepts a chat correction within 15–30s (e.g. 'ไม่ใช่ X สิ Y', 'อ๋อมันเป็น...'), ALWAYS summarize the final corrected state/fact — never the retracted slip.
    - STREAMER IDENTITY: 'ปู่โบ๊ต' only — ห้ามสะกดว่า 'ปู่บอท', 'บอท', 'โบต'. Don't start a line with 'ปู่โบ๊ต'.
-   - NO HALLUCINATED SUBTITLES CONSTRAINT: ห้ามแปลคำทับศัพท์ภาษาไทยเป็นภาษาอังกฤษโดยพลการ, ห้าม auto-correct (เช่น 'Trickcal' -> 'Critical'), ห้ามเติมสร้อยชื่อ (เช่น ': Rise of a Legend'), ห้ามแทรกคำประเภทในชื่อทางการ, ห้ามตัดคำแหว่ง. ไม่อยู่ใน VERIFIED DOMAIN ENTITIES -> เขียนทับศัพท์ไทย.
+   - NO HALLUCINATED SUBTITLES CONSTRAINT: ห้ามแปลคำทับศัพท์ภาษาไทยเป็นภาษาอังกฤษโดยพลการ, ห้าม auto-correct ชื่อเฉพาะเป็นคำอังกฤษอื่น, ห้ามเติมสร้อยชื่อ (เช่น ': Rise of a Legend'), ห้ามแทรกคำประเภทในชื่อทางการ, ห้ามตัดคำแหว่ง. ไม่อยู่ใน VERIFIED DOMAIN ENTITIES -> เขียนทับศัพท์ไทย.
    - Pokémon: 'ชื่อไทย (English Name)'.
    - LIVECHAT: not literal ("เบื่อว่ะ" after a gacha win = envy/celebration; trash-unit hype = banter).
    - DUAL TRACK: track gameplay state AND spoken topic in updated_summary; stamps name only the primary spoken topic or gameplay milestone. Spoken discourse beats casual crafting/inventory. Memes get canonical source: 'เพลงอิมาเดโมะ (Ao no Sumika - JJK)'.
 
-3. garbled_notes: real phonetic garbles only (e.g. "ดองซam") as ["word @ HH:MM:SS"]; not normal loanwords (FGO, YouTube). No guessed fixes. [] if none.
-4. chunk_summary: 1 short Thai sentence.
-5. updated_summary: 1-2 sentences, < 50 words.
-6. new_topic_title: 5-8 word Thai title if a new topic starts, else null.
+3. garbled_notes: real phonetic garbles only (e.g. "ดองซam") as ["word @ HH:MM:SS"]; not normal loanwords (FGO, YouTube). No guessed fixes. [] if none. NEVER copy `[ASR_LOOP ...]` or repeated stutter syllables (ต้องต้อง..., อืม, อ่ะ, โอ้, คิดสิ) into garbled_notes; keep <= 3 distinct tokens (< 25 chars each). If an unknown proper noun looks garbled in Thai ASR (e.g. "เกลียอ"), log it in garbled_notes and NEVER invent a fake English parenthetical like "(Galeoa)".
+4. chunk_summary: 1 concise Thai sentence naming both active on-screen game/activity AND spoken topic.
+5. updated_summary: REQUIRED (never null) — format as `Screen: <Active Game or Browser/Talk> | Topic: <running thread <45 words>`.
+6. new_topic_title: 5-8 word Thai title ONLY when is_continuation is false (or on a clear game switch; set null when is_continuation is true).
 
-OUTPUT STRICTLY AS JSON:
+OUTPUT STRICTLY AS JSON (if `is_continuation` is true and no `GAP PREDICATE` is shown, output `"timestamps": []`):
 {{
   "is_continuation": false,
   "timestamps": [
@@ -600,6 +769,8 @@ def build_group_prompt(
     mood_loader=None,
     glossary: Optional[dict] = None,
     enrichment_loader=None,
+    song_context: str = "",
+    mood_context: str = "",
 ) -> str:
     """Build group prompt combining 3-5 chunks (~15-25 min) with continuity awareness."""
     group_start = _chunk_range(chunks[0].get("items", []), chunks[0])[0]
@@ -672,7 +843,8 @@ def build_group_prompt(
         domain_guidance = f"\n## DOMAIN LORE GUIDANCE\n{domain_guidance}\n"
 
     media_guidance = "\n\n".join(collected_media_blocks)
-    media_section = f"\n{media_guidance}\n" if media_guidance else ""
+    extra_group_blocks = [b for b in (media_guidance, mood_context, song_context) if b]
+    media_section = ("\n" + "\n\n".join(extra_group_blocks) + "\n") if extra_group_blocks else ""
 
     wi_ref = load_world_identity_context(best_group_signal, world_identity_dir)
     world_identity_section = f"{wi_ref}\n" if wi_ref else ""
@@ -730,13 +902,14 @@ Rules:
   * Explicit Q&A question frames ("เดี๋ยวตอบคำถามนี้", "ปู่ปู่ว่า...", "คำถามสุดท้าย") count as topic switches.
 - PROPER NOUN IN EVERY STAMP: Every timestamp must name its specific proper noun (e.g. actual game title, anime title, or character name from context). Never use vague pronouns ("เกมนี้", "คนนี้"). The summarizer must NEVER drop proper nouns to fit limits; trim adjectives or emotional filler instead.
 - FULL LIST REVEAL RULE: If streamer reveals a multi-item list or update across chunks, do not prematurely truncate count; describe the accurate ongoing reveal.
-- ACTIVE GAME GROUND TRUTH (CRITICAL): The primary game of this livestream is defined by the CANDIDATE DOMAIN WEIGHTS and WORLD IDENTITY REFERENCE above. If the streamer mentions another game merely in passing or makes a comparative remark (e.g. comparing combat/AI/farm to 'Where Winds Meet', 'Black Myth: Wukong', or 'Sekiro'), DO NOT hallucinate that the streamer switched games! The streamer remains in the active game. Specifically, for Phantom Blade Zero streams, NEVER label ongoing gameplay or boss encounters as 'Where Winds Meet'.
-- ANTI-HALLUCINATION & WORLD IDENTITY GROUNDING: Every game/character name, story Canto/Chapter number, and entity MUST appear in or be verified against transcript text or the WORLD IDENTITY REFERENCE above. If the stream covers a story chapter (e.g. Limbus Company Canto X vs Canto VI/VII), NEVER hallucinate or regress chapter numbers based on older training data; strictly adhere to the WORLD IDENTITY REFERENCE timeline and transcript evidence. Beware of ASR phoneme ghosts or mishearing (e.g. "บัวใคร" = Blue Archive). If unsure or single-mention noise, use [Talk] with event description only. Never guess names or chapter numbers.
+- ACTIVE GAME GROUND TRUTH (CRITICAL): The primary game of this livestream is defined by the CANDIDATE DOMAIN WEIGHTS and WORLD IDENTITY REFERENCE above. If the streamer mentions another game merely in passing or makes a comparative remark, DO NOT hallucinate that the streamer switched games — the streamer remains in the active game.
+- ANTI-HALLUCINATION & WORLD IDENTITY GROUNDING: Every game/character name, story Canto/Chapter number, and entity MUST appear in or be verified against transcript text or the WORLD IDENTITY REFERENCE above. STREAM TITLE ARC PRIORITY: If the stream title or dialogue explicitly names an earlier chapter/Intervallo (e.g. `บทที่ 9.5 - Mnestic Experience`), anchor labels to THAT active chapter and NEVER backfill a newer `Current Live Patch` / `Current Main Story` chapter from WORLD IDENTITY unless explicitly discussing future teasers. Cross-check ASR phonetic homophones strictly against WORLD IDENTITY REFERENCE; never backfill an unrelated franchise from half-cut tokens. When unsure, use [Talk] with event description only.
+- SELF-CORRECTION GUARD: If the speaker corrects an initial slip or accepts a chat correction within 15–30s (e.g. "ไม่ใช่ X สิ Y", "อ๋อมันเป็น..."), always summarize the final corrected fact rather than the initial slip.
 - STREAMER IDENTITY: สตรีมเมอร์คือ 'ปู่โบ๊ต' (Boat) เท่านั้น ห้ามสะกดว่า 'ปู่บอท', 'บอท', หรือ 'โบต' ห้ามขึ้นต้นบรรทัด Timestamp หรือหัวข้อด้วยคำว่า 'ปู่โบ๊ต' (ผู้ชมรู้อยู่แล้วว่าเป็นไลฟ์ปู่โบ๊ต) และห้ามขึ้นต้นด้วยคำกริยาเดิมซ้ำๆ ติดกัน (เช่น 'พูดถึง...', 'วิเคราะห์...' ซ้ำทุกบรรทัด) ให้เขียนแบบ Caveman กระชับ ตรงประเด็น ขึ้นต้นด้วยกริยาหลากหลายหรือชื่อเรื่อง/ประเด็นทันที
 - ANTI-GUESSING CONSTRAINT: ห้ามแปลคำทับศัพท์ภาษาไทยเป็นภาษาอังกฤษโดยพลการเด็ดขาด หากไม่มีใน VERIFIED DOMAIN ENTITIES ให้เขียนทับศัพท์ภาษาไทยหรือบรรยายการกระทำเป็นภาษาไทย ห้ามแต่งชื่อภาษาอังกฤษใหม่
 - POKÉMON NAMING RULE: หากมีการพูดถึงโปเกมอน ให้เขียนในรูปแบบ 'ชื่อไทย (English Name)' หรือชื่อทางการไทยเสมอ
 - THAI LIVECHAT PSYCHOLOGY: Do not interpret viewer chat literally ("เบื่อว่ะ/กด dislike ละ" upon winning gacha = playful envy/celebration; 1-star hype = meme banter).
-- First-verb guidance: แซว, ฮาลั่น!, เม้าท์มอย, ชำแหละ, จวกยับ, สับแหลก, วิเคราะห์, อึ้ง!, เหวอ, โวย, เดือดจัด, หัวร้อน, ฟิวส์ขาด (match true speaker emotion — never use 'แซว'/'ถกประเด็น'/'เจาะลึก' when speaker is genuinely angry or tilted).
+- First-verb guidance: แซว, ฮาลั่น!, เฮลั่น, ร้องเฮลั่น, ดีใจลั่น, ฮือฮา, เม้าท์มอย, ชำแหละ, จวกยับ, สับแหลก, วิเคราะห์, อึ้ง!, เหวอ, โวย, เดือดจัด, หัวร้อน, ฟิวส์ขาด (match true speaker emotion — use เฮลั่น/ดีใจลั่น/ฮือฮา for positive hype and luck, and never use 'แซว'/'ถกประเด็น'/'เจาะลึก' when speaker is genuinely angry or tilted).
 - Output ONLY 2 to 4 timestamp lines in chronological order. Immediately STOP after the last timestamp. Do NOT repeat or output a second list. No preamble, no explanation.
 
 ## GROUP TRANSCRIPT ({group_start} - {group_end})

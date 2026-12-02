@@ -47,6 +47,9 @@ class TestVisionVerify(unittest.TestCase):
         prompt = build_verify_prompt(ORIG, "context transcript")
         self.assertIn("03:52:49", prompt)
         self.assertTrue("Seven" not in prompt or "McGinnis" not in prompt)
+        self.assertNotIn("Acheron", prompt)
+        self.assertNotIn("Baldur's Gate 3", prompt)
+        self.assertIn("ปู่โบ๊ต", prompt)
         self.assertIn("JSON", prompt)
 
     def test_verify_corrects_only_ambiguous(self):

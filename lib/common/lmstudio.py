@@ -371,11 +371,39 @@ def _prepare_request(
     return urllib.request.Request(endpoint, data=data_bytes, headers=headers, method="POST")
 
 
-def _request_model_name(req: urllib.request.Request) -> str:
+def _message_text(content: Any) -> str:
+    if isinstance(content, str):
+        return content
+    if isinstance(content, list):
+        return "\n".join(str(p.get("text") or "") for p in content if isinstance(p, dict) and p.get("type") == "text")
+    return ""
+
+
+def extract_prompt_meta(payload: Dict[str, Any]) -> Dict[str, str]:
+    """Build truncated prompt_preview (<=400) and system_preview (<=200) from payload."""
+    sys_txt = str(payload.get("system_prompt") or "")
+    usr_txt = str(payload.get("input") or "")
+    for msg in payload.get("messages") or ():
+        if not isinstance(msg, dict):
+            continue
+        role, text = msg.get("role"), _message_text(msg.get("content"))
+        if role == "system" and not sys_txt:
+            sys_txt = text
+        elif role == "user" and not usr_txt:
+            usr_txt = text
+    return {"prompt_preview": usr_txt[:400], "system_preview": sys_txt[:200]}
+
+
+def _request_payload(req: urllib.request.Request) -> Dict[str, Any]:
     try:
-        return str(json.loads((req.data or b"{}").decode("utf-8")).get("model") or "")
+        parsed = json.loads((req.data or b"{}").decode("utf-8"))
+        return parsed if isinstance(parsed, dict) else {}
     except Exception:
-        return ""
+        return {}
+
+
+def _request_model_name(req: urllib.request.Request) -> str:
+    return str(_request_payload(req).get("model") or "")
 
 
 def _execute_http_call(req: urllib.request.Request, timeout: int) -> str:
@@ -383,7 +411,11 @@ def _execute_http_call(req: urllib.request.Request, timeout: int) -> str:
     t0 = time.monotonic()
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-    res = record_lm_response(data, "text", _request_model_name(req), time.monotonic() - t0)
+    payload = _request_payload(req)
+    res = record_lm_response(
+        data, "text", str(payload.get("model") or ""), time.monotonic() - t0,
+        prompt_meta=extract_prompt_meta(payload),
+    )
     return _extract_content_or_reasoning(res.clean_content, res.think_text)
 
 
@@ -500,7 +532,9 @@ def call_vision(
         req = urllib.request.Request(endpoint, data=json.dumps(body).encode("utf-8"), headers=headers, method="POST")
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             data = json.loads(resp.read().decode("utf-8"))
-        res = record_lm_response(data, "vision", model, time.monotonic() - t0)
+        res = record_lm_response(
+            data, "vision", model, time.monotonic() - t0, prompt_meta=extract_prompt_meta(body)
+        )
         return _extract_content_or_reasoning(res.clean_content, res.think_text)
 
     try:

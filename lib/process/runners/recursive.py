@@ -27,6 +27,8 @@ from common.log import (
     log_stage,
     log_warn,
 )
+from process.mood_context import load_chunk_mood_context
+from process.music.song_context import format_song_prompt_section, load_chunk_songs
 from process.prompts import build_recursive_prompt, load_world_identity_context
 from process.runners.common import (
     _balance_dynamic_chunk_frames,
@@ -229,14 +231,14 @@ def _clean_topic_candidate(raw_title: Any) -> str:
 
 
 def _resolve_next_topic_title(res: dict, current_topic_title: str) -> str:
-    """Unfreeze topic title whenever model provides a valid new_topic_title or shift."""
+    """Update topic title only on genuine non-continuation topic shifts."""
+    if res.get("is_continuation", False) and current_topic_title:
+        return current_topic_title
     new_title = _clean_topic_candidate(res.get("new_topic_title"))
     if new_title:
         return new_title
-    if not res.get("is_continuation", False):
-        ch_sum = _clean_topic_candidate(res.get("chunk_summary"))
-        return ch_sum or current_topic_title
-    return current_topic_title
+    ch_sum = _clean_topic_candidate(res.get("chunk_summary"))
+    return ch_sum or current_topic_title
 
 
 def _chain_rolling_summary(rolling_summary: str, res: dict) -> str:
@@ -439,19 +441,19 @@ def _execute_and_persist_chunk(
 
 
 _THAI_CHAR_RE = re.compile(r"[\u0E00-\u0E7F]")
+_THAI_WORD_RE = re.compile(r"[\u0E00-\u0E7F]{3,}")
 
 
 def _is_non_thai_bgm_chunk(chunk: dict, enrichment: Optional[dict]) -> bool:
-    """Return True when a song/foreign-text chunk has < 5 Thai chars in ASR and Whisper."""
+    """Return True when a song/foreign/noise chunk lacks coherent Thai speech."""
     items = chunk.get("items", [])
     text = " ".join(str(it.get("text") or it.get("raw_text") or "") for it in items)
     rec = (enrichment or {}).get("recovered_items") or []
     rec_text = " ".join(str(it.get("text") or "") for it in rec if isinstance(it, dict))
     combined = (text + " " + rec_text).strip()
-    has_song = bool((enrichment or {}).get("song"))
-    if not has_song and len(combined) < 8:
-        return False
-    return len(_THAI_CHAR_RE.findall(combined)) < 5
+    if len(_THAI_CHAR_RE.findall(combined)) < 5:
+        return bool((enrichment or {}).get("song")) or len(combined) >= 8 or len(_THAI_WORD_RE.findall(combined)) == 0
+    return len(_THAI_WORD_RE.findall(combined)) < 2
 
 
 def _short_circuit_bgm_chunk(
@@ -535,11 +537,16 @@ def _process_single_recursive_chunk(
         )
     sb_frames, wc_frames, tier = _balance_dynamic_chunk_frames(workspace, chunk, sb_raw, webcam_source, args)
     keyframes = sb_frames + wc_frames
+    start_sec = float(chunk.get("start_sec", 0) or 0)
+    end_sec = float(chunk.get("end_sec", 0) or 0)
+    song_context = format_song_prompt_section(load_chunk_songs(workspace, start_sec, end_sec, chunk_idx))
+    mood_context = load_chunk_mood_context(workspace, chunk_idx)
     prompt = build_recursive_prompt(
         chunk=chunk, current_topic=current_topic_title, rolling_summary=rolling_summary,
         lang=lang, signal=sig, livechat=lc, activity=act, mood=mood,
         world_identity_ref=wi_ref, glossary=glossary, keyframes=keyframes if keyframes else None,
-        recent_timestamps=all_timestamps[-3:], enrichment=enrichment,
+        recent_timestamps=all_timestamps[-5:], enrichment=enrichment,
+        song_context=song_context, mood_context=mood_context,
     )
 
     prompt_tokens = _estimate_prompt_tokens(prompt, keyframes)
