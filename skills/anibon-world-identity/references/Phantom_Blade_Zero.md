@@ -2,6 +2,8 @@
 
 Reference for Anibon Official streams featuring Phantom Blade Zero, Kungfupunk combat, and Dark Wuxia action RPG comparisons.
 
+> **Visual Signature:** **Art:** Dark rain-soaked UE5 "Kungfupunk" wuxia realism—muted ink tones & fast blade sparks | **HUD:** Bottom-left HP/Sha-Chi & stance swap, boss bar with gold-parry vs red-dodge cues | **Trap:** Not *Sekiro* or *Burning Sword*; confirm Kungfupunk rain.
+
 ---
 
 ## Game Identity

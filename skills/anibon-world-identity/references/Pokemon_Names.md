@@ -2,6 +2,8 @@
 
 ตารางเปรียบเทียบชื่อโปเกมอนภาษาญี่ปุ่น (ที่คนไทยยุค 90 เรียกตามช่อง 9 การ์ตูน) ชื่อสากลภาษาอังกฤษ ธาตุ และบทบาท/สกิลเด่น จัดหมวดหมู่ตาม Generation ของโปเกมอน ครอบคลุมผู้เล่นและโรสเตอร์ทั้งหมดที่มีในเกม **Pokémon Champions** (อัปเดต Regular Roster M-B)
 
+> **Visual Signature:** **Art:** 3D cel-shaded creature arenas (Pokémon Champions) or 2D Showdown sprites | **HUD:** 4-move buttons, HP/status bars, 6-Pokéball strip, Mega/Tera orb | **Trap:** Not GBA pixel *Radical Red* or *Digimon Alysion* TCG memory.
+
 ---
 
 ## 🔴 Generation 1 (Kanto - คันโต)
@@ -270,3 +272,13 @@
 | **ยาบาโซฉะ (ヤバソチャ)** | Sinistcha | พืช / ผี | โปเกมอนสายโจมตี/ซัพพอร์ตธาตุพืช |
 | **บริดิวรัส (ブリジュラス)** | Archaludon | เหล็ก / มังกร | โปเกมอนสายโจมตี/ซัพพอร์ตธาตุเหล็ก |
 | **คามิสึโอโรจิ (カミツオロチ)** | Hydrapple | พืช / มังกร | โปเกมอนสายโจมตี/ซัพพอร์ตธาตุพืช |
+
+---
+
+## ✨ Mythical & Community Drama Reference (อ้างอิงเฉพาะทางในสตรีม)
+
+| JP Name (Thai call) | ENG Name | Gen | ธาตุ (Type) | บริบทในช่อง Anibon |
+| :--- | :--- | :---: | :--- | :--- |
+| **เซเลบี (Celebi)** | Celebi | Gen 2 | พลังจิต / พืช | โปเกมอนมายาแห่งป่า; มักถูกหยิบมาล้อจากดราม่าอินฟลูเอนเซอร์ไทยเรียก **Shaymin** ผิดเป็น **Celebi** (`AsM-Lj9yDL8`, `2026-11-30`) |
+| **เชมิน (Shaymin)** | Shaymin | Gen 4 | พืช (Land) / พืช-บิน (Sky) | โปเกมอนมายาทรงเม่นดอกไม้; ต้นตอดราม่าโดนอินฟลูฯ เรียกผิดเป็น "เซเลบี" คู่กับเคส **Ditto (เมตามอน)** ถูกเรียกเป็น "โปเกเปีย" (`AsM-Lj9yDL8`, `2026-11-30`) |
+| **โกมาโซ (Gomazo)** | Phanpy | Gen 2 | ดิน | โปเกมอนช้างน้อย; ชื่อไทยทางการคือ **โกมาโซ (Phanpy)** — มักถูก ASR เพี้ยนเป็น "โคมโซ / ฟันปี้ / โคมะโซ" (`AsM-Lj9yDL8`, `2026-11-30`) |

@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกเนื้อหา บทตัวละคร ระบบการเล่น และประวัติศาสตร์เวอร์ชันช่วง Natlan (5.x), Nod-Krai (6.x) และ Snezhnaya (7.x ถึงปัจจุบันปี 2026) ของเกม **Genshin Impact** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Bright cel-shaded 3D anime open-world fantasy, vivid elemental VFX | **HUD:** Top-left round minimap, bottom-center HP + curved stamina, right 4-party stack, bottom-right E/Q circles | **Trap:** Not WuWa (muted tone/Forte bar) or Azur Promilia (Kibo pets).
+
 ---
 
 ## 📖 เจาะลึกตำนานและการจัดระเบียบโลก (Detailed Lore & Teyvat Cosmology)

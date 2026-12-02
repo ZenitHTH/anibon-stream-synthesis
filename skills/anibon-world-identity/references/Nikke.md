@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกเวอร์ชันแพตช์ ตัวละคร (Nikkes) สังกัดผู้ผลิต (Manufacturers) ระบบการต่อสู้ และศัพท์คอมมูนิตี้ไทยของเกม **Goddess of Victory: Nikke (NIKKE)** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Tactical military sci-fi UI with Live2D over-the-shoulder cover rail-shooting & jiggle physics | **HUD:** Bottom 5 Nikke portraits (Burst I/II/III), center crosshair & right Burst gauge | **Trap:** Not Blue Archive (chibi top-down squad) or ZZZ (3D melee action).
+
 ---
 
 ## 🗓️ ประวัติการอัปเดตและทำเนียบ Nikkes (Version & Nikke History)

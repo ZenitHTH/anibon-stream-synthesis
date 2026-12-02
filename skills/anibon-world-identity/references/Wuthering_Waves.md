@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกเวอร์ชันแพตช์ ตัวละคร ระบบการต่อสู้ และแสลงคอมมูนิตี้ไทยของเกม **Wuthering Waves (WuWa)** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Muted painterly post-apocalyptic 3D anime open world (Solaris-3), fluid parry VFX | **HUD:** Top-left minimap, bottom-center HP + Forte Circuit gauge, right 3-Resonator stack with Concerto rings | **Trap:** Not Genshin (bright palette/4-party) or Endfield (4-unit AI squad).
+
 ---
 
 ## 🗓️ ประวัติการอัปเดตและทำเนียบ Resonators (Version & Resonator History)

@@ -2,6 +2,8 @@
 
 Reference for Anibon Official streams featuring Sekiro or Sekiro comparisons.
 
+> **Visual Signature:** **Art:** Sengoku Japan realism—earthy Ashina castles, Wolf's orange coat & prosthetic arm | **HUD:** Top-center orange Posture bar, bottom-left HP/Resurrection orbs & Gourd, red 危 kanji | **Trap:** Not *Phantom Blade Zero*; confirm prosthetic & 危 kanji.
+
 ---
 
 ## Game Identity

@@ -1,16 +1,15 @@
 # ⚔️ Fate/Grand Order (FGO / เฟทแกรนด์ออเดอร์) - Deep Knowledge Base
 
-คู่มืออ้างอิงข้อมูลเชิงลึกเนื้อเรื่องหลัก ระบบการต่อสู้ เมต้า และประวัติศาสตร์เวอร์ชันอัปเดตล่าสุดของเกม **Fate/Grand Order (FGO — เซิร์ฟเวอร์ญี่ปุ่น JP)** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
+> **Visual Signature:** **Art:** 2D Type-Moon anime cutout sprites on side-view battlefields + VN story portraits | **HUD:** Bottom-right blue ATTACK button, 3-Servant HP/NP bars, 5 Buster/Arts/Quick cards | **Trap:** Not Limbus Company (sepia ink noir/Sin coins) or HBR (3D field + DP gauge).
 
-> **หมายเหตุสำคัญ (JP Server Focus):** ปู่โบ๊ตเล่นและติดตามข่าวสาร **เซิร์ฟเวอร์ญี่ปุ่น (FGO JP)** เป็นหลัก ชื่อเซอร์แวนท์ อีเวนต์ และระบบใหม่ทั้งหมดจึงอ้างอิงตามกำหนดการและชื่อภาษาญี่ปุ่น/สากลของเซิร์ฟเวอร์ JP เป็นแกนกลาง (อัปเดตล่าสุด: **19 พฤศจิกายน 2026**)
-> **ฐานข้อมูล SQLite คู่ขนาน:** ข้อมูล Master Data ครบทุกตัวละคร อีเวนต์ ไอเทม และ CE เก็บอยู่ใน `skills/reference/FGO and DATA/atlas_fgo.db` (ดูคู่มือคิวรีใน [`FGO_DB_Reference.md`](FGO%20and%20DATA/FGO_DB_Reference.md) และกฎการเรียกชื่อใน [`fgo-knowledge.md`](../../../references/stream/fgo-knowledge.md))
+> **JP Server Focus (อัปเดต 19 พ.ย. 2026):** ปู่โบ๊ตเล่น **FGO JP** เป็นหลัก อ้างอิงชื่อ/กำหนดการ JP·EN · **SQLite:** `skills/reference/FGO and DATA/atlas_fgo.db` ([`FGO_DB_Reference.md`](FGO%20and%20DATA/FGO_DB_Reference.md), [`fgo-knowledge.md`](../../../references/stream/fgo-knowledge.md))
 
 ## 🔥 สถานะแพตช์ล่าสุด (Current Live Patch)
-- **อีเวนต์ปัจจุบัน (11 พ.ย. – 2 ธ.ค. 2026):** **GUDAGUDA Puni-Puni Wars! (กุดากุดะ ปูนิปูนิ วอร์ส / สเปเชียลชุดว่ายน้ำกลางฤดูหนาว)** ณ ซิงกูลาริตี้ GUNMA
-- **ตู้กาชาใหม่ล่าสุด (16 พ.ย. 2026):** **Dynamite Rikyu (ไดนาไมต์ ริคิว / เซ็น โนะ ริคิว ว่ายน้ำ / Cutie Koma)** — Foreigner 5★ (#487, QABBB, โฮกุ Buster ST ล้างบัฟป้องกัน & ตีพิเศษ `[Man]` + ทีมปะทะคำสาป)
-- **บัฟล่าสุด (18 พ.ย. 2026):** **Sen no Rikyu (เซ็น โนะ ริคิว / ยาย Berserker 5★)** อัปเกรดสกิล 3 เป็น `A+` (Quick แปะคำสาป + แจกบัฟตีพิเศษ `[Curse]` ให้ทั้งทีม)
-- **ตัวละครประจำอีเวนต์:** **Himiko and Iyo (ฮิมิโกะ และ อิโยะ)** Pretender 5★, **Saika Magoichi (ไซกะ มาโกอิจิ)** Rider 4★, **Matsunaga Hisahide (มัตสึนางะ ฮิซาฮิเดะ / ดันโจ)** Berserker 4★ Welfare
-- **คำศัพท์ ASR / สแลงช่อง:** `ยาย` / `ริคิว` = Sen no Rikyu / Dynamite Rikyu, `โคมะฮิเมะ` / `Cutie Koma` = Komahime, `ทำนา` = ฟาร์มเพชร/บอนด์/เรด
+- **อีเวนต์ (11 พ.ย.–2 ธ.ค. 2026):** **GUDAGUDA Puni-Puni Wars! (กุดากุดะ ปูนิปูนิ วอร์ส / สเปเชียลชุดว่ายน้ำกลางฤดูหนาว)** ณ Singularity GUNMA
+- **ตู้กาชาใหม่ (16 พ.ย. 2026):** **Dynamite Rikyu (ไดนาไมต์ ริคิว / เซ็น โนะ ริคิว ว่ายน้ำ / Cutie Koma)** — Foreigner 5★ (#487, QABBB, โฮกุ Buster ST ล้างบัฟป้องกัน & ตีพิเศษ `[Man]` + ทีมปะทะคำสาป)
+- **บัฟล่าสุด (18 พ.ย. 2026):** **Sen no Rikyu (เซ็น โนะ ริคิว / ยาย Berserker 5★)** อัปเกรดสกิล 3 เป็น `A+` (Quick แปะคำสาป + แจกบัฟตีพิเศษ `[Curse]` ทั้งทีม)
+- **ตัวละครอีเวนต์:** **Himiko and Iyo (ฮิมิโกะ และ อิโยะ)** Pretender 5★, **Saika Magoichi (ไซกะ มาโกอิจิ)** Rider 4★, **Matsunaga Hisahide (มัตสึนางะ ฮิซาฮิเดะ / ดันโจ)** Berserker 4★ Welfare
+- **คำศัพท์ ASR / สแลงช่อง:** `ยาย` / `ริคิว` = Sen no Rikyu / Dynamite Rikyu, `โคมะฮิเมะ` / `Cutie Koma` = Komahime, `MP/MP4` = NP/NP4 (โฮกุ), `ทำนา` = ฟาร์มเพชร/บอนด์/เรด
 
 ---
 

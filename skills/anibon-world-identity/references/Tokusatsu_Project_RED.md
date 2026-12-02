@@ -17,10 +17,11 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 | **Kamen Rider My-Th (มาสค์ไรเดอร์ ไมซ์)** | Protagonist / Sora Otosumi | ธีมหนู, ใช้ Chest Belt & Ride X-Egg, ท่าไม้ตาย **Bakumetsu (บาคูเมตสึ)** |
 | **Kamen Rider Rid (มาสค์ไรเดอร์ ริโดะ)** | Secondary Rider | ฟอร์ม **Kamen Rider Rid Tiger Form**, พลัง **Kirin Flame (คิริน เฟลม)** |
 | **Kamen Rider Valtz (มาสค์ไรเดอร์ วาลซ์)** | Rider (ม้าจีน) | อาวุธ **Valtz Lance** |
+| **Ende / Kamen Rider K / Ryuji (เอ็นเด้ / เค / ริวจิ)** | 12 นักสัตว์ (Zyunishi Doumei) | ปีวอก **Ende** (Hirofumi Suzuki), ปีระกา **Kamen Rider K** (อดีตนักแสดงเด็ก *Saber*), ปีมะโรง **Ryuji** (พากย์: Hiroshi Shirokuma) |
 | **Yuna / Vanken / Datt (ยูนะ / แวนเคน / แดตต์)** | Key Allies & Cast | **Yuna**, **Vanken**, **Datt**, **Kamuri (คามูริ)**, **Tatsumi (ทัตสึมิ)** |
 | **Kamen Rider Maou (มาโอ)** | Antagonist | ใช้ Waist Belt (Maou Driver) |
 | **Fukashigi (ฟุคาชิกิ)** | Enemy Race | สิ่งลี้ลับที่อธิบายไม่ได้ |
-| **DX X Rise Thrasher (เอกซ์ ไรส์ แทรชเชอร์)** | Weapons & Items | **GP Rider Eggs 03**, **Ride X-Egg**, Dog Gun |
+| **DX X Rise Thrasher / Egg Rack (เอกซ์ ไรส์ แทรชเชอร์)** | Weapons & Items | **GP Rider Eggs 03**, **Ride X-Egg**, **Egg Rack** (เซตเก็บไข่ต่อวงกลม 12 ฟอง; ASR: `Xack`), ตัวปั๊มตราตระกูล |
 
 ### Related Kamen Rider 2026 Events, Cards & Merchandise
 | English Name (Thai Name) | Series / Partner | Attribute / Note |
@@ -50,7 +51,8 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 | **Enkaku / Kyoukaku (เอ็นคาคุ / เคียวคาคุ)** | Kakusei Hunter Omegahorn | ราชันอสูรเขา DX **Enkaku** รวมร่าง 5 เขาศักดิ์สิทธิ์ **Cho Kakuseiyo** |
 | **Ibaru of Despair (อิบารุแห่งความสิ้นหวัง)** | Kakusei Hunter Omegahorn | ตัวร้ายหลักควบคู่กับ **Setsuaku / Zetsu-Enkaku (เซสึอาคุ)** |
 | **Setsuaku (เซสึอาคุ)** | Kakusei Hunter Omegahorn | ร่างคู่/อีกชื่อของ Zetsu-Enkaku |
-| **Heroes Cartoon Club (การ์ตูนคลับ)** | Thai Broadcast | ฉายทางช่อง 9 MCOT HD (*Super Hero Time Thailand*) และ YouTube |
+| **Heroes Cartoon Club (การ์ตูนคลับ)** | Thai Broadcast | ฉายทางช่อง 9 MCOT HD (*Super Hero Time Thailand*) และ YouTube (ตอน 3 *Omegahorn* ซับไทย "ศึกแท็กแบตเทิล") |
+| **Barsa / Kiriko (บาร์ซ่า / คิริโกะ)** | Kakusei Hunter Omegahorn | หัวหน้าเมืองสายเปย์ **Barsa** ในกลุ่ม Ibaru และฮันเตอร์ **Kiriko** (สายสวมเกราะ vs สายอัญเชิญอาวุธ) |
 
 ---
 
@@ -109,3 +111,4 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 - **Gochizo (โกชิโซ)**: ขนมไอเทมแปลงร่างของ Kamen Rider Gavv (เกฟ / กาฟ)
 - **Kamen Rider Kuuga / Geats / Ghost (คูกะ / กีทส์ / โกสต์)**: ซีรีส์มาสค์ไรเดอร์ที่ถูกพูดถึงเทียบเคียงในการวิเคราะห์ของเล่นและบทละคร
 - **Heroes Cartoon Club (การ์ตูนคลับ)**: ผู้ถือลิขสิทธิ์และฉาย Tokusatsu ในไทย (DEX / Flixer / Cartoon Club Channel)
+- **BARABARIDE (บาราบาไรด์ / バラバライド)**: แบรนด์ของเล่นรถแข่งชนแนว *Crush Gear* ของ Bandai (เช่น `BR-01 Storm Falcon` vs `BR-02 Rush Stallion`; ASR: `บารี่บารไรโด`, `บาริบาริไลท์`, `บาริบาไรท`)

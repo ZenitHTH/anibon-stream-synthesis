@@ -1,5 +1,7 @@
 # Fire Emblem: Fortune's Weave (ไฟร์ เอมเบลม: ฟอร์จูนส์ วีฟ) — Knowledge Base
 
+> **Visual Signature:** **Art:** High-res Switch 2 cel-shaded Dagdan gladiator colosseum & 3D tactical grid maps | **HUD:** Tactical grid tiles, Battle Forecast panel & 4-protagonist Flame Lords route UI | **Trap:** Not Fire Emblem: Three Houses (Garreg Mach school uniforms, Byleth & 3 houses).
+
 ## 🔥 สถานะเกมและคำศัพท์สำคัญ (Game Snapshot & Phonetic Mapping)
 - **Title**: **Fire Emblem: Fortune's Weave** (**Nintendo Switch 2**, Tactical RPG, Intelligent Systems / Nintendo) — วางจำหน่าย **17 กันยายน 2026** (Metacritic `89/100`), **Expansion Pass** ราคา `$34.99` เปิดขาย **15 ตุลาคม 2026** แบ่งปล่อย 3 Wave
 - **ความเชื่อมโยงกับ Three Houses**: อยู่ในจักรวาลเดียวกับ *Fire Emblem: Three Houses* โฟกัสทวีป **Dagda** (บ้านเกิดของ Shamir) ในฐานะภาคปูมหลัง/พรีเควลหลายศตวรรษก่อนยุค Three Houses มีเทพผู้สร้าง **Sothis (โซธิส)** และนักดาบจาก **Fódlan** (**Dietrich**) มาร่วมเนื้อเรื่อง รวมถึงอาวุธ DLC จาก Heroes' Relics

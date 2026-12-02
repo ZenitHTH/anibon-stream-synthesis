@@ -2,6 +2,8 @@
 
 Reference for Anibon Official streams featuring Blue Archive discussion or gameplay.
 
+> **Visual Signature:** **Art:** Bright pastel-blue/white Kivotos UI with 3D SD chibi students wearing glowing halos | **HUD:** Bottom-right 3 EX-Skill cards, blue Cost bar (0–10), top wave timer & Auto/2× toggles | **Trap:** Not Nikke (over-the-shoulder rail-shooter) or Arknights (dark grid tower defense).
+
 ---
 
 ## Game Identity

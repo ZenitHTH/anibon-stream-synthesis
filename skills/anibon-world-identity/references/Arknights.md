@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกระบบ เมต้า ตัวละคร และเนื้อหาประวัติศาสตร์เวอร์ชันต่าง ๆ ของเกม **Arknights** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Muted tactical dystopian UI with 2D anime chibi Operators on isometric grid lanes | **HUD:** Bottom-right Operator deploy tray + DP cost counter, red/blue lane boxes & 1×/2× toggle | **Trap:** Not Arknights: Endfield (3D real-time Talos-II) or Blue Archive (bright pastel).
+
 ---
 
 ## 🗓️ ประวัติการอัปเดตและทำเนียบ Operators (Version & Operator Chronology: Oldest to Latest)

@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกเกี่ยวกับระบบการต่อสู้โปเกมอน PvP, การแข่ง VGC, รายละเอียดของเกมมือถือใหม่ **Pokémon Champions** (เปิดตัว เมษายน 2026) สำหรับสตรีมของช่อง Anibon Official
 
+> **Visual Signature:** **Art:** 3D stadium Double Battles (Pokémon Champions / S/V) or flat 2D browser sprites (Showdown) | **HUD:** 2v2 HP bars, 4-move grid, Tera/Mega orb, Pokéball pips | **Trap:** Not GBA pixel *Radical Red* or *Digimon Alysion* card lanes.
+
 ---
 
 ## 📱 Pokémon Champions (เกมมือถือใหม่ปี 2026)
@@ -40,3 +42,4 @@
 ## 🦖 บริบทและสไตล์สตรีมของปู่โบ๊ต (Anibon Commentary Style)
 * **เกมจิตวิทยา (Mind Games):** การวิเคราะห์และพยายามคาดเดาความเคลื่อนไหวของคู่ต่อสู้ เช่น การเดาว่าศัตรูจะเทร่า (Terastal) เป็นธาตุอะไร หรือจะสลับตัวเมื่อไหร่
 * **คำบ่นเกี่ยวกับการจับคู่ (Matchmaking Rants):** เสียงบ่นทั่วไปเกี่ยวกับดวงในการจับคู่สู้ หรือเจอกับการสุ่มที่ขัดใจ เช่น การติดสภาวะผิดปกติ (Paralyze, Sleep, Freeze) ซ้ำๆ
+* **ฉายาและชื่อเรียกซ้ำในสตรีมปู่โบ๊ต (*Pokémon Champions*):** **พรี่ Smart** = **อิรุกะแมน (Palafin)**, **พี่เสือโทนี่** = **กาโอกาเอ็น (Incineroar)**, **แมว (Unburden/Dire Claw)** = **โอนิวลา (Sneasler)**, **แมวหญ้า** = **มาสเคอเนีย (Meowscarada)**, **นก All for One** = **มุคูฮอว์ก (Staraptor)**, **ดอกไม้พิษ** = **คิราฟลอร์ (Glimmora)**, **เป็ด** = **เพลิปเปอร์ (Pelipper)**, **กบเขียว** = **นิวโรโทโน (Politoed)**, **งูน้ำ** = **มิโลคารอส (Milotic)**, **ไก่ไฟ** = **บาชาโม (Blaziken)**, **แมลงแดง / กรรไกร** = **ฮัซซัม (Scizor)**, **มังกรสะพานเหล็ก / เสาไฟฟ้า** = **บริดิวรัส (Archaludon)**, **อนุทิน / หนู** = **อิกคาเนซูมิ (Maushold)**, **ตัวทอง** = **ซาร์ฟโก (Gholdengo)**, **บิ๊กชุงกัส** = **โฮรุโด (Diggersby)**, **ยีราฟ** = **ริกิคิริน (Farigiraf)**

@@ -2793,6 +2793,170 @@
     "ฮีโรอิกเกมส์": {
       "en": "Heroic Games",
       "domain": "fire_emblem"
+    },
+    "มาโฮโย": {
+      "en": "Mahoutsukai no Yoru (Mahoyo)",
+      "th": "ราตรีของจอมเวท",
+      "domain": "typemoon"
+    },
+    "Heaven Ber": {
+      "en": "Heaven Burns Red",
+      "domain": "game"
+    },
+    "พี่เวบ": {
+      "en": "Heaven Burns Red",
+      "domain": "game"
+    },
+    "เฮโซ": {
+      "en": "Heishou",
+      "th": "เฮโชว",
+      "domain": "limbus"
+    },
+    "เฮซอ": {
+      "en": "Heishou",
+      "th": "เฮโชว",
+      "domain": "limbus"
+    },
+    "โคโรกูโมะ": {
+      "en": "Kurokumo Clan",
+      "th": "คุโระคุโมะ",
+      "domain": "limbus"
+    },
+    "ฉูมาเทียร": {
+      "en": "Schema Tier",
+      "domain": "limbus"
+    },
+    "Alester": {
+      "en": "Aleister the Invoker",
+      "domain": "yugioh",
+      "archetype": "Invoked"
+    },
+    "Exซอ": {
+      "en": "Exosister",
+      "domain": "yugioh",
+      "archetype": "Exosister"
+    },
+    "Imperial Dragomon": {
+      "en": "Imperialdramon",
+      "domain": "digimon"
+    },
+    "ฟันปี้": {
+      "en": "Phanpy",
+      "th": "โกมาโซ",
+      "domain": "pokemon"
+    },
+    "โคมโซ": {
+      "en": "Phanpy",
+      "th": "โกมาโซ",
+      "domain": "pokemon"
+    },
+    "โคมะโซ": {
+      "en": "Phanpy",
+      "th": "โกมาโซ",
+      "domain": "pokemon"
+    },
+    "โกมาโซ": {
+      "en": "Phanpy",
+      "th": "โกมาโซ",
+      "domain": "pokemon"
+    },
+    "เชมิน": {
+      "en": "Shaymin",
+      "th": "เชมิน",
+      "domain": "pokemon"
+    },
+    "เมตามอน": {
+      "en": "Ditto",
+      "th": "เมตามอน",
+      "domain": "pokemon"
+    },
+    "เทพมายา": {
+      "en": "The Chaotic Phantasmal Sacred Beasts",
+      "domain": "yugioh",
+      "archetype": "Phantasm"
+    },
+    "สามเทพมายา": {
+      "en": "The Chaotic Phantasmal Sacred Beasts",
+      "domain": "yugioh",
+      "archetype": "Phantasm"
+    },
+    "Phantom Screen Be": {
+      "en": "The Chaotic Phantasmal Sacred Beasts",
+      "domain": "yugioh",
+      "archetype": "Phantasm"
+    },
+    "Screen Beat": {
+      "en": "The Chaotic Phantasmal Sacred Beasts",
+      "domain": "yugioh",
+      "archetype": "Phantasm"
+    },
+    "ซุส": {
+      "en": "Divine Arsenal AA-ZEUS - Sky Thunder",
+      "domain": "yugioh"
+    },
+    "ซุด": {
+      "en": "Divine Arsenal AA-ZEUS - Sky Thunder",
+      "domain": "yugioh"
+    },
+    "ป่าขาว": {
+      "en": "White Forest",
+      "domain": "yugioh",
+      "archetype": "White Forest"
+    },
+    "ปาขาว": {
+      "en": "White Forest",
+      "domain": "yugioh",
+      "archetype": "White Forest"
+    },
+    "นอเด้น": {
+      "en": "Elder Entity Norden",
+      "domain": "yugioh"
+    },
+    "นอเดen": {
+      "en": "Elder Entity Norden",
+      "domain": "yugioh"
+    },
+    "Norden": {
+      "en": "Elder Entity Norden",
+      "domain": "yugioh"
+    },
+    "ฟีน smit": {
+      "en": "Fiendsmith",
+      "domain": "yugioh",
+      "archetype": "Fiendsmith"
+    },
+    "ฟีนสมิท": {
+      "en": "Fiendsmith",
+      "domain": "yugioh",
+      "archetype": "Fiendsmith"
+    },
+    "EV Twin": {
+      "en": "Evil★Twin",
+      "domain": "yugioh",
+      "archetype": "Evil★Twin"
+    },
+    "ไทฟอน": {
+      "en": "Super Starslayer TY-PHON - Sky Crisis",
+      "domain": "yugioh"
+    },
+    "ประมุขหงหยวน": {
+      "en": "The Lord of Hongyuan",
+      "th": "หงหลู่",
+      "domain": "limbus"
+    },
+    "โมหงหยวน": {
+      "en": "The Lord of Hongyuan",
+      "th": "หงหลู่",
+      "domain": "limbus"
+    },
+    "หุ่งหยวน": {
+      "en": "The Lord of Hongyuan",
+      "th": "หงหลู่",
+      "domain": "limbus"
+    },
+    "Reflex Rayway": {
+      "en": "Refraction Railway",
+      "domain": "limbus"
     }
   }
 }

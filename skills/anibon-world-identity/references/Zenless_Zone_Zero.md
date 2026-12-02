@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกเวอร์ชันแพตช์ ตัวละคร (Agents) ระบบการต่อสู้ ฝ่าย/สังกัด และแสลงคอมมูนิตี้ไทยของเกม **Zenless Zone Zero (ZZZ)** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** High-contrast urban retro-tech 3D anime, comic-panel cutscenes & CRT/VHS flair | **HUD:** Top-left 3-agent HP/Energy/Decibel meter (3000 max), bottom-right Attack/Dodge/EX-Special buttons & Bangboo chain | **Trap:** Not HSR (turn order bar) or WuWa (open world).
+
 ---
 
 ## 🗓️ ประวัติการอัปเดตและทำเนียบ Agents (Version & Agent History)

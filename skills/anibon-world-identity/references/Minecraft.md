@@ -1,5 +1,7 @@
 # 🧱 Minecraft Vanilla & Modding Community (CurseForge) - Deep Knowledge Base
 
+> **Visual Signature:** **Art:** Clean blocky 16x16 voxel 3D world in first/third-person without heavy RPG overlays | **HUD:** Bottom-center 9-slot hotbar, red pixel hearts, hunger drumsticks, green XP bar | **Trap:** Cisco's Fantasy RPG (modded) or Roblox — vanilla lacks spell wheels, mana bars, or rarity item borders.
+
 Reference knowledge base covering vanilla **Minecraft** (latest Java 26.3 & Bedrock 26.52) and the **CurseForge** modding community ecosystem, designed for content synthesis and timestamping across Anibon Official livestreams.
 
 ---

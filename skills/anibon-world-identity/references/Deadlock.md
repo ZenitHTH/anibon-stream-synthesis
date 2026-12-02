@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลตัวละคร ระบบการเล่น และศัพท์คอมมูนิตี้ไทยของเกม **Deadlock** พัฒนาโดย Valve Corporation สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Stylized 1940s occult-noir 3D TPS in brick streets with overhead ziplines | **HUD:** Center reticle/ammo arc, bottom-left hero abilities, bottom-right minimap, top lane/Souls counter | **Trap:** Not top-down *Eternal Return*; confirm 3D ziplines.
+
 ---
 
 ## 👥 ทำเนียบฮีโร่ (Heroes Roster)

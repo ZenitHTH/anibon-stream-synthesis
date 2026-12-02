@@ -34,3 +34,4 @@ Reference for `anibon-world-identity` and `anibon-timestamper-local` when stream
 | **Tomodachi Life: Living the Dream** | Snubbed / Missed Nominations | เกม Nintendo ที่ถูกพูดถึงว่าหลุดโผรางวัล TGA 2026 |
 | **Homura Hime (โฮมูระ ฮิเมะ)** | 2026 Action Indie Mention | เกมแอคชันอินดี้ที่แฟนส่งเป็นของขวัญให้ปู่โบ๊ต |
 | **Granblue Fantasy: Relink - Endless Ragnarok** | Upcoming Expansion / News | ตัวเสริมของ Granblue Fantasy: Relink ที่เงียบหายสไตล์ Cygames |
+| **Players' Voice (TGA 2026)** | Fan-Voted Award Category | รางวัลโหวตมหาชนของ The Game Awards (`AsM-Lj9yDL8` `04:24:49`, `06:04:48`; ASR: `Player Voice`) |

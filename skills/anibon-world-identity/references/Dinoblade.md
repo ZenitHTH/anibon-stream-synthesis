@@ -2,6 +2,8 @@
 
 Reference for Anibon Official streams featuring Dinoblade gameplay.
 
+> **Visual Signature:** **Art:** Indie 3D prehistoric action—armored sword-wielding dinosaurs in forests & swamps | **HUD:** Bottom-left HP, Boss SP & summon slots, enemy unblockable red flashes | **Trap:** Plays like *Sekiro* parry soulslike; confirm dinosaur swordsmen.
+
 ---
 
 ## Game Identity

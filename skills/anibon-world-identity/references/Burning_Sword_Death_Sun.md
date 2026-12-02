@@ -2,6 +2,8 @@
 
 Reference for `anibon-world-identity` and `anibon-timestamper-local` when streams cover **Burning Sword: Death Sun**.
 
+> **Visual Signature:** **Art:** Stylized 3D Song-dynasty wuxia (1139 AD)—Zhang Yixian slashing with crimson aura | **HUD:** Top boss HP/stagger bar, bottom-left HP/qi & martial stance/item slots | **Trap:** Not *Phantom Blade Zero* or *Sekiro*; confirm bright crimson wuxia VFX.
+
 ## 🔥 Overview & Status (Nov 2026)
 * **Developer / Publisher:** **Nomadic Games** (สตูดิโอไทยในกรุงเทพฯ) / Rising Tide
 * **Release:** **17 พฤศจิกายน 2026** (Steam Early Access)
