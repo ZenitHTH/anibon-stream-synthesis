@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: a9pi2Auvjag
 - Title: ปู่โบ๊ต กับภารกิจ (โดน) ตอกกานอน ในเกม Zelda: Breath of the Wild | ANIBON
 - Upload Date: 2026-10-09
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_a9pi2Auvjag.md`
 - YouTube: `https://www.youtube.com/watch?v=a9pi2Auvjag`
 

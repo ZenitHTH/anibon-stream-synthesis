@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: fV9XQZm2HP8
 - Title: LIVE (ไม่) ลับ - เพื่อนรัก บิดอย่างโหด | ANIBON
 - Upload Date: 2026-08-31
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_fV9XQZm2HP8.md`
 - YouTube: `https://www.youtube.com/watch?v=fV9XQZm2HP8`
 

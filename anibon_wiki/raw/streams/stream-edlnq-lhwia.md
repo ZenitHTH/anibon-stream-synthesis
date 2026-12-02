@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: edLNq-LHwiA
 - Title: ว่าด้วยเรื่อง ของ MOU 43, 44 📜 และ รังสิมันต์ โรม VS ธรรมนัส + ผองเพื่อน 🫂
 - Upload Date: 2025-10-07
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_edLNq-LHwiA.md`
 - YouTube: `https://www.youtube.com/watch?v=edLNq-LHwiA`
 

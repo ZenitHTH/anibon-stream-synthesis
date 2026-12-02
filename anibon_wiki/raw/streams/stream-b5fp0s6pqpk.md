@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: B5fP0s6PQpk
 - Title: รีแอคโหนกระแส ดราม่า ต้า-ยัต ChaiSolo ปมฟ้องร้อง 20 ล้าน และปิดฉากมิตรภาพ Fedfe | ANIBON
 - Upload Date: 2026-08-25
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_B5fP0s6PQpk.md`
 - YouTube: `https://www.youtube.com/watch?v=B5fP0s6PQpk`
 

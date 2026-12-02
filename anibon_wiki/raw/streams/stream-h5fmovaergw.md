@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: h5FMoVaerGw
 - Title: ปู่โบ๊ต ทรมานใน Pokémon แต่เป็น Ver. GIT GUD ⚡
 - Upload Date: 2026-07-04
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_h5FMoVaerGw.md`
 - YouTube: `https://www.youtube.com/watch?v=h5FMoVaerGw`
 

@@ -1,13 +1,15 @@
 ---
 title: "Wuthering Waves (WuWa)"
 category: "game"
-updated: "2026-11-24"
+updated: "2026-11-28"
 tags: ["game", "kuro-games", "wuthering-waves", "wuwa", "gacha", "open-world"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-chdc68bjnno]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-py_cl9rniem]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-2curilieeng]]", "[[stream-i7opp2rmfsg]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-787pxcgt30y]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-h8yw6zszeme]]", "[[stream-8x6hbiqqs3i]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-vvzdnpjqdom]]", "[[stream-vforj0ybxfw]]", "[[stream-rtpds5w1_xo]]", "[[stream-p5ma0a_ees0]]", "[[stream-r1zeoqqkttk]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-qmbnyszoeku]]", "[[stream-bv5ywlad1nc]]", "[[stream-wsonitq1iqm]]", "[[stream-k1qauv35gv8]]", "[[stream-mjgd2xw8tlg]]", "[[stream-htivjfannly]]", "[[stream-s27pvllgbww]]", "[[stream-w854zl46pla]]", "[[stream-ld_snqd-xda]]", "[[stream-hcygeyr2imk]]", "[[stream-k3x6byycyiu]]", "[[stream-dgqzp-gi1h8]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-2ydpc5g-dpy]]", "[[stream-ujgxpryomxe]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-d0bhzy-ze2o]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-mcpyupv_d_y]]", "[[stream-b6dg3jk6yjg]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-chdc68bjnno]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-py_cl9rniem]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-2curilieeng]]", "[[stream-i7opp2rmfsg]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-z_trtd0budk]]", "[[stream-787pxcgt30y]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-h8yw6zszeme]]", "[[stream-8x6hbiqqs3i]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-vvzdnpjqdom]]", "[[stream-vforj0ybxfw]]", "[[stream-rtpds5w1_xo]]", "[[stream-p5ma0a_ees0]]", "[[stream-r1zeoqqkttk]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-qmbnyszoeku]]", "[[stream-bv5ywlad1nc]]", "[[stream-wsonitq1iqm]]", "[[stream-k1qauv35gv8]]", "[[stream-mjgd2xw8tlg]]", "[[stream-htivjfannly]]", "[[stream-s27pvllgbww]]", "[[stream-w854zl46pla]]", "[[stream-ld_snqd-xda]]", "[[stream-hcygeyr2imk]]", "[[stream-k3x6byycyiu]]", "[[stream-dgqzp-gi1h8]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-2ydpc5g-dpy]]", "[[stream-ujgxpryomxe]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-d0bhzy-ze2o]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-mcpyupv_d_y]]", "[[stream-b6dg3jk6yjg]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]"]
 status: "active"
 ---
 
 # Wuthering Waves (WuWa)
+
+> **Visual Signature:** **Art:** Muted painterly post-apocalyptic 3D anime open world (Solaris-3), fluid parry VFX | **HUD:** Top-left minimap, bottom-center HP + Forte Circuit gauge, right 3-Resonator stack with Concerto rings | **Trap:** Not Genshin (bright palette/4-party) or Endfield (4-unit AI squad).
 
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: Kuro Games
@@ -43,6 +45,9 @@ status: "active"
 - **2026-06-18** — [[stream-hcyqx3l3dk0]] (*ส่วนที่ 3 & 4*) & **2026-06-20** — [[stream-00z94nk_7ok]]
   - `01:59:34`–`03:25:26` (`06-18`) — เทียบดีไซน์ [[zenless-zone-zero]] vs WuWa, ชี้มีม "Genshin Could Never" เกิดจาก [[honkai-star-rail]] ไม่ใช่ WuWa, ถกดราม่าลีเกอร์, Drip Marketing, และปัญหาเอนจิน UE4.
   - `00:34:38`, `04:52:43` (`06-20`) — วิเคราะห์การใช้ลีกเลี้ยงกระแส และลุ้นทำ No Damage สู้บอส *Inferno Rider* จนโดนเตะมอเตอร์ไซค์ป่นปี้.
+- **2026-06-21** — [[stream-gpn1xljs72m]]
+  - `02:39:50`, `03:25:17`, `05:25:30` — ส่องการรุกตลาดออฟไลน์ในไทยของ WuWa, วิจารณ์เอนจิ้นเทียบ [[genshin-impact]], และเผยว่าลบเกม WuWa ออกจากเครื่องชั่วคราวหลังขนาดไฟล์พุ่งแตะ 104 GB.
+- **2026-06-23** — [[stream-z_trtd0budk]] (*ส่วนที่ 5*): ให้เทียร์เกมเพลย์ WuWa ระดับ A–S (`04:48:02`) แต่ติงงานอาร์ตเน้นเชิงพาณิชย์ (`05:01:27`) และเทียบระบบสำรวจโลกกับ PGR รวมถึงอาการ Motion Sickness (`05:07:38`).
 
 ### 2026-07 (Mengzhou, Kuro on Road & จุดแตกหัก "ขอโทษ WuWa")
 - **2026-07-01** — [[stream-_qk87e-2rbo]] & **2026-07-03** — [[stream-2scoaderiu4]] (*ส่วนที่ 2*)
@@ -91,3 +96,5 @@ status: "active"
   - `02:24:33`–`02:54:16` — ส่องหุ่นบินและระบบดำน้ำเมืองใหม่ *New Federation* ใน *Wuthering Waves 4.0*, ชำแหละมีม *"One year in Thailand"* และการเดินเรื่องรายปี, เทียบความเร็วเนื้อเรื่องกับ *Endfield*, และวิจารณ์การยัดเนื้อเรื่องตัวละครลงเควสต์หลักแทนเควสต์ม่วง (เทียบ [[genshin-impact]] 7.2).
 - **2026-11-22** — [[stream-soc6jzfd_j8]]:
   - `00:09:45` — เทียบดราม่าดีไซน์ตัวละครระหว่าง *Wuthering Waves* กับ *Arknights: Endfield* ([[arknights]]).
+- **2026-11-26** — [[stream-r9h_wkty-b8]]:
+  - `01:39:39` — เทียบมุมกล้องส่องโมเดลตัวละครระหว่าง *Wuthering Waves* กับ [[azur-promilia]].

@@ -8,7 +8,7 @@ status: "active"
 
 # Anibon Stream & Engineering Wiki — Master Index
 
-- **Total Knowledge Base**: `226` Livestreams | `30` Games | `25` Entities | `6` Topics | `18` Engineering Docs | `3` Code Snapshots
+- **Total Knowledge Base**: `229` Livestreams | `31` Games | `25` Entities | `6` Topics | `18` Engineering Docs | `3` Code Snapshots
 - **High-Level Synthesis**: [[overview]]
 - **Operation Log**: [[log]]
 - **Schema & Rules**: [CLAUDE.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/CLAUDE.md) | [AGENTS.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/AGENTS.md)
@@ -23,7 +23,7 @@ status: "active"
 - [[tokusatsu-watch-party]] — Tokusatsu Watch Party: Kamen Rider, Ultraman, Project R.E.D. และตลาดของเล่น Bandai
 - [[vlogs-hardware-and-personal-life]] — Vlogs อีเวนต์ IRL ฮาร์ดแวร์ (Switch 2) คดีโดนโกง และชีวิตส่วนตัวของปู่โบ๊ต
 
-## 2. Games & Franchises (`wiki/games/` — 30)
+## 2. Games & Franchises (`wiki/games/` — 31)
 - [[arknights]] — Arknights & Arknights: Endfield
 - [[azur-promilia]] — Azur Promilia (อาซูร์ โพรมีเลีย)
 - [[blue-archive]] — Blue Archive (บลูอาร์ไคฟ์)
@@ -31,6 +31,7 @@ status: "active"
 - [[chaotic-plartima]] — Chaotic Plartima (เคออติก พาร์ทิม่า / Trickcal Fatima)
 - [[cyberpunk]] — Cyberpunk 2077 & Cyberpunk: Edgerunners
 - [[deadlock]] — Deadlock (เดดล็อก)
+- [[digimon-alysion]] — Digimon Alysion (Digimon Card Game Digital)
 - [[fate-grand-order]] — Fate/Grand Order (FGO)
 - [[fire-emblem]] — Fire Emblem (ไฟร์ เอมเบลม)
 - [[genshin-impact]] — Genshin Impact (เกนชิน)
@@ -110,10 +111,13 @@ status: "active"
 - [[code-change-prep-first-48k]] — Code Change: Prep-First & Full-Context 48K Pipeline Overhaul (3a5a039..2dce04d)
 - [[code-change-stage5-guards-fgo-np-2026-11-25]] — Code Change: Stage 5 Guards, FGO --with-np & Wiki Search (dev vs origin/main 532fdee)
 
-## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 226, Newest First)
+## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 229, Newest First)
 
 | Upload Date | Wiki Page | Stream Title |
 | :---: | :--- | :--- |
+| `2026-11-30` | [[stream-asm-lj9ydl8]] | Stream AsM-Lj9yDL8 — ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส |
+| `2026-11-29` | [[stream-sxlnd2ovv0k]] | Stream SxLnD2ovV0k — ปู่โบ๊ต ลองเล่น DIGIMON ALYSION (เกมการ์ด Digimon, เปิดซอง, จัดเด็ค, Ranked) |
+| `2026-11-28` | [[stream-dususlkj_ws]] | Stream dUsUsLKj_Ws — ไปเรื่อย ไม่มีแผน Ver. ดราม่า พากย์น้าต๋อย, เกม AI เถื่อน GTA VI, รสนิยม เด็ก BA, เกมจำลอง ร้านคอม |
 | `2026-11-27` | [[stream-_jqjve5albg]] | Stream _jQjve5alBg — พอเพียง ใน Family Time |
 | `2026-11-26` | [[stream-r9h_wkty-b8]] | Stream R9h_wKty-B8 — ปู่โบ๊ต ลองเล่น Azur Promilia |
 | `2026-11-26` | [[stream-alk-cfk3sbw]] | Stream ALK-CfK3Sbw — เกิดอะไรขึ้นกับ Schemacraft ? |

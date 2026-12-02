@@ -1,7 +1,7 @@
 ---
 title: "Grand Theft Auto VI (GTA 6)"
 category: "game"
-updated: "2026-11-24"
+updated: "2026-12-01"
 tags: ["game", "rockstar", "gta-6", "aaa", "open-world", "goty"]
 sources:
   [
@@ -29,11 +29,14 @@ sources:
     "[[stream-f_p0qclmfzi]]",
     "[[stream-soc6jzfd_j8]]",
     "[[stream-7tpofoiphog]]",
+    "[[stream-asm-lj9ydl8]]",
   ]
 status: "active"
 ---
 
 # Grand Theft Auto VI (GTA 6)
+
+> **Visual Signature:** **Art:** Photorealistic sun-drenched Vice City (Miami-inspired) modern open-world beaches, highways, neon clubs, Lucia/Jason dual protagonists | **HUD:** Third-person Rockstar open-world camera, corner minimap, wanted stars & weapon wheel | **Trap:** Not *Cyberpunk 2077* first-person sci-fi Night City or *Roblox* blocky/FiveM roleplay.
 
 ## Overview
 
@@ -83,3 +86,4 @@ status: "active"
 - **2026-11-21** — [[stream-f_p0qclmfzi]]: ถกกระแสคะแนนรีวิว GTA 6 ที่แตกเป็นสองฝั่งและกระแสความนิยมตัวละคร *Mandy* (`00:10:48`, `03:02:25`).
 - **2026-11-22** — [[stream-soc6jzfd_j8]]: ถกสงครามรีวิวบอมระหว่าง GTA 6 กับ *Zelda: Ocarina of Time* ([[zelda]]), ตีแผ่ประเด็น 30 FPS เทียบ [[cyberpunk]], และเทียบกระแส *Ananta* (`04:27:53`–`04:39:14`).
 - **2026-11-23** — [[stream-7tpofoiphog]]: เฉยเมยการปั่นคะแนนรีวิวบอมบน Metacritic พร้อมเตือนภัยลิขสิทธิ์เพลงและไวรัสจากไฟล์หลุด PC (`02:06:34`, `02:34:45`).
+- **2026-11-30** — [[stream-asm-lj9ydl8]]: ถกความสมจริงของ GTA 6 และผลกระทบจากโหมดออนไลน์ (`04:32:59`). *(หมายเหตุ: `06:17:02` ในไฟล์เดิมที่ระบุ GTA 6 คือความคลาดเคลื่อนของ ASR; เสียงจริงใน `chunk_167` คือ *Star Wars: Starfighter*)*

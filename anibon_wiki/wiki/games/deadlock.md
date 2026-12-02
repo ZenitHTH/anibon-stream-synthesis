@@ -1,11 +1,12 @@
 ---
 title: "Deadlock (เดดล็อก)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-01"
 tags: ["game", "valve", "deadlock", "moba", "hero-shooter", "pvp", "pc"]
 sources:
   [
     "[[stream-biowg1rscku]]",
+    "[[stream-gpn1xljs72m]]",
     "[[stream-ymfjdsqwk6i]]",
     "[[stream-jjlklxm2mwq]]",
     "[[stream-fc1vgf4l-q0]]",
@@ -23,11 +24,14 @@ sources:
     "[[stream-l00khggzmig]]",
     "[[stream-pn-9jhuiq60]]",
     "[[stream-b6dg3jk6yjg]]",
+    "[[stream-asm-lj9ydl8]]",
   ]
 status: "active"
 ---
 
 # Deadlock (เดดล็อก)
+
+> **Visual Signature:** **Art:** Stylized 1940s occult-noir 3D TPS in brick streets with overhead ziplines | **HUD:** Center reticle/ammo arc, bottom-left hero abilities, bottom-right minimap, top lane/Souls counter | **Trap:** Not top-down *Eternal Return*; confirm 3D ziplines.
 
 ## Overview
 
@@ -47,6 +51,7 @@ status: "active"
 ## Chronological Stream History
 
 - **2026-02-27** — [[stream-biowg1rscku]]: สลับจาก *Marathon* มาเล่น *Deadlock* กับเพื่อน แนะนำฮีโร่เริ่มต้น เทียบกับ *Dota 2* และชี้ว่าเกมรองรับภาษาไทย (`07:45:00`–`09:14:00`).
+- **2026-06-21** — [[stream-gpn1xljs72m]]: รอ Valve เปิดตัว *Deadlock* เต็มรูปแบบพร้อมวิจารณ์ปัญหาผู้เล่นจีนข้ามโซนในเกมออนไลน์ (`02:51:00`–`02:58:04`).
 - **2026-07-07** — [[stream-ymfjdsqwk6i]]: อัปเดตข่าวสารและวิเคราะห์เกมประจำสัปดาห์รวมถึง *Deadlock* (`00:09:32`).
 - **2026-08-23** — [[stream-jjlklxm2mwq]]: บ่น Valve กั๊กเปิดตัว *Deadlock* ทั้งที่มีงานแข่งใหญ่ (`01:36:03`).
 - **2026-09-23** — [[stream-fc1vgf4l-q0]]: เม้าท์มอยตลาดเกม MOBA ซบเซาและ *Deadlock* ที่เงียบไร้การอัปเดต (`03:04:34`).
@@ -64,3 +69,4 @@ status: "active"
 - **2026-10-28** — [[stream-l00khggzmig]]: เม้าท์มอยมีมใน *Deadlock* เทียบความรู้สึกการเล่น [[minecraft]] (`04:56:09`).
 - **2026-11-06** — [[stream-pn-9jhuiq60]]: เจาะลึกการปรับระบบ Rank ของ *Deadlock* เพื่อดึงดูดผู้เล่นใหม่ (`00:22:31`).
 - **2026-11-17** — [[stream-b6dg3jk6yjg]]: อัปเดตข่าวการพัฒนา *Deadlock* ท่ามกลางกระแสเกมมือถือเงียบเหงา (`09:02:45`).
+- **2026-11-30** — [[stream-asm-lj9ydl8]]: เล่าความฝันอยากร่วมงานกับ [[project-moon]] และ Valve / *Deadlock* (`04:35:46`–`04:40:52`).

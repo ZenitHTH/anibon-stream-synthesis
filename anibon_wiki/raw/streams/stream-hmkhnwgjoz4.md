@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: HmkHNwGJoz4
 - Title: 📌 ส่วนที่ 1: เริ่มต้นการเดินทาง
 - Upload Date: 2026-06-29
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_HmkHNwGJoz4.md`
 - YouTube: `https://www.youtube.com/watch?v=HmkHNwGJoz4`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: paWm7YVXjUg
 - Title: VLOG - พา Weeb ปู่โบ๊ต มาเปิดโลกของความเป็น ญี่ปุ่น ในงาน NIPPON HAKU BANGKOK 2026
 - Upload Date: 2026-08-29
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_paWm7YVXjUg.md`
 - YouTube: `https://www.youtube.com/watch?v=paWm7YVXjUg`
 

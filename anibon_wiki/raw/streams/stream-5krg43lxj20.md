@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 5KRg43LXj20
 - Title: LIVE Reaction - Bleach: TYBW - The Calamity | ANIBON
 - Upload Date: 2026-08-01
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_5KRg43LXj20.md`
 - YouTube: `https://www.youtube.com/watch?v=5KRg43LXj20`
 

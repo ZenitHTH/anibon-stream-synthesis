@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: pY_CL9RNIEM
 - Title: ไปเรื่อย ไม่มีแผน Ver. ดราม่า โดม ปกรณ์ ลัม , งาน Comiket 107 , ฉลองปีใหม่ กับ Zenless Zone Zero 2.5 | ANIBON
 - Upload Date: 2025-12-30
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_pY_CL9RNIEM.md`
 - YouTube: `https://www.youtube.com/watch?v=pY_CL9RNIEM`
 

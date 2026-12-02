@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 00z94nk_7Ok
 - Title: ทำนา 🧑🏻‍🌾 ฟาร์มทุกอย่าง 🌾 กับ Zenless Zone Zero | ANIBON
 - Upload Date: 2026-06-20
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_00z94nk_7Ok.md`
 - YouTube: `https://www.youtube.com/watch?v=00z94nk_7Ok`
 

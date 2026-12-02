@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: NJn2zwnDkeU
 - Title: Pu Boat Live Chat Stream | ANIBON
 - Upload Date: 2026-08-03
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_NJn2zwnDkeU.md`
 - YouTube: `https://www.youtube.com/watch?v=NJn2zwnDkeU`
 

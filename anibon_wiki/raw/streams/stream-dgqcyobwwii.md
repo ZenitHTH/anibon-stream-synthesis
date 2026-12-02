@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: dgqcYOBwwII
 - Title: 📌 ส่วนที่ 1: โบ๊ทเริ่มสตรีมโปเกมอนพาร์ท 2 สำรวจเมืองนิบิ และท้าดวลสัญจรข้างทาง (ตอนที่ 1/2)
 - Upload Date: 2026-06-30
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_dgqcYOBwwII.md`
 - YouTube: `https://www.youtube.com/watch?v=dgqcYOBwwII`
 

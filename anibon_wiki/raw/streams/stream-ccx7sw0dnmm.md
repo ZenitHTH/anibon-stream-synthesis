@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: ccx7Sw0dnmM
 - Title: ปู่โบ๊ต เมานม ในเกม Chaos Zero Nightmare | ANIBON
 - Upload Date: 2026-08-19
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_ccx7Sw0dnmM.md`
 - YouTube: `https://www.youtube.com/watch?v=ccx7Sw0dnmM`
 

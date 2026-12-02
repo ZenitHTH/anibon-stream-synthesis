@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: UZr_UZIyh84
 - Title: 🐀 เปิดตัว โปรเจค Super Hero Time Thailand ! 📢 + Watch Party - Teo #6 - Omegahorn #1 และ Zeztz #47 | ANIBON
 - Upload Date: 2026-08-10
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_UZr_UZIyh84.md`
 - YouTube: `https://www.youtube.com/watch?v=UZr_UZIyh84`
 

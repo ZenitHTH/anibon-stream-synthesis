@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: ojxqOTxpJ-g
 - Title: พูดคุย รีวิว บ่น บทที่ 1 ของ Project R.E.D. 🔴 + Watch Party - Gavan Infinity #23 และ Ultraman Teo #5
 - Upload Date: 2026-08-05
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_ojxqOTxpJ-g.md`
 - YouTube: `https://www.youtube.com/watch?v=ojxqOTxpJ-g`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: FGgSrmSN1-k
 - Title: สตรีม FGO กูดะกูดะ วิเคราะห์ตัวละคร & ลุ้นเปิดกาชา เกนไซ | ANIBON
 - Upload Date: 2025-10-01
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_FGgSrmSN1-k.md`
 - YouTube: `https://www.youtube.com/watch?v=FGgSrmSN1-k`
 

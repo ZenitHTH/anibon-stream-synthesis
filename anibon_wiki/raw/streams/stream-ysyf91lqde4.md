@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: YSyF91LQdE4
 - Title: The Gaze Bearing - วันที่ 3 (จบ) | ANIBON
 - Upload Date: 2026-09-19
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_YSyF91LQdE4.md`
 - YouTube: `https://www.youtube.com/watch?v=YSyF91LQdE4`
 

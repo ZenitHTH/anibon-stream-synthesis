@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: B-Cy_JPZWMU
 - Title: 📌 ส่วนที่ 1: ช่วงพูดคุยเริ่มต้นและอัปเดตข่าวสารของเล่นโทคุซัทสึ (Tokusatsu Toys News - Part 1)
 - Upload Date: 2026-06-29
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_B-Cy_JPZWMU.md`
 - YouTube: `https://www.youtube.com/watch?v=B-Cy_JPZWMU`
 

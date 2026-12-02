@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: IyUfNYbNJzE
 - Title: LIVE ()  -
 - Upload Date: 2025-08-12
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_IyUfNYbNJzE.md`
 - YouTube: `https://www.youtube.com/watch?v=IyUfNYbNJzE`
 

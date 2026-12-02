@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 1-hkcjk6-2Y
 - Title: LIVE 🔴 Reaction - ตอนสุดท้าย ของ Bleach: TYBW - The Calamity รายงานอนิเมะ Fall 2026 Ver. 💀 และ 🍓 | ANIBON
 - Upload Date: 2026-10-26
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_1-hkcjk6-2Y.md`
 - YouTube: `https://www.youtube.com/watch?v=1-hkcjk6-2Y`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: ppMKiMyQEyE
 - Title: ผม (ไม่) 💖 Blue Archive | ANIBON
 - Upload Date: 2026-07-29
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_ppMKiMyQEyE.md`
 - YouTube: `https://www.youtube.com/watch?v=ppMKiMyQEyE`
 

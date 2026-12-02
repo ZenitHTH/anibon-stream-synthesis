@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 2N1CSgu82Do
 - Title: [ไลฟ์สด] เม้าท์มอยข่าวเกม & ลองเดโม Lost Soul Aside | ANIBON
 - Upload Date: 2025-09-02
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_2N1CSgu82Do.md`
 - YouTube: `https://www.youtube.com/watch?v=2N1CSgu82Do`
 

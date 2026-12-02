@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: o_H8stLw-g0
 - Title: ปู่โบ๊ต ลองเล่น Echoes of Aincrad
 - Upload Date: 2026-07-10
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_o_H8stLw-g0.md`
 - YouTube: `https://www.youtube.com/watch?v=o_H8stLw-g0`
 

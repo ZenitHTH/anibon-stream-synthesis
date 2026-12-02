@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 5ZIrXojsj8I
 - Title: เกมที่ผม (แอบ) เกลียดที่สุดในปี 2026 | ANIBON
 - Upload Date: 2026-08-08
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_5ZIrXojsj8I.md`
 - YouTube: `https://www.youtube.com/watch?v=5ZIrXojsj8I`
 

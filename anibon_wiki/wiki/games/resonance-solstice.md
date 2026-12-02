@@ -9,6 +9,8 @@ status: "active"
 
 # Resonance Solstice
 
+> **Visual Signature:** **Art:** Bright 2D anime characters with side-scrolling armored rail-train travel across wasteland tracks and chibi/2D squad combat | **HUD:** Bottom real-time card hand with cost gauge, train speed/route telemetry, and top enemy wave timer | **Trap:** Not *Limbus Company* dark sepia Sin chains, *Chaos Zero Nightmare*, or *Reverse: 1999* vintage British film.
+
 ## Overview & Developer / Canonical Reference
 - **Genre**: Gacha RPG (การ์ด / บริหารรถไฟ-การเดินทาง)
 - **Canonical Reference**: — *(ยังไม่มีไฟล์อ้างอิงเฉพาะใน `skills/anibon-world-identity/references/`)*

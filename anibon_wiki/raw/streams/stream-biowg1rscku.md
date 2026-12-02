@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: BiowG1RscKU
 - Title: ไปเรื่อย มีแต่ข่าวเกม Ver. ครบรอบ 3 ปี ของ Limbus, 30 ปี ของ Pokemon, ลองเล่น Marathon, วัน RE9 | ANIBON
 - Upload Date: 2026-02-27
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_BiowG1RscKU.md`
 - YouTube: `https://www.youtube.com/watch?v=BiowG1RscKU`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: jccaQZ_iNr0
 - Title: อู้ ... รอดู BLEACH ตอนจบ | ANIBON
 - Upload Date: 2026-10-26
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_jccaQZ_iNr0.md`
 - YouTube: `https://www.youtube.com/watch?v=jccaQZ_iNr0`
 

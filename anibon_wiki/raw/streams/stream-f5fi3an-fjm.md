@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: f5FI3An-fJM
 - Title: อย่ากินเกี้ยวในตู้เย็น ค้างไว้ 3 วัน ไม่งั้น ... | ANIBON
 - Upload Date: 2026-08-27
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_f5FI3An-fJM.md`
 - YouTube: `https://www.youtube.com/watch?v=f5FI3An-fJM`
 

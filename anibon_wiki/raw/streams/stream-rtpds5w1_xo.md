@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: Rtpds5W1_Xo
 - Title: คุยข่าวเกม & การเมือง | ANIBON
 - Upload Date: 2026-07-31
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_Rtpds5W1_Xo.md`
 - YouTube: `https://www.youtube.com/watch?v=Rtpds5W1_Xo`
 

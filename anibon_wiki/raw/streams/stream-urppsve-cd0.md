@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: URpPsVE-cd0
 - Title: เหล่าลิ่มผู้ทิ่มแทง 🪡 ในยามตื่นแห่งรุ่งอรุณ ☀️ กับ อีเว้นท์ Walpurgis Night 10th | ANIBON
 - Upload Date: 2026-11-12
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_URpPsVE-cd0.md`
 - YouTube: `https://www.youtube.com/watch?v=URpPsVE-cd0`
 

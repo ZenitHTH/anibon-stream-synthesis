@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: _vTjEK70qm8
 - Title: Pokémon Radical Red / Rogue | ANIBON
 - Upload Date: 2026-08-03
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp__vTjEK70qm8.md`
 - YouTube: `https://www.youtube.com/watch?v=_vTjEK70qm8`
 

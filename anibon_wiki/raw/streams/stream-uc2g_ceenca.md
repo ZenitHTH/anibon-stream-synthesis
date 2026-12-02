@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: uc2G_CEENcA
 - Title: ไปเรื่อย มีอัพเดทใหญ่ Ver. สงคราม Grand Archer, ครบรอบ 9 ปี Project Moon, น้อง Chisa และ Zenless 2.4 | ANIBON
 - Upload Date: 2025-11-14
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_uc2G_CEENcA.md`
 - YouTube: `https://www.youtube.com/watch?v=uc2G_CEENcA`
 

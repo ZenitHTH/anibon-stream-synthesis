@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: JJ2j51qi0ow
 - Title: สัปดาห์นี้ ... พี่เสือเราจะเป็นอะไรไหม ? + Watch Party - Tokusatsu - สัปดาห์ที่ 15 พฤศจิกา 2026 | ANIBON
 - Upload Date: 2026-11-15
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_JJ2j51qi0ow.md`
 - YouTube: `https://www.youtube.com/watch?v=JJ2j51qi0ow`
 

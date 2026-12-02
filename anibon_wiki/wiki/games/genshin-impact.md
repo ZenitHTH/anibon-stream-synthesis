@@ -1,13 +1,15 @@
 ---
 title: "Genshin Impact (เกนชิน)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-11-28"
 tags: ["game", "hoyoverse", "genshin-impact", "gacha", "open-world"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-3_-zytbrnj8]]", "[[stream-xe0ojsyun2a]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-wijzq6dhgte]]", "[[stream-biowg1rscku]]", "[[stream-2curilieeng]]", "[[stream-hcyqx3l3dk0]]", "[[stream-rp8ahwoixti]]", "[[stream-787pxcgt30y]]", "[[stream-2scoaderiu4]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-iqt2r7wa_za]]", "[[stream-vforj0ybxfw]]", "[[stream-6mm49gdpb1a]]", "[[stream-rtpds5w1_xo]]", "[[stream-njn2zwndkeu]]", "[[stream-tarxqe-d4ui]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-bv5ywlad1nc]]", "[[stream-wsonitq1iqm]]", "[[stream-lwuo8q2-2i8]]", "[[stream-htivjfannly]]", "[[stream-s27pvllgbww]]", "[[stream-zznwhgi16so]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-vwu3sjkfx6g]]", "[[stream-a3inbyms-jq]]", "[[stream-pmfdxsv7zca]]", "[[stream-hcygeyr2imk]]", "[[stream-swtn-x-raz4]]", "[[stream-kgu4f_azoxe]]", "[[stream-jduuyrfqwss]]", "[[stream-dhinvifhksq]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-mcpyupv_d_y]]", "[[stream-pn-9jhuiq60]]", "[[stream-0otxy2_ti5u]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-3_-zytbrnj8]]", "[[stream-xe0ojsyun2a]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-wijzq6dhgte]]", "[[stream-biowg1rscku]]", "[[stream-2curilieeng]]", "[[stream-vrypqgcdrje]]", "[[stream-hcyqx3l3dk0]]", "[[stream-rp8ahwoixti]]", "[[stream-z_trtd0budk]]", "[[stream-787pxcgt30y]]", "[[stream-2scoaderiu4]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-iqt2r7wa_za]]", "[[stream-vforj0ybxfw]]", "[[stream-6mm49gdpb1a]]", "[[stream-rtpds5w1_xo]]", "[[stream-njn2zwndkeu]]", "[[stream-tarxqe-d4ui]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-bv5ywlad1nc]]", "[[stream-wsonitq1iqm]]", "[[stream-lwuo8q2-2i8]]", "[[stream-htivjfannly]]", "[[stream-s27pvllgbww]]", "[[stream-zznwhgi16so]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-vwu3sjkfx6g]]", "[[stream-a3inbyms-jq]]", "[[stream-pmfdxsv7zca]]", "[[stream-hcygeyr2imk]]", "[[stream-swtn-x-raz4]]", "[[stream-kgu4f_azoxe]]", "[[stream-jduuyrfqwss]]", "[[stream-dhinvifhksq]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-mcpyupv_d_y]]", "[[stream-pn-9jhuiq60]]", "[[stream-0otxy2_ti5u]]"]
 status: "active"
 ---
 
 # Genshin Impact (เกนชิน)
+
+> **Visual Signature:** **Art:** Bright cel-shaded 3D anime open-world fantasy, vivid elemental VFX | **HUD:** Top-left round minimap, bottom-center HP + curved stamina, right 4-party stack, bottom-right E/Q circles | **Trap:** Not WuWa (muted tone/Forte bar) or Azur Promilia (Kibo pets).
 
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: HoYoverse ([[hoyoverse]])
@@ -45,6 +47,7 @@ status: "active"
 ### 2026-06 – 2026-07 (เปิดตัว Sandrone, บัฟตัวเก่า & ทีเซอร์ Snezhnaya 7.0)
 - **2026-06-18** — [[stream-hcyqx3l3dk0]] (`น้ำเดินเพื่อ Sandrone จัง ~ 😘💖` — *ส่วนที่ 2*)
   - `00:41:13`–`01:37:12` — ส่อง PV แมพดวงจันทร์ (Nod-Krai) และเปิดตัว *ซันโดเน่ (Sandrone)*, อึ้งประกาศบัฟตัวละครเก่าอย่าง *ยาเอะ/ชิชิ*, ส่องสกินฟรี *Charlotte*, วิเคราะห์ว่าจุดเด่นคือสำรวจแมพ 100% และปกป้องสไตล์กราฟิกเกนชิน.
+- **2026-06-23** — [[stream-z_trtd0budk]]: อัปเกรด *Genshin Impact* ขึ้นเทียร์ A (`04:53:15`) และแซวโมเมนต์คู่อัลไฮธัมกับคาเวห์ (`03:54:26`).
 - **2026-07-03** — [[stream-2scoaderiu4]] (*ส่วนที่ 2*), **2026-07-12** — [[stream-xgz6npkvvbm]], **2026-07-20** — [[stream-iqt2r7wa_za]], **2026-07-26** — [[stream-vforj0ybxfw]]
   - `00:45:00`, `00:58:26` (`07-03`) — วิเคราะห์ *Transcendence Trailer* ของเมือง Snezhnaya และอันดับรายได้.
   - `02:59:02`, `04:22:43` (`07-12`) — เทียบแนวทางพัฒนา WuWa vs Genshin และคุยเรื่องฟอนต์ภาษาไทย.

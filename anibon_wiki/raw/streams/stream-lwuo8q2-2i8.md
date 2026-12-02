@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: lwuO8Q2-2I8
 - Title: ปู่โบ๊ต ติดเกม Zelda: Breath of the Wild | ANIBON
 - Upload Date: 2026-08-28
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_lwuO8Q2-2I8.md`
 - YouTube: `https://www.youtube.com/watch?v=lwuO8Q2-2I8`
 

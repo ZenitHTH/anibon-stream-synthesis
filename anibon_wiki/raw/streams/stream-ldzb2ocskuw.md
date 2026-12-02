@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: Ldzb2OcsKuw
 - Title: มากินไอติมพี่โต๊ะ 🥺🍦 อัลตร้าสมูทททททท ที่ ICONSIAM | ANIBON
 - Upload Date: 2026-07-27
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_Ldzb2OcsKuw.md`
 - YouTube: `https://www.youtube.com/watch?v=Ldzb2OcsKuw`
 

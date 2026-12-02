@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 7-4jZPB0NOk
 - Title: ไปเรื่อย ไม่มีแผน Ver. ไม่ได้เตรียมหัวข้อ
 - Upload Date: 2025-11-13
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_7-4jZPB0NOk.md`
 - YouTube: `https://www.youtube.com/watch?v=7-4jZPB0NOk`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: D3XGEr7AdEA
 - Title: 📌 ส่วนที่ 1 — รีแอค Bleach TYBW The Calamity วิเคราะห์ Hell Arc Pierrot โปรดักชัน
 - Upload Date: 2026-07-25
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_D3XGEr7AdEA.md`
 - YouTube: `https://www.youtube.com/watch?v=D3XGEr7AdEA`
 

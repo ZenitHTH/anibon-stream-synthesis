@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: XEOPUvpRw60
 - Title: วันสุดท้าย ของ ปู่โบ๊ต ในเกม Phantom Blade Zero | ANIBON
 - Upload Date: 2026-11-08
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_XEOPUvpRw60.md`
 - YouTube: `https://www.youtube.com/watch?v=XEOPUvpRw60`
 

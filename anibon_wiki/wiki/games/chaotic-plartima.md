@@ -9,6 +9,8 @@ status: "active"
 
 # Chaotic Plartima (เคออติก พาร์ทิม่า)
 
+> **Visual Signature:** **Art:** Cute squishy-cheek chibi 2D/2.5D anime sprites in pastel sci-fi spaceship dome & futuristic stages (Epid Games style) | **HUD:** 5-character squad slots, idle/auto-battle timers, and dome-base management buttons | **Trap:** Not *Trickcal Revive* medieval fantasy or *Nikke* vertical cover-shooter aim.
+
 ## Overview & Developer / Canonical Reference
 - **Developer**: Epid Games (ผู้สร้าง *Trickcal Revive* / เกมแก้มย้วย)
 - **Canonical Reference**: — *(ยังไม่มีไฟล์อ้างอิงเฉพาะใน `skills/anibon-world-identity/references/`)*

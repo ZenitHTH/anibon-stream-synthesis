@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: l8ZEsf2u_EQ
 - Title: ทำไม ผมถึงเลิกเล่น Phantom Blade Zero ? | ANIBON
 - Upload Date: 2026-11-03
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_l8ZEsf2u_EQ.md`
 - YouTube: `https://www.youtube.com/watch?v=l8ZEsf2u_EQ`
 

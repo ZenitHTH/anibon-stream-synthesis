@@ -9,6 +9,8 @@ status: "active"
 
 # Goddess of Victory: Nikke (นิกเกะ)
 
+> **Visual Signature:** **Art:** Tactical military sci-fi UI with Live2D over-the-shoulder cover rail-shooting & jiggle physics | **HUD:** Bottom 5 Nikke portraits (Burst I/II/III), center crosshair & right Burst gauge | **Trap:** Not Blue Archive (chibi top-down squad) or ZZZ (3D melee action).
+
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: Shift Up / Level Infinite
 - **Genre**: Third-person Shooting Gacha RPG

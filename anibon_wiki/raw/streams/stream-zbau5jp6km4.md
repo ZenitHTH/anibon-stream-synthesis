@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: zbAu5JP6Km4
 - Title: LIVE 🔴 Reaction - ตอนที่ 6 ของ Bleach: TYBW - The Calamity - รายงานอนิเมะ Summer 2026 Ver. จุดจบ ⚫ | ANIBON
 - Upload Date: 2026-08-29
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_zbAu5JP6Km4.md`
 - YouTube: `https://www.youtube.com/watch?v=zbAu5JP6Km4`
 

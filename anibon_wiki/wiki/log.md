@@ -99,3 +99,20 @@
 - Created [[stream-_jqjve5albg]], [[code-change-auto-lyrics-and-music-tags-2026-11-29]], and [[auto-lyrics-and-music-pipeline]] (documenting `b74d399`–`5196233`, `[Music]` milestone handling, and Option A `MossFormer2_SS_16K` vs. Option B `ERes2Net` separation benchmarks).
 - Updated [[variety-and-indie-games]], [[vlogs-hardware-and-personal-life]], [[prep-first-full-context-48k]], and [[overview]] (`225 -> 226` streams, `17 -> 18` engineering docs).
 - Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint` clean.
+
+## [2026-11-30] ingest | Stream `dUsUsLKj_Ws` (PC Store Together, น้าต๋อย, GTA VI AI) (226 -> 227)
+- Acquired `~/youtube_dUsUsLKj_Ws_workspace` → `raw/streams/stream-dususlkj_ws.md` and created [[stream-dususlkj_ws]] (`2026-11-28`, `82` curated stamps across `7` parts).
+- Scaffolded `skills/anibon-world-identity/references/PC_Store_Together.md` (+ `INDEX.md`) and cleaned `resources/garbled_replacements.json` (`Mega Clever`, `Nozomi`).
+- Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint` clean.
+
+## [2026-11-30] ingest | Stream `SxLnD2ovV0k` (Digimon Alysion) (227 -> 228)
+- Acquired `~/youtube_SxLnD2ovV0k_workspace` → `raw/streams/stream-sxlnd2ovv0k.md` and created [[stream-sxlnd2ovv0k]] (`2026-11-29`, `56` curated stamps across `5` parts) and [[digimon-alysion]].
+- Scaffolded `skills/anibon-world-identity/references/Digimon_Alysion.md` (+ `INDEX.md`); updated [[variety-and-indie-games]] and [[overview]] (`226 -> 228` streams; overview was one behind after `dUsUsLKj_Ws`).
+- Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint`.
+
+## [2026-12-01] ingest | Stream `AsM-Lj9yDL8` (ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส) (228 -> 229)
+- Acquired `~/youtube_AsM-Lj9yDL8_workspace` → `raw/streams/stream-asm-lj9ydl8.md` and created [[stream-asm-lj9ydl8]] (`2026-11-30`, `67` curated stamps across `6` parts covering Thai Pokémon influencer *Celebi/Shaymin* drama, Limbus Company *Schemacraft / E.G.O Synergy* & *The Head / The City* lore, *Digimon Alysion*, and *Yu-Gi-Oh! Master Duel*).
+- Updated `15` wiki pages: [[pokemon]], [[limbus-company]], [[digimon-alysion]], [[arknights]], [[deadlock]], [[roblox]], [[variety-and-indie-games]], [[fate-grand-order]], [[honkai-star-rail]], [[gta-6]], [[project-moon]], [[gacha-business-and-endgame-philosophy]], [[anime-manga-cinema]], [[vlogs-hardware-and-personal-life]], [[thai-politics-and-economy]], plus [[overview]] (`228 -> 229` streams); enforced `masking-royal-news` on `06:10:46` in `raw/streams/stream-asm-lj9ydl8.md`.
+- Updated knowledge base: `skills/anibon-world-identity/references/Limbus_Company.md` (`AsM-Lj9yDL8` Schemacraft E.G.O Synergy & The Head theories), `Digimon_Alysion.md` (`Daemon` / `AsM-Lj9yDL8`), `Pokemon_Names.md` (`Celebi` / `Shaymin` + `AsM-Lj9yDL8` drama), `The_Game_Awards_2026.md` (`Players' Voice`), `Heaven_Burns_Red.md` (`Heaven Ber` / `พี่เวบ` + `INDEX.md`), `resources/knowledge.json` (`1,018` entries), `resources/garbled_replacements.json` (`2,410` mappings), and hardened `lib/process/prompts.py` (`มาโฮโย` vs `miHoYo/HSR`, `Heaven Burns Red` vs `FGO`).
+- Fixed ASR-misattributed lines in `~/youtube_AsM-Lj9yDL8_workspace/{anibon_timestamps.md,all_timestamps.txt}`, re-acquired `raw/streams/stream-asm-lj9ydl8.md`, and aligned `[[stream-asm-lj9ydl8]]`, `[[fate-grand-order]]`, `[[honkai-star-rail]]`, `[[gta-6]]`, `[[limbus-company]]`, `[[variety-and-indie-games]]`, and `[[anime-manga-cinema]]`.
+- Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint`.

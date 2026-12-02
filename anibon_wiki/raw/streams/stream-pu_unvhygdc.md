@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: PU_UnVhYGDc
 - Title: PV ใหม่ My-Th และ เตรียมพร้อม Omegahorn 🦖 + Watch Party - Teo #3 - Gavan Infinity #21 และ Zeztz #44
 - Upload Date: 2026-07-20
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_PU_UnVhYGDc.md`
 - YouTube: `https://www.youtube.com/watch?v=PU_UnVhYGDc`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: UXCOrugvKBE
 - Title: สัปดาห์นี้ พักผ่อนชิวๆ จริงๆ ใช่ม่ะ ... ? + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 11 ตุลาคม 2026 | ANIBON
 - Upload Date: 2026-10-11
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_UXCOrugvKBE.md`
 - YouTube: `https://www.youtube.com/watch?v=UXCOrugvKBE`
 

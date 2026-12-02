@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: spc1U4mdnFc
 - Title: พูดคุย/รีวิว หลังดูจบ Godzilla Minus Zero + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 9 พฤศจิกา 2026 | ANIBON
 - Upload Date: 2026-11-09
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_spc1U4mdnFc.md`
 - YouTube: `https://www.youtube.com/watch?v=spc1U4mdnFc`
 

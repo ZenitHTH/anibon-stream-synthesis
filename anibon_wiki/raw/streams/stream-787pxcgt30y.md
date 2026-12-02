@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 787PXCGt30Y
 - Title: 📌 โดดเข้าเรียน: เริ่มสตรีม, สภาพอากาศ, โค้งสุดท้ายและการจัดการเลือกตั้งของ กกต. - Part 1
 - Upload Date: 2026-06-28
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_787PXCGt30Y.md`
 - YouTube: `https://www.youtube.com/watch?v=787PXCGt30Y`
 

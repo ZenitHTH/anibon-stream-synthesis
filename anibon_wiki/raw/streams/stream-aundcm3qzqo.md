@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: aUNdcM3QZqo
 - Title: 📌 ส่วนที่ 1: Boat ถกราคา Endless Ragnarok. ส่องเมนูไทย. ลอง Rogue-lite Rosetta. ซ้อม Maglielle อัปทักษะอาวุธ.
 - Upload Date: 2026-07-09
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_aUNdcM3QZqo.md`
 - YouTube: `https://www.youtube.com/watch?v=aUNdcM3QZqo`
 

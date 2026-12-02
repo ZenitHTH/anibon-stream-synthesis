@@ -1,9 +1,9 @@
 ---
 title: "Kamen Rider Zeztz (มาสค์ไรเดอร์ เซสซึ)"
 category: "entity"
-updated: "2026-11-21"
+updated: "2026-11-25"
 tags: ["entity", "tokusatsu", "kamen-rider", "zeztz", "watch-party"]
-sources: ["[[stream-w8vufeulgqi]]", "[[stream-rp8ahwoixti]]", "[[stream-ueqoifssy2y]]", "[[stream-pu_unvhygdc]]", "[[stream-6mm49gdpb1a]]", "[[stream-ox-pnz84mc8]]", "[[stream-uzr_uziyh84]]", "[[stream-ueq_vpkzk4c]]", "[[stream-ayykwvskysi]]", "[[stream-spc1u4mdnfc]]"]
+sources: ["[[stream-w8vufeulgqi]]", "[[stream-rp8ahwoixti]]", "[[stream-ueqoifssy2y]]", "[[stream-pu_unvhygdc]]", "[[stream-6mm49gdpb1a]]", "[[stream-ox-pnz84mc8]]", "[[stream-uzr_uziyh84]]", "[[stream-ueq_vpkzk4c]]", "[[stream-gkut2ek_4gy]]", "[[stream-ayykwvskysi]]", "[[stream-spc1u4mdnfc]]"]
 status: "active"
 ---
 
@@ -26,5 +26,6 @@ status: "active"
 - **2026-08-04 — [[stream-ox-pnz84mc8]] (`00:33:21`–`01:03:13`)**: Watch Party ตอนที่ 46 ช่วงบากู exDream ไล่ตามเนมุที่ถูกลักพาตัวเรียกค่าไถ่ และถกโครงสร้างความยาวซีรีส์ 50 ตอน.
 - **2026-08-10 — [[stream-uzr_uziyh84]] (`01:15:17`, `02:07:46`–`02:44:07`, `04:36:26`, `04:41:41`)**: Watch Party ตอนที่ 47 วิจารณ์บทต่อสู้และสเกลพลังที่ขัดใจ พร้อมอ่านแชทถกทฤษฎีบากุสับสนโลกจริงกับโลกฝัน.
 - **2026-08-18 — [[stream-ueq_vpkzk4c]] (`01:31:11`–`02:44:07`)**: Watch Party ตอนที่ 48 เนมุสละชีพรวมร่างบอส สับยับร่าง Ex-Dream ที่พลังแก้ฝันโกงเกินเทียบ Geats IX และชี้ว่า Catastrophe ควรเป็นบอสใหญ่คู่ปรับมากกว่า Oblivion.
+- **2026-08-24 — [[stream-gkut2ek_4gy]] (`01:28:00`–`02:14:12`, `03:01:20`)**: Watch Party ตอนที่ 49 (รองสุดท้าย) สับบทปิดฉาก *Phantom* กับ *The Lady* ห้วนเพื่อปั้น *Oblivion*, ส่องตัวอย่าง EP 50 *Last Mission* (*Heart of Impact*, เงา *Agent 8*), วิเคราะห์การแบ่ง 4 Arc ของยูยะ และขำดราม่ายอดวิว Bilibili จีน 100 ล้าน.
 - **2026-09-01 — [[stream-ayykwvskysi]] (`00:08:04`–`02:48:30`)**: Watch Party ตอนจบ Final Episode อึ้งฉากจบบากุตื่นจากโลกฝัน สับยับบทยูยะที่ทิ้งกิมมิกสายลับและกั๊กปมบังคับดูมูฟวี่ *Farewell Mission* พร้อมรีวิวคะแนนรวมและข่าว P-Bandai.
 - **2026-11-09 — [[stream-spc1u4mdnfc]] (`06:27:02`)**: แนะนำโปรโมชั่นตั๋วหนังแจกการ์ด *Cardfight!! Vanguard x Masked Rider ZEZTZ: Farewell Mission*.

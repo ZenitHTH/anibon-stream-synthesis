@@ -14,6 +14,8 @@ status: "active"
 
 # Heartopia (ฮาร์โทเปีย) & Cozy/Life Simulation Games
 
+> **Visual Signature:** **Art:** Cozy pastel 3D chibi-anime life-sim town with soft lighting and rounded cottages | **HUD:** Minimal mobile/PC casual overlay with top-left map/profile and bottom-right tool/hobby buttons | **Trap:** Animal Crossing or The Sims — distinct tall chibi proportions, Birdland town, and mobile-style action wheel.
+
 ## Overview
 
 **Heartopia** (ฮาร์โทเปีย / 心动小镇 พัฒนาและให้บริการโดย XD Entertainment) เป็นเกม Cozy Life Simulation ที่ `ปู่โบ๊ต` เปิดซิงลองเล่นในเดือนมกราคม 2026 ด้วยคอนเซปต์สร้าง "ชุมชนพอเพียง" พร้อมเทียบกับ [[the-sims]] และใช้เป็นต้นแบบอ้างอิงเมื่อเกมใหม่ๆ เปิดตัวแนวโคซี่ (เช่น *Petit Planet* ของ [[hoyoverse]]) นอกจากนี้ในหมวดเกมจำลองชีวิตและสังคมยังครอบคลุมถึง *The Lands* เกมจำลองการเมืองไทย Open World RPG ฝีมือคนไทยที่ `ปู่โบ๊ต` ลองสวมบทนายกฯ ในเดือนตุลาคม 2026 ด้วย

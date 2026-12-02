@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: nb5dDz5xFsE
 - Title: ใช้งาน ออก้า 😩 ฟาร์มเนื้อเรื่อง FGO ก่อนอีเว้นท์ว่ายน้ำ 🧑🏻‍🌾 | ANIBON
 - Upload Date: 2026-08-11
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_nb5dDz5xFsE.md`
 - YouTube: `https://www.youtube.com/watch?v=nb5dDz5xFsE`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: hCpy_JPTzdo
 - Title: ไปเรื่อย ไม่มีแผน Ver. Worlds 2025
 - Upload Date: 2025-11-09
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_hCpy_JPTzdo.md`
 - YouTube: `https://www.youtube.com/watch?v=hCpy_JPTzdo`
 

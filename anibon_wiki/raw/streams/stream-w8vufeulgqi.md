@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: w8VUFEulgqI
 - Title: ผมได้ข่าวมาว่า ร่างสุดยอด ของ Zeztz ประกาศแล้วเหรอ ?! 😱  + Watch Party : Kamen Rider Zeztz ตอนที่ 31
 - Upload Date: 2026-04-23
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_w8VUFEulgqI.md`
 - YouTube: `https://www.youtube.com/watch?v=w8VUFEulgqI`
 

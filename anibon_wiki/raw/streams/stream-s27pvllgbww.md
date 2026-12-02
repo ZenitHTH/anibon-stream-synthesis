@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: S27PVLlgBww
 - Title: ไปเรื่อย ไม่มีแผน Ver. วันแห่ง Zelda | ANIBON
 - Upload Date: 2026-09-08
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_S27PVLlgBww.md`
 - YouTube: `https://www.youtube.com/watch?v=S27PVLlgBww`
 

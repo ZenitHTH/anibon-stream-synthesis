@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: s-gq6duU0vs
 - Title: ปู่โบ๊ต เริ่ม GIT GUD ใน Phantom Blade Zero - #5 | ANIBON
 - Upload Date: 2026-11-07
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_s-gq6duU0vs.md`
 - YouTube: `https://www.youtube.com/watch?v=s-gq6duU0vs`
 

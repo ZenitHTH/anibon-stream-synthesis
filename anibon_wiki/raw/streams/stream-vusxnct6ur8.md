@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: vuSXNcT6uR8
 - Title: Gamescom 2024 Recap | ANIBON
 - Upload Date: 2026-08-25
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_vuSXNcT6uR8.md`
 - YouTube: `https://www.youtube.com/watch?v=vuSXNcT6uR8`
 

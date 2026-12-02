@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: gojI7K_j8cI
 - Title: ไปเรื่อย เปื่อยในวันเที่ยว Ver. ส่องงาน CES 2026, ปิดฉาก Umigari, สร้างกองทัพแมว ใน Mewgenics
 - Upload Date: 2026-02-17
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_gojI7K_j8cI.md`
 - YouTube: `https://www.youtube.com/watch?v=gojI7K_j8cI`
 

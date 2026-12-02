@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: JjLkLxM2mWQ
 - Title: พักผ่อน เล่นเกม ดราม่า อ่านข่าว | ANIBON
 - Upload Date: 2026-08-23
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_JjLkLxM2mWQ.md`
 - YouTube: `https://www.youtube.com/watch?v=JjLkLxM2mWQ`
 

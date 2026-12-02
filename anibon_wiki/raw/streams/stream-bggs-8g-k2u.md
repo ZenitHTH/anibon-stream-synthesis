@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: BggS-8G-k2U
 - Title: 📌 ส่วนที่ 1: พาร์ท 1: ปราบยักษ์แดง และสู้กับยอดนินจาฟุคุโร่และนักรบสงฆ์
 - Upload Date: 2026-07-16
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_BggS-8G-k2U.md`
 - YouTube: `https://www.youtube.com/watch?v=BggS-8G-k2U`
 

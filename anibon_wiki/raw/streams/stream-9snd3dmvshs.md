@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 9snd3dMVshs
 - Title: ปู่โบ๊ต ลองเล่น Fire Emblem: Three Houses | ANIBON
 - Upload Date: 2026-11-15
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_9snd3dMVshs.md`
 - YouTube: `https://www.youtube.com/watch?v=9snd3dMVshs`
 

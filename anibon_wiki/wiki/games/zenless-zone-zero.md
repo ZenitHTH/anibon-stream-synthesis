@@ -1,13 +1,15 @@
 ---
 title: "Zenless Zone Zero (ZZZ)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-11-28"
 tags: ["game", "hoyoverse", "zzz", "gacha", "action"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-chdc68bjnno]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-py_cl9rniem]]", "[[stream-brkwd55okik]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-8x6hbiqqs3i]]", "[[stream-xgz6npkvvbm]]", "[[stream-s7zu1xllxb8]]", "[[stream-kcfkhrhqfva]]", "[[stream-rtpds5w1_xo]]", "[[stream-njn2zwndkeu]]", "[[stream-ox-pnz84mc8]]", "[[stream-w0bmqwlx4z4]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ag__-wh2uai]]", "[[stream-lwuo8q2-2i8]]", "[[stream-s27pvllgbww]]", "[[stream-w854zl46pla]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-pmfdxsv7zca]]", "[[stream-swtn-x-raz4]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-d0bhzy-ze2o]]", "[[stream-9r1buaxxkh4]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-chdc68bjnno]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-py_cl9rniem]]", "[[stream-brkwd55okik]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-z_trtd0budk]]", "[[stream-8x6hbiqqs3i]]", "[[stream-xgz6npkvvbm]]", "[[stream-s7zu1xllxb8]]", "[[stream-kcfkhrhqfva]]", "[[stream-rtpds5w1_xo]]", "[[stream-njn2zwndkeu]]", "[[stream-ox-pnz84mc8]]", "[[stream-w0bmqwlx4z4]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ag__-wh2uai]]", "[[stream-lwuo8q2-2i8]]", "[[stream-s27pvllgbww]]", "[[stream-w854zl46pla]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-pmfdxsv7zca]]", "[[stream-swtn-x-raz4]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-d0bhzy-ze2o]]", "[[stream-9r1buaxxkh4]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]"]
 status: "active"
 ---
 
 # Zenless Zone Zero (ZZZ)
+
+> **Visual Signature:** **Art:** High-contrast urban retro-tech 3D anime, comic-panel cutscenes & CRT/VHS flair | **HUD:** Top-left 3-agent HP/Energy/Decibel meter (3000 max), bottom-right Attack/Dodge/EX-Special buttons & Bangboo chain | **Trap:** Not HSR (turn order bar) or WuWa (open world).
 
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: HoYoverse ([[hoyoverse]])
@@ -48,6 +50,10 @@ status: "active"
   - `04:42:05`–`05:51:04` — ส่องสกิน *Rina*, ทดลองเล่น *Burnice*, ลุย Shiyu Defense ด้วยทีม *Jane Doe*, และวิเคราะห์ระบบ Decibel.
 - **2026-06-20** — [[stream-00z94nk_7ok]] (`ทำนา 🧑🏻‍🌾 ฟาร์มทุกอย่าง 🌾 กับ Zenless Zone Zero` — *ส่วนที่ 1–7*)
   - `00:00:00`–`03:37:06` — ฟาร์ม ZZZ ทั้งวัน, วางแผนกด *Velina & Norma*, ทดสอบ [[sunbringer]], วิเคราะห์คิต M2 และเมต้า Anomaly, ยอดตู้ *Billy* ขายต่ำสุด, ฟาร์มปลดไพรอส M2, ขอโทษที่เคยแซะโหมดทีวีเกินไป, ยก ZZZ หรูที่สุดใน HoYo, และบ่น [[miyabi]] M0 ระหว่างสู้หอจำลอง.
+- **2026-06-21** — [[stream-gpn1xljs72m]] (*ส่วนที่ 2*)
+  - `01:56:08`–`02:35:03` — ถกดราม่าเกมสายกูน ZZZ กับกลยุทธ์ขายสกินคู่เนื้อเรื่องและปมเทียบผมชมพู *เรมิเอล (Remielle)* กับ *เอลิเซีย (Elysia)*, ก่อนลุยโหมด *Deadly Assault* ด้วยทีม [[miyabi]] + *Yanagi* + *Astra Yao* สนุกกับจังหวะแพรี่สวนบอสและจบด่าน 14,000 แต้มควบคู่แซวกระแสปั่นยอดของ *NTE*.
+- **2026-06-23** — [[stream-z_trtd0budk]] (*ส่วนที่ 4 & 6*)
+  - `03:26:25`, `05:30:41`–`06:08:27` — ชมระบบมินิเกมใน ZZZ ว่าสร้างสรรค์กว่ารางดาว, ก่อนสลับเข้าลง *Hollow Zero* เก็บ Resonium พร้อมพูดคุยชีวิตส่วนตัวและเรื่องอาหารการกิน.
 - **2026-07-08** — [[stream-8x6hbiqqs3i]], **2026-07-12** — [[stream-xgz6npkvvbm]], **2026-07-17** — [[stream-s7zu1xllxb8]], **2026-07-25** — [[stream-kcfkhrhqfva]], **2026-07-31** — [[stream-rtpds5w1_xo]]
   - `00:56:25` (`07-12`) — เทียบระบบ Combat ของ ZZZ กับ [[wuthering-waves]].
   - `00:34:00`–`02:11:00` (`07-17`) — วิเคราะห์ไลฟ์สตรีม ZZZ เวอร์ชัน 3.1 และของแจก.

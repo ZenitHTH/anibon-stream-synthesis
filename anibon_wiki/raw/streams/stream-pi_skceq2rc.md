@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: pi_SkCeq2rc
 - Title: LIVE 🔴 Reaction - ตอนที่ 4 ของ Bleach: TYBW - The Calamity - รายงานอนิเมะ Summer 2026 Ver. ยักษ์ 👹 | ANIBON
 - Upload Date: 2026-08-16
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_pi_SkCeq2rc.md`
 - YouTube: `https://www.youtube.com/watch?v=pi_SkCeq2rc`
 

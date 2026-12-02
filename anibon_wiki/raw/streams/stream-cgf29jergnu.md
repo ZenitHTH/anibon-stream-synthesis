@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: cGF29JeRgNU
 - Title: ไปเรื่อย ไม่มีแผน Ver. เลิกติดป่า แล้วอัพเดทข่าว
 - Upload Date: 2026-01-12
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_cGF29JeRgNU.md`
 - YouTube: `https://www.youtube.com/watch?v=cGF29JeRgNU`
 

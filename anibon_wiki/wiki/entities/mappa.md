@@ -1,9 +1,9 @@
 ---
 title: "MAPPA"
 category: "entity"
-updated: "2026-11-21"
+updated: "2026-11-26"
 tags: ["entity", "studio", "mappa", "anime", "chainsaw-man"]
-sources: ["[[stream-tj0phpf8o58]]", "[[stream-hcyqx3l3dk0]]", "[[stream-mcgrhdbjxlu]]", "[[stream-cqll7dq35bw]]"]
+sources: ["[[stream-tj0phpf8o58]]", "[[stream-hcyqx3l3dk0]]", "[[stream-pnchj_cbzoo]]", "[[stream-mcgrhdbjxlu]]", "[[stream-cqll7dq35bw]]"]
 status: "active"
 ---
 
@@ -20,5 +20,6 @@ status: "active"
 ## Chronological Appearances (`ปู่โบ๊ต`)
 - **2025-10-08 — [[stream-tj0phpf8o58]] (`00:33:11`, `00:55:14`, `01:03:24`–`01:33:28`, `02:05:35`)**: วิจารณ์ความผิดพลาดในการวางแผนจัดการเนื้อเรื่องทีวีอนิเมะ *Chainsaw Man* ซีซันแรกของ MAPPA ความสิ้นเปลืองของเพลง ED 12 เพลง และวิเคราะห์เหตุผลทางธุรกิจเบื้องหลังการนำ *Reze-hen* มาทำภาพยนตร์โรงที่บทไม่จบสมบูรณ์ในตัวเอง.
 - **2026-06-18 — [[stream-hcyqx3l3dk0]] (`00:25:11`, `03:39:02`, `06:27:35`)**: เม้าท์มอยงานฉลองครบรอบ 15 ปี Studio MAPPA เช็กตารางไลฟ์ อนิเมะใหม่ และข่าวลืออนิเมะ [[honkai-star-rail]].
+- **2026-06-19 — [[stream-pnchj_cbzoo]] (`00:03:13`–`03:33:50`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_PnCHj_cBzOo_workspace/anibon_timestamps.md)): เกาะติดงาน **MAPPA 15th Anniversary Lineup Reveal** เต็ม 6 ชม. ชมทีเซอร์ *Jujutsu Kaisen S4*, *Dorohedoro S3*, *Ranma ½ S3*, *Oblivion Battery S2*, โปรเจกต์ Netflix ใหม่ (*Beat & Motion*, *Jimoto Saiko!*), *Fall in Love, You False Angels* (2027), OP เกม *AOT 3* (Koei Tecmo), ทีเซอร์ *Chainsaw Man: Assassins Arc*, ซึ้ง MV *"My Life"* (*PEOPLE 1*), และช็อกที่ปิดงานด้วย **เกมมือถือ *Chainsaw Man*** จนนำไปสู่บทวิเคราะห์กลยุทธ์ Multimedia Mogul เทียบ OSHI ของมารุยามะและ Cygames.
 - **2026-10-12 — [[stream-mcgrhdbjxlu]] (`06:24:00`)**: วิเคราะห์ความเสี่ยงของสตูดิโอ MAPPA กับโปรเจกต์ *Chainsaw Man* และการกระจายความเสี่ยงในอุตสาหกรรมอนิเมะ.
 - **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`01:02:38`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L15)): เปรียบเทียบค่ายเกม [[hoyoverse]] กับสตูดิโอ MAPPA ว่าไม่จำเป็นต้องตามเสพครบทุกผลงาน.

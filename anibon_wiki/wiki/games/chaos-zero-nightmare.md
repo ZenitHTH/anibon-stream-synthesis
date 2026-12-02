@@ -9,6 +9,8 @@ status: "active"
 
 # Chaos Zero Nightmare (CZN / คาเซน่า)
 
+> **Visual Signature:** **Art:** Dark cosmic-horror anime 2D side-view sprites, violet/crimson mist & glossy card slashes | **HUD:** Bottom shared card hand, AP orbs, 3-agent HP/Stress bars & enemy Action Counters | **Trap:** Not Limbus Company (sepia noir/coin clashes) or Reverse: 1999 (retro oil-paint).
+
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: Super Creative / Smilegate
 - **Genre**: Roguelike Deckbuilder Gacha RPG

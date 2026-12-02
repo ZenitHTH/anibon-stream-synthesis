@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: dF0-AhBz-_A
 - Title: โดดเข้าเรียน (Special) - ถอดบทเรียน อีกกี่ครั้ง
 - Upload Date: 2026-08-07
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_dF0-AhBz-_A.md`
 - YouTube: `https://www.youtube.com/watch?v=dF0-AhBz-_A`
 

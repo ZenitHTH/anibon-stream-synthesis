@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: CNRFI4c99AE
 - Title: เกมหมาของโบ๊ต | ANIBON
 - Upload Date: 2026-08-08
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_CNRFI4c99AE.md`
 - YouTube: `https://www.youtube.com/watch?v=CNRFI4c99AE`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: vxdnLzClC24
 - Title: The Gaze Bearing - วันที่ 6 | ANIBON
 - Upload Date: 2026-09-29
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_vxdnLzClC24.md`
 - YouTube: `https://www.youtube.com/watch?v=vxdnLzClC24`
 

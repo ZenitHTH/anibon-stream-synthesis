@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: UhfBFc3dS54
 - Title: 📌 ส่วนที่ 1: Sony-Xbox จ่อเลิกผลิตแผ่นเพื่อบีบผู้เล่นซบระบบดิจิทัลลดต้นทุน. แฟนเกมถกคุณค่าแผ่นสะสมและประเด็นอนุรักษ์ประวัติศาสตร์เกมเก่า.
 - Upload Date: 2026-07-02
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_UhfBFc3dS54.md`
 - YouTube: `https://www.youtube.com/watch?v=UhfBFc3dS54`
 

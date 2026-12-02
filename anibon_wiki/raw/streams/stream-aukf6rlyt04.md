@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: aUkf6RLYT04
 - Title: ปู่โบ๊ต ติดเกม Eternal Return | ANIBON
 - Upload Date: 2026-10-14
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_aUkf6RLYT04.md`
 - YouTube: `https://www.youtube.com/watch?v=aUkf6RLYT04`
 

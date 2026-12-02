@@ -1,7 +1,7 @@
 ---
 title: "Pokémon (โปเกมอน)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-01"
 tags: ["game", "nintendo", "game-freak", "pokemon", "rpg", "pvp", "radical-red", "pokemon-champions"]
 sources:
   [
@@ -14,7 +14,11 @@ sources:
     "[[stream-biowg1rscku]]",
     "[[stream-vhsf4ov5mnm]]",
     "[[stream-hcyqx3l3dk0]]",
+    "[[stream-vrypqgcdrje]]",
+    "[[stream-yo0jhfjqvna]]",
     "[[stream-00z94nk_7ok]]",
+    "[[stream-gpn1xljs72m]]",
+    "[[stream-z_trtd0budk]]",
     "[[stream-rp8ahwoixti]]",
     "[[stream-hmkhnwgjoz4]]",
     "[[stream-b-cy_jpzwmu]]",
@@ -61,11 +65,14 @@ sources:
     "[[stream-4wtekzrpkm4]]",
     "[[stream-bewj0zh-kty]]",
     "[[stream-tr9jozvysj8]]",
+    "[[stream-asm-lj9ydl8]]",
   ]
 status: "active"
 ---
 
 # Pokémon (โปเกมอน)
+
+> **Visual Signature:** **Art:** 3D cel-shaded arenas (*Pokémon Champions* / S/V), flat 2D browser sprites (Showdown), or retro GBA pixel *Radical Red* | **HUD:** 4-move grid, HP/status bars, 6-Pokéball strip, Mega/Tera orb (or GBA Fight/Bag/Pokemon/Run + DexNav) | **Trap:** Not *Digimon Alysion* TCG Memory 10-0-10; distinguish 3D/Showdown PvP vs GBA *Radical Red*.
 
 ## Overview
 
@@ -99,8 +106,12 @@ status: "active"
 - **2026-02-25** — [[stream-wijzq6dhgte]]: วางคิวติดตาม Pokémon Direct (`03:49:46`).
 - **2026-02-27** — [[stream-biowg1rscku]]: วิเคราะห์ *Pokémon Legends: Z-A* ก่อนงานครบรอบ 30 ปี (`03:36:48`), ตั้งตารอ *Pokémon Champions* ระบบ PvP เทิร์นเบส (`03:46:00`), ขอ Gen 10 อย่ากั๊ก (`03:51:00`), รับชม Pokémon 30th Anniversary Direct (`04:00:39`), ข่าว *Pokémon Champions* ลง Switch เมษายน (`04:03:32`), *Pokémon Crossing* (แนวสร้างเมือง) (`04:16:36`), และ *Pokémon Gen 10: Winds and Waves* ธีมทะเลปี 2027 (`04:21:03`).
 - **2026-04-28** — [[stream-vhsf4ov5mnm]]: อัปเดตข่าว *Pokémon Champions* เตรียมลงมือถือเดือนหน้า (`03:44:54`).
+- **2026-06-17** — [[stream-vrypqgcdrje]] (`ปู่โบ๊ต ลองเล่น Pokémon Champions`): ประเดิมเล่น *Pokémon Champions* สาย F2P ผ่าน **LD Player 14 Beta**, ศึกษา *Roster Ranch* / *Battle Pass Canary* (`00:00:00`–`02:08:05`), ปั้น `อิรุกะแมน (Palafin)` + `เก็งกา (Gengar)` + `ไคริว (Dragonite)` + `ยาบาโซฉะ (Sinistcha)` (`Rage Powder` ฮีลทีม) + `เพลิปเปอร์ (Pelipper)` (`00:51:45`–`05:59:36`), ก่อนไต่ Ranked M-3 ปะทะ `อิกคาเนซูมิ (Maushold)` / `นิมเฟีย (Sylveon)` / `ซาร์ฟโก (Gholdengo)` ด้วย `เมกะฮัซซัม (Mega Scizor)` (`06:08:18`–`07:45:55`).
 - **2026-06-18** — [[stream-hcyqx3l3dk0]]: เปิดไลฟ์แซวสภาพตัวเองหลังติดโปเกมอนและเล่าความสนุกของการเล่นบน PC (`00:04:33`, `00:07:31`).
+- **2026-06-19** — [[stream-yo0jhfjqvna]] (`ปู่โบ๊ต ติดเกม Pokémon Champions`): สุ่มกาชาได้ **ไชนี่โฮรุโด (`Diggersby`) เรต 1/500** (`00:16:14`), ปิดดีลหิน `เมกาเนียม (Meganium)` + `ยาบาโซฉะ (Sinistcha)` (`00:48:55`), เรียนรู้โบนัส **STAB** และจูนบิลด์ *"Potential Man"* `อิรุกะแมน (Palafin)` (`Wave Crash` + `Ice Punch`) คู่ `เพลิปเปอร์ (Pelipper)` จนทะยานขึ้น **แรงค์ 2** (`01:18:05`–`02:49:43`).
 - **2026-06-20** — [[stream-00z94nk_7ok]]: อธิบายเหตุผลพักเบรก *Pokémon Champions* ชั่วคราวเพราะกังวลเบื่อเมต้า PvP ดุเดือด (`00:08:32`).
+- **2026-06-21** — [[stream-gpn1xljs72m]]: เปิด *Pokémon Champions* สุ่มได้ **ไชนี มิมิล็อป (Lopunny) เพศเมีย** (`05:59:54`), จับคู่ **พรี่ Smart (`อิรุกะแมน / Palafin`)** + `โอนิวลา (Sneasler)` + `การูรา (Kangaskhan)` (`Scrappy` + `Fake Out` + `Last Resort` ตีทะลุผี `06:16:48`, `07:08:07`) + `เมกาเมกาเนียม (Mega Meganium)` ไต่แรงก์คู่, เจอทีมหลอก `โซโรอาร์ค (Zoroark)`/`ยาเรยูตัน (Oranguru)` (`07:03:38`), ทีมฝน `นิวโรโทโน (Politoed)` กับ `Phantom Force` ของ `มิมิคคิว (Mimikyu)` (`07:17:26`–`07:20:40`), เตรียมทีมเดี่ยว `คิราฟลอร์ (Glimmora)` + `มุคูฮอว์ก (Staraptor)` (`07:40:00`–`07:46:41`), และเช็กสถิติ *Battle Data* / `อิไดโต (Basculegion)` (`07:55:58`–`08:03:52`).
+- **2026-06-23** — [[stream-z_trtd0budk]] (*ส่วนที่ 1, 6, 7*): เทียบระบบ *Pokémon Champions* กับแผนหาเครื่อง Switch 2 (`00:18:38`, `00:25:53`), ก่อนกลับมาไต่แรงค์ Season M-3 ปั้น `มิมิคคิว (Mimikyu)`, `มุคูฮอว์ก (Staraptor)`, `คิวคอนอโลลา (Alolan Ninetales)`, `โรตอมวอช (Rotom Wash)`, `คิราฟลอร์ (Glimmora)` และคอมโบ `Population Bomb` 10 ฮิตของ `อิคคะเนซูมิ (Maushold / อนุทิน)` ยาวจนถึง `08:31:12` (`06:14:38`–`08:31:12`).
 - **2026-06-22** — [[stream-rp8ahwoixti]]: เปรียบเทียบรูปแบบหุ่นใน [[tokusatsu-watch-party|Project R.E.D.]] กับโปเกมอนในตำนานและซาโตชิเก็คโคกะ (`01:41:50`, `02:23:05`), ก่อนแจ้งงดไลฟ์โปเกมอนช่วงดึกเพราะเหนื่อยล้า (`04:57:40`).
 - **2026-06-29** — [[stream-b-cy_jpzwmu]]: คุยของเล่น *Pokémon Change* ของ Bandai เทียบกับ Digimon และ Getter Robo (`02:32:31`).
 - **2026-06-29** — [[stream-hmkhnwgjoz4]]: เริ่มต้นการผจญภัย *Pokémon Radical Red* อธิบายความโหดและค่า IV/EV (`00:11:32`, `00:41:59`), เลือก Starter แบบ Randomizer (`00:47:38`), พบบ้านปรับ Nature/เลเวล (`00:58:34`), แพ้เทรนเนอร์บน Route 22 (`01:09:29`), จับ Cyndaquil จัดทีมฟาร์มเวล (`01:52:30`), และดวลทีมสายป่วนฟื้นเลือด (`02:39:31`).
@@ -146,3 +157,4 @@ status: "active"
 - **2026-10-29** — [[stream-4wtekzrpkm4]]: แจ้งข่าวด่วน *Pokémon UNITE* เตรียมยุติให้บริการภายในปีหน้า (`00:38:53`).
 - **2026-10-31** — [[stream-bewj0zh-kty]]: เดินชมหนังสือและสินค้า Pokémon ในงานมหกรรมหนังสือและ [[vlogs-hardware-and-personal-life|Thailand Game Show 2026]] (`00:37:22`, `02:25:51`).
 - **2026-11-16** — [[stream-tr9jozvysj8]]: บ่นเรื่องความไม่ชัดเจนของกำหนดการเปิดตัวเกม Pokémon (`06:54:36`).
+- **2026-11-30** — [[stream-asm-lj9ydl8]] (`ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส`): ชำแหละดราม่าอินฟลูเอนเซอร์เรียก *Shaymin* ผิดเป็น *Celebi* ("เซเลบี") และ *Ditto* เป็น *โปเกเปีย*, วิจารณ์การจ้างอินฟลูฯ ของ The Pokémon Company, ความไม่เป็นมืออาชีพ/มุกอินไซด์, การตัดเกรดอินฟลูฯ, ทิศทางตลาดการ์ดโปเกมอนกับธุรกิจรีเซล, ปัญหาเปิดตัว Pokémon มากเกินไปจนเกิด Gatekeep, และพฤติกรรมแฟนคลับทำลายภาพลักษณ์ (`00:09:18`–`00:57:38`, `01:27:46`–`01:37:43`).

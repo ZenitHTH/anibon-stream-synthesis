@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: nF7pCwCZCaE
 - Title: 🐭 รอด | ANIBON
 - Upload Date: 2026-09-14
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_nF7pCwCZCaE.md`
 - YouTube: `https://www.youtube.com/watch?v=nF7pCwCZCaE`
 

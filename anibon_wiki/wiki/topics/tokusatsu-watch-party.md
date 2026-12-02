@@ -1,7 +1,7 @@
 ---
 title: "Tokusatsu Watch Party: Kamen Rider, Ultraman, Project R.E.D. และตลาดของเล่น Bandai"
 category: "topic"
-updated: "2026-11-24"
+updated: "2026-11-25"
 tags: ["topic", "tokusatsu", "watch-party", "kamen-rider", "ultraman", "project-red", "super-hero-time", "bandai"]
 sources:
   - "[[stream-cqll7dq35bw]]"
@@ -23,6 +23,7 @@ sources:
   - "[[stream-ojxqotxpj-g]]"
   - "[[stream-uzr_uziyh84]]"
   - "[[stream-ueq_vpkzk4c]]"
+  - "[[stream-gkut2ek_4gy]]"
   - "[[stream-ayykwvskysi]]"
   - "[[stream-xyrvnsz0sdu]]"
   - "[[stream-zhn9yxzt3iy]]"
@@ -64,7 +65,7 @@ status: "active"
 
 - **ช่วงกลาง-ท้ายเรื่อง (EP 31–48)**:
   - ชื่นชมคอนเซปต์เริ่มต้นและ Simulcast ระดับ Global (`2026-06-22` [[stream-rp8ahwoixti]] `00:17:35`) แต่เริ่มตั้งข้อสังเกตตั้งแต่ตอนที่ 40–45 ว่าองค์กรตัวร้ายดูธรรมดาเกินไปและทำไมตัวร้ายไม่เป็นไรเดอร์ (`2026-07-30` [[stream-6mm49gdpb1a]] `02:53:24`–`03:00:00`)
-  - วิจารณ์การเขียนบทของ **ยูยะ ทากาฮาชิ (Yuya Takahashi)** ที่ช่วงหลังเน้นสเกลพลังระดับพระเจ้าแบบ *Evangelion* (`2026-06-22` [[stream-rp8ahwoixti]] `03:17:41`), ร่าง **Ex-Dream** โกงเกินเหตุจนเนื้อเรื่องหมดความกดดัน (`2026-08-18` [[stream-ueq_vpkzk4c]] `01:36:20`), และการเล่าเรื่องตอนที่ 47 ที่ขัดใจ (`2026-08-10` [[stream-uzr_uziyh84]] `02:34:03`–`02:37:30`)
+  - วิจารณ์การเขียนบทของ **ยูยะ ทากาฮาชิ (Yuya Takahashi)** ที่ช่วงหลังเน้นสเกลพลังระดับพระเจ้าแบบ *Evangelion* (`2026-06-22` [[stream-rp8ahwoixti]] `03:17:41`), ร่าง **Ex-Dream** โกงเกินเหตุ (`2026-08-18` [[stream-ueq_vpkzk4c]] `01:36:20`), การแบ่ง 4 Arc ที่โควต้าตอนไม่สมดุลจนปิด *Phantom* และ *The Lady* ห้วนในตอนที่ 49 (`2026-08-24` [[stream-gkut2ek_4gy]] `01:42:34`–`02:14:12`, ตัวอย่าง *Last Mission* / *Heart of Impact* / *Agent 8* `02:01:14`), รวมถึงดราม่ายอดวิว Bilibili จีน 100 ล้าน (`03:01:20`)
 - **ตอนอวสาน (EP 50, `2026-09-01` [[stream-ayykwvskysi]])**:
   - `ปู่โบ๊ต` สับเละโครงสร้างตอนจบ (ฉากบากุตื่นจากโลกความฝันที่ `00:45:02`) ว่า **ทิ้งกิมมิกสายลับไปหมดสิ้น** และกั๊กปมสำคัญเพื่อบังคับคนดูไปตามต่อในหนังโรง *Kamen Rider Zeztz: Farewell Mission* (`00:42:38`, `00:56:25`–`01:52:40`) พร้อมจัดอันดับให้ *Catastrophe* ควรเป็นบอสใหญ่คู่ปรับที่สมศักดิ์ศรีมากกว่า (`[[stream-ueq_vpkzk4c]]` `02:35:27`)
 
@@ -96,10 +97,9 @@ status: "active"
 ## 5. PROJECT R.E.D. (*Gavan Infinity*, *Omegahorn*), *Super Sentai* และเศรษฐศาสตร์ของเล่น
 
 - **PROJECT R.E.D. (*Gavan Infinity* & *Kakuseihunter Omegahorn*)**:
-  - ติดตามการเปิดตัว *Kakuseihunter Omegahorn* เป็นโทคุซัทสึลำดับที่ 2 ของ Project R.E.D. และวิเคราะห์การใช้กิมมิก *Spark Dolls* / คาคุจูคลาส S–Omega (`2026-06-22` [[stream-rp8ahwoixti]] `00:48:40`, `01:30:00`) ก่อนเปิดตี้ดู *Gavan Infinity* และ *Omegahorn* ต่อเนื่องถึงตอนที่ 13–14 (AI Agi, *Aza Zorth*, *Emorgear*) (`2026-08-05` [[stream-ojxqotxpj-g]], `2026-11-09` [[stream-spc1u4mdnfc]] `03:54:43`–`04:21:00`)
-- **การบริหารพอร์ตของเล่น Bandai, Super Sentai 50 ปี และปัญหารีเซล**:
-  - ชี้ผลกระทบจากราคาชิป IC ที่พุ่งสูงต่อเข็มขัดแปลงร่างยุคเรวะ (`2026-07-07` [[stream-ymfjdsqwk6i]] `04:43:30`) และเหตุผลที่ *Super Sentai* ทำเกมลงตลาดยาก (`2026-08-05` [[stream-ojxqotxpj-g]] `04:30:00`)
-  - วิจารณ์วัฒนธรรมพ่อค้ารีเซลปั่นราคาของเล่น (เช่น *Beyblade X x Ultraman* ใน `2026-07-13` [[stream-g5vuwyr8qw4]] `00:09:03`) ควบคู่กับการติดตามไลน์สะสมระดับพรีเมียม: *S.H.Figuarts*, *CSM*, *Souchaku Henshin*, *DX Enkaku*, *Jetman Memorial Edition*, และข่าวฉลองครบรอบ 50 ปี *Super Sentai* ที่เตรียมเชื่อมสู่คอนเสิร์ต *Project R.E.D. x Super Sentai* ปี 2027 (`2026-06-29` [[stream-b-cy_jpzwmu]] `00:13:37`–`00:20:58`, `2026-10-18` [[stream-int6vhwfwti]] `02:26:11`, `2026-11-15` [[stream-jj2j51qi0ow]] `00:09:13`–`00:15:01`)
+  - ติดตามการเปิดตัว *Kakuseihunter Omegahorn* เป็นโทคุซัทสึลำดับที่ 2 ของ Project R.E.D. (`2026-06-22` [[stream-rp8ahwoixti]]), Watch Party ตอนที่ 3 *"Tag Battle"* ชมระบบสวมเกราะ vs อัญเชิญอาวุธ, เจ๊เมืองสายเปย์ *Barsa*, แผ่นศิลาโบราณ, ถกทฤษฎี *Zetsu-Enkaku* และประเมินตลาดเกม-อนิเมะ *Project R.E.D.* (`2026-08-24` [[stream-gkut2ek_4gy]] `02:22:38`–`02:57:45`) ต่อเนื่องถึงตอนที่ 13–14 (`2026-11-09` [[stream-spc1u4mdnfc]] `03:54:43`–`04:21:00`)
+- **การบริหารพอร์ตของเล่น Bandai, Super Sentai 50 ปี, *BARABARIDE* และปัญหารีเซล**:
+  - ชี้ผลกระทบจากราคาชิป IC และรีเซล (*Beyblade X* กติกาพัทยาใช้บัตร ปชช. + ใบเสร็จ `2026-08-24` [[stream-gkut2ek_4gy]] `01:11:18`), แกะแบรนด์รถแข่งชนใหม่ *BARABARIDE (`バラバライド`)* ถกความเสี่ยงแบตเตอรี่ (`01:15:24`–`01:22:23`), เซต *My-Th* *Ride X-Egg / Egg Rack* คว้า *Japan Toy Award 2026* (`00:23:25`–`00:46:46`), และ *Super Sentai* (`2026-08-05` [[stream-ojxqotxpj-g]] `04:30:00`, `2026-11-15` [[stream-jj2j51qi0ow]])
 - **เบื้องหลังการพักโปรเจกต์ *Super Sentai* vs *Power Rangers* & *Project R.E.D.* (`2026-11-22` [[stream-uql-sexvuve]])**:
   - Watch Party *Omegahorn* ตอนที่ 15 (การปรากฏตัวของ *Gavan Infinity* / `Reiji Dojo`, ยานแม่ *Ark Gavarion Crimson*, และทฤษฎี *Enkaku* ทำจากกระดูก `01:05:10`–`01:35:04`).
   - เจาะหนังสือ *"ซูเปอร์เซนไตไม่มีวันจบสิ้น"* ของ **Shinichiro Shirakura** (`02:28:49`–`03:45:25`): พล็อตดาร์กตั้งต้น *Shin Goranger* ก่อนเปลี่ยนเป็น *Zenkaiger*, 5 เหตุผลหยุดพัก *Super Sentai*, โมเดลธุรกิจรีเซตตัวละครทุกปีที่ต่อยอดของเล่นยากกว่าไรเดอร์, และข้อจำกัดดีไซน์-ลิขสิทธิ์จาก *Power Rangers* / *Hasbro* ที่ผลักดันให้ Toei & Bandai สร้าง *Project R.E.D.* แทน.

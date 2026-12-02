@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: LD_sNqD-XDA
 - Title: LD_sNqD-XDA - อู้ ... แต่จริงๆ แอบเล่นเก | ANIBON
 - Upload Date: 2026-09-13
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_LD_sNqD-XDA.md`
 - YouTube: `https://www.youtube.com/watch?v=LD_sNqD-XDA`
 

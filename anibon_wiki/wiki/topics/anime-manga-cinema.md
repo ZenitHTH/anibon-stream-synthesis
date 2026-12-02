@@ -1,7 +1,7 @@
 ---
 title: "อุตสาหกรรมอนิเมะ มังงะ ภาพยนตร์ และการวิเคราะห์สื่อบันเทิงญี่ปุ่น-เอเชีย"
 category: "topic"
-updated: "2026-11-25"
+updated: "2026-12-01"
 tags: ["topic", "anime", "manga", "cinema", "bleach", "one-piece", "mappa", "godzilla", "ramayana"]
 sources:
   - "[[stream-cqll7dq35bw]]"
@@ -21,7 +21,11 @@ sources:
   - "[[stream-w8vufeulgqi]]"
   - "[[stream-i7opp2rmfsg]]"
   - "[[stream-hcyqx3l3dk0]]"
+  - "[[stream-pnchj_cbzoo]]"
+  - "[[stream-yo0jhfjqvna]]"
+  - "[[stream-gpn1xljs72m]]"
   - "[[stream-rp8ahwoixti]]"
+  - "[[stream-z_trtd0budk]]"
   - "[[stream-b-cy_jpzwmu]]"
   - "[[stream-_qk87e-2rbo]]"
   - "[[stream-uhfbfc3ds54]]"
@@ -88,6 +92,9 @@ sources:
   - "[[stream-soc6jzfd_j8]]"
   - "[[stream-7tpofoiphog]]"
   - "[[stream-wzeajupt7xw]]"
+  - "[[stream-lcw3zgmrchu]]"
+  - "[[stream-gkut2ek_4gy]]"
+  - "[[stream-asm-lj9ydl8]]"
 status: "active"
 ---
 
@@ -108,6 +115,8 @@ status: "active"
   - ชี้ว่าเกมกาชาครองตลาดและแย่งบทบาททีวีอนิเมะ (`2026-06-18` [[stream-hcyqx3l3dk0]] `00:31:30`), แต่เหตุที่อนิเมะดัดแปลงจากเกมกาชาส่วนใหญ่ "แป้ก" เพราะคนดูอนิเมะกับคนเล่นเกมเป็นคนละกลุ่ม (`2026-09-22` [[stream-hcygeyr2imk]] `02:09:19`)
   - ชำแหละอุตสาหกรรมตงฮัวจีนที่ผลิตล้นตลาดแนวเซียนจนเสี่ยงฟองสบู่แตกและติดหล่มเซ็นเซอร์ (`[[stream-hcygeyr2imk]]` `01:52:48`–`01:57:56`; `2026-08-21` [[stream-qmbnyszoeku]] `00:23:18`) ขณะที่วงการญี่ปุ่นเผชิญปัญหาขาดไอเดียใหม่จนต้องรีเมคงานเก่า (`2026-09-21` [[stream-xuwfdydy0u8]] `01:49:32`)
   - วิจารณ์ระบบแบ่ง Cour ของอนิเมะญี่ปุ่นเทียบความต่อเนื่องของตงฮัวและเสน่ห์การดูรายสัปดาห์แบบ *Cyberpunk: Edgerunners* (`2026-10-28` [[stream-l00khggzmig]] `02:43:31`–`02:47:44`), ติดตามข่าว **Bandai Namco เข้าซื้อหุ้น 42.1% ของสตรีมมิ่ง POPS** (`2026-11-15` [[stream-jj2j51qi0ow]] `03:00:47`), และเหตุค่าย GoHands ยกเลิกโปรเจกต์อนิเมะจากประเด็นดีไซน์ชุดคล้าย *Frieren* (`2026-11-17` [[stream-b6dg3jk6yjg]] `04:21:30`)
+  - ในวันงาน **MAPPA 15th Anniversary Lineup Reveal** (`2026-06-19` [[stream-pnchj_cbzoo]] `00:15:20`–`04:01:31`) เจาะโมเดลระดมทุน *OSHI* ของมารุยามะ (*GATE 2: Tides of Conflict*, *Living in a World without Magic*), ช็อกกับการเปิดตัวเกมมือถือ *Chainsaw Man* ควบคู่ *Assassins Arc*, วิจารณ์ *Lord of the Mysteries* ตงฮัวเฟรมเรตสูง `60–120 FPS` (`01:54:45`), สับโปรเจกต์เรี่ยไรเงินไร้ลิขสิทธิ์ของ *Studio Eclipse* (*Berserk* & *Attack on Titan Requiem*) เทียบโดจิน *Manpuku Jinja* ของ *Touhou* (`03:33:59`–`04:01:31`), รวมถึงประเมิน *Shrek 5*, *Hexed*, *Forgotten Island* (*Wild Robot* vs *Flow*) และ CGI ของ *Moana* คนแสดง (`05:01:54`–`05:49:39`)
+  - ใน [[stream-asm-lj9ydl8]] (`2026-11-30`, `01:21:20`, `01:48:13`, `02:13:05`, `04:05:26`–`04:08:40`, `05:11:24`, `06:18:17`) ถกการแข่งขันสูงในวงการอนิเมะที่ส่งผลต่อการเลือกโปรเจกต์ของค่าย *J.C.Staff*, ชี้ว่าสื่ออนิเมะไม่จำเป็นต้องตอบโจทย์คนดูทุกคน, วิพากษ์กระแส Woke ต่อความสร้างสรรค์ของอนิเมะญี่ปุ่น, ข่าวยืนยันภาคต่อภาพยนตร์ *Mahoutsukai no Yoru (ราตรีของจอมเวท)* เทียบข้อจำกัดกับ *Heaven's Feel* (`chunk_109`), และคุยแผนไปดู *Avengers: Doomsday* (`chunk_168`).
 
 ---
 
@@ -115,7 +124,9 @@ status: "active"
 
 หนึ่งในอีเวนต์อนิเมะที่ใหญ่ที่สุดของช่องตลอดครึ่งหลังปี 2026 คือการเกาะติดและ Live Reaction อนิเมะ **Bleach: Thousand-Year Blood War — The Calamity** จนถึงตอนอวสาน:
 
-- **ช่วงเปิดตัวและบทบาทผู้กำกับ Tomohisa Taguchi / Pierrot Films**: จากไลฟ์วิเคราะห์ *The Calamity* (`2026-07-25` [[stream-d3xger7adea]], `2026-08-01` [[stream-5krg43lxj20]], `2026-08-16` [[stream-pi_skceq2rc]]) ชมการขยายฉากต่อสู้จากมังงะของอุราฮาระ (บังไค), เคนปาจิ และอิจิโกะ พร้อมความหวังต่อโปรเจกต์นิยาย *Can't Fear Your Own World (CFYOW)* และ *Hell Arc*
+- **ช่วงเปิดตัวและบทบาทผู้กำกับ Tomohisa Taguchi / Pierrot Films**: วิเคราะห์ตั้งแต่ไลฟ์ข่าวลือภาคต่อ, 13 หน่วยพิทักษ์รุ่นแรก, *Hell Arc*, ผู้กำกับ *Tomohisa Taguchi* (*Akudama Drive*, *Sousei no Onmyouji*), *Pierrot Films*, ทฤษฎี *Cour 4* กับบทบาทอิจิโกะ/*Adnyeus* ใน *CFYOW*, ข่าวรีเมค *Higurashi* 20 ปี เทียบ *Umineko* และภาพวาด *MHA* อ.โฮริโคชิ (`2026-06-21` [[stream-gpn1xljs72m]] `00:07:58`–`01:13:07`) ก่อนตามต่อในไลฟ์วิเคราะห์ *The Calamity* (`2026-07-25` [[stream-d3xger7adea]], `2026-08-01` [[stream-5krg43lxj20]], `2026-08-16` [[stream-pi_skceq2rc]]) ชมการขยายฉากต่อสู้จากมังงะของอุราฮาระ (บังไค), เคนปาจิ และอิจิโกะ พร้อมความหวังต่อโปรเจกต์นิยาย *Can't Fear Your Own World (CFYOW)* และ *Hell Arc*
+  - ใน [[stream-gpn1xljs72m]] (`2026-06-21`, `05:18:56`–`05:24:02`) ยังส่องตัวอย่างการกลับมาของ *Hunter x Hunter* ภาคชิงบัลลังก์คาคินบทฮิโซกะและมอเรน่าสู่ทวีปมืดด้วย
+- **ตอนที่ 43 (*Blood for My Bone*) — ช่วงพีค *Nozarashi* & *Horn of Salvation*** (`2026-08-09` [[stream-lcw3zgmrchu]] `00:14:06`–`00:59:33`): ตื่นตาฉากสู้ CG อุริว vs ฮัชวาลต์, อิจิเบย์เปิดแผนตั้งอิจิโกะเป็นเรย์โอเร็วกว่า *CFYOW*, *Visored* ยิง Cero 7 สีพ่ายเจราร์ด, อิจิโกะเปิดร่างเขาเดียว, และ 5 นาที Post-ED ที่ซาราคิปลดปล่อย *Nozarashi* ฟันสะท้อน *Hoffnung* พร้อมวิเคราะห์ปมแกนคอร์เจราร์ดจาก Q&A คุโบะและพิธีกรรมนรกของชุนซุย
 - **วิกฤตตอนหลุดและโดนแบนสตรีมมิ่งทั่วเอเชีย (ส.ค.–ก.ย. 2026)**:
   - `2026-08-22` ([[stream-bv5ywlad1nc]] `00:45:52`–`02:11:17` และ [[stream-_i66r2bk5pa]] `00:04:48`–`00:24:06`): เกิดเหตุแอปสตรีมมิ่งในไทยทำไฟล์ตอนที่ 45 หลุด จน **Medialink** สั่งระงับฉายทั่วเอเชียชั่วคราว ก่อนที่ Netflix จะล่มในตอนที่ 46 จนต้องย้ายไปดูทาง Bilibili (`2026-08-29` [[stream-zbau5jp6km4]] `01:07:11`)
   - `2026-09-05` ([[stream-wzeajupt7xw]] `00:13:35`, `00:34:10`, `00:37:22`, `00:54:26`, `01:28:56`): ตอนที่ 47 ดีเลย์ซ้ำบน Netflix, Disney+, Ani-One และ Prime Video เหลือเพียง Bilibili ทำให้เปิด WatchParty ช้า 8 นาที; ชมฉากใหม่ที่อุริวใช้ *The Antithesis* สลับจูฮาบัชลงปราสาท, คู่ฮาริเบล–เนล, ฉากจบไอเซ็น *"Yokoso Watashi no Soul Society"*, วิเคราะห์หนังโรง *CFYOW* 3 ภาค, ร่างอิจิโกะ Sonído, ดาบ *Shinken Hakkyoken*, และข่าว *Bleach OST III* วางขาย 16 ธ.ค.

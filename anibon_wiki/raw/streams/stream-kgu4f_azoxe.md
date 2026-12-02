@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: KGu4F_aZoXE
 - Title: ปู่โบ๊ต เลิกเล่น เกมกาชา 😇 แต่ดันกลับมาติด Zelda: Breath of the Wild แทน 😭 | ANIBON
 - Upload Date: 2026-10-08
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_KGu4F_aZoXE.md`
 - YouTube: `https://www.youtube.com/watch?v=KGu4F_aZoXE`
 

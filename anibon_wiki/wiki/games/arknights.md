@@ -1,13 +1,15 @@
 ---
 title: "Arknights & Arknights: Endfield"
 category: "game"
-updated: "2026-11-24"
+updated: "2026-12-01"
 tags: ["game", "hypergryph", "yostar", "arknights", "endfield", "gacha", "tower-defense"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-y3b5i2uqbqg]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-cgf29jergnu]]", "[[stream-aayd6tu9puy]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-g5vuwyr8qw4]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-p5ma0a_ees0]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ccx7sw0dnmm]]", "[[stream-f5fi3an-fjm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-a3inbyms-jq]]", "[[stream-0gzbszpmmia]]", "[[stream-2ydpc5g-dpy]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-y3b5i2uqbqg]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-cgf29jergnu]]", "[[stream-aayd6tu9puy]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-g5vuwyr8qw4]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-p5ma0a_ees0]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ccx7sw0dnmm]]", "[[stream-f5fi3an-fjm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-a3inbyms-jq]]", "[[stream-0gzbszpmmia]]", "[[stream-2ydpc5g-dpy]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]", "[[stream-asm-lj9ydl8]]"]
 status: "active"
 ---
 
 # Arknights & Arknights: Endfield
+
+> **Visual Signature:** **Art:** *Arknights*: muted tactical 2D chibi Operators on isometric grid lanes; *Endfield*: 3D Talos-II industrial sci-fi anime & factory conveyor grids | **HUD:** *Arknights* bottom-right deploy tray + DP cost + red/blue lanes; *Endfield* 4-operator AI squad + shared SP gauge + top-left radar | **Trap:** Distinguish 2D TD (*Arknights*) vs 3D factory squad (*Endfield*) vs *Blue Archive* pastel or *WuWa* solo swap.
 
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: Hypergryph / Yostar
@@ -47,6 +49,8 @@ status: "active"
 - **2026-06-18** — [[stream-hcyqx3l3dk0]] & **2026-06-20** — [[stream-00z94nk_7ok]]
   - `02:03:09`–`02:13:16` (`06-18`) — วิเคราะห์สาเหตุกระแส *Endfield* เงียบ, เทียบ [[honkai-star-rail]] vs *Endfield*, และเจาะปัญหาความลึกของระบบโรงงาน.
   - `00:15:01`, `01:17:08` (`06-20`) — เหน็บกระแสแช่ง *Endfield* ยังไม่เจ๊ง.
+- **2026-06-21** — [[stream-gpn1xljs72m]] (*ส่วนที่ 3 & 4*)
+  - `02:43:01`, `03:38:30`–`05:13:13` — วิจารณ์ปัญหาแปลไทยและจำนวนคนเล่นรายวันใน *Endfield* ก่อนลงสนามจริงโหมด **Contingency Contract: Re-Ignition Experimental Operation** ระดับความเสี่ยง 20, หัวร้อนแท็กห้ามหลบ/หั่น Basic Attack 70% และโดนตีทีเดียวแตก (`04:16:44`), ก่อนปรับแท็กพา *Zhuang Fangyi* + *Ardelia* เคลียร์สำเร็จ (`04:41:01`), ทดลองทีม *Rossi* / *Mi Fu*, และชมความชิลของการปั้นตัวที่เก็บของรางวัลครบได้โดยไม่บังคับเปิดหลายตัว (`05:04:25`).
 
 ### 2026-07 – 2026-08 (เจาะลึก Endfield, IS7, Angelina E2 & ดราม่านิ้วจีบ)
 - **2026-07-01** — [[stream-_qk87e-2rbo]] & **2026-07-03** — [[stream-2scoaderiu4]]
@@ -94,3 +98,7 @@ status: "active"
   - `01:25:39`–`02:14:47` — รีแอคพรีวิว **Arknights: Endfield 2.0**: ฮือฮาหมอ *Warfarin*, ยาน *Rhodes Island Landship*, ดินแดน *Golden Branch*, *M3 (Mon3tr)*, กลุ่ม *Order of Steel Oath*, ก่อนล็อกอินเล่นทดสอบ *Zhuang Fangyi* (`03:10:28`–`03:39:42`).
 - **2026-11-22** — [[stream-soc6jzfd_j8]] (`ประเด็น ดีไซน์ ตลค. ใน Endfield และ กาชาอื่นๆ` — *ส่วนที่ 1–4*)
   - `00:06:17`–`02:47:31`, `03:50:44`–`04:10:46` — ถกดราม่าดีไซน์ตัวละครใหม่ *Endfield* ที่ใช้หน้าซ้ำ/Play Safe และเน้นเซอร์วิสจนเข้าข่าย Slop, สับปัญหา *Identity Crisis* "จับปลาสองมือ" ระหว่างฐานผู้เล่นเก่ากับตลาดแมส, ติจุดอ่อนระบบโรงงานและเกมเพลย์จนวางแผนดองเนื้อเรื่องรอแพตช์ 2.0 (`03:56:45`), พร้อมชมโหมด *Reclamation Algorithm (RA)* และ *Stronghold* ใน *Arknights OG*.
+- **2026-11-26** — [[stream-r9h_wkty-b8]] (`ปู่โบ๊ต ลองเล่น Azur Promilia`):
+  - `00:34:45`, `02:29:31`, `03:23:30` — บ่นความลำบากในการเล่น *Endfield* บนมือถือ และเปรียบเทียบความลึกของระบบเกมกับสัตว์ขี่ Utility ใน [[azur-promilia]] ว่าสะดวกกว่า *Endfield*.
+- **2026-11-30** — [[stream-asm-lj9ydl8]] (`ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส`):
+  - `02:26:38` — เปรียบเทียบแนวทางการวางเนื้อเรื่องและเวิลด์บิลดิงระหว่าง [[limbus-company]] กับ *Arknights*.

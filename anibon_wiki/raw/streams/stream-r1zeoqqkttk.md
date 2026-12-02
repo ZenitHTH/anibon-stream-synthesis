@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: r1ZeoqQktTk
 - Title: ANIBON - Beast of Reincarnation Live
 - Upload Date: 2026-08-07
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_r1ZeoqQktTk.md`
 - YouTube: `https://www.youtube.com/watch?v=r1ZeoqQktTk`
 

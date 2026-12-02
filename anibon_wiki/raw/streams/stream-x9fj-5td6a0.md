@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: x9fj-5Td6a0
 - Title: ปู่โบ๊ต สู่ศึกสุดท้าย ใน Zelda: Breath of the Wild | ANIBON
 - Upload Date: 2026-10-11
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_x9fj-5Td6a0.md`
 - YouTube: `https://www.youtube.com/watch?v=x9fj-5Td6a0`
 

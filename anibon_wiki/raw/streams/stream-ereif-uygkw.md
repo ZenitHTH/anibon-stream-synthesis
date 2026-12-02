@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: eREIF-uyGKw
 - Title: ปู่โบ๊ต ตามจับ Pal ในทำเป็นทาส S*g ... ใน Palworld 1.0
 - Upload Date: 2026-07-21
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_eREIF-uyGKw.md`
 - YouTube: `https://www.youtube.com/watch?v=eREIF-uyGKw`
 

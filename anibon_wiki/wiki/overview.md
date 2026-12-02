@@ -1,29 +1,29 @@
 ---
 title: "Anibon Stream & Engineering Wiki — Overview"
 category: "overview"
-updated: "2026-11-29"
+updated: "2026-12-01"
 tags: ["overview", "synthesis"]
 status: "active"
 ---
 
 # Anibon Stream & Engineering Wiki — Overview
 
-วิกินี้เป็นคลังความรู้สะสมระยะยาว (Compounding Knowledge Base) ระดับ **Heavy Tier** ของโปรเจกต์ `anibon-stream-synthesis` ครอบคลุมสตรีมของ **`ปู่โบ๊ต` (ANIBON)** จำนวน **226 ไลฟ์สตรีม (ม.ค. 2025 – 27 พ.ย. 2026)** และเอกสารวิศวกรรมของระบบ **Python Pipeline (18 หน้า)**
+วิกินี้เป็นคลังความรู้สะสมระยะยาว (Compounding Knowledge Base) ระดับ **Heavy Tier** ของโปรเจกต์ `anibon-stream-synthesis` ครอบคลุมสตรีมของ **`ปู่โบ๊ต` (ANIBON)** จำนวน **229 ไลฟ์สตรีม (ม.ค. 2025 – 30 พ.ย. 2026)** และเอกสารวิศวกรรมของระบบ **Python Pipeline (18 หน้า)**
 
 ---
 
-## 1. แกนเนื้อหาไลฟ์สตรีมปู่โบ๊ต & จักรวาลเกม (226 Streams · `2025-01` ถึง `2026-11`)
+## 1. แกนเนื้อหาไลฟ์สตรีมปู่โบ๊ต & จักรวาลเกม (229 Streams · `2025-01` ถึง `2026-11`)
 
 ### เกมกาชา & RPG (`28` เกมหลักใน [[index]])
 - **เสาหลักฝั่ง Type-Moon & HoYoverse**:
   - [[fate-grand-order]] (`91` สตรีม): ตั้งแต่ยุคต้น 2025 ถึง [[stream-cqll7dq35bw]] — เน้นความรักในเนื้อเรื่อง, [[sen-no-rikyu]] (จนปลดล็อก NP5 สำเร็จ), [[aoko-aozaki]], [[castoria]], [[lilith-fgo]], [[artoria]], และ [[morgan]] พร้อมข้อสรุปว่า FGO อยู่รอดด้วยศรัทธาแม้ไม่มีหอ Endgame.
   - [[zenless-zone-zero]] (`39` สตรีม) & [[honkai-star-rail]] (`55` สตรีม) & [[genshin-impact]] (`45` สตรีม): ติดตามแพตช์ [[hoyoverse]] ยาวถึง ZZZ 3.4 *The Finality of the Day* ที่เปิดตัว Void Hunter [[sunbringer]] พร้อมคอลแลบ [[kafka]], [[robin]] และ [[jing-yuan]] ใน HSR Apocalyptic Shadow รวมถึง [[firefly]], [[sunday]], [[castorice]], [[phainon]], [[miyabi]], [[ellen-joe]].
 - **Project Moon & กาชารุ่นใหม่**:
-  - [[limbus-company]] (`55` สตรีม): วิเคราะห์เนื้อเรื่อง Canto/Intervallo 9.5/Walpurgis Night, โหมด **Schemacraft Beta** ([[stream-alk-cfk3sbw]]), [[yi-sang]], [[faust]], [[don-quixote]], และค่าย [[project-moon]].
-  - [[wuthering-waves]] (`59` สตรีม — รวม [[chisa]]), [[arknights]] (`39` สตรีม — รวม [[talulah]] & Endfield 2.0), [[blue-archive]] (`26`), [[nikke]] (`20`), [[chaos-zero-nightmare]] (`19`), [[azur-promilia]] (`9` สตรีมรวมไลฟ์ลองเล่นเซิร์ฟเวอร์ JP ใน [[stream-r9h_wkty-b8]]), [[uma-musume]] (`8`), [[reverse-1999]] (`8`), [[chaotic-plartima]] (`3`), และ [[resonance-solstice]] (`2`).
+  - [[limbus-company]] (`56` สตรีม): วิเคราะห์เนื้อเรื่อง Canto/Intervallo 9.5/Walpurgis Night, โหมด **Schemacraft Beta** & **E.G.O Synergy** ([[stream-alk-cfk3sbw]], [[stream-asm-lj9ydl8]]), [[yi-sang]], [[faust]], [[don-quixote]], และค่าย [[project-moon]].
+  - [[wuthering-waves]] (`59` สตรีม — รวม [[chisa]]), [[arknights]] (`40` สตรีม — รวม [[talulah]] & Endfield 2.0), [[blue-archive]] (`26`), [[nikke]] (`20`), [[chaos-zero-nightmare]] (`19`), [[azur-promilia]] (`9` สตรีมรวมไลฟ์ลองเล่นเซิร์ฟเวอร์ JP ใน [[stream-r9h_wkty-b8]]), [[uma-musume]] (`8`), [[reverse-1999]] (`8`), [[chaotic-plartima]] (`3`), และ [[resonance-solstice]] (`2`).
 
 ### เกมคอนโซล / Action / PC (`13` หน้าเกม)
-- [[pokemon]] (`60` สตรีม — *Radical Red*, *Champions*, *Legends Z-A*), [[zelda]] (`26` สตรีม — *BotW No-Guide* & *TotK*), [[minecraft]] (`22` สตรีม — Modpack *Cisco's RPG* / *Dragonfyre*), [[gta-6]] (`24` สตรีม — ถึงวันวางขาย & ข่าวหลุด 200GB), [[monster-hunter]] (`19`), [[deadlock]] (`18`), [[fire-emblem]] (`17` — *Three Houses* พร้อมตำนานคดีโดนโกงตลับ), [[phantom-blade-zero]] (`16`), [[re9-marathon-mewgenics]] (`13`), [[sekiro]] (`10`), [[cyberpunk]] (`9`), [[the-sims]] (`4`), [[roblox]] (`23`), [[variety-and-indie-games]] (*Loop Hero*, *Family Time* [[stream-_jqjve5albg]], *Burning Sword*, *Trees Hate You*), และ [[heartopia]] (`3`).
+- [[pokemon]] (`61` สตรีม — *Radical Red*, *Champions*, *Legends Z-A*), [[zelda]] (`26` สตรีม — *BotW No-Guide* & *TotK*), [[minecraft]] (`22` สตรีม — Modpack *Cisco's RPG* / *Dragonfyre*), [[gta-6]] (`24` สตรีม — ถึงวันวางขาย & ข่าวหลุด 200GB), [[monster-hunter]] (`19`), [[deadlock]] (`19`), [[fire-emblem]] (`17` — *Three Houses* พร้อมตำนานคดีโดนโกงตลับ), [[phantom-blade-zero]] (`16`), [[re9-marathon-mewgenics]] (`13`), [[sekiro]] (`10`), [[cyberpunk]] (`9`), [[the-sims]] (`4`), [[roblox]] (`24`), [[variety-and-indie-games]] (*Loop Hero*, *Family Time* [[stream-_jqjve5albg]], *Digimon Alysion*, *Yu-Gi-Oh! Master Duel*), และ [[heartopia]] (`3`).
 
 ### ประเด็นสังคม การเมือง เศรษฐกิจ โทคุซัทสึ อนิเมะ & สารคดี (`6` Topics)
 - [[gacha-business-and-endgame-philosophy]] (`164` สตรีม): ตลาด Red Ocean, กับดักหอ 3 ห้อง, Generative AI / "AI Slop", และปรัชญา MGS3.

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: YMFjDsQwk6I
 - Title: 📌 ส่วนที่ 1: โบ๊ทกล่าวทักทายผู้ชม พูดคุยอัปเดตข่าวสารเกมประจำสัปดาห์ และถกกฎเหล็กแนวทางลิขสิทธิ์ของ Tsuburaya Productions บน Roblox
 - Upload Date: 2026-07-07
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_YMFjDsQwk6I.md`
 - YouTube: `https://www.youtube.com/watch?v=YMFjDsQwk6I`
 

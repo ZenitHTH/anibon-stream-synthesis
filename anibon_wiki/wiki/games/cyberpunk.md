@@ -19,6 +19,8 @@ status: "active"
 
 # Cyberpunk 2077 & Cyberpunk: Edgerunners
 
+> **Visual Signature:** **Art:** First-person photorealistic neon-noir Night City streets, chrome cyberware, rain-slicked billboards (or neon Studio Trigger anime for *Edgerunners*) | **HUD:** Red/cyan angular cybernetic minimap top-right, red HP/RAM bar top-left, weapon ammo & quickhack UI | **Trap:** Not *GTA 6* sunny Vice City third-person or *Deadlock* stylized 1940s occult.
+
 ## Overview
 
 จักรวาล **Cyberpunk** (เกม *Cyberpunk 2077* และภาคเสริม *Phantom Liberty* พัฒนาโดย CD Projekt Red รวมถึงอนิเมะ *Cyberpunk: Edgerunners* โดย Studio Trigger) ถูก `ปู่โบ๊ต` หยิบมาวิเคราะห์อยู่เสมอใน 3 มิติหลัก ได้แก่ (1) กรณีศึกษาการเปิดตัวที่มีปัญหาเฟรมเรตและบั๊ก (เทียบกับ [[gta-6]]), (2) ความคุ้มค่าและโทนเนื้อเรื่องของ DLC *Phantom Liberty*, และ (3) อิทธิพลของอนิเมะ *Edgerunners* ต่ออุตสาหกรรมเกมและโมเดลการฉายสตรีมมิง

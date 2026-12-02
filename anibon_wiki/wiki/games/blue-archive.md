@@ -9,6 +9,8 @@ status: "active"
 
 # Blue Archive (บลูอาร์ไคฟ์)
 
+> **Visual Signature:** **Art:** Bright pastel-blue/white Kivotos UI with 3D SD chibi students wearing glowing halos | **HUD:** Bottom-right 3 EX-Skill cards, blue Cost bar (0–10), top wave timer & Auto/2× toggles | **Trap:** Not Nikke (over-the-shoulder rail-shooter) or Arknights (dark grid tower defense).
+
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: NEXON Games (formerly NAT Games) / Yostar (JP & Global) / NEXON (KR)
 - **Genre / Release**: RPG / Gacha / Tactical (JP: Feb 2021, Global: Nov 2021)

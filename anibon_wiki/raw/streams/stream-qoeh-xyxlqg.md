@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: qoeh-XYxlQg
 - Title: โบ๊ต ... ไหนเมื่อวาน บอกว่า จะไม่เล่น Deadlock ไง ?! | ANIBON
 - Upload Date: 2026-10-03
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_qoeh-XYxlQg.md`
 - YouTube: `https://www.youtube.com/watch?v=qoeh-XYxlQg`
 

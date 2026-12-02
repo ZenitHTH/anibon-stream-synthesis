@@ -1,7 +1,7 @@
 ---
 title: "assembly.py (lib/process/assembly.py)"
 category: "engineering-script"
-updated: "2026-11-21"
+updated: "2026-11-26"
 script_path: "lib/process/assembly.py"
 tags: ["python", "script", "assembly", "pass2", "whisper", "parity-gates"]
 sources: ["[[code-change-prep-first-48k]]"]
@@ -31,3 +31,4 @@ Executes **Stage 3 & Pass 2 Final Assembly** after Pass 1 chunk inference comple
 - **Cache Busting After Collector**: `_reload_cleaned_raw_timestamps()` explicitly calls `_CLEANER_CACHE.clear()` ([assembly.py:41](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/assembly.py#L41)) before `load_replacements()` so rules added by `run_garbled_collector` take effect immediately; if `all_timestamps.txt` is missing or yields no lines, it safely returns `fallback`.
 - **Fallback Assembly**: If `run_local_summarizer_pass()` returns `None` or empty, `_assemble_parts_content()` transparently falls back to `assemble_parts(deduped, workspace, block_size)` ([assembly.py:113-115](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/assembly.py#L113-L115)).
 - **Post-Pass Reaction Verify Opt-In (`d3e997a`)**: `apply_reaction_verify()` is skipped unless `args.post_reaction_verify` is `True` because Pass 1 already receives packed webcam sheets in the Prep-First pipeline.
+- **Pruner Bullet/Timestamp Anchor & Whisper Pre-Roll Offset Fix (`2026-11-26`)**: Updated [prune.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/prune.py#L61-L135) (`_normalize_stamp_line`, `_match_canonical_stamp`, `min_anchors = max(12, target // 3)`) to stop `prune_essential()` from silently discarding bullet-prefixed LLM output on 6h VODs (`PnCHj_cBzOo`), and updated [whisper_dispatcher.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/whisper_dispatcher.py#L486-L625) (`_extract_opening_speech_ref`, `_probe_direct_sync`) so English Pre-Roll BGM no longer triggers bogus `+102.1s` standby offsets.

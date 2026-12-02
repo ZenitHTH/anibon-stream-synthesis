@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: bNe0o35DWQo
 - Title: The Gaze Bearing - วันที่ 2 | ANIBON
 - Upload Date: 2026-09-18
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_bNe0o35DWQo.md`
 - YouTube: `https://www.youtube.com/watch?v=bNe0o35DWQo`
 

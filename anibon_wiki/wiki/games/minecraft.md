@@ -33,6 +33,8 @@ status: "active"
 
 # Minecraft (มายคราฟต์)
 
+> **Visual Signature:** **Art:** Blocky 16x16 voxel 3D world (clean Vanilla vs modded *Cisco's Fantasy RPG* spells, dragons & bosses) | **HUD:** Bottom-center 9-slot hotbar, red pixel hearts, hunger drumsticks, green XP bar (plus Iron's Spells mana/wheel & top boss bars in Cisco's) | **Trap:** Distinguish Vanilla vs modded Cisco's (spell bars/rarity tooltips) and not *Roblox* plastic avatars.
+
 ## Overview
 
 **Minecraft** (พัฒนาโดย Mojang Studios) เป็นเกม Sandbox ที่ `ปู่โบ๊ต` หยิบกลับมาเล่นบน PC ในช่วงปลายปี 2026 อย่างเมามันผ่านม็อดแพ็คสายโหด **Cisco's Fantasy Medieval RPG** (และ **Dragonfyre** / ม็อด AI ผี *Verity*) จนถึงขั้นยอมรับว่า "เสพติดหนัก" และเกือบดึงเวลาออกจากการเล่นเกมใหม่เกมอื่น นอกจากนี้ยังมีการถกเถียงเชิงเทคนิคเรื่องโปรเจกต์ **Minecraft Rust** และวัฒนธรรมมีมในคอมมูนิตี้

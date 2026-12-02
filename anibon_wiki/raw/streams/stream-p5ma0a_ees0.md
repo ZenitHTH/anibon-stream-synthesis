@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: P5ma0A_EeS0
 - Title: สตรีมยามบ่าย FGO x Arknights IS | ANIBON
 - Upload Date: 2026-08-01
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_P5ma0A_EeS0.md`
 - YouTube: `https://www.youtube.com/watch?v=P5ma0A_EeS0`
 

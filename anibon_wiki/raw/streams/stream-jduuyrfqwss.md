@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: jduUyRfQwss
 - Title: 1 ปีแล้ว ของ ฝันร้าย 🌙 | ANIBON
 - Upload Date: 2026-10-21
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_jduUyRfQwss.md`
 - YouTube: `https://www.youtube.com/watch?v=jduUyRfQwss`
 

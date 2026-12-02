@@ -1,9 +1,11 @@
 # Raw Stream Snapshot: _jQjve5alBg
-- Acquired: 2026-11-29
-- Workspace: `/Users/zenithth/youtube__jQjve5alBg_workspace`
+- Title: พอเพียง ใน Family Time
+- Upload Date: 2026-11-27
+- Acquired: 2026-11-30
+- Primary Source: `/Users/zenithth/youtube__jQjve5alBg_workspace/anibon_timestamps.md`
 - YouTube: `https://www.youtube.com/watch?v=_jQjve5alBg`
 
-## Curated Essential Timestamps (`anibon_timestamps.md`)
+## Curated Timestamps
 ═════════════════════════════════════════════════════════
  ส่วนที่ 1: เปิดตัวเกม Family Time พร้อมวิเคราะห์ระบบการเลี้ยงลูกหมาป่าและสร้างบ้าน (⏱ เริ่ม: 00:00:00)
 ═════════════════════════════════════════════════════════

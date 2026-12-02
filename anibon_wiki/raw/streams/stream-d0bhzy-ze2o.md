@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: D0bHZY-zE2o
 - Title: ไปเรื่อย ไม่มีแผน Ver. นั่งดู (ด่า) รางดาว 4.7 , ลองเล่น Mirrors High , ดำดิ่ง Phantom Blade Zero | ANIBON
 - Upload Date: 2026-10-30
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_D0bHZY-zE2o.md`
 - YouTube: `https://www.youtube.com/watch?v=D0bHZY-zE2o`
 

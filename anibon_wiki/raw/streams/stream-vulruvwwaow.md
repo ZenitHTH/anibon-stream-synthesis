@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: vULruVWwaow
 - Title: โดดเข้าเรียน (Special) - #ไฟไหม้โรงเบียร์ | ANIBON
 - Upload Date: 2026-07-13
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_vULruVWwaow.md`
 - YouTube: `https://www.youtube.com/watch?v=vULruVWwaow`
 

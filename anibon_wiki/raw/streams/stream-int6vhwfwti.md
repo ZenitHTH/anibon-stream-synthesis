@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: int6vHwFWTI
 - Title: ได้เวลาจริงจังกันบ้างแล้ว ... หนูน้อย 🐭 + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 18 ตุลาคม 2026 | ANIBON
 - Upload Date: 2026-10-18
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_int6vHwFWTI.md`
 - YouTube: `https://www.youtube.com/watch?v=int6vHwFWTI`
 

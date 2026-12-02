@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: Y2yRZZ33QNk
 - Title: ตื่นมาคายส้ม 🤮🍊 เพื่อมาตาม #เลือกตั้งผู้ว่ากทม69
 - Upload Date: 2026-06-26
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_Y2yRZZ33QNk.md`
 - YouTube: `https://www.youtube.com/watch?v=Y2yRZZ33QNk`
 

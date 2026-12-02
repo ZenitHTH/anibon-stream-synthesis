@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: i7oPp2RmfSg
 - Title: รางวัลอนิเมะ " ถูกลืม " มากที่สุดแห่งปี 2025
 - Upload Date: 2026-05-23
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_i7oPp2RmfSg.md`
 - YouTube: `https://www.youtube.com/watch?v=i7oPp2RmfSg`
 

@@ -21,6 +21,8 @@ status: "active"
 
 # Sekiro: Shadows Die Twice (เซกิโร)
 
+> **Visual Signature:** **Art:** Sengoku Japan realism—earthy Ashina castles, Wolf's orange coat & prosthetic arm | **HUD:** Top-center orange Posture bar, bottom-left HP/Resurrection orbs & Gourd, red 危 kanji | **Trap:** Not *Phantom Blade Zero*; confirm prosthetic & 危 kanji.
+
 ## Overview
 
 **Sekiro: Shadows Die Twice** (พัฒนาโดย FromSoftware) เป็นเกม Action นินจาระบบ Parry ระดับมาสเตอร์พีซที่ `ปู่โบ๊ต` กลับมารีรันเริ่มเล่นใหม่ในเดือนกรกฎาคม 2026 (เวอร์ชันม็อด + ภาษาไทย) พร้อมกับยึดเป็นมาตรฐานทองคำในการวิจารณ์ระบบต่อสู้และ AI บอสของเกม Action ยุคใหม่หลายเกมอย่าง [[phantom-blade-zero]] และ *Dinoblade*

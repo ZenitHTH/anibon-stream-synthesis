@@ -1,9 +1,9 @@
 ---
 title: "Project Moon"
 category: "entity"
-updated: "2026-11-21"
+updated: "2026-12-01"
 tags: ["entity", "studio", "project-moon", "limbus-company", "indie"]
-sources: ["[[stream-uc2g_ceenca]]", "[[stream-biowg1rscku]]", "[[stream-pchy1_k4eku]]", "[[stream-dchunu4fbxq]]", "[[stream-azu7s_30afu]]", "[[stream-s27pvllgbww]]", "[[stream-a3inbyms-jq]]", "[[stream-k090wcizhje]]", "[[stream-gg0yfgizydu]]", "[[stream-o8d4bpcva9s]]", "[[stream-ujgtmzls7vy]]", "[[stream-b6dg3jk6yjg]]", "[[stream-cqll7dq35bw]]"]
+sources: ["[[stream-uc2g_ceenca]]", "[[stream-biowg1rscku]]", "[[stream-ptxppncbru0]]", "[[stream-pchy1_k4eku]]", "[[stream-dchunu4fbxq]]", "[[stream-azu7s_30afu]]", "[[stream-s27pvllgbww]]", "[[stream-a3inbyms-jq]]", "[[stream-k090wcizhje]]", "[[stream-gg0yfgizydu]]", "[[stream-o8d4bpcva9s]]", "[[stream-ujgtmzls7vy]]", "[[stream-b6dg3jk6yjg]]", "[[stream-cqll7dq35bw]]", "[[stream-r9h_wkty-b8]]", "[[stream-alk-cfk3sbw]]", "[[stream-asm-lj9ydl8]]"]
 status: "active"
 ---
 
@@ -20,6 +20,7 @@ status: "active"
 ## Chronological Appearances (`ปู่โบ๊ต`)
 - **2025-11-14 — [[stream-uc2g_ceenca]] (`00:46:53`–`02:14:50`)**: เกาะติดไลฟ์ฉลองครบรอบ 9 ปี Project Moon สรุปยอดผู้เล่นพุ่งยุคคอลแลปส์ [[arknights]] ฮาประธานคิมใช้โมเดล 3D หมาและโมเดล VTuber [[faust]] ไลฟ์เหมือนประชุมบริษัทและเปิดรับสมัครงาน เม้าท์มอยความโปร่งใสเทียบ Black Company แผนธุรกิจร้าน HamHamPangPang โปรเจกต์ใหม่แนว 3D Action RPG และการเพิ่มอนิเมชันคัตซีนใน [[limbus-company]].
 - **2026-02-27 — [[stream-biowg1rscku]] (`02:22:38`–`03:18:00`)**: วิเคราะห์ข่าวป๊อปอัพสโตร์ Hyundai ของ Project Moon ที่เจอปัญหาบริหาร เปรียบเทียบวิสัยทัศน์คิมจีฮุนกับ ZUN, Yoko Taro และ Dawei พร้อมถกจุดยืนการไลฟ์สดที่ขัดกับภาพลักษณ์อินดี้และประโยคเด็ด "บริษัทเล็กๆ ของกู".
+- **2026-06-25 — [[stream-ptxppncbru0]] (`00:20:35`–`09:50:41`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_ptXPPnCBRu0_workspace/anibon_timestamps.md)): แปลสด **Intervallo 9.5: Mnestic Experience** เผยโฉม **N Corp. Service des Clous**, ระบบ *Canned Experience*, ปม *Salpippyeo Agroindustries (S Corp.)*, เจอบั๊กจอดำโหลดแพตช์แก้ด่วน `97.92 MB` (`03:13:01`), และการจับกุม [[limbus-company|Meursault]] ปูทางสู่ Canto X.
 - **2026-07-10 — [[stream-pchy1_k4eku]] (`01:43:52`)**: วิเคราะห์พฤติกรรมผู้บริโภคต่อค่ายเฉพาะกลุ่มอย่าง Project Moon เทียบกับความสำเร็จของ [[fate-grand-order]] ต่อ Type-Moon.
 - **2026-07-28 — [[stream-dchunu4fbxq]] (`01:20:11`)**: ยก Project Moon เป็นตัวอย่างแบรนด์เกมที่ยั่งยืน.
 - **2026-09-05 — [[stream-azu7s_30afu]] (`02:50:07`)**: ส่องทีเซอร์ [[limbus-company]] Canto X พร้อมแอบแซวคิมจีฮุน.
@@ -31,3 +32,6 @@ status: "active"
 - **2026-10-25 — [[stream-ujgtmzls7vy]] (`03:07:00`–`03:27:53`)**: เทียบโมเดลธุรกิจ [[blue-archive]] (Nexon / Yostar) กับวิถีอินดี้คลาสสิกของ Project Moon เจาะกลยุทธ์สร้างคอมมูนิตี้เหนียวแน่นและผลกระทบของการขยายค่ายต่อตัวตนแบรนด์.
 - **2026-11-17 — [[stream-b6dg3jk6yjg]] (`00:08:12`, `00:33:47`)**: ชำแหละจุดอ่อนของ Project Moon ที่ติดอยู่ในเซฟโซนจนขาดความหลากหลาย.
 - **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`03:15:27`–`03:21:20`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L42-L43)): ส่องตัวอย่าง Identity ใหม่ของ [[yi-sang]] (B3F) และผู้บริหารชั้น B2F ใน [[limbus-company]].
+- **2026-11-26 — [[stream-r9h_wkty-b8]] (`03:56:36`)**: เล่าดราม่าผู้เล่นเกาหลีวิจารณ์โหมดใหม่ใน [[limbus-company]] ก่อนเตรียมขึ้นไลฟ์ต่อท้ายสตรีม.
+- **2026-11-26 — [[stream-alk-cfk3sbw]] (`00:04:32`–`00:50:33`, `03:09:23`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_ALK-CfK3Sbw_workspace/anibon_timestamps.md)): ปกป้องทีมงาน Project Moon จากกระแสด่าโหมดทดลอง **Schemacraft Beta** และประกาศ **Uptie 5** ว่ายังอยู่ในขั้นเบต้าและสนุกเอาฮาได้ พร้อมเม้าท์โปรเจกต์อนิเมะและเกมใหม่ในเครือ (`03:09:23`).
+- **2026-11-30 — [[stream-asm-lj9ydl8]] (`01:03:05`, `02:18:14`–`02:54:14`, `04:10:55`, `04:35:46`, `05:32:23`–`05:56:14`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_AsM-Lj9yDL8_workspace/anibon_timestamps.md)): ถกดราม่าเน้น Reach, จุดยืนและสุขภาพจิตของ Kim (ปิดคอมเมนต์เลี่ยงดราม่า), ประเด็นลิขสิทธิ์คอนเสิร์ต Project Moon และการขอให้ลบ VOD, เหตุการณ์คุกคามร้านค้า, ความฝันอยากร่วมงานกับ Project Moon และ Valve, พร้อมวิเคราะห์ทฤษฎี **The Head** สร้าง **The City** เป็นสนามทดลองรับมือภัยพิบัติภายนอกและผลเสียจากเทคโนโลยีกระจก.

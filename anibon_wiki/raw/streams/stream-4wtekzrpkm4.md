@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 4wTekZrPkM4
 - Title: ผมลองกลายเป็น "นายก" (แบบไทยๆ) ในเกม The Lands | ANIBON
 - Upload Date: 2026-10-29
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_4wTekZrPkM4.md`
 - YouTube: `https://www.youtube.com/watch?v=4wTekZrPkM4`
 

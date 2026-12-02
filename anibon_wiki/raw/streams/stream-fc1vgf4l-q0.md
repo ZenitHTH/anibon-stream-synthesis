@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: fC1vGF4l-Q0
 - Title: อู้ ... นั่งเฉยๆ อยู่ดีๆ ก็ 3 ทุ่มแล้ว | ANIBON
 - Upload Date: 2026-09-23
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_fC1vGF4l-Q0.md`
 - YouTube: `https://www.youtube.com/watch?v=fC1vGF4l-Q0`
 

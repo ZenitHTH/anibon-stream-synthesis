@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: HXOwYwZiJgU
 - Title: สัปดาห์แห่งการหวนคืน 🔴 และเปิดตัวอสรพิษ 🐍 + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 4 ตุลาคม 2026 | ANIBON
 - Upload Date: 2026-10-05
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_HXOwYwZiJgU.md`
 - YouTube: `https://www.youtube.com/watch?v=HXOwYwZiJgU`
 

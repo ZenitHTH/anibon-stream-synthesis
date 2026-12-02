@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: uHMLc-SxVVg
 - Title: The Gaze Bearing - วันที่ 4 | ANIBON
 - Upload Date: 2026-09-24
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_uHMLc-SxVVg.md`
 - YouTube: `https://www.youtube.com/watch?v=uHMLc-SxVVg`
 

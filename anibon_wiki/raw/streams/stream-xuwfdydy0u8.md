@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: XuWFdydY0u8
 - Title: อู้ ... เพราะมัวแต่นั่งดู โหนกระแส | ANIBON
 - Upload Date: 2026-09-21
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_XuWFdydY0u8.md`
 - YouTube: `https://www.youtube.com/watch?v=XuWFdydY0u8`
 

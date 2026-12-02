@@ -27,6 +27,8 @@ status: "active"
 
 # Phantom Blade Zero (แฟนทอม เบลด ซีโร่)
 
+> **Visual Signature:** **Art:** Dark rain-soaked UE5 "Kungfupunk" wuxia realism—muted ink tones & fast blade sparks | **HUD:** Bottom-left HP/Sha-Chi & stance swap, boss bar with gold-parry vs red-dodge cues | **Trap:** Not *Sekiro* or *Burning Sword*; confirm Kungfupunk rain.
+
 ## Overview
 
 **Phantom Blade Zero** (พัฒนาและจัดจำหน่ายโดย S-GAME / Cruel Man Studio) เป็นเกม Action RPG แนว Dark Wuxia ("Kungfupunk") บน Unreal Engine 5 ที่ `ปู่โบ๊ต` ตั้งตารอตั้งแต่ช่วงเปิดตัว คว้ารางวัล/เข้าชิงทั้ง TGS 2026 และ Golden Joystick 2026 และจัดแคมเปญไลฟ์สตรีมมาราธอนระดับยากสุดตั้งแต่วันเปิดตัว 30 ตุลาคม จนถึง 8 พฤศจิกายน 2026

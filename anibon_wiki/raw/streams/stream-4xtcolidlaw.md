@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 4XtcolidLaw
 - Title: ตัวละครลับ โผล่มากันเต็มไปหมดเลยนะ ?! 😱 + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 20 กันยายน 2026 | ANIBON
 - Upload Date: 2026-09-20
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_4XtcolidLaw.md`
 - YouTube: `https://www.youtube.com/watch?v=4XtcolidLaw`
 

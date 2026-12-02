@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: OKDcJaXdnsw
 - Title: โบ๊ต รักยาย ใน Deadlock ไหมจ้ะ ? | ANIBON
 - Upload Date: 2026-10-07
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_OKDcJaXdnsw.md`
 - YouTube: `https://www.youtube.com/watch?v=OKDcJaXdnsw`
 

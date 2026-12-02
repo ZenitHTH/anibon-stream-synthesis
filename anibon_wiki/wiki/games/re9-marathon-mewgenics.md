@@ -23,6 +23,8 @@ status: "active"
 
 # Resident Evil Requiem (RE9), Marathon, Mewgenics & Indie/Console Showcase
 
+> **Visual Signature:** **Art:** Multi-game showcase — *RE9* dark realistic Capcom horror, *Marathon* harsh neon-saturated geometric sci-fi FPS, *Mewgenics* McMillen hand-drawn cat tactics | **HUD:** Horror ammo/ECG (*RE9*), neon extraction visor (*Marathon*), or turn-based cat grid (*Mewgenics*) | **Trap:** Distinguish *Marathon* neon FPS vs *Deadlock* 1940s MOBA; *Mewgenics* vs *Limbus* dark noir.
+
 ## Overview
 
 หมวดรวมเกม Console, Extraction Shooter และ Indie ที่ `ปู่โบ๊ต` ทดลองเล่นและติดตามข่าวตลอดปี 2025–2026 นำโดย 3 เกมหลัก ได้แก่ **Resident Evil Requiem (RE9)** (Capcom, ผู้คว้ารางวัล Console GOTY ที่ Golden Joystick Awards 2026), **Marathon** (เกม Extraction Shooter ของ Bungie), และ **Mewgenics** (เกมสร้างกองทัพแมวแนว Tactical Roguelite ของ Edmund McMillen) ควบคู่กับเกมโดดเด่นในสายเดียวกันอย่าง *Lost Soul Aside*, *Umigari*, *Tales Runner* และ *Beast of Reincarnation*

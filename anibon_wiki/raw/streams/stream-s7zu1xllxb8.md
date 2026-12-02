@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: s7zu1XllXB8
 - Title: 📌 ส่วนที่ 1: ช่วงเริ่มต้นและพูดคุยทั่วไป
 - Upload Date: 2026-07-17
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_s7zu1XllXB8.md`
 - YouTube: `https://www.youtube.com/watch?v=s7zu1XllXB8`
 

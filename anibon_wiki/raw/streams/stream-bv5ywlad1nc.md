@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: BV5YWLAD1nc
 - Title: ปู่โบ๊ต ลองเล่น Zelda: Breath of the Wild | ANIBON
 - Upload Date: 2026-08-22
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_BV5YWLAD1nc.md`
 - YouTube: `https://www.youtube.com/watch?v=BV5YWLAD1nc`
 

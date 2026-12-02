@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: hcyGeyR2Imk
 - Title: อู้ ... เพราะมัวแต่นั่งฟาร์ม เกมกาชา | ANIBON
 - Upload Date: 2026-09-22
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_hcyGeyR2Imk.md`
 - YouTube: `https://www.youtube.com/watch?v=hcyGeyR2Imk`
 

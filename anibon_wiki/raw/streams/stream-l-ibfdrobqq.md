@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: L-IbFdrOBQQ
 - Title: ไปเรื่อย ไม่มีแผน Ver. ปั่นเด็ก 14 ให้เป็น Grand ในเกม FGO , ไลฟ์อัพเดท Genshin 7.2 , แอบเล่น รางดาว | ANIBON
 - Upload Date: 2026-10-23
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_L-IbFdrOBQQ.md`
 - YouTube: `https://www.youtube.com/watch?v=L-IbFdrOBQQ`
 

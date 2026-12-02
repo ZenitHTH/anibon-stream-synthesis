@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: Rb_lUmzEm2M
 - Title: ได้เวลาเฉลยปม และการออกโรงเต็มของพรี่ 🅾️ + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 27 กันยายน 2026 | ANIBON
 - Upload Date: 2026-09-27
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_Rb_lUmzEm2M.md`
 - YouTube: `https://www.youtube.com/watch?v=Rb_lUmzEm2M`
 

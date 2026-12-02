@@ -20,7 +20,7 @@ Canonical CLI tool for maintaining `resources/garbled_replacements.json` in **Sc
 
 ## Key Functions & CLI Contracts
 - **CLI Arguments** ([update_garbled_dictionary.py:264-273](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/cleaning-auto-transcripts/scripts/update_garbled_dictionary.py#L264-L273)):
-  - `--add TARGET PATTERN [PATTERN ...]`: Add one or more phonetic noise patterns under a canonical target word.
+  - `--add TARGET PATTERN [PATTERN ...]`: Repeatable (`action="append"` as of `2026-11-26`); add one or more phonetic noise patterns under each target canonical word.
   - `--from-notes PATH`: Import confirmed `{correct, garbled}` entries from `garbled_notes.json`.
   - `--from-raw-dir PATH`: Parse `*.txt` files in `garbled_notes_raw/`, auto-add confirmed rules, and optionally emit consolidated `garbled_notes.json` when `--workspace` is set.
   - `--workspace PATH`: Target stream workspace for writing `garbled_notes.json` and re-running cleanup across `chunks/` and timestamp outputs.

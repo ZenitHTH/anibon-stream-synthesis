@@ -30,6 +30,8 @@ status: "active"
 
 # Monster Hunter (มอนสเตอร์ฮันเตอร์)
 
+> **Visual Signature:** **Art:** Semi-realistic 3D Capcom wilderness with oversized Great Sword/melee weapons, Palico cat companions, and giant scaly wyverns | **HUD:** Top-left green/yellow HP & stamina bars, weapon sharpness/gauge icon, bottom-right radial item bar & Palico status | **Trap:** Not *Sekiro* Sengoku shinobi posture bar or *Phantom Blade Zero* dark wuxia ink-rain.
+
 ## Overview
 
 **Monster Hunter** (พัฒนาและจัดจำหน่ายโดย Capcom) เป็นแฟรนไชส์ล่ามอนสเตอร์ระดับตำนานที่ `ปู่โบ๊ต` หยิบมาใช้ทั้งเป็นเกณฑ์มาตรฐานเปรียบเทียบเกม Action อื่นๆ, รื้อฟื้นฝีมือดาบใหญ่ใน *Monster Hunter World*, ติดตามการอัปเดตและพอร์ตลง Switch 2 ของ *Monster Hunter Wilds*, ร่วมลุ้นคอลแลบกับ [[arknights]], รวมถึงจับตามองภาคมือถือ *Monster Hunter Outlanders* ของค่าย Garena

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: pChy1_K4EKU
 - Title: 📌 ส่วนที่ 1: Boat ถกอัปเดต Arknights: Endfield. ติงระบบฐานไม่เข้ากันหลัก. (ตอนที่ 1)
 - Upload Date: 2026-07-10
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_pChy1_K4EKU.md`
 - YouTube: `https://www.youtube.com/watch?v=pChy1_K4EKU`
 

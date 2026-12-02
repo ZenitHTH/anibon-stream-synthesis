@@ -9,6 +9,8 @@ status: "active"
 
 # Uma Musume: Pretty Derby (สาวม้า)
 
+> **Visual Signature:** **Art:** Bright glossy 3D cel-shaded anime horse-girls with ears/tails in school uniforms or racing silks on sunny turf ovals & idol stages | **HUD:** Stat training cards (Speed/Stamina/Power/Guts/Wit + Turn counter) or race position/distance bar & skill popups | **Trap:** Not *Blue Archive* gun-halo chibi tactical grid or *Genshin/HSR* open-world/space-fantasy RPG.
+
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: Cygames
 - **Canonical Reference**: — *(ยังไม่มีไฟล์อ้างอิงเฉพาะใน `skills/anibon-world-identity/references/`)*
