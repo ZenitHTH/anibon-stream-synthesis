@@ -258,6 +258,24 @@ def _sources_to_domains(allowed_sources: Optional[Set[str]]) -> Optional[Set[str
     return domains
 
 
+_BUNDLE_STORE_CACHE: dict[tuple[str, int], Any] = {}
+
+
+def _get_cached_bundle_store():
+    """Return a cached WorldIdentityStore keyed by (resolved_db_path, mtime_ns)."""
+    from process.knowledge import identity_store as _id_store_mod
+
+    db_path = Path(_id_store_mod.DEFAULT_BUNDLE_DB)
+    mtime_ns = db_path.stat().st_mtime_ns if db_path.is_file() else -1
+    cache_key = (str(db_path.resolve()), mtime_ns)
+    store = _BUNDLE_STORE_CACHE.get(cache_key)
+    if store is None:
+        store = _id_store_mod.WorldIdentityStore(db_path)
+        _BUNDLE_STORE_CACHE.clear()
+        _BUNDLE_STORE_CACHE[cache_key] = store
+    return store
+
+
 def build_chunk_entity_context(
     chunk_text: str,
     glossary: Optional[dict] = None,
@@ -270,8 +288,9 @@ def build_chunk_entity_context(
     compact Markdown block under ## VERIFIED DOMAIN ENTITIES (WORLD IDENTITY).
     Capped to avoid prompt token explosion on local 16GB GPUs.
     """
-    if not chunk_text or not glossary:
+    if not chunk_text:
         return ""
+    glossary = glossary or {}
     max_tokens = max_tokens or _cfg.ENTITY_CONTEXT_MAX_TOKENS
     max_count = _cfg.ENTITY_MAX_COUNT or 10**9
 
@@ -354,20 +373,25 @@ def build_chunk_entity_context(
     except Exception:
         pass
 
-    try:
-        from process.knowledge import identity_store as _id_store_mod
-        store = _id_store_mod.WorldIdentityStore(_id_store_mod.DEFAULT_BUNDLE_DB)
-        for rec in store.search(chunk_text, limit=10, max_chars=max_tokens * 4):
-            key_id = rec["entity"]
-            if key_id not in seen:
-                seen.add(key_id)
-                matched_lines.append(
-                    f"- **{rec['entity']}** ({rec['franchise']}) [{rec['entity_type']}]: {rec['body']}"
-                )
-                if len(matched_lines) >= max_count:
-                    break
-    except Exception:
-        pass
+    if len(matched_lines) < max_count:
+        try:
+            store = _get_cached_bundle_store()
+            for rec in store.search(
+                chunk_text,
+                allowed_sources=allowed_sources,
+                limit=10,
+                max_chars=max_tokens * 4,
+            ):
+                key_id = rec["entity"]
+                if key_id not in seen:
+                    seen.add(key_id)
+                    matched_lines.append(
+                        f"- **{rec['entity']}** ({rec['franchise']}) [{rec['entity_type']}]: {rec['body']}"
+                    )
+                    if len(matched_lines) >= max_count:
+                        break
+        except Exception:
+            pass
 
     if not matched_lines:
         return ""

@@ -636,6 +636,38 @@ class TestPrompts(unittest.TestCase):
                 )
             self.assertIn("Artoria Caster", out)
 
+    def test_build_chunk_entity_context_scopes_allowed_sources_and_allows_empty_glossary(self):
+        from unittest.mock import patch
+        from process.knowledge.bundle_builder import build_bundle
+        from process.prompts import build_chunk_entity_context
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            refs = root / "references"
+            refs.mkdir()
+            db_path = root / "world_identity.db"
+            (refs / "Fate_Grand_Order.md").write_text(
+                "---\nfranchise: Fate/Grand Order\ndomain: gacha\n---\n\n"
+                "## Artoria Caster\n- **aliases:** แคสโทเรีย\n- **identity:** Caster.\n",
+                encoding="utf-8",
+            )
+            (refs / "Blue_Archive.md").write_text(
+                "---\nfranchise: Blue Archive\ndomain: gacha\n---\n\n"
+                "## Shiroko\n- **aliases:** ชิโรโกะ\n- **identity:** Striker.\n",
+                encoding="utf-8",
+            )
+            build_bundle(refs, db_path, rebuild=True)
+            with patch("process.knowledge.identity_store.DEFAULT_BUNDLE_DB", db_path):
+                # Works with empty glossary AND respects allowed_sources isolation
+                out = build_chunk_entity_context(
+                    "วันนี้คุยเรื่อง แคสโทเรีย และ ชิโรโกะ",
+                    glossary={},
+                    max_tokens=200,
+                    allowed_sources={"Fate_Grand_Order.md"},
+                )
+            self.assertIn("Artoria Caster", out)
+            self.assertNotIn("Shiroko", out)
+
 
 if __name__ == "__main__":
     unittest.main()
