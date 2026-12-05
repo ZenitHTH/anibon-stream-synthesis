@@ -51,3 +51,41 @@ class TestBundleBuilder(unittest.TestCase):
             ).fetchone()[0]
             self.assertIn("remove_diacritics 0", cols)
             conn.close()
+
+
+from process.knowledge.identity_store import WorldIdentityStore
+
+
+class TestWorldIdentityStore(unittest.TestCase):
+    def test_missing_db_returns_empty_gracefully(self):
+        store = WorldIdentityStore(Path("/tmp/nonexistent_world_identity_12345.db"))
+        self.assertEqual(store.match_transcript("แคสโทเรีย Arts loop"), "")
+
+    def test_two_stage_thai_guard_and_budget_cap(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            refs = root / "references"
+            refs.mkdir()
+            db_path = root / "world_identity.db"
+            (refs / "fgo.md").write_text(
+                "---\nfranchise: Fate/Grand Order\ndomain: gacha\n---\n\n"
+                "## Artoria Caster\n"
+                "- **aliases:** Castoria, แคสโทเรีย, ซิม\n"
+                "- **type:** Servant (Caster)\n"
+                "- **identity:** Premier Arts support in FGO.\n\n"
+                "## Sen no Rikyu\n"
+                "- **aliases:** Rikyu, ริคิว\n"
+                "- **type:** Servant (Berserker)\n"
+                "- **identity:** Quick AoE Berserker.\n",
+                encoding="utf-8",
+            )
+            build_bundle(refs, db_path, rebuild=True)
+            store = WorldIdentityStore(db_path)
+
+            # Short Thai alias 'ซิม' (3 chars) must NOT match inside 'ซิมูเลชัน'
+            self.assertEqual(store.match_transcript("เกมซิมูเลชันวันนี้"), "")
+
+            # Valid Thai alias + noisy FTS punctuation must match and respect max_chars
+            out = store.match_transcript('คุยเรื่อง "แคสโทเรีย" (Arts*)!', max_chars=140)
+            self.assertIn("Artoria Caster", out)
+            self.assertLessEqual(len(out), 140)
