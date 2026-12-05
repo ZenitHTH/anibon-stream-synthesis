@@ -112,3 +112,15 @@ Execute immediately after `anibon_timestamps.md` passes all parity gates:
 - Stream covers well-known characters/games within training data cutoff
 - No game/character names detected in the chunk signal
 - User explicitly says "no need to verify"
+
+## FTS5 Knowledge Bundle CLI
+
+```bash
+# Incrementally update or rebuild local FTS5 index (data/world_identity.db, gitignored)
+python3 skills/anibon-world-identity/scripts/build_bundle.py
+python3 skills/anibon-world-identity/scripts/build_bundle.py --rebuild --validate
+
+# Query entities or auto-match a transcript chunk under a character budget
+python3 skills/anibon-world-identity/scripts/lookup_identity.py --query "Castoria Arts loop" --limit 5
+python3 skills/anibon-world-identity/scripts/lookup_identity.py --transcript chunk_01.txt --max-chars 2500
+```

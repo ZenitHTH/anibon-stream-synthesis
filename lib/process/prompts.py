@@ -354,6 +354,21 @@ def build_chunk_entity_context(
     except Exception:
         pass
 
+    try:
+        from process.knowledge import identity_store as _id_store_mod
+        store = _id_store_mod.WorldIdentityStore(_id_store_mod.DEFAULT_BUNDLE_DB)
+        for rec in store.search(chunk_text, limit=10, max_chars=max_tokens * 4):
+            key_id = rec["entity"]
+            if key_id not in seen:
+                seen.add(key_id)
+                matched_lines.append(
+                    f"- **{rec['entity']}** ({rec['franchise']}) [{rec['entity_type']}]: {rec['body']}"
+                )
+                if len(matched_lines) >= max_count:
+                    break
+    except Exception:
+        pass
+
     if not matched_lines:
         return ""
 

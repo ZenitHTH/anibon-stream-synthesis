@@ -609,6 +609,33 @@ class TestPrompts(unittest.TestCase):
         self.assertIn("Distinguish gacha wishes/hopes", rec)
         self.assertIn("fake-out goodbye", rec)
 
+    def test_match_glossary_entities_injects_world_identity_store_hits(self):
+        from unittest.mock import patch
+        from process.knowledge.bundle_builder import build_bundle
+        from process.prompts import build_chunk_entity_context
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            refs = root / "references"
+            refs.mkdir()
+            db_path = root / "world_identity.db"
+            (refs / "fgo.md").write_text(
+                "---\nfranchise: Fate/Grand Order\ndomain: gacha\n---\n\n"
+                "## Artoria Caster\n"
+                "- **aliases:** Castoria, แคสโทเรีย\n"
+                "- **type:** Servant (Caster)\n"
+                "- **identity:** Premier Arts support in FGO.\n",
+                encoding="utf-8",
+            )
+            build_bundle(refs, db_path, rebuild=True)
+            with patch("process.knowledge.identity_store.DEFAULT_BUNDLE_DB", db_path):
+                out = build_chunk_entity_context(
+                    "วันนี้คุยเรื่อง แคสโทเรีย ครับ",
+                    {"Dummy": {"en": "Dummy"}},
+                    max_tokens=200,
+                )
+            self.assertIn("Artoria Caster", out)
+
 
 if __name__ == "__main__":
     unittest.main()
