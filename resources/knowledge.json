@@ -4912,6 +4912,994 @@
     "audition": {
       "kind": "game",
       "file": "references/stream/channel-and-news-knowledge.md"
+    },
+    "one piece": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "วันพีซ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "luffy": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "ลูฟี่": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "stone ocean": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Stone_Ocean.md"
+    },
+    "สโตนโอเชียน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Stone_Ocean.md"
+    },
+    "jojo 6": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Stone_Ocean.md"
+    },
+    "jolyne": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Stone_Ocean.md"
+    },
+    "โจลีน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Stone_Ocean.md"
+    },
+    "pucci": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Stone_Ocean.md"
+    },
+    "พุชชี่": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Stone_Ocean.md"
+    },
+    "steel ball run": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Steel_Ball_Run.md"
+    },
+    "สตีลบอลรัน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Steel_Ball_Run.md"
+    },
+    "johnny joestar": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Steel_Ball_Run.md"
+    },
+    "จอนนี่ โจสตาร์": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Steel_Ball_Run.md"
+    },
+    "gyro zeppeli": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Steel_Ball_Run.md"
+    },
+    "ไจโร เซปเปลิ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Steel_Ball_Run.md"
+    },
+    "funny valentine": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Steel_Ball_Run.md"
+    },
+    "date a live": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "เดท อะ ไลฟ์": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "shido itsuka": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "tohka yatogami": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "โทวกะ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "kurumi tokisaki": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "คุรุมิ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "origami tobiichi": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "kotori itsuka": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "mio takamiya": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "toei animation": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "wit studio": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "david production": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_Steel_Ball_Run.md"
+    },
+    "geek toys": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Date_A_Live.md"
+    },
+    "studio pierrot": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Bleach.md"
+    },
+    "pierrot films": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Bleach.md"
+    },
+    "hataraku maou-sama": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
+    },
+    "the devil is a part-timer": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
+    },
+    "จอมมาร part-time": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
+    },
+    "ผู้กล้าซึนซ่าส์กับจอมมารสู้ชีวิต": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
+    },
+    "sadao maou": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
+    },
+    "emi yusa": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
+    },
+    "white fox": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
+    },
+    "studio 3hz": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
+    },
+    "classroom of the elite": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
+    },
+    "youkoso jitsuryoku": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
+    },
+    "ห้องเรียนนิยมยอดคน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
+    },
+    "ขอต้อนรับสู่ห้องเรียนนิยม": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
+    },
+    "ayanokouji": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
+    },
+    "horikita": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
+    },
+    "karuizawa": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
+    },
+    "lerche": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
+    },
+    "maoyuu maou yuusha": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Maoyuu_Maou_Yuusha.md"
+    },
+    "maoyu": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Maoyuu_Maou_Yuusha.md"
+    },
+    "จอมมารเศรษฐศาสตร์": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Maoyuu_Maou_Yuusha.md"
+    },
+    "จอมมารผู้กล้า จับคู่กู้โลก": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Maoyuu_Maou_Yuusha.md"
+    },
+    "crimson scholar": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Maoyuu_Maou_Yuusha.md"
+    },
+    "arms": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Maoyuu_Maou_Yuusha.md"
+    },
+    "one-punch man": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Punch_Man.md"
+    },
+    "one punch man": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Punch_Man.md"
+    },
+    "วันพันช์แมน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Punch_Man.md"
+    },
+    "saitama": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Punch_Man.md"
+    },
+    "ไซตามะ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Punch_Man.md"
+    },
+    "genos": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Punch_Man.md"
+    },
+    "garou": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Punch_Man.md"
+    },
+    "tatsumaki": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Punch_Man.md"
+    },
+    "madhouse": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Punch_Man.md"
+    },
+    "mahou shoujo ikusei keikaku": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Ikusei_Keikaku.md"
+    },
+    "magical girl raising project": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Ikusei_Keikaku.md"
+    },
+    "magical girl raising project restart": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Ikusei_Keikaku.md"
+    },
+    "snow white": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Ikusei_Keikaku.md"
+    },
+    "swim swim": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Ikusei_Keikaku.md"
+    },
+    "synergysp": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Ikusei_Keikaku.md"
+    },
+    "hunter x hunter": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hunter_x_Hunter.md"
+    },
+    "hunter×hunter": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hunter_x_Hunter.md"
+    },
+    "ฮันเตอร์ ฮันเตอร์": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hunter_x_Hunter.md"
+    },
+    "gon freecss": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hunter_x_Hunter.md"
+    },
+    "killua": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hunter_x_Hunter.md"
+    },
+    "kurapika": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hunter_x_Hunter.md"
+    },
+    "hisoka": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hunter_x_Hunter.md"
+    },
+    "meruem": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hunter_x_Hunter.md"
+    },
+    "nippon animation": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Hunter_x_Hunter.md"
+    },
+    "dragon ball": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "dragonball": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "dragon ball daima": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "dragon ball super": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "ดราก้อนบอล": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "son goku": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "vegeta": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "frieza": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "detective conan": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Detective_Conan.md"
+    },
+    "meitantei conan": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Detective_Conan.md"
+    },
+    "ยอดนักสืบจิ๋วโคนัน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Detective_Conan.md"
+    },
+    "conan edogawa": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Detective_Conan.md"
+    },
+    "shinichi kudo": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Detective_Conan.md"
+    },
+    "ai haibara": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Detective_Conan.md"
+    },
+    "tms entertainment": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Detective_Conan.md"
+    },
+    "gintama": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Gintama.md"
+    },
+    "กินทามะ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Gintama.md"
+    },
+    "gintoki sakata": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Gintama.md"
+    },
+    "ginpachi": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Gintama.md"
+    },
+    "hijikata": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Gintama.md"
+    },
+    "bandai namco pictures": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Gintama.md"
+    },
+    "sunrise": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Gintama.md"
+    },
+    "sazae-san": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "chibi maruko-chan": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "มารุโกะจัง": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "crayon shin-chan": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "ชินจัง": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "doraemon": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "โดราเอมอน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "atashin'chi": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "อาตาชินจิ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "shin-ei animation": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "eiken": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Japanese_Long_Run_Sitcom_Anime.md"
+    },
+    "dragon ball super: beerus": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "dragon ball super beerus": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Dragon_Ball.md"
+    },
+    "the apothecary diaries": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/The_Apothecary_Diaries.md"
+    },
+    "kusuriya no hitorigoto": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/The_Apothecary_Diaries.md"
+    },
+    "หมอยาตำรับโคมแดง": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/The_Apothecary_Diaries.md"
+    },
+    "maomao": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/The_Apothecary_Diaries.md"
+    },
+    "เหมาเหมา": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/The_Apothecary_Diaries.md"
+    },
+    "jinshi": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/The_Apothecary_Diaries.md"
+    },
+    "olm": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/The_Apothecary_Diaries.md"
+    },
+    "mahoutsukai no yoru": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahoutsukai_no_Yoru.md"
+    },
+    "witch on the holy night": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahoutsukai_no_Yoru.md"
+    },
+    "mahoyo": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahoutsukai_no_Yoru.md"
+    },
+    "aoko aozaki": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahoutsukai_no_Yoru.md"
+    },
+    "alice kuonji": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahoutsukai_no_Yoru.md"
+    },
+    "ufotable": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahoutsukai_no_Yoru.md"
+    },
+    "bones film": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Anime_Studios.md"
+    },
+    "science saru": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Anime_Studios.md"
+    },
+    "kyoto animation": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Anime_Studios.md"
+    },
+    "kyoani": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Anime_Studios.md"
+    },
+    "cloverworks": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Anime_Studios.md"
+    },
+    "flint base": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Anime_Studios.md"
+    },
+    "a-1 pictures": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Anime_Studios.md"
+    },
+    "studio trigger": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Anime_Studios.md"
+    },
+    "the jojolands": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_The_JOJOLands.md"
+    },
+    "jojolands": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_The_JOJOLands.md"
+    },
+    "jodio joestar": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_The_JOJOLands.md"
+    },
+    "dragona joestar": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_The_JOJOLands.md"
+    },
+    "november rain": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_The_JOJOLands.md"
+    },
+    "hacca howler": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/JoJo_The_JOJOLands.md"
+    },
+    "production i.g": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Production_IG.md"
+    },
+    "p.a. works": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_PA_Works.md"
+    },
+    "studio shaft": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Shaft.md"
+    },
+    "shaft": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Shaft.md"
+    },
+    "david production": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_David_Production.md"
+    },
+    "j.c.staff": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_JC_Staff.md"
+    },
+    "toei animation": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Toei_Animation.md"
+    },
+    "wit studio": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_WIT_Studio.md"
+    },
+    "girls und panzer": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Girls_und_Panzer.md"
+    },
+    "girls & panzer": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Girls_und_Panzer.md"
+    },
+    "สาวรถถัง": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Girls_und_Panzer.md"
+    },
+    "miho nishizumi": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Girls_und_Panzer.md"
+    },
+    "actas": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Girls_und_Panzer.md"
+    },
+    "shonen jump": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump.md"
+    },
+    "weekly shonen jump": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump.md"
+    },
+    "โชเน็นจัมป์": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump.md"
+    },
+    "kagurabachi": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump.md"
+    },
+    "ichi the witch": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump.md"
+    },
+    "sakamoto days": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump.md"
+    },
+    "jump festa": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump.md"
+    },
+    "cypic": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump.md"
+    },
+    "jump plus": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump_Plus.md"
+    },
+    "shonen jump+": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump_Plus.md"
+    },
+    "jump+": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump_Plus.md"
+    },
+    "manga plus": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump_Plus.md"
+    },
+    "centuria": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump_Plus.md"
+    },
+    "dan da dan": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump_Plus.md"
+    },
+    "oblivion battery": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shonen_Jump_Plus.md"
+    },
+    "chainsaw man": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Chainsaw_Man.md"
+    },
+    "chainsawman": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Chainsaw_Man.md"
+    },
+    "reze arc": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Chainsaw_Man.md"
+    },
+    "reze-hen": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Chainsaw_Man.md"
+    },
+    "เชนซอว์แมน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Chainsaw_Man.md"
+    },
+    "denji": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Chainsaw_Man.md"
+    },
+    "makima": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Chainsaw_Man.md"
+    },
+    "reze": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Chainsaw_Man.md"
+    },
+    "paris ni saku etoile": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Paris_ni_Saku_Etoile.md"
+    },
+    "paris ni saku etolie": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Paris_ni_Saku_Etoile.md"
+    },
+    "arvo animation": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Arvo_Animation.md"
+    },
+    "tensura": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/TenSura_Slime.md"
+    },
+    "ten sura": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/TenSura_Slime.md"
+    },
+    "สแลม": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/TenSura_Slime.md"
+    },
+    "rimuru": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/TenSura_Slime.md"
+    },
+    "8bit": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/TenSura_Slime.md"
+    },
+    "elbaph": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "เอลบัฟ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "shamrock": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "แชมร็อก": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "imu": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "ท่านอิม": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "loki": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "โลกิ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "zoro": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "โซโล": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "sanji": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "ซันจิ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "shanks": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "แชงคูส": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "holy knights": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "อัศวินเทพ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/One_Piece.md"
+    },
+    "passione": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Passione.md"
+    },
+    "ปัสซิโอเน่": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Passione.md"
+    },
+    "seitokai ni mo ana wa aru": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Seitokai_ni_mo_Ana_wa_Aru.md"
+    },
+    "spice and wolf": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Spice_and_Wolf.md"
+    },
+    "สาวหมาป่ากับนายเครื่องเทศ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Spice_and_Wolf.md"
+    },
+    "holo": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Spice_and_Wolf.md"
+    },
+    "umineko": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Umineko_no_Naku_Koro_ni.md"
+    },
+    "แว่วเสียงนางนวล": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Umineko_no_Naku_Koro_ni.md"
+    },
+    "beatrice": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Umineko_no_Naku_Koro_ni.md"
+    },
+    "studio deen": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_DEEN.md"
+    },
+    "สตูดิโอ ดีน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_DEEN.md"
+    },
+    "shibou yuugi": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shibou_Yuugi_de_Meshi_wo_Kuu.md"
+    },
+    "shiboyugi": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shibou_Yuugi_de_Meshi_wo_Kuu.md"
+    },
+    "playing death games to put food on the table": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Shibou_Yuugi_de_Meshi_wo_Kuu.md"
+    },
+    "mato seihei no slave": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mato_Seihei_no_Slave.md"
+    },
+    "chained soldier": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mato_Seihei_no_Slave.md"
+    },
+    "ทาสสุดแกร่งแห่งหน่วยป้องกันอสูร": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mato_Seihei_no_Slave.md"
+    },
+    "asahi production": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Asahi_Production.md"
+    },
+    "อาซาฮี โปรดักชัน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Asahi_Production.md"
+    },
+    "gushing over magical girls": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Asahi_Production.md"
+    },
+    "super no ura de yani suu futari": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Super_no_Ura_de_Yani_Suu_Futari.md"
+    },
+    "smoking behind the supermarket with you": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Super_no_Ura_de_Yani_Suu_Futari.md"
+    },
+    "ดูดบุหรี่หลังซูเปอร์": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Super_no_Ura_de_Yani_Suu_Futari.md"
+    },
+    "ดูดบุหรีหลังซูเปอร์": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Super_no_Ura_de_Yani_Suu_Futari.md"
+    },
+    "fx senshi kurumi-chan": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/FX_Senshi_Kurumi_chan.md"
+    },
+    "fx fighter kurumi-chan": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/FX_Senshi_Kurumi_chan.md"
+    },
+    "kurumi-chan": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/FX_Senshi_Kurumi_chan.md"
+    },
+    "อาร์โว แอนิเมชัน": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Arvo_Animation.md"
+    },
+    "zero-g": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Zero_G.md"
+    },
+    "studio zero-g": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Zero_G.md"
+    },
+    "ซีโร่-จี": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_Zero_G.md"
+    },
+    "tnk": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_TNK.md"
+    },
+    "studio tnk": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_TNK.md"
+    },
+    "redo of healer": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_TNK.md"
+    },
+    "school days": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Studio_TNK.md"
+    },
+    "madoka magica": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Madoka_Magica.md"
+    },
+    "walpurgisnacht rising": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Madoka_Magica.md"
+    },
+    "มาโดกะ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Madoka_Magica.md"
+    },
+    "สาวน้อยเวทมนตร์มาโดกะ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Madoka_Magica.md"
+    },
+    "magia exedra": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Mahou_Shoujo_Madoka_Magica.md"
+    },
+    "pokemon horizons": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Pokemon_Horizons.md"
+    },
+    "โปเกมอน ฮอไรซันส์": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Pokemon_Horizons.md"
+    },
+    "liko": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Pokemon_Horizons.md"
+    },
+    "ลิโกะ": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Pokemon_Horizons.md"
+    },
+    "rising volt tacklers": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/Pokemon_Horizons.md"
     }
   },
   "_discovered": {

@@ -16,11 +16,12 @@ if _LIB_DIR not in sys.path:
 from common.resources import plugin_root  # noqa: E402
 
 NON_GAME_EXEMPTIONS: frozenset[str] = frozenset({
-    "Bleach.md", "Godzilla_Minus_Zero.md", "Golden_Joystick_Awards_2026.md",
-    "INDEX.md", "Japan_Event_Convention.md", "MAPPA_Studio.md",
-    "Ramayana_Indian_Cinema.md", "Thai_Book_Fair_Convention.md",
-    "Thailand_Game_Show_2026.md", "The_Game_Awards_2026.md",
-    "Tokusatsu_Project_RED.md", "miHoYo_Connected_Lore.md",
+    "Anime_Studios.md", "Bleach.md", "Chainsaw_Man.md", "Classroom_of_the_Elite.md", "Date_A_Live.md", "Detective_Conan.md", "Dragon_Ball.md", "FX_Senshi_Kurumi_chan.md", "Gintama.md", "Girls_und_Panzer.md", "Godzilla_Minus_Zero.md", "Golden_Joystick_Awards_2026.md",
+    "Hataraku_Maou_Sama.md", "Hunter_x_Hunter.md", "INDEX.md", "Japan_Event_Convention.md", "Japanese_Long_Run_Sitcom_Anime.md", "JoJo_Steel_Ball_Run.md",
+    "JoJo_Stone_Ocean.md", "JoJo_The_JOJOLands.md", "MAPPA_Studio.md", "Mahou_Shoujo_Ikusei_Keikaku.md", "Mahou_Shoujo_Madoka_Magica.md", "Mahoutsukai_no_Yoru.md", "Maoyuu_Maou_Yuusha.md", "Mato_Seihei_no_Slave.md", "Paris_ni_Saku_Etoile.md", "One_Piece.md", "One_Punch_Man.md", "Pokemon_Horizons.md",
+    "Ramayana_Indian_Cinema.md", "Seitokai_ni_mo_Ana_wa_Aru.md", "Shibou_Yuugi_de_Meshi_wo_Kuu.md", "Shonen_Jump.md", "Shonen_Jump_Plus.md", "Spice_and_Wolf.md", "Studio_A1_Pictures.md", "Studio_Arvo_Animation.md", "Studio_Asahi_Production.md", "Studio_Bones.md", "Studio_CloverWorks.md", "Studio_DEEN.md", "Studio_David_Production.md", "Studio_JC_Staff.md", "Studio_Kyoto_Animation.md", "Studio_Madhouse.md", "Studio_OLM.md", "Studio_PA_Works.md", "Studio_Passione.md", "Studio_Pierrot.md", "Studio_Production_IG.md", "Studio_Science_SARU.md", "Studio_Shaft.md", "Studio_TNK.md", "Studio_Toei_Animation.md", "Studio_Trigger.md", "Studio_WIT_Studio.md", "Studio_Zero_G.md", "Studio_ufotable.md", "Super_no_Ura_de_Yani_Suu_Futari.md", "Thai_Book_Fair_Convention.md",
+    "TenSura_Slime.md", "Thailand_Game_Show_2026.md", "The_Apothecary_Diaries.md", "The_Game_Awards_2026.md",
+    "Tokusatsu_Project_RED.md", "Umineko_no_Naku_Koro_ni.md", "miHoYo_Connected_Lore.md",
     "variety-and-indie-games.md",
 })
 

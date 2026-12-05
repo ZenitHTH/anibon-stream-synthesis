@@ -3245,6 +3245,526 @@
     "pgr": {
       "en": "Punishing: Gray Raven (PGR)",
       "domain": "kuro"
+    },
+    "วันพีซ": {
+      "en": "One Piece",
+      "th": "วันพีซ",
+      "domain": "one_piece"
+    },
+    "ลูฟี่": {
+      "en": "Monkey D. Luffy",
+      "th": "มังกี้ ดี. ลูฟี่",
+      "domain": "one_piece"
+    },
+    "สโตนโอเชียน": {
+      "en": "Stone Ocean",
+      "th": "สโตนโอเชียน",
+      "domain": "jojo"
+    },
+    "โจลีน": {
+      "en": "Jolyne Cujoh",
+      "th": "คูโจ โจลีน",
+      "domain": "jojo"
+    },
+    "พุชชี่": {
+      "en": "Enrico Pucci",
+      "th": "เอนริโก้ พุชชี่",
+      "domain": "jojo"
+    },
+    "สตีลบอลรัน": {
+      "en": "Steel Ball Run",
+      "th": "สตีลบอลรัน",
+      "domain": "jojo"
+    },
+    "จอนนี่ โจสตาร์": {
+      "en": "Johnny Joestar",
+      "th": "จอนนี่ โจสตาร์",
+      "domain": "jojo"
+    },
+    "ไจโร เซปเปลิ": {
+      "en": "Gyro Zeppeli",
+      "th": "ไจโร เซปเปลิ",
+      "domain": "jojo"
+    },
+    "เดท อะ ไลฟ์": {
+      "en": "Date A Live",
+      "th": "เดท อะ ไลฟ์",
+      "domain": "date_a_live"
+    },
+    "คุรุมิ": {
+      "en": "Kurumi Tokisaki",
+      "th": "โทคิซากิ คุรุมิ",
+      "domain": "date_a_live"
+    },
+    "โทวกะ": {
+      "en": "Tohka Yatogami",
+      "th": "ยาโทงามิ โทวกะ",
+      "domain": "date_a_live"
+    },
+    "จอมมาร part-time": {
+      "en": "Hataraku Maou-sama!",
+      "th": "ผู้กล้าซึนซ่าส์กับจอมมารสู้ชีวิต!",
+      "domain": "hataraku_maou"
+    },
+    "ผู้กล้าซึนซ่าส์": {
+      "en": "Hataraku Maou-sama!",
+      "th": "ผู้กล้าซึนซ่าส์กับจอมมารสู้ชีวิต!",
+      "domain": "hataraku_maou"
+    },
+    "ซาดาโอะ": {
+      "en": "Sadao Maou",
+      "th": "มาโอ ซาดาโอะ",
+      "domain": "hataraku_maou"
+    },
+    "ห้องเรียนนิยมยอดคน": {
+      "en": "Classroom of the Elite",
+      "th": "ขอต้อนรับสู่ห้องเรียนนิยม (เฉพาะ) ยอดคน",
+      "domain": "classroom_of_the_elite"
+    },
+    "อายาโนะโคจิ": {
+      "en": "Kiyotaka Ayanokouji",
+      "th": "อายาโนะโคจิ คิโยทากะ",
+      "domain": "classroom_of_the_elite"
+    },
+    "โฮริคิตะ": {
+      "en": "Suzune Horikita",
+      "th": "โฮริคิตะ ซุซุเนะ",
+      "domain": "classroom_of_the_elite"
+    },
+    "คารุอิซาวะ": {
+      "en": "Kei Karuizawa",
+      "th": "คารุอิซาวะ เคย์",
+      "domain": "classroom_of_the_elite"
+    },
+    "จอมมารเศรษฐศาสตร์": {
+      "en": "Maoyuu Maou Yuusha",
+      "th": "จอมมารผู้กล้า จับคู่กู้โลก",
+      "domain": "maoyuu"
+    },
+    "จอมมารผู้กล้า": {
+      "en": "Maoyuu Maou Yuusha",
+      "th": "จอมมารผู้กล้า จับคู่กู้โลก",
+      "domain": "maoyuu"
+    },
+    "วันพันช์แมน": {
+      "en": "One-Punch Man",
+      "th": "วันพันช์แมน",
+      "domain": "one_punch_man"
+    },
+    "ไซตามะ": {
+      "en": "Saitama",
+      "th": "ไซตามะ",
+      "domain": "one_punch_man"
+    },
+    "ทัตสึมากิ": {
+      "en": "Tatsumaki",
+      "th": "ทัตสึมากิ",
+      "domain": "one_punch_man"
+    },
+    "มาโฮโชโจ": {
+      "en": "Mahou Shoujo Ikusei Keikaku",
+      "th": "โปรเจกต์ปั้นสาวน้อยเวทมนตร์",
+      "domain": "mahou_shoujo_ikusei_keikaku"
+    },
+    "สโนว์ไวท์": {
+      "en": "Snow White",
+      "th": "สโนว์ไวท์",
+      "domain": "mahou_shoujo_ikusei_keikaku"
+    },
+    "สวิมสวิม": {
+      "en": "Swim Swim",
+      "th": "สวิมสวิม",
+      "domain": "mahou_shoujo_ikusei_keikaku"
+    },
+    "คิรัวร์": {
+      "en": "Killua Zoldyck",
+      "th": "คิรัวร์ โซลดิ๊ก",
+      "domain": "hunter_x_hunter"
+    },
+    "คุราปิก้า": {
+      "en": "Kurapika",
+      "th": "คุราปิก้า",
+      "domain": "hunter_x_hunter"
+    },
+    "ฮิโซกะ": {
+      "en": "Hisoka Morow",
+      "th": "ฮิโซกะ โมโร",
+      "domain": "hunter_x_hunter"
+    },
+    "เมลเอม": {
+      "en": "Meruem",
+      "th": "เมลเอม",
+      "domain": "hunter_x_hunter"
+    },
+    "ดราก้อนบอล": {
+      "en": "Dragon Ball",
+      "th": "ดราก้อนบอล",
+      "domain": "dragon_ball"
+    },
+    "เบจิต้า": {
+      "en": "Vegeta",
+      "th": "เบจิต้า",
+      "domain": "dragon_ball"
+    },
+    "ฟรีสเซอร์": {
+      "en": "Frieza",
+      "th": "ฟรีสเซอร์",
+      "domain": "dragon_ball"
+    },
+    "พิคโคโล่": {
+      "en": "Piccolo",
+      "th": "พิคโคโล่",
+      "domain": "dragon_ball"
+    },
+    "โคนัน": {
+      "en": "Conan Edogawa",
+      "th": "เอโดงาวะ โคนัน",
+      "domain": "detective_conan"
+    },
+    "ชินอิจิ": {
+      "en": "Shinichi Kudo",
+      "th": "คุโด้ ชินอิจิ",
+      "domain": "detective_conan"
+    },
+    "ไฮบาระ": {
+      "en": "Ai Haibara",
+      "th": "ไฮบาระ ไอ",
+      "domain": "detective_conan"
+    },
+    "จอมโจรคิด": {
+      "en": "Kaito Kid",
+      "th": "จอมโจรคิด",
+      "domain": "detective_conan"
+    },
+    "กินทามะ": {
+      "en": "Gintama",
+      "th": "กินทามะ",
+      "domain": "gintama"
+    },
+    "กินโทกิ": {
+      "en": "Gintoki Sakata",
+      "th": "ซากาตะ กินโทกิ",
+      "domain": "gintama"
+    },
+    "คุณกิน": {
+      "en": "Gintoki Sakata",
+      "th": "ซากาตะ กินโทกิ",
+      "domain": "gintama"
+    },
+    "คางุระ": {
+      "en": "Kagura",
+      "th": "คางุระ",
+      "domain": "gintama"
+    },
+    "ชินปาจิ": {
+      "en": "Shinpachi Shimura",
+      "th": "ชิมูระ ชินปาจิ",
+      "domain": "gintama"
+    },
+    "ซาซาเอะซัง": {
+      "en": "Sazae-san",
+      "th": "ซาซาเอะซัง",
+      "domain": "longrun_sitcom_anime"
+    },
+    "มารุโกะ": {
+      "en": "Chibi Maruko-chan",
+      "th": "หนูน้อยจอมซ่า มารุโกะจัง",
+      "domain": "longrun_sitcom_anime"
+    },
+    "ชินจัง": {
+      "en": "Crayon Shin-chan",
+      "th": "เครยอนชินจัง",
+      "domain": "longrun_sitcom_anime"
+    },
+    "โดราเอมอน": {
+      "en": "Doraemon",
+      "th": "โดราเอมอน",
+      "domain": "longrun_sitcom_anime"
+    },
+    "อาตาชินจิ": {
+      "en": "Atashin'chi",
+      "th": "อาตาชินจิ",
+      "domain": "longrun_sitcom_anime"
+    },
+    "หมอยาตำรับโคมแดง": {
+      "en": "The Apothecary Diaries",
+      "th": "สืบคดีปริศนา หมอยาตำรับโคมแดง",
+      "domain": "apothecary_diaries"
+    },
+    "เหมาเหมา": {
+      "en": "Maomao",
+      "th": "เหมาเหมา",
+      "domain": "apothecary_diaries"
+    },
+    "จินชิ": {
+      "en": "Jinshi",
+      "th": "จินชิ",
+      "domain": "apothecary_diaries"
+    },
+    "อาโอโกะ": {
+      "en": "Aoko Aozaki",
+      "th": "อาโอซากิ อาโอโกะ",
+      "domain": "mahoutsukai_no_yoru"
+    },
+    "โซจูโร่": {
+      "en": "Soujuurou Shizuki",
+      "th": "ชิซึกิ โซจูโร่",
+      "domain": "mahoutsukai_no_yoru"
+    },
+    "เกียวอนิ": {
+      "en": "Kyoto Animation",
+      "th": "เกียวโต แอนิเมชัน",
+      "domain": "anime_studios"
+    },
+    "ยูโฟเทเบิล": {
+      "en": "ufotable",
+      "th": "ยูโฟเทเบิล",
+      "domain": "anime_studios"
+    },
+    "ไซแอนซ์ซารุ": {
+      "en": "Science SARU",
+      "th": "ไซแอนซ์ ซารุ",
+      "domain": "anime_studios"
+    },
+    "โจโจ้แลนด์ส": {
+      "en": "The JOJOLands",
+      "th": "เดอะ โจโจ้แลนด์ส",
+      "domain": "jojo_part9"
+    },
+    "โจดิโอ": {
+      "en": "Jodio Joestar",
+      "th": "โจดิโอ โจสตาร์",
+      "domain": "jojo_part9"
+    },
+    "ดราโกน่า": {
+      "en": "Dragona Joestar",
+      "th": "ดราโกน่า โจสตาร์",
+      "domain": "jojo_part9"
+    },
+    "สาวรถถัง": {
+      "en": "Girls und Panzer",
+      "th": "เกิร์ลส์ แอนด์ พันเซอร์ (สาวรถถัง)",
+      "domain": "girls_und_panzer"
+    },
+    "นิชิซึมิ": {
+      "en": "Miho Nishizumi",
+      "th": "นิชิซึมิ มิโฮะ",
+      "domain": "girls_und_panzer"
+    },
+    "ดาร์จีลิง": {
+      "en": "Darjeeling",
+      "th": "ดาร์จีลิง",
+      "domain": "girls_und_panzer"
+    },
+    "โชเน็นจัมป์": {
+      "en": "Weekly Shonen Jump",
+      "th": "วีคลี่ โชเน็น จัมป์",
+      "domain": "shonen_jump"
+    },
+    "คากุระบาจิ": {
+      "en": "Kagurabachi",
+      "th": "คากุระบาจิ",
+      "domain": "shonen_jump"
+    },
+    "จัมป์เฟสต้า": {
+      "en": "Jump Festa",
+      "th": "จัมป์เฟสต้า",
+      "domain": "shonen_jump"
+    },
+    "จัมป์พลัส": {
+      "en": "Shonen Jump+",
+      "th": "โชเน็น จัมป์พลัส",
+      "domain": "shonen_jump_plus"
+    },
+    "เซนทูเรีย": {
+      "en": "Centuria",
+      "th": "เซนทูเรีย",
+      "domain": "shonen_jump_plus"
+    },
+    "ดันดาดัน": {
+      "en": "DAN DA DAN",
+      "th": "ดันดาดัน",
+      "domain": "shonen_jump_plus"
+    },
+    "เชนซอว์แมน": {
+      "en": "Chainsaw Man",
+      "th": "เชนซอว์แมน",
+      "domain": "chainsaw_man"
+    },
+    "เรเซ่": {
+      "en": "Reze",
+      "th": "เรเซ่",
+      "domain": "chainsaw_man"
+    },
+    "เด็นจิ": {
+      "en": "Denji",
+      "th": "เด็นจิ",
+      "domain": "chainsaw_man"
+    },
+    "มาคิมะ": {
+      "en": "Makima",
+      "th": "มาคิมะ",
+      "domain": "chainsaw_man"
+    },
+    "โปจิตะ": {
+      "en": "Pochita",
+      "th": "โปจิตะ",
+      "domain": "chainsaw_man"
+    },
+    "สแลม": {
+      "en": "TenSura (That Time I Got Reincarnated as a Slime)",
+      "th": "เกิดใหม่ทั้งทีก็เป็นสไลม์ไปซะแล้ว",
+      "domain": "tensura"
+    },
+    "ริมุรุ": {
+      "en": "Rimuru Tempest",
+      "th": "ริมุรุ เทมเพสต์",
+      "domain": "tensura"
+    },
+    "เวลโดรา": {
+      "en": "Veldora Tempest",
+      "th": "เวลโดรา เทมเพสต์",
+      "domain": "tensura"
+    },
+    "เอลบัฟ": {
+      "en": "Elbaph (Elbaf)",
+      "th": "เอลบัฟ",
+      "domain": "one_piece"
+    },
+    "แชมร็อก": {
+      "en": "Figarland Shamrock",
+      "th": "ฟิการ์แลนด์ แชมร็อก",
+      "domain": "one_piece"
+    },
+    "ท่านอิม": {
+      "en": "Saint Nerona Imu",
+      "th": "ท่านอิม",
+      "domain": "one_piece"
+    },
+    "โซโล": {
+      "en": "Roronoa Zoro",
+      "th": "โรโรโนอา โซโล",
+      "domain": "one_piece"
+    },
+    "ซันจิ": {
+      "en": "Vinsmoke Sanji",
+      "th": "วินสโมค ซันจิ",
+      "domain": "one_piece"
+    },
+    "แชงคูส": {
+      "en": "Shanks",
+      "th": "แชงคูส",
+      "domain": "one_piece"
+    },
+    "อัศวินเทพ": {
+      "en": "Holy Knights (God's Knights)",
+      "th": "อัศวินเทพ",
+      "domain": "one_piece"
+    },
+    "เวก้าพังค์": {
+      "en": "Dr. Vegapunk",
+      "th": "ดร. เวก้าพังค์",
+      "domain": "one_piece"
+    },
+    "หมวกฟาง": {
+      "en": "Straw Hat Pirates",
+      "th": "กลุ่มโจรสลัดหมวกฟาง",
+      "domain": "one_piece"
+    },
+    "ปัสซิโอเน่": {
+      "en": "Studio Passione",
+      "th": "สตูดิโอ ปัสซิโอเน่",
+      "domain": "anime_studio"
+    },
+    "สาวหมาป่า": {
+      "en": "Spice and Wolf",
+      "th": "สาวหมาป่ากับนายเครื่องเทศ",
+      "domain": "spice_and_wolf"
+    },
+    "แว่วเสียงนางนวล": {
+      "en": "Umineko no Naku Koro ni",
+      "th": "แว่วเสียงนางนวล",
+      "domain": "umineko"
+    },
+    "เบอาทริเช่": {
+      "en": "Beatrice",
+      "th": "เบอาทริเช่",
+      "domain": "umineko"
+    },
+    "สตูดิโอดีน": {
+      "en": "Studio DEEN",
+      "th": "สตูดิโอ ดีน",
+      "domain": "anime_studio"
+    },
+    "ชิโบยูกิ": {
+      "en": "Shibou Yuugi de Meshi wo Kuu (SHIBOYUGI)",
+      "th": "ชิโบยูกิ",
+      "domain": "shiboyugi"
+    },
+    "ทาสสุดแกร่ง": {
+      "en": "Mato Seihei no Slave (Chained Soldier)",
+      "th": "ทาสสุดแกร่งแห่งหน่วยป้องกันอสูร",
+      "domain": "mato_seihei"
+    },
+    "อาซาฮีโปรดักชัน": {
+      "en": "Asahi Production",
+      "th": "อาซาฮี โปรดักชัน",
+      "domain": "anime_studio"
+    },
+    "ดูดบุหรี่หลังซูเปอร์": {
+      "en": "Super no Ura de Yani Suu Futari (Smoking Behind the Supermarket with You)",
+      "th": "ดูดบุหรี่หลังซูเปอร์",
+      "domain": "super_no_ura"
+    },
+    "ดูดบุหรีหลังซูเปอร์": {
+      "en": "Super no Ura de Yani Suu Futari (Smoking Behind the Supermarket with You)",
+      "th": "ดูดบุหรี่หลังซูเปอร์",
+      "domain": "super_no_ura"
+    },
+    "คุรุมิจัง": {
+      "en": "FX Senshi Kurumi-chan (FX Fighter Kurumi-chan)",
+      "th": "FX คุรุมิจัง",
+      "domain": "fx_kurumi"
+    },
+    "อาร์โวแอนิเมชัน": {
+      "en": "Arvo Animation",
+      "th": "อาร์โว แอนิเมชัน",
+      "domain": "anime_studio"
+    },
+    "ซีโร่จี": {
+      "en": "Studio Zero-G",
+      "th": "สตูดิโอ ซีโร่-จี",
+      "domain": "anime_studio"
+    },
+    "ทีเอ็นเค": {
+      "en": "Studio TNK",
+      "th": "สตูดิโอ ทีเอ็นเค",
+      "domain": "anime_studio"
+    },
+    "มาโดกะ": {
+      "en": "Madoka Kaname (Puella Magi Madoka Magica)",
+      "th": "คานาเมะ มาโดกะ",
+      "domain": "madoka_magica"
+    },
+    "โฮมุระ": {
+      "en": "Homura Akemi",
+      "th": "อาเคมิ โฮมุระ",
+      "domain": "madoka_magica"
+    },
+    "คิวเบย์": {
+      "en": "Kyubey",
+      "th": "คิวเบย์",
+      "domain": "madoka_magica"
+    },
+    "โปเกมอนฮอไรซันส์": {
+      "en": "Pokémon Horizons: The Series",
+      "th": "โปเกมอน ฮอไรซันส์",
+      "domain": "pokemon_horizons"
+    },
+    "ลิโกะ": {
+      "en": "Liko (Pokémon Horizons)",
+      "th": "ลิโกะ",
+      "domain": "pokemon_horizons"
     }
   }
 }
