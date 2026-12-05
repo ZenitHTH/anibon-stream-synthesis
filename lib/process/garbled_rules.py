@@ -61,9 +61,40 @@ def starts_with_thai_combining_mark(text: str) -> bool:
     return "\u0e31" == ch or "\u0e34" <= ch <= "\u0e3a" or "\u0e47" <= ch <= "\u0e4e"
 
 
+_NON_THAI_CHAR_RE = re.compile(r"[A-Za-z\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]")
+
+
+_THAI_LETTER_RE = re.compile(r"[\u0E00-\u0E7F]")
+_ASCII_LETTER_RE = re.compile(r"[A-Za-z]")
+
+
 def has_non_thai_script(text: str) -> bool:
     """Return True if text contains Latin, CJK, or Kana/Hangul characters."""
-    return bool(re.search(r"[A-Za-z\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]", text))
+    return bool(_NON_THAI_CHAR_RE.search(text))
+
+
+def is_mixed_thai_latin(text: str) -> bool:
+    """Return True when text mixes Thai script with ASCII letters."""
+    return bool(_THAI_LETTER_RE.search(text) and _ASCII_LETTER_RE.search(text))
+
+
+def destroys_intact_ascii_word(garbled: str, target: str) -> bool:
+    """Return True when a multi-word garbled token collapses to 1 word dropping an intact ASCII word."""
+    g_tokens = garbled.strip().split()
+    t_tokens = target.strip().split()
+    if len(g_tokens) < 2 or len(t_tokens) != 1:
+        return False
+    t_low = target.lower()
+    for tok in g_tokens:
+        if tok.isascii() and tok.isalpha() and len(tok) >= 4:
+            if tok[:3].lower() not in t_low:
+                return True
+    return False
+
+
+def _count_non_thai_chars(text: str) -> int:
+    """Count Latin, CJK, Kana, or Hangul characters in text."""
+    return len(_NON_THAI_CHAR_RE.findall(text))
 
 
 def is_valid_candidate_token(garbled: str) -> bool:
@@ -78,9 +109,26 @@ def is_valid_candidate_token(garbled: str) -> bool:
         return False
     if not has_non_thai_script(garbled):
         return False
-    if not garbled.isascii() and len(garbled) < MIN_MIXED_GARBLED_LEN:
+    if not garbled.isascii() and (len(garbled) < MIN_MIXED_GARBLED_LEN or _count_non_thai_chars(garbled) < 2):
         return False
     return True
+
+
+def _has_embedded_canonical(
+    garbled: str, target: str, canonical_keys: Optional[frozenset[str] | set[str]]
+) -> bool:
+    """Reject pre-corrupted tokens embedding a canonical key glued to adjacent letters."""
+    if not canonical_keys:
+        return False
+    g_low, t_low = garbled.lower(), target.lower()
+    for canon in canonical_keys:
+        ck = canon.lower().strip()
+        if (len(ck) < 6 and " " not in ck) or ck not in g_low or ck in t_low:
+            continue
+        glued = re.search(rf"[a-z\u0e00-\u0e7f]{re.escape(ck)}|{re.escape(ck)}[a-z\u0e00-\u0e7f]", g_low)
+        if glued:
+            return True
+    return False
 
 
 def is_safe_replacement(
@@ -98,10 +146,18 @@ def is_safe_replacement(
         return False
     if garbled.lower() in target.lower() or _is_ascii_subset(garbled, target):
         return False
+    if _has_embedded_canonical(garbled, target, canonical_keys):
+        return False
     if canonical_keys:
         canon_lowers = {c.lower() for c in canonical_keys}
+        if is_mixed_thai_latin(target) and target.lower() not in canon_lowers:
+            return False
         if garbled.lower() in canon_lowers and target.lower() not in canon_lowers:
             return False
+    elif is_mixed_thai_latin(target):
+        return False
+    if destroys_intact_ascii_word(garbled, target):
+        return False
     return True
 
 
@@ -136,19 +192,14 @@ def _load_chunks_compact(workspace: Path) -> str:
 
 
 def load_raw_transcript_compact(workspace: Path) -> str:
-    """Load lowercase space-stripped raw Google ASR and chunk text for ground-truth checks."""
-    parts: List[str] = []
+    """Load lowercase space-stripped raw Google ASR text (falling back to chunks only if absent)."""
     for name in RAW_TRANSCRIPT_NAMES:
         path = workspace / name
         if path.is_file():
             content = _read_compact_file(path)
             if content:
-                parts.append(content)
-                break
-    chunk_compact = _load_chunks_compact(workspace)
-    if chunk_compact:
-        parts.append(chunk_compact)
-    return "".join(parts)
+                return content
+    return _load_chunks_compact(workspace)
 
 
 def _read_compact_file(path: Path) -> str:
@@ -159,4 +210,7 @@ def _read_compact_file(path: Path) -> str:
         return ""
 
 
-from process.garbled_grounding import load_domain_hint
+def load_domain_hint(workspace: Path) -> str:
+    """Lazy backward-compat wrapper avoiding circular import with garbled_grounding."""
+    from process.garbled_grounding import load_domain_hint as _load
+    return _load(workspace)

@@ -9,8 +9,6 @@ from common.config import (
     DEFAULT_TEMPERATURE,
     PRUNE_MAX_TOKENS,
     PRUNE_MIN_INPUT,
-    PRUNE_TARGET_MAX,
-    PRUNE_TARGET_MIN,
     PRUNE_TIMEOUT_SEC,
 )
 from common.lmstudio import call_local
@@ -61,13 +59,14 @@ def fill_pruned_gaps(
     return [selected[t] for t in sorted(selected.keys())]
 
 
-def _build_prune_prompt(stamps: List[str], target: int) -> str:
-    """Build index-based curation prompt preserving game/activity transitions and milestones."""
+def _build_prune_prompt(stamps: List[str], target: Optional[int] = None) -> str:
+    """Build index-based curation prompt wrapping same-situation neighbors by context."""
     numbered = "\n".join(f"[{i + 1:03d}] {s}" for i, s in enumerate(stamps))
     return f"""Below are {len(stamps)} chronological livestream timestamps ([001]..[{len(stamps):03d}]).
-Select AT MOST {target} essential indices covering ALL distinct game/activity segments:
-- KEEP: [001] opening, EVERY first stamp switching to a new game/WatchParty/talk block, official news/releases, EVERY [Boss]/[Victory]/[Music] milestone, distinct [Gacha] pulls & key reactions, major analytical conclusions, and ALWAYS keep the final [Ending] line.
-- DROP: repeated talk loops on the same topic, casual mid-grind banter, minor retries, and repetitive [Reaction] filler.
+Curate essential indices purely by **CONTEXT AND SITUATION** (do NOT force a fixed count or math quota):
+- WRAP SAME-SITUATION NEIGHBORS: For any timestamp [x], look at surrounding timestamps ([x-2], [x-1], [x+1], [x+2], ...). If they describe the **same situation, ongoing topic, or continuous event** that can be wrapped into one entry, collapse them into **ONE** representative anchor timestamp (keep the clearest opening/anchor [x] and drop the redundant neighbors).
+- KEEP DISTINCT TRANSITIONS: Keep [001] opening, EVERY shift to a new game/WatchParty/talk topic, official news/releases, EVERY [Boss]/[Victory]/[Music] milestone, distinct [Gacha] pulls & key reactions, major analytical conclusions, and ALWAYS keep the final [Ending] line.
+- DROP: same-situation follow-ups, repeated talk loops, casual mid-grind banter, minor retries, and repetitive [Reaction] filler.
 - Do NOT erase a short game session (keep at least 1-2 anchor stamps per distinct game played or reviewed).
 
 Reply ONLY with the selected indices in chronological order (e.g. [001], [004], [012]), nothing else:
@@ -172,17 +171,16 @@ def prune_essential(
     min_input: int = PRUNE_MIN_INPUT,
     call_fn=None,
 ) -> List[str]:
-    """Filter timestamps to ~40-60 essential ones via local LLM before part grouping."""
+    """Filter timestamps by context and situation via local LLM before part grouping."""
     if not stamps or len(stamps) <= min_input:
         return stamps
-    target = max(PRUNE_TARGET_MIN, min(PRUNE_TARGET_MAX, len(stamps) // 4))
-    prompt = _build_prune_prompt(stamps, target)
+    prompt = _build_prune_prompt(stamps)
     caller = call_fn or call_local
-    log_info("prune", f"pruning {len(stamps)} timestamps -> ~{target} essential")
+    log_info("prune", f"pruning {len(stamps)} timestamps by context & situation")
     try:
         content = caller(endpoint, model, prompt, PRUNE_MAX_TOKENS, temperature, timeout=PRUNE_TIMEOUT_SEC)
         kept_lines = _extract_kept_stamps(content, stamps)
-        min_anchors = max(12, target // 3)
+        min_anchors = max(6, min(12, len(stamps) // 10))
         if len(kept_lines) < min_anchors:
             log_warn("prune", f"returned {len(kept_lines)} valid (< min {min_anchors}); keeping full list")
             return stamps

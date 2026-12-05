@@ -124,13 +124,24 @@ class TestSummarizer(unittest.TestCase):
             f"0{i//60}:{i%60:02d}:00 - [Talk] ประเด็นที่ {i} ในการสนทนา"
             for i in range(200)
         ]
-        assembled = assemble_parts(stamps, deduplicate=False)
+        assembled = assemble_parts(stamps, deduplicate=False, enforce_byte_limit=False)
         parts = assembled.split("\n\n")
-        # Macro grouping must produce 4 to 6 parts
+        # Macro grouping must produce 4 to 6 parts when byte splitting is disabled
         self.assertGreaterEqual(len(parts), 4)
         self.assertLessEqual(len(parts), 6)
 
-    def test_run_local_summarizer_pass_does_not_enforce_byte_cap(self):
+    def test_assemble_parts_enforces_byte_cap_by_default(self):
+        stamps = [
+            f"0{i//60}:{i%60:02d}:00 - [Talk] ประเด็นที่ {i} ในการสนทนา"
+            for i in range(200)
+        ]
+        assembled = assemble_parts(stamps, deduplicate=False)
+        parts = assembled.split("\n\n")
+        self.assertLess(len(parts), 15)
+        for part in parts:
+            self.assertLessEqual(len(part.encode("utf-8")), 3500)
+
+    def test_run_local_summarizer_pass_enforces_byte_cap_by_default(self):
         from unittest.mock import patch
         from process.summarizer import run_local_summarizer_pass
 
@@ -144,8 +155,9 @@ class TestSummarizer(unittest.TestCase):
 
         self.assertIsNotNone(md)
         parts = md.split("\n\n")
-        self.assertEqual(len(parts), 2)
-        self.assertTrue(any(len(part.encode("utf-8")) > 3500 for part in parts))
+        self.assertGreater(len(parts), 2)
+        for part in parts:
+            self.assertLessEqual(len(part.encode("utf-8")), 3500)
 
     @patch("process.summarizer.call_local")
     def test_prune_drops_non_verbatim(self, mock_call):
@@ -410,6 +422,55 @@ class TestSummarizer(unittest.TestCase):
         self.assertIsNotNone(md)
         self.assertIn("00:00:00 - [Intro] เปิดไลฟ์รอผู้ชม", md)
         self.assertIn("⏱ เริ่ม: 00:00:00", md)
+
+    def test_generate_part_summary_avoids_dangling_preposition_and_midword_chop(self):
+        from process.summarizer_prompt import _normalize_summary_connectors
+        stamps = [
+            "04:38:17 - [Reaction] ชะงักนิ่งเมื่อเปรียบเทียบความต่างระหว่างคนในและคนนอกที่มองการทำงานของบริษัท Project Moon",
+            "05:28:30 - [Talk] ส่องตารางรายได้เกมระดับโลกและวิเคราะห์ความสำเร็จของ Monster Hunter Outlanders",
+            "06:00:58 - [Talk] เล่ารายละเอียดการรวมร่างของ Voltron ในเวอร์ชั่น Prime Video พร้อมวิเคราะห์ดีไซน์หุ่นและชุดตัวละคร",
+        ]
+        summary = generate_part_summary(stamps)
+        self.assertLessEqual(len(summary), 110)
+        self.assertNotIn("เมื่อเปรียบ", summary)
+        self.assertNotIn("รวมร่างของ", summary)
+        self.assertFalse(summary.endswith(("ของ", "และ", "กับ", "เพื่อ")))
+
+        cleaned = _normalize_summary_connectors("ส่องตารางรายได้ + เล่ารายละเอียดการรวมร่างของ")
+        self.assertFalse(cleaned.endswith("ของ"))
+
+
+    def test_render_summarized_parts_strips_ungrounded_game_bleed_and_keeps_acronym(self):
+        from process.summarizer import _render_summarized_parts
+        from process.summarizer_prompt import build_summarizer_prompt
+        stamps = [
+            "00:19:45 - [Talk] ส่องคลิปเกมแต่งบ้าน Petit Planet",
+            "00:24:47 - [Talk] สับแหลก Digimon Alysion",
+            "01:02:08 - [Gameplay] จัดทีม Agent ลงลุยโหมด Hollow ใน ZZZ",
+            "01:20:40 - [Gacha] สุ่มตู้ Sunbringer ได้ 1 S",
+            "01:25:00 - [Gameplay] ลุยโหมด Hollow ใน ZZZ ต่อ",
+        ]
+        matches = [
+            ("1", "00:19:45", "สำรวจ Petit Planet วิเคราะห์ Digimon Alysion และวางแผนเล่น Hollow ใน Wuthering Waves"),
+            ("2", "01:20:40", "สุ่มกาชาใน Zenless Zone Zero และทดสอบ Sunbringer"),
+        ]
+        md = _render_summarized_parts(matches, stamps)
+        self.assertIsNotNone(md)
+        part1, part2 = md.split("\n\n")
+        self.assertNotIn("Wuthering Waves", part1)
+        self.assertIn("วางแผนเล่น Hollow", part1)
+        self.assertIn("Zenless Zone Zero", part2)
+
+        prompt = build_summarizer_prompt(stamps, stream_title="ทำนา เพื่อเหล่า Sunbringer")
+        self.assertIn("Stream Title (active context anchor): ทำนา เพื่อเหล่า Sunbringer", prompt)
+
+    def test_prune_prompt_uses_context_wrapping_without_forced_math_cap(self):
+        from process.prune import _build_prune_prompt
+        stamps = [f"{i//60:02d}:{i%60:02d}:00 - [Talk] หัวข้อ {i}" for i in range(100)]
+        prompt = _build_prune_prompt(stamps)
+        self.assertNotIn("AT MOST", prompt)
+        self.assertIn("CONTEXT AND SITUATION", prompt)
+        self.assertIn("WRAP SAME-SITUATION NEIGHBORS", prompt)
 
 
 if __name__ == "__main__":

@@ -69,6 +69,9 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 | **UMC / Sompote Sands (สมโภช แสงเดือนฉาย)** | Tsuburaya / Legal News | แถลงข่าวเซินเจิ้น (*World Over Entertainment*) |
 | **Hideaki Tsuburaya / Ultra N Project** | Tsuburaya Productions | *The Next*, *Nexus*, *Noa*, **GT Trinity**, **Ultrametal** |
 | **Kaiju Decode (ไคจู ดีโค้ด / ไดราโนวะ)** | Tsuburaya x Toei Animation | อนิเมะมูฟวี่ปี 2027 ฉาย Crunchyroll ออกแบบภาพโดย Express Paradise |
+| **Menessias / Mamiya Higaki (เมนเนสเซียส / มามิยะ ฮิงากิ)** | *Ultraman Teo The Movie* | นักรบสีแดง *Menessias* และนักแสดง *Mamiya Higaki* จากตัวอย่างภาพยนตร์ (*ui9qXpEtNaA*) |
+| **The Origin of Ultraman (ดิ ออริจิน ออฟ อุลตร้าแมน)** | Ultraman / Netflix | ภาพยนตร์อุลตร้าแมนเตรียมสตรีมลง Netflix (*ui9qXpEtNaA*) |
+| **Omega Genome (โอเมก้าจีโนม)** | Kakusei Hunter Omegahorn | องค์ประกอบอาวุธชีวภาพและปริศนา *Kiriko* ใน EP 16 (*ui9qXpEtNaA*) |
 
 ---
 

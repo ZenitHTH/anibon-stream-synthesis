@@ -1,41 +1,41 @@
 ---
 title: "Anibon Stream & Engineering Wiki — Overview"
 category: "overview"
-updated: "2026-12-01"
+updated: "2026-12-05"
 tags: ["overview", "synthesis"]
 status: "active"
 ---
 
 # Anibon Stream & Engineering Wiki — Overview
 
-วิกินี้เป็นคลังความรู้สะสมระยะยาว (Compounding Knowledge Base) ระดับ **Heavy Tier** ของโปรเจกต์ `anibon-stream-synthesis` ครอบคลุมสตรีมของ **`ปู่โบ๊ต` (ANIBON)** จำนวน **229 ไลฟ์สตรีม (ม.ค. 2025 – 30 พ.ย. 2026)** และเอกสารวิศวกรรมของระบบ **Python Pipeline (18 หน้า)**
+วิกินี้เป็นคลังความรู้สะสมระยะยาว (Compounding Knowledge Base) ระดับ **Heavy Tier** ของโปรเจกต์ `anibon-stream-synthesis` ครอบคลุมสตรีมของ **`ปู่โบ๊ต` (ANIBON)** จำนวน **233 ไลฟ์สตรีม (ม.ค. 2025 – 4 ธ.ค. 2026)** และเอกสารวิศวกรรมของระบบ **Python Pipeline (21 หน้า)**
 
 ---
 
-## 1. แกนเนื้อหาไลฟ์สตรีมปู่โบ๊ต & จักรวาลเกม (229 Streams · `2025-01` ถึง `2026-11`)
+## 1. แกนเนื้อหาไลฟ์สตรีมปู่โบ๊ต & จักรวาลเกม (233 Streams · `2025-01` ถึง `2026-12-04`)
 
 ### เกมกาชา & RPG (`28` เกมหลักใน [[index]])
 - **เสาหลักฝั่ง Type-Moon & HoYoverse**:
   - [[fate-grand-order]] (`91` สตรีม): ตั้งแต่ยุคต้น 2025 ถึง [[stream-cqll7dq35bw]] — เน้นความรักในเนื้อเรื่อง, [[sen-no-rikyu]] (จนปลดล็อก NP5 สำเร็จ), [[aoko-aozaki]], [[castoria]], [[lilith-fgo]], [[artoria]], และ [[morgan]] พร้อมข้อสรุปว่า FGO อยู่รอดด้วยศรัทธาแม้ไม่มีหอ Endgame.
-  - [[zenless-zone-zero]] (`39` สตรีม) & [[honkai-star-rail]] (`55` สตรีม) & [[genshin-impact]] (`45` สตรีม): ติดตามแพตช์ [[hoyoverse]] ยาวถึง ZZZ 3.4 *The Finality of the Day* ที่เปิดตัว Void Hunter [[sunbringer]] พร้อมคอลแลบ [[kafka]], [[robin]] และ [[jing-yuan]] ใน HSR Apocalyptic Shadow รวมถึง [[firefly]], [[sunday]], [[castorice]], [[phainon]], [[miyabi]], [[ellen-joe]].
+  - [[zenless-zone-zero]] (`39` สตรีม) & [[honkai-star-rail]] (`55` สตรีม) & [[genshin-impact]] (`46` สตรีม) & [[petit-planet]] (`2` สตรีม): ติดตามแพตช์ [[hoyoverse]] ยาวถึง ZZZ 3.4 *The Finality of the Day*, *Genshin Impact 7.3* (*Tsaritsa / Anastasya* & *Danica* ใน [[stream-xx8xcjnufyi]]), และวันเปิดตัว *Petit Planet* พร้อมคอลแลบ [[kafka]], [[robin]], [[jing-yuan]], [[firefly]], [[sunday]], [[castorice]], [[phainon]], [[miyabi]], [[ellen-joe]].
 - **Project Moon & กาชารุ่นใหม่**:
-  - [[limbus-company]] (`56` สตรีม): วิเคราะห์เนื้อเรื่อง Canto/Intervallo 9.5/Walpurgis Night, โหมด **Schemacraft Beta** & **E.G.O Synergy** ([[stream-alk-cfk3sbw]], [[stream-asm-lj9ydl8]]), [[yi-sang]], [[faust]], [[don-quixote]], และค่าย [[project-moon]].
-  - [[wuthering-waves]] (`59` สตรีม — รวม [[chisa]]), [[arknights]] (`40` สตรีม — รวม [[talulah]] & Endfield 2.0), [[blue-archive]] (`26`), [[nikke]] (`20`), [[chaos-zero-nightmare]] (`19`), [[azur-promilia]] (`9` สตรีมรวมไลฟ์ลองเล่นเซิร์ฟเวอร์ JP ใน [[stream-r9h_wkty-b8]]), [[uma-musume]] (`8`), [[reverse-1999]] (`8`), [[chaotic-plartima]] (`3`), และ [[resonance-solstice]] (`2`).
+  - [[limbus-company]] (`57` สตรีม): วิเคราะห์เนื้อเรื่อง Canto/Intervallo 9.5/Walpurgis Night, โหมด **Schemacraft Beta** & **E.G.O Synergy** ([[stream-alk-cfk3sbw]], [[stream-asm-lj9ydl8]]), โครงสร้างหุ้น 94.4% ของคิมจีฮุน ([[stream-yjljrzr2ffy]]), [[yi-sang]], [[faust]], [[don-quixote]], และค่าย [[project-moon]].
+  - [[wuthering-waves]] (`59` สตรีม — รวม [[chisa]]), [[arknights]] (`40` สตรีม — รวม [[talulah]] & Endfield 2.0), [[blue-archive]] (`27`), [[nikke]] (`21`), [[chaos-zero-nightmare]] (`19`), [[azur-promilia]] (`9` สตรีมรวมไลฟ์ลองเล่นเซิร์ฟเวอร์ JP ใน [[stream-r9h_wkty-b8]]), [[uma-musume]] (`8`), [[reverse-1999]] (`8`), [[chaotic-plartima]] (`3`), และ [[resonance-solstice]] (`2`).
 
-### เกมคอนโซล / Action / PC (`13` หน้าเกม)
-- [[pokemon]] (`61` สตรีม — *Radical Red*, *Champions*, *Legends Z-A*), [[zelda]] (`26` สตรีม — *BotW No-Guide* & *TotK*), [[minecraft]] (`22` สตรีม — Modpack *Cisco's RPG* / *Dragonfyre*), [[gta-6]] (`24` สตรีม — ถึงวันวางขาย & ข่าวหลุด 200GB), [[monster-hunter]] (`19`), [[deadlock]] (`19`), [[fire-emblem]] (`17` — *Three Houses* พร้อมตำนานคดีโดนโกงตลับ), [[phantom-blade-zero]] (`16`), [[re9-marathon-mewgenics]] (`13`), [[sekiro]] (`10`), [[cyberpunk]] (`9`), [[the-sims]] (`4`), [[roblox]] (`24`), [[variety-and-indie-games]] (*Loop Hero*, *Family Time* [[stream-_jqjve5albg]], *Digimon Alysion*, *Yu-Gi-Oh! Master Duel*), และ [[heartopia]] (`3`).
+### เกมคอนโซล / Action / PC (`15` หน้าเกม)
+- [[pokemon]] (`62` สตรีม — *Radical Red*, *Champions*, *Legends Z-A*, *Pokémon Center Bangkok*), [[zelda]] (`26` สตรีม — *BotW No-Guide* & *TotK*), [[minecraft]] (`22` สตรีม — Modpack *Cisco's RPG* / *Dragonfyre*), [[gta-6]] (`25` สตรีม — ถึงวันวางขาย & ข่าวหลุด 200GB), [[monster-hunter]] (`20`), [[deadlock]] (`19`), [[fire-emblem]] (`17` — *Three Houses* พร้อมตำนานคดีโดนโกงตลับ), [[phantom-blade-zero]] (`16`), [[re9-marathon-mewgenics]] (`13`), [[sekiro]] (`10`), [[cyberpunk]] (`9`), [[the-sims]] (`4`), [[roblox]] (`24`), [[variety-and-indie-games]] (*Loop Hero*, *Family Time* [[stream-_jqjve5albg]], *Digimon Alysion*, *Yu-Gi-Oh! Master Duel*), [[weiss-schwarz]] (`1` สตรีมเต็ม 2+ ชม. [[stream-yjljrzr2ffy]]), [[teamfight-tactics]] (`2` สตรีมรวมไลฟ์ลุย Double Up / Double Trouble 3+ ชม. [[stream-pno1mz_qd3i]]), และ [[heartopia]] (`3`).
 
 ### ประเด็นสังคม การเมือง เศรษฐกิจ โทคุซัทสึ อนิเมะ & สารคดี (`6` Topics)
 - [[gacha-business-and-endgame-philosophy]] (`164` สตรีม): ตลาด Red Ocean, กับดักหอ 3 ห้อง, Generative AI / "AI Slop", และปรัชญา MGS3.
 - [[anime-manga-cinema]] (`146` สตรีม): [[mappa]] (*Chainsaw Man*), *Bleach TYBW*, *Steel Ball Run*, *One Piece*, *Godzilla Minus Zero*, และ HBO *Harry Potter*.
 - [[thai-politics-and-economy]] (`104` สตรีม + ประวัติศาสตร์ [[stream-iyufnybnjze]]): ม็อบ Gen Z, MOU 43/44, กยศ. เทียบประกันสังคมฝรั่งเศส, เลือกตั้ง 2026 (ใช้ safe metaphor Masking ครบถ้วน).
 - [[vlogs-hardware-and-personal-life]] (`88` สตรีม): Nintendo Switch 2, MRT/งานหนังสือ/TGS/Comiket, สุขภาพ, และประสบการณ์ชีวิต.
-- [[tokusatsu-watch-party]] (`39` สตรีม): Watch Party รายสัปดาห์ *Super Hero Time Thailand* ([[kamen-rider-zeztz]], *My-Th*, *Ultraman Arc/Teo*, Project R.E.D., และเบื้องหลังพัก *Super Sentai*).
+- [[tokusatsu-watch-party]] (`40` สตรีม): Watch Party รายสัปดาห์ *Super Hero Time Thailand* ([[kamen-rider-zeztz]], *My-Th*, *Ultraman Arc/Teo*, Project R.E.D., และเบื้องหลังพัก *Super Sentai*).
 - [[live-mai-lap-documentary]] (`24` สตรีม): สารคดีประวัติศาสตร์ รามายณะ, คดีประวัติศาสตร์ *ท่านอิมู รุ่นที่ 8* (masked), และเคสดังโซเชียล.
 
 ---
 
-## 2. แกนวิศวกรรมและเครื่องมือ Python (`wiki/engineering/` — `18` หน้า)
-- **สถาปัตยกรรมหลัก**: [[prep-first-full-context-48k]] ([[code-change-prep-first-48k]], [[code-change-stage5-guards-fgo-np-2026-11-25]]), [[auto-lyrics-and-music-pipeline]] ([[code-change-auto-lyrics-and-music-tags-2026-11-29]]), และผลตรวจ [[post-mortem-scrutinize-cqll7dq35bw]].
-- **Stage 1–5 Pipeline Scripts**: [[prepare-video-py]], [[update-garbled-dictionary-py]], [[chunk-enrichment-py]], [[chunk-storyboard-prep-py]], [[audio-webcam-cues-py]], [[obs-layout-py]], [[webcam-storyboard-py]], [[chunk-scanner-py]], [[process-chunks-local-py]], [[dynamic-chunk-py]], [[prompts-py]], [[domain-db-and-fgo-py]], [[assembly-py]], [[audit-gaps-and-check-sections]].
+## 2. แกนวิศวกรรมและเครื่องมือ Python (`wiki/engineering/` — `21` หน้า)
+- **สถาปัตยกรรมหลัก**: [[prep-first-full-context-48k]] ([[code-change-prep-first-48k]], [[code-change-stage5-guards-fgo-np-2026-11-25]], [[code-change-visual-signatures-summary-2026-12-02]]), [[auto-lyrics-and-music-pipeline]] ([[code-change-auto-lyrics-and-music-tags-2026-11-29]]), และผลตรวจ [[post-mortem-scrutinize-cqll7dq35bw]] / [[post-mortem-gemma4-prompt-and-summary-asm-lj9ydl8]] / [[post-mortem-signal-and-chain-drift-yjlrzr2ffy]].
+- **Stage 1–5 Pipeline Scripts**: [[prepare-video-py]], [[update-garbled-dictionary-py]], [[chunk-enrichment-py]], [[chunk-storyboard-prep-py]], [[audio-webcam-cues-py]], [[obs-layout-py]], [[webcam-storyboard-py]], [[chunk-scanner-py]], [[signal-detector-py]], [[process-chunks-local-py]], [[dynamic-chunk-py]], [[prompts-py]], [[domain-db-and-fgo-py]], [[assembly-py]], [[audit-gaps-and-check-sections]].
 - **Wiki Automation Scripts**: [[anibon-wiki-tools]] (`wiki_tool.py`, `wiki_search.py`, `acquire_streams.py`, `ingest_streams_batch.py`, `stream_taxonomy.py`).

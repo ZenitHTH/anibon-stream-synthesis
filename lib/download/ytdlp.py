@@ -77,7 +77,14 @@ def _download_video_720p(url: str, video_path: Path) -> bool:
     """Download <=720p mp4 stream into video_path unless already populated."""
     if video_path.is_file() and video_path.stat().st_size > 0:
         return True
-    cmd = [*ytdlp_cmd(), "-f", _VIDEO_FORMAT_720P, "--merge-output-format", "mp4", "-o", str(video_path), url]
+    cmd = [
+        *ytdlp_cmd(),
+        "--extractor-args", "youtube:player_client=android",
+        "-f", _VIDEO_FORMAT_720P,
+        "--merge-output-format", "mp4",
+        "-o", str(video_path),
+        url,
+    ]
     res = subprocess.run(cmd, capture_output=True, check=False)
     return res.returncode == 0 and video_path.is_file() and video_path.stat().st_size > 0
 
@@ -145,7 +152,7 @@ def download_video(url: str, output: Path, format_spec: str = _VIDEO_FORMAT_720P
         return output
     print(f"[!] Downloading video via yt-dlp...", file=sys.stderr)
     try:
-        subprocess.run([*ytdlp_cmd(), "-f", format_spec, "-o", str(output), url], check=True)
+        subprocess.run([*ytdlp_cmd(), "--extractor-args", "youtube:player_client=android", "-f", format_spec, "-o", str(output), url], check=True)
         return output
     except subprocess.CalledProcessError as e:
         print(f"[!] Failed to download video: {e}", file=sys.stderr)

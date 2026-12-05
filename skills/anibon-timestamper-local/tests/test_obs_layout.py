@@ -170,6 +170,26 @@ class TestObsLayout(unittest.TestCase):
         self.assertIsNone(classify_faces_to_webcam_box([actor_center], require_cues=True))
         self.assertIsNone(classify_faces_to_webcam_box([red_ui_char], require_cues=True))
 
+    def test_face_detector_prefers_true_corner_pip_over_video_faces(self) -> None:
+        from video.face_detector import FaceDetection, classify_faces_to_webcam_box
+        video_full = FaceDetection(0.63, 0.29, 0.19, 0.34, conf=0.81, mic=0.35, red=4.0, red_frac=0.01)
+        video_edge = FaceDetection(0.74, 0.59, 0.09, 0.15, conf=0.86, mic=0.92, red=4.0, red_frac=0.01)
+        streamer_pip = FaceDetection(0.83, 0.05, 0.06, 0.11, conf=0.78, mic=0.78, red=8.0, red_frac=0.018)
+        chosen = classify_faces_to_webcam_box([video_full, video_edge, streamer_pip])
+        self.assertIsNotNone(chosen)
+        self.assertEqual(chosen.name, "top-right")
+        low_frac = FaceDetection(0.73, 0.62, 0.08, 0.15, conf=0.82, mic=0.92, red=6.0, red_frac=0.006)
+        self.assertIsNone(classify_faces_to_webcam_box([low_frac], require_cues=True))
+
+    def test_filter_does_not_rescue_non_streamer_face_as_afk(self) -> None:
+        from unittest.mock import patch
+        from video.chunk_webcam import _filter_verified_webcam_frames
+        frames = [("00:01:00", Path("bad_face.jpg"), "", "WEBCAM CLOSEUP"), ("00:01:02", Path("good_face.jpg"), "", "WEBCAM CLOSEUP")]
+        with patch("video.chunk_webcam.verify_rendered_crop_has_face", side_effect=lambda p, require_cues=False: (p.name == "good_face.jpg") if require_cues else True), \
+             patch("video.chunk_webcam.check_afk_room_cues", return_value=True):
+            kept = _filter_verified_webcam_frames(frames)
+        self.assertEqual([Path(f[1]).name for f in kept], ["good_face.jpg"])
+
 
 if __name__ == "__main__":
     unittest.main()

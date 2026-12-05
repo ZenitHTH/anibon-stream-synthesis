@@ -279,4 +279,5 @@ Reference for Anibon Official streams featuring Blue Archive discussion or gamep
 - "ความโลภ" — greed (Nexon's greed specifically)
 - "โดจิน" — doujin vs brand (gacha game biz model comparisons)
 - "โปรเจคมูน" — Project Moon reference (non-predatory model)
-- **Astrae Oratio (AO)** — Dynamis One RPG from ex-*Blue Archive* developers (ASR drifts: `อโซระ`, `asตraโอิชิโอ`; chat compares `"BAchill vs AObot"` / `"รร.นางฟ้า VS รร.จอมเวทย์"`)
+- **Astrae Oratio (AO)** — Dynamis One RPG from ex-*Blue Archive* developers (Showa-era Japanese magic school theme; ASR drifts: `อโซระ`, `asตraโอิชิโอ`; chat compares `"BAchill vs AObot"` / `"รร.นางฟ้า VS รร.จอมเวทย์"`)
+- **Nexon vs Dynamis One (2025–Dec 2026, `YJlJrzR2FfY`)**: Ex-BA staff (Park Byung-rim / พัค บยองริม, Dynamis One) raided over *MX BLADE* / *Project KV* trade secret leaks; Dec 2026 Nexon forensic evidence reported via *GAMER OMTEEN* alleged a OneNote sabotage plot to stall BA Part 2 after Final Chapter (2023) and funnel players to *Project KV*, with Nexon advancing toward AGF 2026 and publisher **NCSoft** expected to strip Dynamis One branding from *Astrae Oratio*.

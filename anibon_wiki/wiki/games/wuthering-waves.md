@@ -98,3 +98,6 @@ status: "active"
   - `00:09:45` — เทียบดราม่าดีไซน์ตัวละครระหว่าง *Wuthering Waves* กับ *Arknights: Endfield* ([[arknights]]).
 - **2026-11-26** — [[stream-r9h_wkty-b8]]:
   - `01:39:39` — เทียบมุมกล้องส่องโมเดลตัวละครระหว่าง *Wuthering Waves* กับ [[azur-promilia]].
+- **2026-12-03** — [[stream-pno1mz_qd3i]] (`ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_PNo1MZ_QD3I_workspace/anibon_timestamps.md#L19-L32)):
+  - `01:09:46`, `01:59:30` — ถกดราม่าตัวละครชายและ Art Direction ของ *Wuthering Waves*.
+  - `02:08:15`–`02:25:42`, `02:43:40` — เจาะลึกเกมใหม่ค่าย Kuro Games (*Burn Nor Blaze* ที่ต้องใช้ RAM 32GB และ *Project: NAMI*).

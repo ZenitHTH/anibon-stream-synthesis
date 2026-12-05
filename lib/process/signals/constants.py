@@ -12,6 +12,9 @@ import re
 # Common Japanese/Western character given names are excluded to prevent cross-game collisions.
 
 GAME_SPECIAL_WORDS: dict[str, list[str]] = {
+    "Dawn_of_War.md": [
+        "dawn of war", "down of war", "don of war", "warhammer 40,000: dawn of war", "don at war", "donat war 4",
+    ],
     "Minecraft.md": [
         "minecraft", "มายคราฟ", "มายคราฟต์", "curseforge", "เคิร์สฟอร์จ", "modpack", "ม็อดแพ็ค",
         "java 26.3", "bedrock 26.52", "bedrock", "เบดร็อก", "neoforge", "นีโอฟอร์จ", "fabric", "แฟบริก",
@@ -32,7 +35,7 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
     ],
     "Chaos_Zero_Nightmare.md": [
         "chaos zero nightmare", "chaos zero", "czn", "คาเซน่า", "คาเซนา",
-        "เคอส", "เคออส", "เคออส ซีโร่ ไนท์แมร์", "ฝันร้าย",
+        "เคอส", "เคออส", "เคออส ซีโร่ ไนท์แมร์",
         "epiphany", "trauma code", "ทรอม่าโค้ด", "omega code", "โอเมก้าโค้ด",
         "memory fragment", "เมมโมรี่แฟรกเมนต์", "พเนอร์", "พาร์ทเนอร์", "ผู้ชี้ทาง", "navigator",
         "galactic disaster", "มหันตภัยกาแล็กซี",
@@ -40,7 +43,7 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "nebia", "เนเบีย", "เนบีย", "renoir", "เรนัวร์", "เลนัว",
     ],
     "Wuthering_Waves.md": [
-        "wuthering waves", "wuthering", "wuwa", "rover", "jinhsi", "จินซี", "changli", "ฉางลี่", "yinlin", "อินหลิน",
+        "wuthering waves", "wuthering", "wuwa", "virgin wave", "rover", "jinhsi", "จินซี", "changli", "ฉางลี่", "yinlin", "อินหลิน",
         "jiyan", "จี้หยาน", "shorekeeper", "ชอร์คีปเปอร์", "camellya", "คาเมลเลีย", "xiangli yao", "เซียงลี่เหยา",
         "cantarella", "คันตาเรลล่า", "suoming", "ซั่วหมิง", "hsin", "ซิน", "qingxiao", "jingran",
         "cartethyia", "คาร์เทเธีย", "hiyuki", "ฮิยูกิ", "aemeath", "เอมีธ", "chisa", "ชิสะ",
@@ -48,8 +51,13 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
     ],
     "Zenless_Zone_Zero.md": [
         "zenless zone zero", "zenless", "zzz", "new eridu", "bangboo",
-        "hollow zero", "proxies", "proxy", "inter-knot",
-        "phoenix", "ฟีนิกซ์", "severian", "เซเวเรียน", "claret", "คลาเร็ต", "roxy", "ร็อกซี่", "sunbringer", "ซันบริงเกอร์", "springer", "สปริงเกอร์", "สปริเกอร์", "krampus", "roscaelifer", "eldreda", "lindverne", "dracaene",
+        "hollow zero", "โหมดทาคอฟ", "โหมดทาคอ", "โหมดทกอฟ", "เขาวงกตทาคอฟ", "deadly assault",
+        "polychrome", "โพลีโครม", "โรลฟรี", "โรฟี", "โลฟรี", "โลขอทาน", "กราฟก้า",
+        "proxies", "proxy", "inter-knot",
+        "phoenix", "ฟีนิกซ์", "severian", "เซเวเรียน", "claret", "คลาเร็ต", "roxy", "ร็อกซี่",
+        "sunbringer", "ซันบริงเกอร์", "ซันเกอร์", "สringer", "สingเกอร์", "สิเกอร์", "springer", "สปริงเกอร์", "สปริเกอร์",
+        "remielle", "remielle dan", "เรมิเอล", "เริเอล", "ลเมล", "เป็นลเมล", "ลเมลดิ",
+        "krampus", "roscaelifer", "eldreda", "lindverne", "dracaene",
         "dialyn", "ไดลิน", "banyue", "ป้านเยว่", "ye shunguang", "เย่ชุนกวง",
         "miyabi", "มิยาบิ", "yanagi", "ยานางิ", "caesar", "ซีซาร์", "burnice", "เบอร์นิซ", "jane doe", "เจนโด",
         "ellen joe", "เอลเลน โจ",
@@ -242,11 +250,23 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
     "One_in_8_Billion_Life_Sim.md": [
         "one in 8 billion", "1 in 8 billion", "จันทรกรี", "ครูสิทธิชัย",
     ],
+    "Burn_Nor_Blaze.md": [
+        "burn nor blaze", "bernal bl", "เบิร์นนส", "เnorblสึ", "ignitus",
+    ],
+    "MindsEye.md": [
+        "mindseye", "minds eye", "มายอาย", "build a rocket boy", "leslie benzies", "cyber boi",
+    ],
+    "Petit_Planet.md": [
+        "petit planet", "pettl planet", "py planet", "เปติต์ แพลนเน็ต",
+    ],
     "PC_Store_Together.md": [
         "pc store together", "i don't have ram", "i have ram", "sykes games", "shop lens",
     ],
+    "Pokemon_Pokopia.md": [
+        "pokemon pokopia", "pokémon pokopia", "pokopia", "โปโกเปีย", "โปเกเปีย", "โปโคเปีย", "bubbly basin", "dazzling decorations", "galcremie",
+    ],
     "Pokemon_Names.md": [
-        "เซเลบี", "celebi", "เชมิน", "shaymin", "เมตามอน", "ditto", "โปเกเปีย", "pikachu", "พิคาชู",
+        "เซเลบี", "celebi", "เชมิน", "shaymin", "เมตามอน", "ditto", "pikachu", "พิคาชู",
     ],
     "Ramayana_Indian_Cinema.md": [
         "ramayana", "รามายณะ", "bollywood", "tollywood", "adipurush", "baahubali", "aranya kanda", "ayodhya kanda",
@@ -255,7 +275,8 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "book expo thailand", "national book fair", "งานสัปดาห์หนังสือ", "มหกรรมหนังสือ", "dexpress", "first page pro", "luckpim", "animag",
     ],
     "The_Game_Awards_2026.md": [
-        "the game awards", "game awards", "players' voice", "player voice", "resident evil requiem", "pragmata", "saros", "ace combat 8",
+        "the game awards", "game awards", "players' voice", "player voice", "popular voice", "ถล่มโหวต", "ปั๊มโหวต",
+        "resident evil requiem", "pragmata", "saros", "ace combat 8",
     ],
     "The_Great_Villainess_Strategy_of_Lily.md": [
         "the great villainess", "strategy of lily", "เผด็จการยูริ", "alliance arts", "wss playground",
@@ -264,7 +285,10 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "trees hate you", "tykenn",
     ],
     "Valor_Mortis.md": [
-        "valor mortis", "แวเลอร์ มอร์ติส", "one more level", "crimson plague", "eternal guardsman",
+        "valor mortis", "แวเลอร์ มอร์ติส", "vortิ", "เ mortis", "เtis", "one more level", "crimson plague", "eternal guardsman",
+    ],
+    "Weiss_Schwarz.md": [
+        "weiss schwarz", "weiß schwarz", "weiss schwarz online", "ไวซ์ ชวาร์ซ", "ไว้ชวาส", "ไวท์ชวาร์ซ", "climax", "brainstorm", "waiting room",
     ],
     "miHoYo_Connected_Lore.md": [
         "imaginary tree", "bubble universe", "มิติฟองสบู่", "พลังงานจินตภาพ", "sea of quanta", "hoyoverse", "โฮโยเวิร์ส",

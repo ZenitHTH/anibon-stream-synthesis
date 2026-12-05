@@ -119,10 +119,50 @@ def _starts_thai_combining_mark(text: str) -> bool:
     return ch == "\u0e31" or "\u0e34" <= ch <= "\u0e3a" or "\u0e47" <= ch <= "\u0e4e"
 
 
+_NON_THAI_CHAR_RE = re.compile(r"[A-Za-z\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]")
+_THAI_LETTER_RE = re.compile(r"[\u0E00-\u0E7F]")
+_ASCII_LETTER_RE = re.compile(r"[A-Za-z]")
+
+
+def _destroys_intact_ascii_word(pattern: str, target: str) -> bool:
+    """Reject multi-word garbled tokens collapsing to 1 word while dropping an intact ASCII word."""
+    g_tokens, t_tokens = pattern.strip().split(), target.strip().split()
+    if len(g_tokens) < 2 or len(t_tokens) != 1:
+        return False
+    t_low = target.lower()
+    return any(
+        tok.isascii() and tok.isalpha() and len(tok) >= 4 and tok[:3].lower() not in t_low
+        for tok in g_tokens
+    )
+
+
+def _is_strict_import_blocked(
+    target: str,
+    p_clean: str,
+    canonical_keys: set[str] | frozenset[str] | None,
+) -> tuple[bool, str]:
+    """Enforce stricter auto-import guards against mixed single-letter and pre-corrupted tokens."""
+    p_lower, t_lower = p_clean.lower(), target.strip().lower()
+    if _THAI_LETTER_RE.search(target) and _ASCII_LETTER_RE.search(target):
+        if not canonical_keys or t_lower not in canonical_keys:
+            return True, f"unverified mixed Thai+Latin target '{target}'"
+    if _destroys_intact_ascii_word(p_clean, target):
+        return True, f"pattern '{p_clean}' drops intact ASCII word in '{target}'"
+    if not p_clean.isascii() and (len(p_clean) < 4 or len(_NON_THAI_CHAR_RE.findall(p_clean)) < 2):
+        return True, f"mixed pattern '{p_clean}' lacks >= 4 chars and >= 2 non-Thai chars"
+    if canonical_keys:
+        for ck in canonical_keys:
+            if (len(ck) >= 6 or " " in ck) and ck in p_lower and ck not in t_lower:
+                if re.search(rf"[a-z\u0e00-\u0e7f]{re.escape(ck)}|{re.escape(ck)}[a-z\u0e00-\u0e7f]", p_lower):
+                    return True, f"pre-corrupted compound embeds canonical '{ck}'"
+    return False, ""
+
+
 def is_blocked_pattern(
     target: str,
     pattern: str,
     canonical_keys: set[str] | frozenset[str] | None = None,
+    strict_import: bool = False,
 ) -> tuple[bool, str]:
     """Check if a pattern is unsafe, too short, inverted canonical, or a real brand."""
     p_clean = pattern.strip()
@@ -139,6 +179,10 @@ def is_blocked_pattern(
         return True, f"mixed/non-ASCII pattern '{pattern}' shorter than 3 chars"
     if canonical_keys and p_lower in canonical_keys and target.strip().lower() not in canonical_keys:
         return True, f"pattern '{pattern}' is already a canonical key (inverted rule)"
+    if strict_import:
+        strict_bad, strict_reason = _is_strict_import_blocked(target, p_clean, canonical_keys)
+        if strict_bad:
+            return True, strict_reason
     for bs in _BLOCKED_SUBSTRINGS:
         if bs.lower() in p_lower and bs.lower() not in target.lower():
             return True, f"contains protected game/brand name '{bs}'"
@@ -205,6 +249,7 @@ def add_patterns(
     target: str,
     patterns: list[str],
     canonical_keys: set[str] | frozenset[str] | None = None,
+    strict_import: bool = False,
 ) -> int:
     """Add new patterns to a target canonical word. Returns count of newly added patterns."""
     target = target.strip()
@@ -216,7 +261,9 @@ def add_patterns(
         p_clean = p.strip()
         if not p_clean:
             continue
-        blocked, reason = is_blocked_pattern(target, p_clean, canonical_keys=canon)
+        blocked, reason = is_blocked_pattern(
+            target, p_clean, canonical_keys=canon, strict_import=strict_import
+        )
         if blocked:
             print(f"[!] Blocked unsafe pattern '{p_clean}' -> '{target}' ({reason}) - Skipping", file=sys.stderr)
             continue
@@ -243,7 +290,7 @@ def import_from_notes_json(mappings: dict[str, list[str]], notes_file: Path) -> 
         correct = item.get("correct")
         garbled = item.get("garbled")
         if correct and garbled:
-            added += add_patterns(mappings, correct, [garbled], canonical_keys=canon)
+            added += add_patterns(mappings, correct, [garbled], canonical_keys=canon, strict_import=True)
     return added
 
 

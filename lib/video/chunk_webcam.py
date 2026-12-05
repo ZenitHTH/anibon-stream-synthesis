@@ -81,13 +81,23 @@ def _chunked_sheets(frames: list, ws: Path, ch_idx: int) -> List[Tuple[str, Path
     return sheets
 
 
+def is_verified_webcam_frame(img_path: Path) -> bool:
+    """Return True when rendered crop shows verified streamer face+cues or empty AFK desk."""
+    if verify_rendered_crop_has_face(img_path, require_cues=True):
+        return True
+    if verify_rendered_crop_has_face(img_path, require_cues=False):
+        return False
+    return check_afk_room_cues(img_path)
+
+
 def _filter_verified_webcam_frames(frames: list) -> list:
-    """Keep face+mic+sticker frames or empty-desk AFK room frames; drop zero-face UI garbage."""
+    """Keep face+mic+sticker frames or empty-desk AFK room frames; drop zero-face/non-streamer UI garbage."""
     if not frames:
         return frames
     face_ok = [f for f in frames if verify_rendered_crop_has_face(Path(f[1]), require_cues=False)]
     cue_ok = [f for f in face_ok if verify_rendered_crop_has_face(Path(f[1]), require_cues=True)]
-    afk_ok = [f for f in frames if f not in cue_ok and check_afk_room_cues(Path(f[1]))]
+    face_set = {id(f) for f in face_ok}
+    afk_ok = [f for f in frames if id(f) not in face_set and check_afk_room_cues(Path(f[1]))]
     if cue_ok or afk_ok:
         cue_set = {id(f) for f in (cue_ok + afk_ok)}
         return [f for f in frames if id(f) in cue_set]

@@ -101,7 +101,7 @@ class TestPipelineE2E(unittest.TestCase):
         from process_chunks_local import finalize_and_assemble_timestamps
         self.assertTrue(callable(finalize_and_assemble_timestamps))
 
-    def test_finalize_does_not_split_by_default(self):
+    def test_finalize_enforces_byte_cap_by_default(self):
         import tempfile
         from pathlib import Path
         from process_chunks_local import finalize_and_assemble_timestamps
@@ -117,33 +117,33 @@ class TestPipelineE2E(unittest.TestCase):
                 temperature=0.1,
                 block_size=2400,
                 no_summarizer_pass=True,
-            )
-            content = out_md.read_text(encoding="utf-8")
-            blocks = [b for b in content.split("\n\n") if b.strip()]
-            self.assertTrue(any(len(b.encode("utf-8")) > 3500 for b in blocks))
-
-    def test_finalize_byte_cap_opt_in(self):
-        import tempfile
-        from pathlib import Path
-        from process_chunks_local import finalize_and_assemble_timestamps
-
-        stamps = [f"{i * 5 // 60:02d}:{i * 5 % 60:02d}:00 - [Talk] หัวข้อ {i} " + ("ข" * 120) for i in range(30)]
-        with tempfile.TemporaryDirectory() as tmp:
-            ws = Path(tmp)
-            out_md, _ = finalize_and_assemble_timestamps(
-                workspace=ws,
-                all_timestamps=stamps,
-                endpoint="http://127.0.0.1:1234",
-                model="test-model",
-                temperature=0.1,
-                block_size=2400,
-                no_summarizer_pass=True,
-                byte_cap=True,
             )
             content = out_md.read_text(encoding="utf-8")
             for block in content.split("\n\n"):
                 if block.strip():
                     self.assertLessEqual(len(block.encode("utf-8")), 3500)
+
+    def test_finalize_byte_cap_opt_out(self):
+        import tempfile
+        from pathlib import Path
+        from process_chunks_local import finalize_and_assemble_timestamps
+
+        stamps = [f"{i * 5 // 60:02d}:{i * 5 % 60:02d}:00 - [Talk] หัวข้อ {i} " + ("ข" * 120) for i in range(30)]
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            out_md, _ = finalize_and_assemble_timestamps(
+                workspace=ws,
+                all_timestamps=stamps,
+                endpoint="http://127.0.0.1:1234",
+                model="test-model",
+                temperature=0.1,
+                block_size=2400,
+                no_summarizer_pass=True,
+                byte_cap=False,
+            )
+            content = out_md.read_text(encoding="utf-8")
+            blocks = [b for b in content.split("\n\n") if b.strip()]
+            self.assertTrue(any(len(b.encode("utf-8")) > 3500 for b in blocks))
 
     def test_pipeline_order_mood_then_garbled_then_summary_and_limit(self):
         from unittest.mock import patch

@@ -25,6 +25,7 @@ from process.summarizer import (
 )
 from process.reaction_verify import ReactionRunConfig, apply_reaction_verify
 from process.vision_verify import apply_vision_verify
+from process.world_sanitizer import ensure_workspace_outro
 
 
 def _write_raw_timestamps(workspace: Path, deduped: List[str]) -> Path:
@@ -110,15 +111,26 @@ def _assemble_parts_content(
     """Generate part summaries via local LLM or fallback double-border heuristic."""
     assembled = None
     if not no_summarizer_pass:
-        assembled = run_local_summarizer_pass(endpoint, model, deduped, workspace, temperature)
+        assembled = run_local_summarizer_pass(
+            endpoint, model, deduped, workspace, temperature, enforce_byte_limit=byte_cap
+        )
     if not assembled:
         log_info("assemble", "using heuristic double-border part assembly")
-        assembled = assemble_parts(deduped, workspace, block_size)
+        assembled = assemble_parts(deduped, workspace, block_size, enforce_byte_limit=byte_cap)
     if not no_summarizer_pass and assembled:
         assembled = enforce_line_cap(assembled, limit=LINE_WARN_LIMIT)
     if byte_cap:
         assembled = enforce_byte_cap(assembled)
     return assembled
+
+
+def _sync_raw_outro(workspace: Path, deduped: List[str]) -> List[str]:
+    """Ensure closing [Ending] is present when the last chunk ends with farewells."""
+    updated = ensure_workspace_outro(deduped, workspace)
+    if updated != deduped:
+        raw_ts = workspace / "all_timestamps.txt"
+        raw_ts.write_text("\n".join(updated), encoding="utf-8")
+    return updated
 
 
 def finalize_and_assemble_timestamps(
@@ -131,7 +143,7 @@ def finalize_and_assemble_timestamps(
     no_summarizer_pass: bool,
     args: Optional[argparse.Namespace] = None,
     glossary: Optional[dict] = None,
-    byte_cap: bool = False,
+    byte_cap: bool = True,
 ) -> Tuple[Path, List[str]]:
     """Collect garbled words, summarize, enforce limits, and run parity gates."""
     if args and getattr(args, "byte_cap", False):
@@ -140,6 +152,7 @@ def finalize_and_assemble_timestamps(
     deduped = sorted(list(dict.fromkeys(all_timestamps)), key=ts_to_sec)
     _write_raw_timestamps(workspace, deduped)
     deduped = _collect_and_clean_garbled(workspace, deduped, endpoint, model, args)
+    deduped = _sync_raw_outro(workspace, deduped)
 
     deduped = _prune_and_verify_timestamps(
         deduped, workspace, endpoint, model, temperature, args, no_summarizer_pass
@@ -150,8 +163,7 @@ def finalize_and_assemble_timestamps(
 
     out_md = workspace / "anibon_timestamps.md"
     out_md.write_text(assembled, encoding="utf-8")
-    if glossary:
-        audit_timestamps_against_glossary(out_md, glossary)
+    audit_timestamps_against_glossary(out_md, glossary or {})
 
     log_ok("done", f"wrote final timestamps -> {out_md}")
     run_parity_gates(workspace, out_md)

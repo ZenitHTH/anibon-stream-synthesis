@@ -1,7 +1,7 @@
 ---
 title: "HoYoverse (miHoYo)"
 category: "entity"
-updated: "2026-11-26"
+updated: "2026-12-03"
 tags: ["entity", "studio", "hoyoverse", "mihoyo", "gacha"]
 sources: ["[[stream-2n1csgu82do]]", "[[stream-chdc68bjnno]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-rp8ahwoixti]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-xgz6npkvvbm]]", "[[stream-iqt2r7wa_za]]", "[[stream-vforj0ybxfw]]", "[[stream-rtpds5w1_xo]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-vusxnct6ur8]]", "[[stream-f5fi3an-fjm]]", "[[stream-lwuo8q2-2i8]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-swtn-x-raz4]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-pn-9jhuiq60]]", "[[stream-xeopuvprw60]]", "[[stream-cqll7dq35bw]]"]
 status: "active"
@@ -47,3 +47,4 @@ status: "active"
 - **2026-11-06 — [[stream-pn-9jhuiq60]] (`01:17:27`)**: เปรียบเทียบแนวทางการปล่อยเนื้อเรื่องของ HoYoverse กับ [[limbus-company]] และมังงะ.
 - **2026-11-08 — [[stream-xeopuvprw60]] (`01:10:00`)**: บ่นเรื่องความนิยมของ [[fate-grand-order]] ที่ลดลงเมื่อเทียบกับเกมค่าย HoYoverse.
 - **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`01:02:38`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L15)): เปรียบเทียบค่ายเกม HoYoverse กับสตูดิโอ [[mappa]] ที่ไม่จำเป็นต้องตามเสพครบทุกผลงาน ([[gacha-business-and-endgame-philosophy]]).
+- **2026-12-01 — [[stream-yjljrzr2ffy]] (`05:41:01`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_YJlJrzR2FfY_workspace/anibon_timestamps.md#L76)): ชม HoYoverse ฟ้องชนะคดีเซิร์ฟเวอร์เถื่อน [[genshin-impact]] เรียกค่าเสียหาย 10 ล้านบาท.

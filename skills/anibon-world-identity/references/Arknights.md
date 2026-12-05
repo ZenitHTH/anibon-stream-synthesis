@@ -59,7 +59,7 @@
 ---
 
 ### 📌 ยุคฉลอง 7.5 ปี และเนื้อเรื่องหลักปัจจุบัน (เวอร์ชัน 7.x — ปลายปี 2026 [Current Live])
-*สถานะข้อมูลอัปเดตปัจจุบัน ณ วันที่ 11 พฤศจิกายน 2026 (CN ฉลอง 7.5 ปี / Global Episode 17 & Rerun)*
+*สถานะข้อมูลอัปเดตปัจจุบัน ณ วันที่ 3 ธันวาคม 2026 (CN ฉลอง 7.5 ปี & Winter Patch / Global MH Collab 2 & Standard Rotation)*
 
 | เวอร์ชัน | ตัวละครใหม่ (6 ดาว) | คลาส / สายย่อย | ประเภท / สังกัด | รายละเอียด & เมต้า |
 | :---: | :--- | :---: | :---: | :--- |
@@ -70,15 +70,16 @@
 | 7.5th (CN ต.ค. - พ.ย. 2026) | **Territoriya (เทร์ริโทริยา)** | Specialist / Ambusher | Ursus | สเปเชียลลิสต์สายลอบโจมตี ก่อกวนและสร้างพื้นที่ควบคุมอาณาเขตใต้ดิน |
 | 7.5th (CN ต.ค. - พ.ย. 2026) | **Olga (โอลก้า)** | Guard / Instructor | Ursus (แจกฟรี 5 ดาว) | โอเปอเรเตอร์แจกฟรีประจำอีเวนต์ ให้การสนับสนุนสนามและทำดาเมจเสริม |
 | Global Live (5 พ.ย. 2026) | **The Masses' Travels (ทราเวลส์)** | Event Rerun & Farm | Global Server | อีเวนต์รีรันพร้อมเปิดด่านฟาร์มทรัพยากร และตู้ Standard Headhunting โรเตชัน Pozemka & Poncirus |
+| Global Live (16 พ.ย. - ต้น ธ.ค. 2026) | **Violet Mizutsune Orchid (ออคิดมอนฮัน)** | Sniper / Limited | Monster Hunter Collab 2 | อีเวนต์โคแลบ "Thunder in the Azure Dream" (ร่วมกับ 5★ **Zinogre S Catapult** และ 1★ **Rhodes Island Recon**) พร้อมรีรันตู้ **Kirin R Yato** |
 
 ---
 
-### 📌 เวอร์ชันและอีเวนต์ที่กำลังจะมาถึง (Upcoming Patches & Events — ปลายปี 2026 - ต้นปี 2027)
+### 📌 เวอร์ชันและอีเวนต์ที่กำลังจะมาถึง (Upcoming Patches & Events — ธันวาคม 2026 - ต้นปี 2027)
 
 | แพลตฟอร์ม / ช่วงเวลา | อีเวนต์ / ตู้กาชาที่กำลังจะมาถึง | ไฮไลต์ตัวละครและฟีเจอร์ | รายละเอียด & การคาดการณ์ |
 | :---: | :--- | :---: | :--- |
-| Global (กลาง-ปลาย พ.ย. 2026) | **Monster Hunter Collab Rerun & Expansion** | Violet Mizutsune Orchid, Zinogre S Catapult | การรีรันและขยายเนื้อหาอีเวนต์โคแลบ "Thunder in the Azure Dream" ตู้ลิมิเต็ดร่วมข้ามค่าย |
-| CN (ธันวาคม 2026) | **End-of-Year Side Story & Winter Patch** | New 6★ Operator & Winter Skins | อีเวนต์ไซด์สตอรี่ส่งท้ายปี 2026 ต่อเนื่องหลังจบ Thank-You Celebration 7.5 ปี |
+| Global (ธันวาคม 2026) | **Standard Rotation & Winter Side Story** | Ascalon / Logos (Shop Cert) | โรเตชันตู้ Standard ช่วงต้นธันวาคม ต่อด้วยอัปเดตโหมดถาวร/ไซด์สตอรี่ส่งท้ายปี |
+| CN (ธันวาคม 2026) | **End-of-Year Side Story & Winter Patch** | New 6★ Operator & Winter Skins | อีเวนต์ไซด์สตอรี่ส่งท้ายปี 2026 ต่อเนื่องหลังจบ Thank-You Celebration 7.5 ปี และเตรียมพรีวิว Sui 2027 |
 | Global (ต้นปี 2027) | **6th Anniversary Global Celebration** | Hanabi Exiled, Hoshiguma the Breacher | งานฉลองครบรอบ 6 ปีเซิร์ฟเวอร์ Global (ตามตารางห่างจาก CN ประมาณ 6 เดือน) |
 
 ---

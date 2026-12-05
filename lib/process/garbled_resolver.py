@@ -72,6 +72,7 @@ def _extract_grounded_replacements(
     context: GroundingContext,
 ) -> Dict[str, str]:
     whisper_map = {item.get("garbled", ""): item.get("whisper_segment", "") for item in batch}
+    chunk_map = {item.get("garbled", ""): item.get("chunk", "") for item in batch}
     results: Dict[str, str] = {}
     for garbled, target in llm_map.items():
         if not target or not is_safe_replacement(
@@ -79,7 +80,9 @@ def _extract_grounded_replacements(
         ):
             continue
         whisper = whisper_map.get(garbled, "")
-        if is_grounded_target(target, whisper, context, garbled=garbled):
+        if is_grounded_target(
+            target, whisper, context, garbled=garbled, chunk=chunk_map.get(garbled, "")
+        ):
             results[garbled] = canonicalize_target(target, context)
     return results
 

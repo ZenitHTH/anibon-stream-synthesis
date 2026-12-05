@@ -34,4 +34,6 @@ Reference for `anibon-world-identity` and `anibon-timestamper-local` when stream
 | **Tomodachi Life: Living the Dream** | Snubbed / Missed Nominations | เกม Nintendo ที่ถูกพูดถึงว่าหลุดโผรางวัล TGA 2026 |
 | **Homura Hime (โฮมูระ ฮิเมะ)** | 2026 Action Indie Mention | เกมแอคชันอินดี้ที่แฟนส่งเป็นของขวัญให้ปู่โบ๊ต |
 | **Granblue Fantasy: Relink - Endless Ragnarok** | Upcoming Expansion / News | ตัวเสริมของ Granblue Fantasy: Relink ที่เงียบหายสไตล์ Cygames |
-| **Players' Voice (TGA 2026)** | Fan-Voted Award Category | รางวัลโหวตมหาชนของ The Game Awards (`AsM-Lj9yDL8` `04:24:49`, `06:04:48`; ASR: `Player Voice`) |
+| **Players' Voice (TGA 2026)** | Fan-Voted Award Category | รางวัลโหวตมหาชนของ The Game Awards (`AsM-Lj9yDL8` `04:24:49`, `06:04:48`; `YJlJrzR2FfY` `01:45:36`; ดราม่าปั่น/ถล่มโหวต *Wuthering Waves* ยอดพุ่ง 4,634 → 7,693 และข่าวลือแจกโรล; ASR: `Player Voice`, `Popular Voice`, `ถล่มโหวต`, `ปั๊มโหวต`, `Virgin Wave`) |
+| **Mina the Hollower (มินา เดอะ ฮอลโลเวอร์)** | Players' Voice Showcase | เกมแอคชันอินดี้จากผู้สร้าง *Shovel Knight* ที่ถูกส่องเทียบในโหวต TGA 2026 (`YJlJrzR2FfY` `01:53:45`) |
+| **Trails in the Sky (เทรลส์ อิน เดอะ สกาย)** | Players' Voice / RPG Showcase | รีเมค *Trails in the Sky 1st Chapter* ที่ถูกส่องร่วมในโผโหวต TGA 2026 (`YJlJrzR2FfY` `01:53:45`) |

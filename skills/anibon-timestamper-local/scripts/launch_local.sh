@@ -115,25 +115,30 @@ if [[ ! -s "$VIDEO_OUT" && ! -s "${WORKSPACE}/video.mp4" && ! -s "${WORKSPACE}/v
         echo "Error: Missing video_720p.mp4 in $WORKSPACE and no VIDEO_URL available to download." >&2
         exit 1
     fi
-    FMT_SPEC="bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height<=720][ext=mp4]/18/best[height<=360][ext=mp4]/best[ext=mp4]"
+    FMT_720="bestvideo[height>=480][height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height>=480][height<=720][ext=mp4]"
+    FMT_FALLBACK="bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height<=720][ext=mp4]/18/best[height<=360][ext=mp4]/best[ext=mp4]"
     CANDIDATE_CLIENTS=(android ios mweb tv web default)
     CHOSEN_CLIENT=""
+    CHOSEN_FMT=""
     LAST_ERR=""
 
     echo "[Stage 1a] Scanning available yt-dlp player_client for $VIDEO_ID (720p)..."
-    for client in "${CANDIDATE_CLIENTS[@]}"; do
-        yt_args=(-f "$FMT_SPEC" --simulate --no-warnings -O "%(format_id)s %(height)sp %(ext)s")
-        if [[ "$client" != "default" ]]; then
-            yt_args=(--extractor-args "youtube:player_client=${client}" "${yt_args[@]}")
-        fi
-        if probe_out="$(yt-dlp "${yt_args[@]}" "$VIDEO_URL" 2>&1)" && [[ -n "$probe_out" ]]; then
-            CHOSEN_CLIENT="$client"
-            echo "  -> Selected client '$client' (format: ${probe_out%%$'\n'*})"
-            break
-        else
-            LAST_ERR="$probe_out"
-            echo "  -> Client '$client' unavailable."
-        fi
+    for fmt_pass in "$FMT_720" "$FMT_FALLBACK"; do
+        for client in "${CANDIDATE_CLIENTS[@]}"; do
+            yt_args=(-f "$fmt_pass" --simulate --no-warnings -O "%(format_id)s %(height)sp %(ext)s")
+            if [[ "$client" != "default" ]]; then
+                yt_args=(--extractor-args "youtube:player_client=${client}" "${yt_args[@]}")
+            fi
+            if probe_out="$(yt-dlp "${yt_args[@]}" "$VIDEO_URL" 2>&1)" && [[ -n "$probe_out" ]]; then
+                CHOSEN_CLIENT="$client"
+                CHOSEN_FMT="$fmt_pass"
+                echo "  -> Selected client '$client' (format: ${probe_out%%$'\n'*})"
+                break 2
+            else
+                LAST_ERR="$probe_out"
+                echo "  -> Client '$client' unavailable."
+            fi
+        done
     done
 
     if [[ -z "$CHOSEN_CLIENT" ]]; then
@@ -142,7 +147,7 @@ if [[ ! -s "$VIDEO_OUT" && ! -s "${WORKSPACE}/video.mp4" && ! -s "${WORKSPACE}/v
         exit 1
     fi
 
-    dl_args=(-f "$FMT_SPEC" --merge-output-format mp4 -o "$VIDEO_OUT")
+    dl_args=(-f "$CHOSEN_FMT" --merge-output-format mp4 -o "$VIDEO_OUT")
     if [[ "$CHOSEN_CLIENT" != "default" ]]; then
         dl_args=(--extractor-args "youtube:player_client=${CHOSEN_CLIENT}" "${dl_args[@]}")
     fi
@@ -262,6 +267,11 @@ fi
 if [[ ${#EXTRA_ARGS[@]} -gt 0 ]]; then
     PROC_ARGS+=("${EXTRA_ARGS[@]}")
 fi
+
+echo "[Stage 1c] Running pre-flight unknown_entities.py..."
+UNKNOWN_PY="/tmp/pythainlp_lab/bin/python"
+[[ -x "$UNKNOWN_PY" ]] || UNKNOWN_PY="python3"
+"$UNKNOWN_PY" -u -X utf8 "${REPO_ROOT}/lib/process/unknown_entities.py" "$WORKSPACE" --top 30 --save || echo "Warning: unknown_entities.py failed"
 
 echo "[Stage 3] Running process_chunks_local.py in foreground..."
 python3 -u -X utf8 "$RUNNER_SCRIPT" "${PROC_ARGS[@]}"

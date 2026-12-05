@@ -1,7 +1,7 @@
 ---
 title: "Tokusatsu Watch Party: Kamen Rider, Ultraman, Project R.E.D. และตลาดของเล่น Bandai"
 category: "topic"
-updated: "2026-11-25"
+updated: "2026-12-02"
 tags: ["topic", "tokusatsu", "watch-party", "kamen-rider", "ultraman", "project-red", "super-hero-time", "bandai"]
 sources:
   - "[[stream-cqll7dq35bw]]"
@@ -41,6 +41,7 @@ sources:
   - "[[stream-jj2j51qi0ow]]"
   - "[[stream-b6dg3jk6yjg]]"
   - "[[stream-uql-sexvuve]]"
+  - "[[stream-ui9qxpetnaa]]"
 status: "active"
 ---
 
@@ -103,3 +104,7 @@ status: "active"
 - **เบื้องหลังการพักโปรเจกต์ *Super Sentai* vs *Power Rangers* & *Project R.E.D.* (`2026-11-22` [[stream-uql-sexvuve]])**:
   - Watch Party *Omegahorn* ตอนที่ 15 (การปรากฏตัวของ *Gavan Infinity* / `Reiji Dojo`, ยานแม่ *Ark Gavarion Crimson*, และทฤษฎี *Enkaku* ทำจากกระดูก `01:05:10`–`01:35:04`).
   - เจาะหนังสือ *"ซูเปอร์เซนไตไม่มีวันจบสิ้น"* ของ **Shinichiro Shirakura** (`02:28:49`–`03:45:25`): พล็อตดาร์กตั้งต้น *Shin Goranger* ก่อนเปลี่ยนเป็น *Zenkaiger*, 5 เหตุผลหยุดพัก *Super Sentai*, โมเดลธุรกิจรีเซตตัวละครทุกปีที่ต่อยอดของเล่นยากกว่าไรเดอร์, และข้อจำกัดดีไซน์-ลิขสิทธิ์จาก *Power Rangers* / *Hasbro* ที่ผลักดันให้ Toei & Bandai สร้าง *Project R.E.D.* แทน.
+- **Watch Party ส่งท้าย พ.ย. 2026 (`2026-11-29` [[stream-ui9qxpetnaa]])**:
+  - **Ultraman Teo EP 20 & *Teo The Movie***: แจ้งข่าวการจากไปของคนสายมังงะฮีโร่ *มิโนรุ โนนากะ* (`00:16:57`–`00:18:20`), ดู *Ultraman Teo* ตอนที่ 20 ปูจิเต้นเชียร์/ไคจูเต้นจนหัวใจวาย (`00:22:19`–`00:41:21`), ส่องตัวอย่าง *Ultraman Teo The Movie* นักรบสีแดง *Menessias* & นักแสดง *Mamiya Higaki* (`00:47:48`–`01:02:34`), และข่าว *The Origin of Ultraman* ลง Netflix (`00:11:39`).
+  - **Kakusei Hunter Omegahorn EP 16 & Project R.E.D. vs MCU**: ถกโมเดลโฆษณาแทรกของ *Heroes Cartoon Club* (`01:09:45`–`01:18:23`), Watch Party ตอนที่ 16 เจาะองค์ประกอบ *Omega Genome*, *Aza Zorth* และทฤษฎี *Kiriko* เป็น Android (`01:20:37`–`01:48:30`), ก่อนเทียบโครงสร้างจักรวาล *Project R.E.D.* กับ MCU และชี้ความเสี่ยงที่จะวนกลับไปเป็นรูปแบบ *Super Sentai* (`03:25:04`–`03:33:05`).
+  - **Kamen Rider My-Th & Gavv**: เจาะฟอร์ม *Kirin Flame*, ทฤษฎีจำศีล 100 ปีของ *Fukashigi* กับสัตว์ 4 ทิศ, ของเล่น *DX X Rise Thrasher* / กลไกอ่านไข่ (`02:24:22`–`02:54:10`), สำรวจ *Red Store* ของ *Gavv*, และวิจารณ์การใช้ AI โฆษณา (*Kamen Rider Faiz* / 3 โมเดล AI) (`03:02:42`–`03:17:30`).

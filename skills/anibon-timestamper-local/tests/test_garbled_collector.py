@@ -296,6 +296,161 @@ class TestGarbledCollector(unittest.TestCase):
         self.assertNotIn("ิo", mappings.get("Re:Zero", []))
         self.assertIn("Heen Berส", mappings["Heaven Burns Red"])
 
+    def test_rejects_single_ascii_mixed_and_precorrupted_embedded_canonical_false_positives(self):
+        import sys
+        from process.garbled_collector import resolve_garbled_notes
+        from process.garbled_rules import is_safe_replacement, is_valid_candidate_token
+
+        self.assertFalse(is_valid_candidate_token("Hโนทรัน"))
+        self.assertFalse(is_safe_replacement("Hโนทรัน", "ซองจินอู"))
+        self.assertFalse(
+            is_safe_replacement("PriigChiikawal", "ออริจินัล", canonical_keys=frozenset({"chiikawa", "ออริจินัล"}))
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            raw_tx = {
+                "events": [
+                    {"tStartMs": 1000, "segs": [{"utf8": "เออซิ ซอง Hโนท รัน คนเดียวและ Priigจิal"}]},
+                    {"tStartMs": 2000, "segs": [{"utf8": "เนซense และ triกอ"}]},
+                ]
+            }
+            (ws / "raw_transcript.th.json3").write_text(json.dumps(raw_tx, ensure_ascii=False), encoding="utf-8")
+            chunks_dir = ws / "chunks"
+            chunks_dir.mkdir()
+            (chunks_dir / "chunk_159.txt").write_text("(05:58:53) ตัวออกมา PriigChiikawal เนาะ", encoding="utf-8")
+
+            notes_path = ws / "garbled_notes.json"
+            notes_path.write_text(
+                json.dumps({
+                    "version": 1,
+                    "notes": [
+                        {
+                            "garbled": "Hโนทรัน",
+                            "google_sentence": "เออซิ ซอง Hโนท รัน คน เดียว",
+                            "whisper_segment": "เป็นสิ้วซองโธโลนัยที่รันคนเดียว",
+                            "correct": None,
+                        },
+                        {
+                            "garbled": "PriigChiikawal",
+                            "google_sentence": "ตัว ออก มา Priigจิal เนาะ",
+                            "whisper_segment": "ตัวมาพระโอริจินอลเนอะ",
+                            "correct": None,
+                        },
+                        {
+                            "garbled": "เนซense",
+                            "google_sentence": "เนซense และ 80%",
+                            "whisper_segment": "Tencent และ Tencent 80%",
+                            "correct": None,
+                        },
+                        {
+                            "garbled": "triกอ",
+                            "google_sentence": "อยู่ใน triกอ ไอคอน",
+                            "whisper_segment": "อยู่ในทริกเกอร์ ไอคอนนะ",
+                            "correct": None,
+                        },
+                    ],
+                }, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            mock_llm = json.dumps({
+                "Hโนทรัน": "ซองจินอู",
+                "PriigChiikawal": "ออริจินัล",
+                "เนซense": "Tencent",
+                "triกอ": "ทริกเกอร์",
+            }, ensure_ascii=False)
+            with patch("process.garbled_collector.call_local", return_value=mock_llm):
+                count = resolve_garbled_notes(ws, notes_path, endpoint="http://127.0.0.1:1234", model="test")
+
+            self.assertEqual(count, 2)
+            by_garbled = {n["garbled"]: n["correct"] for n in json.loads(notes_path.read_text(encoding="utf-8"))["notes"]}
+            self.assertIsNone(by_garbled["Hโนทรัน"])
+            self.assertIsNone(by_garbled["PriigChiikawal"])
+            self.assertEqual(by_garbled["เนซense"], "Tencent")
+            self.assertEqual(by_garbled["triกอ"], "ทริกเกอร์")
+
+            plugin_root = Path(__file__).resolve().parents[3]
+            script_dir = str(plugin_root / "skills" / "cleaning-auto-transcripts" / "scripts")
+            if script_dir not in sys.path:
+                sys.path.insert(0, script_dir)
+            import update_garbled_dictionary as ugd
+
+            notes_path.write_text(
+                json.dumps({
+                    "notes": [
+                        {"garbled": "Hโนทรัน", "correct": "ซองจินอู"},
+                        {"garbled": "PriigChiikawal", "correct": "ออริจินัล"},
+                    ]
+                }, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            mappings = {"Chiikawa": ["จิอิกาวะ"], "ซองจินอู": ["ซนจินอูบี"], "ออริจินัล": ["อริจินal"]}
+            self.assertEqual(ugd.import_from_notes_json(mappings, notes_path), 0)
+
+    def test_rejects_whisper_hallucinations_mixed_thai_latin_and_cross_db_cards(self):
+        import sys
+        from process.garbled_collector import resolve_garbled_notes
+        from process.garbled_rules import is_safe_replacement
+
+        self.assertFalse(is_safe_replacement("deกเพิ", "Deck ประภิทย์"))
+        self.assertFalse(is_safe_replacement("Beast of Recation", "Recardination"))
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            raw_tx = {
+                "events": [
+                    {"tStartMs": 1000, "segs": [{"utf8": "assal orิโอ Beast of Recation สreี beat deกเพิ"}]},
+                ]
+            }
+            (ws / "raw_transcript.json").write_text(json.dumps(raw_tx, ensure_ascii=False), encoding="utf-8")
+            (ws / "entity_glossary.json").write_text(
+                json.dumps({"Recardination": {"source": "ygo_cards.db"}}, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            (ws / "signals.json").write_text(
+                json.dumps({"chunk_69": {"best_file": "Valor_Mortis.md", "candidates": []}}),
+                encoding="utf-8",
+            )
+            notes_path = ws / "garbled_notes.json"
+            notes_path.write_text(
+                json.dumps({
+                    "version": 1,
+                    "notes": [
+                        {"garbled": "assal orิโอ", "google_sentence": "assal orิโอ", "whisper_segment": "ASA Original", "correct": None, "chunk": "chunk_14"},
+                        {"garbled": "Beast of Recation", "google_sentence": "Beast of Recation", "whisper_segment": "บีซอบริคเนชัน", "correct": None, "chunk": "chunk_69"},
+                        {"garbled": "สreี beat", "google_sentence": "สreี beat", "whisper_segment": "มังกร Screenbeat อ่ะ", "correct": None, "chunk": "chunk_189"},
+                        {"garbled": "deกเพิ", "google_sentence": "deกเพิ", "whisper_segment": "พวก Deck ประภิทย์", "correct": None, "chunk": "chunk_189"},
+                    ],
+                }, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            mock_llm = json.dumps({
+                "assal orิโอ": "ASA Original",
+                "Beast of Recation": "Recardination",
+                "สreี beat": "Screenbeat",
+                "deกเพิ": "Deck ประภิทย์",
+            }, ensure_ascii=False)
+            with patch("process.garbled_collector.call_local", return_value=mock_llm):
+                count = resolve_garbled_notes(ws, notes_path, endpoint="http://127.0.0.1:1234", model="test")
+            self.assertEqual(count, 0)
+
+            plugin_root = Path(__file__).resolve().parents[3]
+            script_dir = str(plugin_root / "skills" / "cleaning-auto-transcripts" / "scripts")
+            if script_dir not in sys.path:
+                sys.path.insert(0, script_dir)
+            import update_garbled_dictionary as ugd
+
+            notes_path.write_text(
+                json.dumps({
+                    "notes": [
+                        {"garbled": "deกเพิ", "correct": "Deck ประภิทย์"},
+                        {"garbled": "Beast of Recation", "correct": "Recardination"},
+                    ]
+                }, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            self.assertEqual(ugd.import_from_notes_json({}, notes_path), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

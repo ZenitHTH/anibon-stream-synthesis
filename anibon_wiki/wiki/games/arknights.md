@@ -1,9 +1,9 @@
 ---
 title: "Arknights & Arknights: Endfield"
 category: "game"
-updated: "2026-12-01"
+updated: "2026-12-05"
 tags: ["game", "hypergryph", "yostar", "arknights", "endfield", "gacha", "tower-defense"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-y3b5i2uqbqg]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-cgf29jergnu]]", "[[stream-aayd6tu9puy]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-g5vuwyr8qw4]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-p5ma0a_ees0]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ccx7sw0dnmm]]", "[[stream-f5fi3an-fjm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-a3inbyms-jq]]", "[[stream-0gzbszpmmia]]", "[[stream-2ydpc5g-dpy]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]", "[[stream-asm-lj9ydl8]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-y3b5i2uqbqg]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-cgf29jergnu]]", "[[stream-aayd6tu9puy]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-g5vuwyr8qw4]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-p5ma0a_ees0]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ccx7sw0dnmm]]", "[[stream-f5fi3an-fjm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-a3inbyms-jq]]", "[[stream-0gzbszpmmia]]", "[[stream-2ydpc5g-dpy]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]", "[[stream-asm-lj9ydl8]]", "[[stream-xx8xcjnufyi]]"]
 status: "active"
 ---
 
@@ -98,6 +98,7 @@ status: "active"
   - `01:25:39`–`02:14:47` — รีแอคพรีวิว **Arknights: Endfield 2.0**: ฮือฮาหมอ *Warfarin*, ยาน *Rhodes Island Landship*, ดินแดน *Golden Branch*, *M3 (Mon3tr)*, กลุ่ม *Order of Steel Oath*, ก่อนล็อกอินเล่นทดสอบ *Zhuang Fangyi* (`03:10:28`–`03:39:42`).
 - **2026-11-22** — [[stream-soc6jzfd_j8]] (`ประเด็น ดีไซน์ ตลค. ใน Endfield และ กาชาอื่นๆ` — *ส่วนที่ 1–4*)
   - `00:06:17`–`02:47:31`, `03:50:44`–`04:10:46` — ถกดราม่าดีไซน์ตัวละครใหม่ *Endfield* ที่ใช้หน้าซ้ำ/Play Safe และเน้นเซอร์วิสจนเข้าข่าย Slop, สับปัญหา *Identity Crisis* "จับปลาสองมือ" ระหว่างฐานผู้เล่นเก่ากับตลาดแมส, ติจุดอ่อนระบบโรงงานและเกมเพลย์จนวางแผนดองเนื้อเรื่องรอแพตช์ 2.0 (`03:56:45`), พร้อมชมโหมด *Reclamation Algorithm (RA)* และ *Stronghold* ใน *Arknights OG*.
+- **2026-12-04** — [[stream-xx8xcjnufyi]]: คาดการณ์กระแสเกม MMO และการเปิดตัว *Arknights: Endfield* (`04:34:31`) และเทียบระบบฟาร์ม/ของแต่งตัวกับ [[petit-planet]] / *Animal Crossing* (`07:02:14`).
 - **2026-11-26** — [[stream-r9h_wkty-b8]] (`ปู่โบ๊ต ลองเล่น Azur Promilia`):
   - `00:34:45`, `02:29:31`, `03:23:30` — บ่นความลำบากในการเล่น *Endfield* บนมือถือ และเปรียบเทียบความลึกของระบบเกมกับสัตว์ขี่ Utility ใน [[azur-promilia]] ว่าสะดวกกว่า *Endfield*.
 - **2026-11-30** — [[stream-asm-lj9ydl8]] (`ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส`):

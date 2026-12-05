@@ -14,11 +14,11 @@ from typing import Any, Dict, Optional
 from common.lmstudio import call_local
 from common.log import log_info, log_ok, log_stage, log_warn
 from process.garbled_resolver import LlmTarget, resolve_garbled_notes
+from process.garbled_grounding import load_domain_hint
 from process.garbled_rules import (
     has_garbled_candidates,
     is_safe_replacement,
     is_valid_candidate_token,
-    load_domain_hint,
     load_raw_transcript_compact,
     strip_filler_prefix,
 )

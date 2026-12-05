@@ -25,7 +25,7 @@ guard let img = NSImage(contentsOfFile: args[1]),
     print("[]"); exit(0)
 }
 
-let gw = 96, gh = 54
+let gw = 256, gh = 144
 var buf = [UInt8](repeating: 0, count: gw * gh * 4)
 let cs = CGColorSpaceCreateDeviceRGB()
 var hasPixels = false
@@ -48,7 +48,9 @@ func sampleCues(_ fx: Double, _ fy: Double, _ fw: Double, _ fh: Double) -> (Doub
             let r = Int(buf[idx]), g = Int(buf[idx + 1]), b = Int(buf[idx + 2])
             total += 1
             if r < 68 && g < 68 && b < 68 { micDark += 1 }
-            if r > 118 && (r - g) >= 22 && (r - b) >= -15 { redHits += 1 }
+            let isPink = r > 125 && (r - g) >= 42 && b >= g + 10
+            let isRed = r > 145 && (r - g) >= 75 && (r - b) >= 65 && g < 80
+            if isPink || isRed { redHits += 1 }
         }
     }
     let denom = Double(max(1, total))
@@ -78,12 +80,13 @@ if let data = try? JSONSerialization.data(withJSONObject: out),
 }
 """
 
-_VISION_BIN_PATH = Path.home() / ".cache" / "anibon" / "vision_face_detect_v4"
+_VISION_BIN_PATH = Path.home() / ".cache" / "anibon" / "vision_face_detect_v5"
 _VISION_BIN_CHECKED = False
 _VISION_AVAILABLE = False
 _FULL_BOX = FaceBox(0.0, 0.0, 1.0, 1.0, "full")
-_MIN_MIC_FRAC = 0.03
-_MIN_RED_HITS = 2
+_MIN_MIC_FRAC = 0.08
+_MIN_RED_HITS = 3
+_MIN_RED_FRAC = 0.008
 _MAX_RED_FRAC = 0.24
 
 
@@ -190,12 +193,23 @@ def _build_centered_box(face: FaceDetection, is_fullscreen: bool, aspect: float 
 
 
 def _has_streamer_cues(face: FaceDetection) -> bool:
-    """Return True when dark condenser mic + bounded red/pink sticker sit below-right of chin."""
+    """Return True when dark condenser mic + bounded pink/red sticker sit below-right of chin."""
     return (
         face.mic >= _MIN_MIC_FRAC
         and face.red >= _MIN_RED_HITS
-        and face.red_frac <= _MAX_RED_FRAC
+        and _MIN_RED_FRAC <= face.red_frac <= _MAX_RED_FRAC
     )
+
+
+def _is_true_corner(face: FaceDetection) -> bool:
+    """Return True when face center sits in an outer OBS PIP corner rather than mid-edge video."""
+    cx, cy = face.x + face.w * 0.5, face.y + face.h * 0.5
+    return (cx <= 0.22 or cx >= 0.78) and (cy <= 0.28 or cy >= 0.68)
+
+
+def _corner_rank_key(face: FaceDetection) -> tuple:
+    """Rank PIP corner candidates by true corner position and streamer mic/sticker cues."""
+    return (_is_true_corner(face), _has_streamer_cues(face), face.red_frac, min(face.mic, 0.85), face.conf)
 
 
 def classify_faces_to_webcam_box(
@@ -203,7 +217,7 @@ def classify_faces_to_webcam_box(
     aspect: float = 16.0 / 9.0,
     require_cues: bool = False,
 ) -> Optional[FaceBox]:
-    """Check whole-frame facecam -> corner PIP, preferring face+mic+sticker over other people."""
+    """Check verified PIP corners vs whole-frame facecam, preferring true streamer cues."""
     valid = [f for f in faces if f.conf >= 0.45 and f.w >= 0.025 and f.h >= 0.040]
     if not valid:
         return None
@@ -215,6 +229,15 @@ def classify_faces_to_webcam_box(
     else:
         pool = valid
 
+    corner_cands = [
+        f for f in pool
+        if (f.x + f.w * 0.5) <= 0.24 or (f.x + f.w * 0.5) >= 0.76
+    ]
+    verified_corners = [f for f in verified if _is_true_corner(f)]
+    if verified_corners:
+        best = max(verified_corners, key=_corner_rank_key)
+        return _build_centered_box(best, is_fullscreen=False, aspect=aspect)
+
     full_cands = [
         f for f in pool
         if (f.w >= 0.14 or f.h >= 0.25) and 0.12 <= (f.x + f.w * 0.5) <= 0.88
@@ -222,13 +245,9 @@ def classify_faces_to_webcam_box(
     if full_cands:
         best = max(full_cands, key=lambda f: f.w * f.h * f.conf)
         return _build_centered_box(best, is_fullscreen=True, aspect=aspect)
-    corner_cands = [
-        f for f in pool
-        if (f.x + f.w * 0.5) <= 0.24 or (f.x + f.w * 0.5) >= 0.76
-    ]
     if not corner_cands:
         return None
-    best = max(corner_cands, key=lambda f: f.w * f.h * f.conf)
+    best = max(corner_cands, key=_corner_rank_key)
     return _build_centered_box(best, is_fullscreen=False, aspect=aspect)
 
 
@@ -347,8 +366,10 @@ def check_afk_room_cues(img_path: Path) -> bool:
                 tot_m += 1
                 if r < 68 and g < 68 and b < 68:
                     mic_d += 1
-                if r > 118 and (r - g) >= 22 and (r - b) >= -15:
+                is_pink = r > 125 and (r - g) >= 42 and b >= g + 10
+                is_red = r > 145 and (r - g) >= 75 and (r - b) >= 65 and g < 80
+                if is_pink or is_red:
                     red_p += 1
     ctr_luma = ctr_sum / max(1, ctr_n)
     mic_frac = mic_d / max(1, tot_m)
-    return 30.0 <= ctr_luma <= 200.0 and mic_frac >= _MIN_MIC_FRAC and 2 <= red_p <= 45
+    return 30.0 <= ctr_luma <= 200.0 and mic_frac >= 0.25 and 4 <= red_p <= 45

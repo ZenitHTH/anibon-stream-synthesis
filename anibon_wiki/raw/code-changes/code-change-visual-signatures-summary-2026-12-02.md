@@ -1,0 +1,490 @@
+# Code Changes: 960x540 Storyboard, 71 Game Visual Signatures, Pass 1/2 Summary Overhaul & Test Fixes (2026-12-02)
+- Revision Range: `9a58460..deb1790` (branch `dev`)
+- Date: `2026-12-02`
+
+## Commits
+commit deb179020159318251531ebf8c692f7266375861
+Author: Settawat Boriruklert <zenithth@Settawats-MacBook-Neo.local>
+Date:   Wed Dec 2 17:18:14 2026 +0700
+
+    fix(tests): repair BGM/Thai detection, WI confidence gate, and stale 48k tests
+    
+    - Require coherent Thai word runs or >=8 contiguous Thai chars in _is_non_thai_bgm_chunk so unspaced Thai speech and short stubs pass
+    - Only gate low confidence in load_world_identity_context when confidence/candidates are provided
+    - Align _reload_reaction_config pass1_webcam_frames fallback (9) and stale unit tests to 48k prep-first defaults
+
+ lib/common/config.py                                      |  2 +-
+ lib/process/prompts.py                                    |  3 ++-
+ lib/process/runners/recursive.py                          |  8 ++++++--
+ skills/anibon-timestamper-local/tests/test_config.py      | 15 +++++++--------
+ .../tests/test_dynamic_balance.py                         |  2 +-
+ .../anibon-timestamper-local/tests/test_parity_gates.py   | 11 ++++++++---
+ .../tests/test_reaction_verify.py                         |  2 +-
+ tests/test_stage5_pipeline_guards.py                      |  2 ++
+ 8 files changed, 28 insertions(+), 17 deletions(-)
+
+commit 26206a5ec39b63bb0544463aeac4e23f6159d04e
+Author: Settawat Boriruklert <zenithth@Settawats-MacBook-Neo.local>
+Date:   Wed Dec 2 16:28:15 2026 +0700
+
+    feat(local-pipeline): upgrade 960x540 storyboard, summary passes, and tooling
+    
+    - Prefer 720p video and 960x540 per-tile storyboards for Gemma 4 clarity
+    - Separate Screen vs Topic state in Pass 1 and switch Pass 2 prune to [NNN] index mode
+    - Align summarizer prompt to activity periods and preserve leading stamps
+    - Include updated prompt fixer agent, pipeline scripts, tests, and mcp_app monitor
+
+ .../2026-11-28-prechunk-stem-first-pipeline.md     |  93 ++++
+ .../2026-12-02-knowledge-visual-signatures.md      | 330 +++++++++++++
+ .../plans/2026-12-02-launch-local-e2e.md           | 178 +++++++
+ .../specs/2026-12-01-launch-local-e2e-design.md    |  43 ++
+ lib/common/config.py                               |   5 +
+ lib/common/lm_think_log.py                         |  18 +-
+ lib/common/lmstudio.py                             |  44 +-
+ lib/download/ytdlp.py                              |  89 ++--
+ lib/process/assembly.py                            |   8 +-
+ lib/process/audio_separator_engine.py              |  23 +-
+ lib/process/chunk_enrichment.py                    |   6 +-
+ lib/process/garbled_collector.py                   |  10 +-
+ lib/process/garbled_grounding.py                   |  46 +-
+ lib/process/garbled_resolver.py                    |  12 +-
+ lib/process/garbled_rules.py                       |  33 +-
+ lib/process/knowledge/domain_db.py                 |   3 +
+ lib/process/knowledge/reader.py                    |  52 +-
+ lib/process/mood_context.py                        | 134 ++++++
+ lib/process/multimodal.py                          |  46 +-
+ lib/process/music/chunk_scanner.py                 |   7 +-
+ lib/process/music/sensor.py                        |  78 ++-
+ lib/process/parity_gates.py                        |  19 +-
+ lib/process/prompts.py                             | 331 ++++++++++---
+ lib/process/prune.py                               |  62 ++-
+ lib/process/reaction_prompt.py                     |   2 +-
+ lib/process/runners/common.py                      |   2 +-
+ lib/process/runners/corner_consensus.py            |   4 +
+ lib/process/runners/dynamic_chunk.py               |   5 +-
+ lib/process/runners/recursive.py                   |  29 +-
+ lib/process/signals/constants.py                   | 152 +++++-
+ lib/process/signals/detector.py                    |  55 ++-
+ lib/process/stem_transcribe.py                     | 135 ++++++
+ lib/process/stream_pipeline.py                     | 227 +++++++++
+ lib/process/summarizer.py                          |   6 +-
+ lib/process/summarizer_prompt.py                   |  35 +-
+ lib/process/vision_verify.py                       |  29 +-
+ lib/process/whisper_dispatcher.py                  | 166 ++++---
+ lib/video/chunk_webcam.py                          |  22 +-
+ lib/video/chunk_webcam_reprobe.py                  |   7 +-
+ lib/video/face_detector.py                         | 354 ++++++++++++++
+ lib/video/motion_types.py                          |   1 +
+ lib/video/obs_layout.py                            |   9 +-
+ mcp_app/build-ui.mjs                               |  82 ++++
+ mcp_app/dist/app.html                              | 128 +++++
+ mcp_app/package.json                               |  17 +
+ mcp_app/server.mjs                                 |  81 ++++
+ mcp_app/telemetry.mjs                              | 176 +++++++
+ mcp_app/telemetry.test.mjs                         |  62 +++
+ mcp_app/ui/main.mjs                                | 161 +++++++
+ mcp_config.json                                    |   8 +
+ scripts/analyze_555.py                             | 100 +++-
+ scripts/analyze_lm_think.py                        | 197 ++++++++
+ scripts/batch_transcribe_slices.py                 | 151 +++++-
+ scripts/prepare_video.py                           | 180 ++++---
+ scripts/stream_pipeline.py                         | 199 ++++++++
+ skills/anibon-timestamper-local/SKILL.md           |  24 +-
+ .../references/hardware-and-endpoints.md           |  16 +-
+ .../references/stage5-audit-checklist.md           |  19 +-
+ .../references/troubleshooting.md                  |  19 +
+ .../scripts/launch_local.bat                       | 221 ++++++++-
+ .../scripts/launch_local.ps1                       | 295 ++++++++++--
+ .../scripts/launch_local.sh                        | 302 +++++++++---
+ .../tests/test_garbled_collector.py                | 100 +++-
+ .../tests/test_knowledge_reader.py                 |  23 +
+ .../tests/test_launch_local.py                     | 534 +++++++++++++++++++++
+ .../tests/test_lm_think_log.py                     |  57 ++-
+ .../tests/test_multimodal.py                       |  61 ++-
+ .../tests/test_obs_layout.py                       |  29 ++
+ .../tests/test_pipeline_e2e.py                     |   5 +-
+ .../tests/test_process_chunks_resume.py            |  20 +-
+ .../anibon-timestamper-local/tests/test_prompts.py | 229 +++++++++
+ .../tests/test_signal_detector.py                  |  75 +++
+ .../tests/test_summarizer.py                       |  52 ++
+ .../tests/test_vision_verify.py                    |   3 +
+ .../tests/test_visual_signatures.py                | 127 +++++
+ .../tests/test_analyze_555_emoji.py                |  34 ++
+ .../scripts/update_garbled_dictionary.py           |  63 ++-
+ tests/test_analyze_lm_think.py                     | 119 +++++
+ tests/test_audio_format_48k.py                     |  74 +++
+ tests/test_chunk_song_scanner.py                   |   2 -
+ tests/test_mood_context.py                         | 108 +++++
+ tests/test_prepare_video_fallback.py               | 224 +++++++++
+ tests/test_stem_transcribe.py                      | 275 +++++++++++
+ tests/test_stream_pipeline.py                      |  96 ++++
+ tests/test_whisper_repetition_watchdog.py          |  33 ++
+ 85 files changed, 7065 insertions(+), 626 deletions(-)
+
+commit 4f014928c0c77fdafcb278c769a4587a10af2cd3
+Author: Settawat Boriruklert <zenithth@Settawats-MacBook-Neo.local>
+Date:   Wed Dec 2 16:28:15 2026 +0700
+
+    feat(knowledge): add game visual signatures and YGO DB enrichment
+    
+    - Enforce single-line Visual Signature headers across playable refs via audit_visual_signatures.py
+    - Remove ZZZ 'norma' alias collision and wire ygo_cards.db into knowledge reader
+
+ GEMINI.md                                          |   1 +
+ agents/anibon-local-prompt-fixer.md                | 139 +++++++++
+ resources/emoji_dictionary.json                    |  56 ++--
+ resources/garbled_replacements.json                | 263 ++++++++++++----
+ resources/knowledge.json                           | 334 ++++++++++++++++++++-
+ skills/anibon-world-identity/SKILL.md              |   2 +-
+ .../references/Annihilated.md                      |   2 +
+ .../anibon-world-identity/references/Arknights.md  |   2 +
+ .../references/Arknights_Endfield.md               |  12 +-
+ .../references/Azur_Promilia.md                    |  44 ++-
+ skills/anibon-world-identity/references/Bleach.md  |  11 +
+ .../references/Blue_Archive.md                     |   2 +
+ .../references/Burning_Sword_Death_Sun.md          |   2 +
+ .../references/Chaos_Zero_Nightmare.md             |   2 +
+ .../anibon-world-identity/references/Deadlock.md   |   2 +
+ .../references/Digimon_Alysion.md                  |  50 +++
+ .../anibon-world-identity/references/Dinoblade.md  |   2 +
+ .../references/Eternal_Return.md                   |   2 +
+ .../references/Family_Time.md                      |  26 ++
+ .../references/Fate_Grand_Order.md                 |  15 +-
+ .../references/Fire_Emblem_Fortunes_Weave.md       |   2 +
+ .../references/Fire_Emblem_Three_Houses.md         |  18 +-
+ .../references/Genshin_Impact.md                   |   2 +
+ .../anibon-world-identity/references/Heartopia.md  |   2 +
+ .../references/Heaven_Burns_Red.md                 |  15 +
+ .../references/Homura_Hime.md                      |   2 +
+ .../references/Honkai_Impact_3.md                  |   2 +
+ .../references/Honkai_Impact_3_Part2.md            |   2 +
+ .../references/Honkai_Star_Rail.md                 |   2 +
+ skills/anibon-world-identity/references/INDEX.md   |   8 +-
+ .../references/Limbus_Company.md                   |  46 ++-
+ .../anibon-world-identity/references/Loop_Hero.md  |   2 +
+ .../references/MAPPA_Studio.md                     |  23 ++
+ .../anibon-world-identity/references/Minecraft.md  |   2 +
+ .../references/Minecraft_Cisco.md                  |   2 +
+ skills/anibon-world-identity/references/Nikke.md   |   2 +
+ .../references/One_in_8_Billion_Life_Sim.md        |   2 +
+ .../references/PC_Store_Together.md                |  25 ++
+ .../references/Phantom_Blade_Zero.md               |   2 +
+ .../references/Pokemon_Names.md                    |  12 +
+ .../references/Pokemon_PvP.md                      |   3 +
+ .../references/Pokemon_Radical_Red.md              |   2 +
+ .../references/Sekiro_Shadows_Die_Twice.md         |   2 +
+ .../references/The_Game_Awards_2026.md             |   1 +
+ .../The_Great_Villainess_Strategy_of_Lily.md       |   4 +
+ .../references/Tokusatsu_Project_RED.md            |   7 +-
+ .../references/Trees_Hate_You.md                   |   2 +
+ .../references/Valor_Mortis.md                     |   2 +
+ .../references/Wuthering_Waves.md                  |   2 +
+ .../anibon-world-identity/references/Yu_Gi_Oh.md   |  31 ++
+ .../references/Zelda_Breath_of_the_Wild.md         |   2 +
+ .../references/Zenless_Zone_Zero.md                |   2 +
+ .../references/thai_phonetic_bridge.json           | 164 ++++++++++
+ .../scripts/audit_visual_signatures.py             | 128 ++++++++
+ 54 files changed, 1348 insertions(+), 146 deletions(-)
+
+commit c6b704af9c1bd9c7cf976aad8f49460b292199fb
+Author: Settawat Boriruklert <zenithth@Settawats-MacBook-Neo.local>
+Date:   Wed Dec 2 16:28:15 2026 +0700
+
+    docs(wiki): sync streams, game visual signatures, and ontology
+
+ anibon_wiki/AGENTS.md                              |  20 +-
+ anibon_wiki/CLAUDE.md                              |  20 +-
+ anibon_wiki/infranodus/full-wiki-ontology.md       |  10 +
+ anibon_wiki/raw/streams/stream--0bh0i_bbuw.md      |   2 +-
+ anibon_wiki/raw/streams/stream--9tzwgn1g8g.md      |   2 +-
+ anibon_wiki/raw/streams/stream-00z94nk_7ok.md      |   2 +-
+ anibon_wiki/raw/streams/stream-0gzbszpmmia.md      |   2 +-
+ anibon_wiki/raw/streams/stream-0otxy2_ti5u.md      |   2 +-
+ anibon_wiki/raw/streams/stream-1-hkcjk6-2y.md      |   2 +-
+ anibon_wiki/raw/streams/stream-1m3uohd8eum.md      |  29 +-
+ anibon_wiki/raw/streams/stream-2curilieeng.md      |   2 +-
+ anibon_wiki/raw/streams/stream-2n1csgu82do.md      |   2 +-
+ anibon_wiki/raw/streams/stream-2scoaderiu4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-2ydpc5g-dpy.md      |   2 +-
+ anibon_wiki/raw/streams/stream-3_-zytbrnj8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-4wtekzrpkm4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-4xtcolidlaw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-5aiamv3nfgw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-5krg43lxj20.md      |   2 +-
+ anibon_wiki/raw/streams/stream-5p4kccqxigc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-5zirxojsj8i.md      |   2 +-
+ anibon_wiki/raw/streams/stream-6mm49gdpb1a.md      |   2 +-
+ anibon_wiki/raw/streams/stream-7-4jzpb0nok.md      |   2 +-
+ anibon_wiki/raw/streams/stream-787pxcgt30y.md      |   2 +-
+ anibon_wiki/raw/streams/stream-7s_ruz81rls.md      | 106 +++--
+ anibon_wiki/raw/streams/stream-7sdukdnlwj0.md      |  53 +--
+ anibon_wiki/raw/streams/stream-7tpofoiphog.md      | 135 +------
+ anibon_wiki/raw/streams/stream-8x6hbiqqs3i.md      |   2 +-
+ anibon_wiki/raw/streams/stream-9qiyvktogos.md      |   2 +-
+ anibon_wiki/raw/streams/stream-9r1buaxxkh4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-9snd3dmvshs.md      |   2 +-
+ anibon_wiki/raw/streams/stream-9uqjewruadw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-_i66r2bk5pa.md      |   2 +-
+ anibon_wiki/raw/streams/stream-_jqjve5albg.md      |   8 +-
+ anibon_wiki/raw/streams/stream-_qk87e-2rbo.md      |   2 +-
+ anibon_wiki/raw/streams/stream-_vtjek70qm8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-a3inbyms-jq.md      |   2 +-
+ anibon_wiki/raw/streams/stream-a9pi2auvjag.md      |   2 +-
+ anibon_wiki/raw/streams/stream-aayd6tu9puy.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ab1nvwdsoq0.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ag__-wh2uai.md      |   2 +-
+ anibon_wiki/raw/streams/stream-alk-cfk3sbw.md      | 188 +++++++++
+ anibon_wiki/raw/streams/stream-aprudy5z-ps.md      |   2 +-
+ anibon_wiki/raw/streams/stream-asm-lj9ydl8.md      | 311 +++++++++++++++
+ anibon_wiki/raw/streams/stream-aukf6rlyt04.md      |   2 +-
+ anibon_wiki/raw/streams/stream-aundcm3qzqo.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ayykwvskysi.md      |   2 +-
+ anibon_wiki/raw/streams/stream-azu7s_30afu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-b-cy_jpzwmu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-b5fp0s6pqpk.md      |   2 +-
+ anibon_wiki/raw/streams/stream-b6dg3jk6yjg.md      | 321 +--------------
+ anibon_wiki/raw/streams/stream-b810i3ozh5g.md      |   2 +-
+ anibon_wiki/raw/streams/stream-bewj0zh-kty.md      |   2 +-
+ anibon_wiki/raw/streams/stream-bggs-8g-k2u.md      |   2 +-
+ anibon_wiki/raw/streams/stream-biowg1rscku.md      |   2 +-
+ anibon_wiki/raw/streams/stream-bne0o35dwqo.md      |   2 +-
+ anibon_wiki/raw/streams/stream-brkwd55okik.md      |   2 +-
+ anibon_wiki/raw/streams/stream-bv5ywlad1nc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ccx7sw0dnmm.md      |   2 +-
+ anibon_wiki/raw/streams/stream-cgf29jergnu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-chdc68bjnno.md      |   2 +-
+ anibon_wiki/raw/streams/stream-cnrfi4c99ae.md      |   2 +-
+ anibon_wiki/raw/streams/stream-cqll7dq35bw.md      | 334 +---------------
+ anibon_wiki/raw/streams/stream-cru4lbw3vym.md      |   2 +-
+ anibon_wiki/raw/streams/stream-d0bhzy-ze2o.md      |   2 +-
+ anibon_wiki/raw/streams/stream-d3xger7adea.md      |   2 +-
+ anibon_wiki/raw/streams/stream-d5ra1gdfthw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-dchunu4fbxq.md      |   2 +-
+ anibon_wiki/raw/streams/stream-df0-ahbz-_a.md      |   2 +-
+ anibon_wiki/raw/streams/stream-dgqcyobwwii.md      |   2 +-
+ anibon_wiki/raw/streams/stream-dgqzp-gi1h8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-dhinvifhksq.md      |   2 +-
+ anibon_wiki/raw/streams/stream-dsljwepe2pa.md      |   2 +-
+ anibon_wiki/raw/streams/stream-dususlkj_ws.md      | 410 +++++++++++++++++++
+ anibon_wiki/raw/streams/stream-edlnq-lhwia.md      |   2 +-
+ anibon_wiki/raw/streams/stream-eks7vrlwyyw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-eqck2ptuht0.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ereif-uygkw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-esygd9m-cd8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-f2gqb7wfvj8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-f5fi3an-fjm.md      |   2 +-
+ anibon_wiki/raw/streams/stream-f_p0qclmfzi.md      | 305 +-------------
+ anibon_wiki/raw/streams/stream-fc1vgf4l-q0.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ffwbg9f4jww.md      |   2 +-
+ anibon_wiki/raw/streams/stream-fggsrmsn1-k.md      |   2 +-
+ anibon_wiki/raw/streams/stream-fhlmoboogj4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-fv9xqzm2hp8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-fxv2zfvlut8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-g5vuwyr8qw4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-gg0yfgizydu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-gkut2ek_4gy.md      | 137 +++++++
+ anibon_wiki/raw/streams/stream-goji7k_j8ci.md      |   2 +-
+ anibon_wiki/raw/streams/stream-gpn1xljs72m.md      | 294 ++++++++++++++
+ anibon_wiki/raw/streams/stream-h5fmovaergw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-h8yw6zszeme.md      |   2 +-
+ anibon_wiki/raw/streams/stream-hcpy_jptzdo.md      |   2 +-
+ anibon_wiki/raw/streams/stream-hcygeyr2imk.md      |   2 +-
+ anibon_wiki/raw/streams/stream-hcyqx3l3dk0.md      |   2 +-
+ anibon_wiki/raw/streams/stream-hmkhnwgjoz4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-htivjfannly.md      |   2 +-
+ anibon_wiki/raw/streams/stream-hxowywzijgu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-i7opp2rmfsg.md      |   2 +-
+ anibon_wiki/raw/streams/stream-i_kqiypmtey.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ictfh7o9fsw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-int6vhwfwti.md      |   2 +-
+ anibon_wiki/raw/streams/stream-iqt2r7wa_za.md      |   2 +-
+ anibon_wiki/raw/streams/stream-iyufnybnjze.md      |   2 +-
+ anibon_wiki/raw/streams/stream-j2c52spnmse.md      |   2 +-
+ anibon_wiki/raw/streams/stream-j7wp7eexlv4.md      | 266 +------------
+ anibon_wiki/raw/streams/stream-j9ctwzw-ysk.md      |   2 +-
+ anibon_wiki/raw/streams/stream-jbmn0_qfhga.md      |   2 +-
+ anibon_wiki/raw/streams/stream-jccaqz_inr0.md      |   2 +-
+ anibon_wiki/raw/streams/stream-jduuyrfqwss.md      |   2 +-
+ anibon_wiki/raw/streams/stream-jemtzhojn9s.md      |   2 +-
+ anibon_wiki/raw/streams/stream-jj2j51qi0ow.md      |   2 +-
+ anibon_wiki/raw/streams/stream-jjlklxm2mwq.md      |   2 +-
+ anibon_wiki/raw/streams/stream-jvmsti2xqre.md      |   2 +-
+ anibon_wiki/raw/streams/stream-k090wcizhje.md      |   2 +-
+ anibon_wiki/raw/streams/stream-k1qauv35gv8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-k3x6byycyiu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-kcfkhrhqfva.md      |   2 +-
+ anibon_wiki/raw/streams/stream-kcmw6yc3zi8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-kgu4f_azoxe.md      |   2 +-
+ anibon_wiki/raw/streams/stream-l-ibfdrobqq.md      |   2 +-
+ anibon_wiki/raw/streams/stream-l00khggzmig.md      |   2 +-
+ anibon_wiki/raw/streams/stream-l8zesf2u_eq.md      |   2 +-
+ anibon_wiki/raw/streams/stream-lcw3zgmrchu.md      |  93 +++++
+ anibon_wiki/raw/streams/stream-ld_snqd-xda.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ldzb2ocskuw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-leevgshuxek.md      |   2 +-
+ anibon_wiki/raw/streams/stream-lp_30fw8yhw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-lwuo8q2-2i8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-mcgrhdbjxlu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-mcpyupv_d_y.md      |   2 +-
+ anibon_wiki/raw/streams/stream-mjgd2xw8tlg.md      |   2 +-
+ anibon_wiki/raw/streams/stream-n4tqpxyta-m.md      |   2 +-
+ anibon_wiki/raw/streams/stream-n8jsfrxhkru.md      |   2 +-
+ anibon_wiki/raw/streams/stream-n_cef5ui7nk.md      |   2 +-
+ anibon_wiki/raw/streams/stream-nb5ddz5xfse.md      |   2 +-
+ anibon_wiki/raw/streams/stream-nf7pcwczcae.md      |   2 +-
+ anibon_wiki/raw/streams/stream-njn2zwndkeu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-o8d4bpcva9s.md      |   2 +-
+ anibon_wiki/raw/streams/stream-o_h8stlw-g0.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ojxqotxpj-g.md      |   2 +-
+ anibon_wiki/raw/streams/stream-okdcjaxdnsw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ovo_g6o0vsc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ox-pnz84mc8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-p4rjb3403jw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-p5ma0a_ees0.md      |   2 +-
+ anibon_wiki/raw/streams/stream-pawm7yvxjug.md      |   2 +-
+ anibon_wiki/raw/streams/stream-pchy1_k4eku.md      |   2 +-
+ anibon_wiki/raw/streams/stream-pfgslylce_u.md      |   2 +-
+ anibon_wiki/raw/streams/stream-pi_skceq2rc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-pmfdxsv7zca.md      |   2 +-
+ anibon_wiki/raw/streams/stream-pn-9jhuiq60.md      |   2 +-
+ anibon_wiki/raw/streams/stream-pnchj_cbzoo.md      | 305 ++++++++++++++
+ anibon_wiki/raw/streams/stream-ppmkimyqeye.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ptxppncbru0.md      | 436 +++++++++++++++++++++
+ anibon_wiki/raw/streams/stream-pu_unvhygdc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-py_cl9rniem.md      |   2 +-
+ anibon_wiki/raw/streams/stream-qmbnyszoeku.md      |   2 +-
+ anibon_wiki/raw/streams/stream-qoeh-xyxlqg.md      |   2 +-
+ anibon_wiki/raw/streams/stream-qtiglurpn8e.md      |   2 +-
+ anibon_wiki/raw/streams/stream-r1zeoqqkttk.md      |   2 +-
+ anibon_wiki/raw/streams/stream-r9h_wkty-b8.md      | 215 ++++++++++
+ anibon_wiki/raw/streams/stream-rb_lumzem2m.md      |   2 +-
+ anibon_wiki/raw/streams/stream-rmtoyaj2zbi.md      |   2 +-
+ anibon_wiki/raw/streams/stream-rp8ahwoixti.md      |   2 +-
+ anibon_wiki/raw/streams/stream-rtpds5w1_xo.md      |   2 +-
+ anibon_wiki/raw/streams/stream-s-gq6duu0vs.md      |   2 +-
+ anibon_wiki/raw/streams/stream-s27pvllgbww.md      |   2 +-
+ anibon_wiki/raw/streams/stream-s7zu1xllxb8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-sdvoysotjnc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-soc6jzfd_j8.md      | 203 +---------
+ anibon_wiki/raw/streams/stream-spc1u4mdnfc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-swtn-x-raz4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-sxlnd2ovv0k.md      | 244 ++++++++++++
+ anibon_wiki/raw/streams/stream-tarxqe-d4ui.md      |   2 +-
+ anibon_wiki/raw/streams/stream-tj0phpf8o58.md      |   2 +-
+ anibon_wiki/raw/streams/stream-tr9jozvysj8.md      | 175 +--------
+ anibon_wiki/raw/streams/stream-u-wnhjsc4yc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-uc2g_ceenca.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ueq_vpkzk4c.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ueqoifssy2y.md      |   2 +-
+ anibon_wiki/raw/streams/stream-uhfbfc3ds54.md      |   2 +-
+ anibon_wiki/raw/streams/stream-uhmlc-sxvvg.md      |   2 +-
+ anibon_wiki/raw/streams/stream-uikat-4prlq.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ujgtmzls7vy.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ujgxpryomxe.md      |   2 +-
+ anibon_wiki/raw/streams/stream-uql-sexvuve.md      | 139 +------
+ anibon_wiki/raw/streams/stream-urppsve-cd0.md      |   2 +-
+ anibon_wiki/raw/streams/stream-usszvrlzbxu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-uxcorugvkbe.md      |   2 +-
+ anibon_wiki/raw/streams/stream-uzr_uziyh84.md      |   2 +-
+ anibon_wiki/raw/streams/stream-vforj0ybxfw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-vhsf4ov5mnm.md      |   2 +-
+ anibon_wiki/raw/streams/stream-vrypqgcdrje.md      | 345 ++++++++++++++++
+ anibon_wiki/raw/streams/stream-vslygzbnjuc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-vulruvwwaow.md      |   2 +-
+ anibon_wiki/raw/streams/stream-vusxnct6ur8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-vvzdnpjqdom.md      |   2 +-
+ anibon_wiki/raw/streams/stream-vwu3sjkfx6g.md      |   2 +-
+ anibon_wiki/raw/streams/stream-vxdnlzclc24.md      |   2 +-
+ anibon_wiki/raw/streams/stream-w0bmqwlx4z4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-w854zl46pla.md      |   2 +-
+ anibon_wiki/raw/streams/stream-w8vufeulgqi.md      |   2 +-
+ anibon_wiki/raw/streams/stream-wbgsq9r5ueg.md      |   2 +-
+ anibon_wiki/raw/streams/stream-wijzq6dhgte.md      |   2 +-
+ anibon_wiki/raw/streams/stream-wsonitq1iqm.md      |   2 +-
+ anibon_wiki/raw/streams/stream-wzeajupt7xw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-x3d9aulixmq.md      |   2 +-
+ anibon_wiki/raw/streams/stream-x9fj-5td6a0.md      |   2 +-
+ anibon_wiki/raw/streams/stream-xbtocdurz_y.md      |   2 +-
+ anibon_wiki/raw/streams/stream-xe0ojsyun2a.md      |   2 +-
+ anibon_wiki/raw/streams/stream-xeopuvprw60.md      |   2 +-
+ anibon_wiki/raw/streams/stream-xgz6npkvvbm.md      |   2 +-
+ anibon_wiki/raw/streams/stream-xigpnmlnwek.md      |   2 +-
+ anibon_wiki/raw/streams/stream-xuwfdydy0u8.md      |   2 +-
+ anibon_wiki/raw/streams/stream-xyrvnsz0sdu.md      |   2 +-
+ anibon_wiki/raw/streams/stream-y2yrzz33qnk.md      |   2 +-
+ anibon_wiki/raw/streams/stream-y3b5i2uqbqg.md      |   2 +-
+ anibon_wiki/raw/streams/stream-yd7iljw8-va.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ydfva1njrjc.md      |   2 +-
+ anibon_wiki/raw/streams/stream-yicmpt1sxxk.md      |   2 +-
+ anibon_wiki/raw/streams/stream-ymfjdsqwk6i.md      |   2 +-
+ anibon_wiki/raw/streams/stream-yo0jhfjqvna.md      | 143 +++++++
+ anibon_wiki/raw/streams/stream-ysyf91lqde4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-yunseoldciw.md      |   2 +-
+ anibon_wiki/raw/streams/stream-z_trtd0budk.md      | 398 +++++++++++++++++++
+ anibon_wiki/raw/streams/stream-zbau5jp6km4.md      |   2 +-
+ anibon_wiki/raw/streams/stream-zhn9yxzt3iy.md      |   2 +-
+ anibon_wiki/raw/streams/stream-zznwhgi16so.md      |   2 +-
+ anibon_wiki/todos/01-batch-ingest-past-streams.md  |   5 +-
+ .../wiki/engineering/scripts/assembly-py.md        |   3 +-
+ .../scripts/update-garbled-dictionary-py.md        |   2 +-
+ anibon_wiki/wiki/entities/don-quixote.md           |   5 +-
+ anibon_wiki/wiki/entities/faust.md                 |   6 +-
+ anibon_wiki/wiki/entities/hoyoverse.md             |   5 +-
+ anibon_wiki/wiki/entities/kamen-rider-zeztz.md     |   5 +-
+ anibon_wiki/wiki/entities/mappa.md                 |   5 +-
+ anibon_wiki/wiki/entities/miyabi.md                |   5 +-
+ anibon_wiki/wiki/entities/project-moon.md          |   8 +-
+ anibon_wiki/wiki/entities/yi-sang.md               |   6 +-
+ anibon_wiki/wiki/games/arknights.md                |  12 +-
+ anibon_wiki/wiki/games/azur-promilia.md            |  13 +-
+ anibon_wiki/wiki/games/blue-archive.md             |   2 +
+ anibon_wiki/wiki/games/chaos-zero-nightmare.md     |   2 +
+ anibon_wiki/wiki/games/chaotic-plartima.md         |   2 +
+ anibon_wiki/wiki/games/cyberpunk.md                |   2 +
+ anibon_wiki/wiki/games/deadlock.md                 |   8 +-
+ anibon_wiki/wiki/games/digimon-alysion.md          |  37 ++
+ anibon_wiki/wiki/games/fate-grand-order.md         |   8 +-
+ anibon_wiki/wiki/games/fire-emblem.md              |   2 +
+ anibon_wiki/wiki/games/genshin-impact.md           |   7 +-
+ anibon_wiki/wiki/games/gta-6.md                    |   6 +-
+ anibon_wiki/wiki/games/heartopia.md                |   2 +
+ anibon_wiki/wiki/games/honkai-star-rail.md         |   9 +-
+ anibon_wiki/wiki/games/limbus-company.md           |  21 +-
+ anibon_wiki/wiki/games/minecraft.md                |   2 +
+ anibon_wiki/wiki/games/monster-hunter.md           |   2 +
+ anibon_wiki/wiki/games/nikke.md                    |   2 +
+ anibon_wiki/wiki/games/phantom-blade-zero.md       |   2 +
+ anibon_wiki/wiki/games/pokemon.md                  |  14 +-
+ anibon_wiki/wiki/games/re9-marathon-mewgenics.md   |   2 +
+ anibon_wiki/wiki/games/resonance-solstice.md       |   2 +
+ anibon_wiki/wiki/games/reverse-1999.md             |   2 +
+ anibon_wiki/wiki/games/roblox.md                   |   7 +-
+ anibon_wiki/wiki/games/sekiro.md                   |   2 +
+ anibon_wiki/wiki/games/the-sims.md                 |   2 +
+ anibon_wiki/wiki/games/uma-musume.md               |   2 +
+ anibon_wiki/wiki/games/variety-and-indie-games.md  |   9 +-
+ anibon_wiki/wiki/games/wuthering-waves.md          |  11 +-
+ anibon_wiki/wiki/games/zelda.md                    |   2 +
+ anibon_wiki/wiki/games/zenless-zone-zero.md        |  10 +-
+ anibon_wiki/wiki/index.md                          |  10 +-
+ anibon_wiki/wiki/log.md                            |  17 +
+ anibon_wiki/wiki/overview.md                       |  12 +-
+ anibon_wiki/wiki/sources/stream-alk-cfk3sbw.md     |  76 ++++
+ anibon_wiki/wiki/sources/stream-asm-lj9ydl8.md     | 103 +++++
+ anibon_wiki/wiki/sources/stream-dususlkj_ws.md     | 120 ++++++
+ anibon_wiki/wiki/sources/stream-gkut2ek_4gy.md     |  82 ++++
+ anibon_wiki/wiki/sources/stream-gpn1xljs72m.md     | 100 +++++
+ anibon_wiki/wiki/sources/stream-lcw3zgmrchu.md     |  65 +++
+ anibon_wiki/wiki/sources/stream-pnchj_cbzoo.md     |  97 +++++
+ anibon_wiki/wiki/sources/stream-ptxppncbru0.md     | 125 ++++++
+ anibon_wiki/wiki/sources/stream-r9h_wkty-b8.md     |  83 ++++
+ anibon_wiki/wiki/sources/stream-sxlnd2ovv0k.md     |  50 +++
+ anibon_wiki/wiki/sources/stream-vrypqgcdrje.md     | 105 +++++
+ anibon_wiki/wiki/sources/stream-yo0jhfjqvna.md     |  66 ++++
+ anibon_wiki/wiki/sources/stream-z_trtd0budk.md     | 123 ++++++
+ anibon_wiki/wiki/topics/anime-manga-cinema.md      |  15 +-
+ .../gacha-business-and-endgame-philosophy.md       |  17 +-
+ .../wiki/topics/thai-politics-and-economy.md       |   6 +-
+ anibon_wiki/wiki/topics/tokusatsu-watch-party.md   |  12 +-
+ .../topics/vlogs-hardware-and-personal-life.md     |   4 +-
+ 295 files changed, 5409 insertions(+), 2191 deletions(-)

@@ -1,7 +1,7 @@
 ---
 title: "update_garbled_dictionary.py (skills/cleaning-auto-transcripts/scripts/update_garbled_dictionary.py)"
 category: "engineering-script"
-updated: "2026-11-21"
+updated: "2026-12-02"
 script_path: "skills/cleaning-auto-transcripts/scripts/update_garbled_dictionary.py"
 tags: ["python", "script", "dictionary", "asr", "garbled", "cleaning"]
 sources: []
@@ -40,3 +40,4 @@ Canonical CLI tool for maintaining `resources/garbled_replacements.json` in **Sc
 - **Atomic Persistence**: Writing to `.tmp` followed by `Path.replace()` ensures `garbled_replacements.json` is never left partially written on crash.
 - **Regex & Substring Safety**: Invalid regexes (`re.error`) and collision-prone patterns are logged to `stderr` and skipped rather than aborting the sync, preserving existing valid mappings.
 - **Schema Preservation**: Always upgrades/normalizes loaded entries to Schema v2 on save; direct raw `dict.update()` edits to `garbled_replacements.json` are forbidden by plugin policy.
+- **Auto-Import Anti-Poison Guards (`2026-12-02`, post-`YJlJrzR2FfY`)**: Fixed `lib/process/garbled_rules.py` (`load_raw_transcript_compact()` returns raw Google ASR immediately when present instead of appending pre-cleaned `chunks/`, `_count_non_thai_chars() >= 2` rejects single-ASCII mixed tokens like `"Hโนทรัน"`, and `_has_embedded_canonical()` rejects pre-corrupted compounds embedding canonical dictionary keys like `"PriigChiikawal"`), `lib/process/garbled_grounding.py` (`stream_glossary_terms` prevents unrelated pure-Thai global dictionary keys from self-grounding), and `update_garbled_dictionary.py` (`import_from_notes_json()` passes `strict_import=True` to `is_blocked_pattern()` via `_is_strict_import_blocked()`).

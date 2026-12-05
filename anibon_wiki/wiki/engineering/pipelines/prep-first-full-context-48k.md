@@ -1,9 +1,9 @@
 ---
 title: "Prep-First & Full-Context 48K Pipeline Architecture"
 category: "engineering-pipeline"
-updated: "2026-11-29"
+updated: "2026-12-02"
 tags: ["engineering", "pipeline", "lm-studio", "p100", "vlm", "prep-first", "stage5"]
-sources: ["[[code-change-prep-first-48k]]", "[[code-change-stage5-guards-fgo-np-2026-11-25]]", "[[stream-cqll7dq35bw]]"]
+sources: ["[[code-change-prep-first-48k]]", "[[code-change-stage5-guards-fgo-np-2026-11-25]]", "[[code-change-visual-signatures-summary-2026-12-02]]", "[[stream-cqll7dq35bw]]"]
 status: "active"
 ---
 
@@ -14,9 +14,9 @@ status: "active"
 - **Launcher**: [launch_local.sh](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-timestamper-local/scripts/launch_local.sh)
 - **Stage 1 Acquisition & Dictionary Scripts**: [[prepare-video-py]], [[update-garbled-dictionary-py]]
 - **Stage 2 Prep-First Enrichment & Media Scripts**: [[chunk-enrichment-py]], [[chunk-storyboard-prep-py]], [[audio-webcam-cues-py]], [[obs-layout-py]], [[webcam-storyboard-py]], [[chunk-scanner-py]]
-- **Stage 3–5 Inference, Assembly & QA Gates**: [[process-chunks-local-py]], [[dynamic-chunk-py]], [[prompts-py]], [[domain-db-and-fgo-py]], [[assembly-py]], [[audit-gaps-and-check-sections]]
+- **Stage 3–5 Inference, Assembly & QA Gates**: [[process-chunks-local-py]], [[dynamic-chunk-py]], [[signal-detector-py]], [[prompts-py]], [[domain-db-and-fgo-py]], [[assembly-py]], [[audit-gaps-and-check-sections]]
 - **Wiki Knowledge Automation**: [[anibon-wiki-tools]]
-- **Post-Mortem Verification**: [[post-mortem-scrutinize-cqll7dq35bw]]
+- **Post-Mortem Verification**: [[post-mortem-scrutinize-cqll7dq35bw]], [[post-mortem-gemma4-prompt-and-summary-asm-lj9ydl8]], [[post-mortem-signal-and-chain-drift-yjlrzr2ffy]]
 
 ## 1. Architectural Shift: Why Prep-First & Full-Context 48K?
 Prior to commit `3a5a039`, `anibon-timestamper-local` truncated chunk transcripts to 65 lines, capped livechat to 10 lines, dropped screen storyboard tiles whenever webcam frames were injected (`trim_storyboard_frames`), and ran with `context_length: 24576` (which reached 81–98% saturation on dense chunks, causing context-brim hallucinations).
@@ -50,3 +50,9 @@ See [[code-change-stage5-guards-fgo-np-2026-11-25]]:
 
 ## 4. Auto-Lyrics Detection, `[Music]` Milestones & Separation Research (`2026-11-29`)
 - Implemented in [[auto-lyrics-and-music-pipeline]] ([[code-change-auto-lyrics-and-music-tags-2026-11-29]]): adds LM-gated lyrics search (`lyrics_blocks.py`, `lyrics_search.py`, `lyrics_resolver.py`), `[Music]` tag whitelisting/deduplication, and benchmark results comparing `ERes2Net` routing vs `MossFormer2_SS_16K` waveform separation.
+
+## 5. `960x540` Storyboards, Visual Signatures & Summary Pass Overhaul (`2026-12-02`)
+See [[code-change-visual-signatures-summary-2026-12-02]] (`26206a5`, `4f01492`, `deb1790`):
+- **High-Res 720p / `960x540` Storyboard Tiles**: `launch_local.{sh,ps1,bat}`, `ytdlp.py`, and `multimodal.py` now prefer `video_720p.mp4` (`height<=720`) and slice `2880x1620` 3×3 storyboard sheets (`960x540` per tile, `~238` tok/tile on Gemma 4 vs `423` at `720p`) with resolution-independent tile cropping.
+- **Visual Signatures Across All Game Docs (`72/72`)**: Added top-`1,800` post-frontmatter `> **Visual Signature:**` headers to playable `skills/anibon-world-identity/references/` (`41` initially + `Weiss_Schwarz.md`) and `30` `wiki/games/` pages, enforced by [audit_visual_signatures.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/scripts/audit_visual_signatures.py), plus YGO DB wiring (`ygo_cards.db`) in `knowledge/reader.py` and `"norma"` ZZZ alias purge.
+- **Pass 1 / Pass 2 Summary & BGM Fix**: Added Dual-Track `Screen: ... | Topic: ...` rolling summary separation in [[prompts-py]], locked `current_topic_title` during `is_continuation=True` and fixed unspaced-Thai word-run matching in [[process-chunks-local-py]], switched Pass 2 pruning to fast `[NNN]` index selection (`46.3s` vs `174.0s`) with Activity-Period + Hard Break rules and leading-stamp preservation in [[assembly-py]], and added `mcp_app/` telemetry UI + `stem_transcribe.py` + `mood_context.py`.

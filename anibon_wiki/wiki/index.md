@@ -8,7 +8,7 @@ status: "active"
 
 # Anibon Stream & Engineering Wiki — Master Index
 
-- **Total Knowledge Base**: `229` Livestreams | `31` Games | `25` Entities | `6` Topics | `18` Engineering Docs | `3` Code Snapshots
+- **Total Knowledge Base**: `233` Livestreams | `34` Games | `25` Entities | `6` Topics | `21` Engineering Docs | `4` Code Snapshots
 - **High-Level Synthesis**: [[overview]]
 - **Operation Log**: [[log]]
 - **Schema & Rules**: [CLAUDE.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/CLAUDE.md) | [AGENTS.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/AGENTS.md)
@@ -23,7 +23,7 @@ status: "active"
 - [[tokusatsu-watch-party]] — Tokusatsu Watch Party: Kamen Rider, Ultraman, Project R.E.D. และตลาดของเล่น Bandai
 - [[vlogs-hardware-and-personal-life]] — Vlogs อีเวนต์ IRL ฮาร์ดแวร์ (Switch 2) คดีโดนโกง และชีวิตส่วนตัวของปู่โบ๊ต
 
-## 2. Games & Franchises (`wiki/games/` — 31)
+## 2. Games & Franchises (`wiki/games/` — 34)
 - [[arknights]] — Arknights & Arknights: Endfield
 - [[azur-promilia]] — Azur Promilia (อาซูร์ โพรมีเลีย)
 - [[blue-archive]] — Blue Archive (บลูอาร์ไคฟ์)
@@ -42,6 +42,7 @@ status: "active"
 - [[minecraft]] — Minecraft (มายคราฟต์)
 - [[monster-hunter]] — Monster Hunter (มอนสเตอร์ฮันเตอร์)
 - [[nikke]] — Goddess of Victory: Nikke (นิกเกะ)
+- [[petit-planet]] — Petit Planet (เปอติต์ แพลนเน็ต)
 - [[phantom-blade-zero]] — Phantom Blade Zero (แฟนทอม เบลด ซีโร่)
 - [[pokemon]] — Pokémon (โปเกมอน)
 - [[re9-marathon-mewgenics]] — Resident Evil Requiem (RE9), Marathon, Mewgenics & Indie/Console Showcase
@@ -49,9 +50,11 @@ status: "active"
 - [[reverse-1999]] — Reverse: 1999
 - [[roblox]] — Roblox
 - [[sekiro]] — Sekiro: Shadows Die Twice (เซกิโร)
+- [[teamfight-tactics]] — Teamfight Tactics (TFT)
 - [[the-sims]] — The Sims (เดอะซิมส์)
 - [[uma-musume]] — Uma Musume: Pretty Derby (สาวม้า)
 - [[variety-and-indie-games]] — เกมจิปาถะ อินดี้ ทดลองเดโม และเกมนอกกระแส (Variety & One-Off Games)
+- [[weiss-schwarz]] — Weiß Schwarz (ไวซ์ ชวาร์ซ / Weiß Schwarz Online)
 - [[wuthering-waves]] — Wuthering Waves (WuWa)
 - [[zelda]] — The Legend of Zelda (เซลด้า)
 - [[zenless-zone-zero]] — Zenless Zone Zero (ZZZ)
@@ -83,12 +86,14 @@ status: "active"
 - [[talulah]] — ทาลูลาห์ (Talulah)
 - [[yi-sang]] — อี้ซัง (Yi Sang)
 
-## 4. Python Scripts, Pipelines & Post-Mortems (`wiki/engineering/` — 18)
+## 4. Python Scripts, Pipelines & Post-Mortems (`wiki/engineering/` — 21)
 ### Pipelines
 - [[auto-lyrics-and-music-pipeline]] — Auto-Lyrics Detection & Boat/Singer Separation Pipeline
 - [[prep-first-full-context-48k]] — Prep-First & Full-Context 48K Pipeline Architecture
 ### Post-Mortems
+- [[post-mortem-gemma4-prompt-and-summary-asm-lj9ydl8]] — Post-Mortem: Gemma 4 Local Prompting, Visual Signatures & Summary Overhaul (AsM-Lj9yDL8)
 - [[post-mortem-scrutinize-cqll7dq35bw]] — Post-Mortem: Scrutinize Audit of Stream cQlL7DQ35bw & Prep-First Webcam Pipeline
+- [[post-mortem-signal-and-chain-drift-yjlrzr2ffy]] — Post-Mortem: Ghost Signal Carryover, Thai Substring Collision & Rolling-Summary Lock-In (YJlJrzR2FfY)
 ### Python Scripts & CLI Tools
 - [[anibon-wiki-tools]] — Anibon Wiki CLI & Batch Ingestion Tools (anibon_wiki/scripts/)
 - [[assembly-py]] — assembly.py (lib/process/assembly.py)
@@ -103,19 +108,25 @@ status: "active"
 - [[prepare-video-py]] — prepare_video.py & lib/chunk/ (scripts/prepare_video.py)
 - [[process-chunks-local-py]] — process_chunks_local.py (skills/anibon-timestamper-local/scripts/process_chunks_local.py)
 - [[prompts-py]] — prompts.py (lib/process/prompts.py)
+- [[signal-detector-py]] — detector.py (lib/process/signals/detector.py)
 - [[update-garbled-dictionary-py]] — update_garbled_dictionary.py (skills/cleaning-auto-transcripts/scripts/update_garbled_dictionary.py)
 - [[webcam-storyboard-py]] — webcam_storyboard.py (lib/video/webcam_storyboard.py)
 
-## 5. Engineering Source Snapshots (`wiki/sources/` — 3)
+## 5. Engineering Source Snapshots (`wiki/sources/` — 4)
 - [[code-change-auto-lyrics-and-music-tags-2026-11-29]] — Code Change: Auto-Lyrics Identification, [Music] Preservation & Vocal Separation Research
 - [[code-change-prep-first-48k]] — Code Change: Prep-First & Full-Context 48K Pipeline Overhaul (3a5a039..2dce04d)
 - [[code-change-stage5-guards-fgo-np-2026-11-25]] — Code Change: Stage 5 Guards, FGO --with-np & Wiki Search (dev vs origin/main 532fdee)
+- [[code-change-visual-signatures-summary-2026-12-02]] — Code Change: 960x540 Storyboard, Visual Signatures, Summary Overhaul & Test Fixes (2026-12-02)
 
-## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 229, Newest First)
+## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 233, Newest First)
 
 | Upload Date | Wiki Page | Stream Title |
 | :---: | :--- | :--- |
+| `2026-12-04` | [[stream-xx8xcjnufyi]] | Stream xX8xcjNUFyI — ไปเรื่อย ไม่มีแผน Ver. พอเพียง ใน Petit Planet + อัพเดทใหม่ ท่าน Tsaritsa ใน Genshin 7.3 |
+| `2026-12-03` | [[stream-pno1mz_qd3i]] | Stream PNo1MZ_QD3I — ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง |
+| `2026-12-01` | [[stream-yjljrzr2ffy]] | Stream YJlJrzR2FfY — ไปเรื่อย ไม่มีแผน Ver. Nexon เปิดศึก Dynamis One, รีเซลโปเกม่อน, ดราม่า Kim Jihoon, ลอง Weiß Schwarz |
 | `2026-11-30` | [[stream-asm-lj9ydl8]] | Stream AsM-Lj9yDL8 — ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส |
+| `2026-11-29` | [[stream-ui9qxpetnaa]] | Stream ui9qXpEtNaA — ไอดอล 🎤 เข้าปะทะ 💥 ความลับมังกร 🐲 + Watch Party - Tokusatsu - สัปดาห์ที่ 29 พฤศจิกา 2026 |
 | `2026-11-29` | [[stream-sxlnd2ovv0k]] | Stream SxLnD2ovV0k — ปู่โบ๊ต ลองเล่น DIGIMON ALYSION (เกมการ์ด Digimon, เปิดซอง, จัดเด็ค, Ranked) |
 | `2026-11-28` | [[stream-dususlkj_ws]] | Stream dUsUsLKj_Ws — ไปเรื่อย ไม่มีแผน Ver. ดราม่า พากย์น้าต๋อย, เกม AI เถื่อน GTA VI, รสนิยม เด็ก BA, เกมจำลอง ร้านคอม |
 | `2026-11-27` | [[stream-_jqjve5albg]] | Stream _jQjve5alBg — พอเพียง ใน Family Time |

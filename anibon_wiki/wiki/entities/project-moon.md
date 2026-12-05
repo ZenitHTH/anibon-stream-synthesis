@@ -1,9 +1,9 @@
 ---
 title: "Project Moon"
 category: "entity"
-updated: "2026-12-01"
+updated: "2026-12-03"
 tags: ["entity", "studio", "project-moon", "limbus-company", "indie"]
-sources: ["[[stream-uc2g_ceenca]]", "[[stream-biowg1rscku]]", "[[stream-ptxppncbru0]]", "[[stream-pchy1_k4eku]]", "[[stream-dchunu4fbxq]]", "[[stream-azu7s_30afu]]", "[[stream-s27pvllgbww]]", "[[stream-a3inbyms-jq]]", "[[stream-k090wcizhje]]", "[[stream-gg0yfgizydu]]", "[[stream-o8d4bpcva9s]]", "[[stream-ujgtmzls7vy]]", "[[stream-b6dg3jk6yjg]]", "[[stream-cqll7dq35bw]]", "[[stream-r9h_wkty-b8]]", "[[stream-alk-cfk3sbw]]", "[[stream-asm-lj9ydl8]]"]
+sources: ["[[stream-uc2g_ceenca]]", "[[stream-biowg1rscku]]", "[[stream-ptxppncbru0]]", "[[stream-pchy1_k4eku]]", "[[stream-dchunu4fbxq]]", "[[stream-azu7s_30afu]]", "[[stream-s27pvllgbww]]", "[[stream-a3inbyms-jq]]", "[[stream-k090wcizhje]]", "[[stream-gg0yfgizydu]]", "[[stream-o8d4bpcva9s]]", "[[stream-ujgtmzls7vy]]", "[[stream-b6dg3jk6yjg]]", "[[stream-cqll7dq35bw]]", "[[stream-r9h_wkty-b8]]", "[[stream-alk-cfk3sbw]]", "[[stream-asm-lj9ydl8]]", "[[stream-yjljrzr2ffy]]"]
 status: "active"
 ---
 
@@ -35,3 +35,4 @@ status: "active"
 - **2026-11-26 — [[stream-r9h_wkty-b8]] (`03:56:36`)**: เล่าดราม่าผู้เล่นเกาหลีวิจารณ์โหมดใหม่ใน [[limbus-company]] ก่อนเตรียมขึ้นไลฟ์ต่อท้ายสตรีม.
 - **2026-11-26 — [[stream-alk-cfk3sbw]] (`00:04:32`–`00:50:33`, `03:09:23`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_ALK-CfK3Sbw_workspace/anibon_timestamps.md)): ปกป้องทีมงาน Project Moon จากกระแสด่าโหมดทดลอง **Schemacraft Beta** และประกาศ **Uptie 5** ว่ายังอยู่ในขั้นเบต้าและสนุกเอาฮาได้ พร้อมเม้าท์โปรเจกต์อนิเมะและเกมใหม่ในเครือ (`03:09:23`).
 - **2026-11-30 — [[stream-asm-lj9ydl8]] (`01:03:05`, `02:18:14`–`02:54:14`, `04:10:55`, `04:35:46`, `05:32:23`–`05:56:14`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_AsM-Lj9yDL8_workspace/anibon_timestamps.md)): ถกดราม่าเน้น Reach, จุดยืนและสุขภาพจิตของ Kim (ปิดคอมเมนต์เลี่ยงดราม่า), ประเด็นลิขสิทธิ์คอนเสิร์ต Project Moon และการขอให้ลบ VOD, เหตุการณ์คุกคามร้านค้า, ความฝันอยากร่วมงานกับ Project Moon และ Valve, พร้อมวิเคราะห์ทฤษฎี **The Head** สร้าง **The City** เป็นสนามทดลองรับมือภัยพิบัติภายนอกและผลเสียจากเทคโนโลยีกระจก.
+- **2026-12-01 — [[stream-yjljrzr2ffy]] (`03:23:46`–`05:22:48`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_YJlJrzR2FfY_workspace/anibon_timestamps.md#L49-L68)): แปลโพสต์เกาหลีแฉวงจรออกแบบพลาด-ขอโทษซ้ำซากของ Project Moon ตั้งแต่ปี 2016, ชำแหละงบการเงินรายได้ **1.25 แสนล้านวอน** เทียบสัดส่วนหุ้นสามัญ **94.4%** ของ CEO คิมจีฮุนที่ขาดการแบ่งหุ้นให้ทีมแบบ Type-Moon, ติงการไลฟ์สดไร้สคริปต์จนเสียภาพลักษณ์และห่วงแรงกดดันสุขภาพจิต, พร้อมถกแผนเปลี่ยนภาค *Purgatorio / Paradiso* หลัง Canto XIII เป็นเกมซื้อขาดแบบ *Deltarune*.

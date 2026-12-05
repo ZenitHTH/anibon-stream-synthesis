@@ -67,3 +67,4 @@ status: "active"
 - **2026-10-28** — [[stream-l00khggzmig]]: เม้าท์มอยเรื่อง *Monster Hunter Outlanders* และระบบกาชา (`00:49:05`).
 - **2026-10-29** — [[stream-4wtekzrpkm4]]: วิจารณ์การเปิดตัว *Monster Hunter Outlanders* เทียบระบบกาชาและ MMO (`00:19:56`).
 - **2026-10-30** — [[stream-d0bhzy-ze2o]]: วางแผนเปลี่ยนไปเล่น *Monster Hunter Outlanders* แทนหากเนื้อเรื่องอิ่มตัว (`06:31:27`).
+- **2026-12-01** — [[stream-yjljrzr2ffy]]: ส่องตารางรายได้เกมกาชา ทึ่งยอดทำเงินของ [[nikke]] และ *Monster Hunter Outlanders* (`05:28:30`).

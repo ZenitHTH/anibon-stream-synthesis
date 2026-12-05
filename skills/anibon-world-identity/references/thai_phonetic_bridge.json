@@ -2069,8 +2069,8 @@
       "domain": "endfield"
     },
     "ไทฟอน": {
-      "en": "Typhoeus",
-      "domain": "endfield"
+      "en": "Super Starslayer TY-PHON - Sky Crisis",
+      "domain": "yugioh"
     },
     "ไทฟีอุส": {
       "en": "Typhoeus",
@@ -2544,7 +2544,8 @@
     },
     "โปโคเปีย": {
       "en": "Pokémon Pokopia",
-      "domain": "awards"
+      "th": "โปเกมอน โปโคเปีย",
+      "domain": "pokemon"
     },
     "ดอนออฟฟิศ": {
       "en": "Dawn Office",
@@ -2935,10 +2936,6 @@
       "domain": "yugioh",
       "archetype": "Evil★Twin"
     },
-    "ไทฟอน": {
-      "en": "Super Starslayer TY-PHON - Sky Crisis",
-      "domain": "yugioh"
-    },
     "ประมุขหงหยวน": {
       "en": "The Lord of Hongyuan",
       "th": "หงหลู่",
@@ -2957,6 +2954,297 @@
     "Reflex Rayway": {
       "en": "Refraction Railway",
       "domain": "limbus"
+    },
+    "เมอชอม": {
+      "en": "Meursault",
+      "domain": "limbus"
+    },
+    "สกีม่าคราฟ": {
+      "en": "Schemacraft",
+      "domain": "limbus"
+    },
+    "ชิม่าคราฟ": {
+      "en": "Schemacraft",
+      "domain": "limbus"
+    },
+    "อโซระ": {
+      "en": "Astrae Oratio",
+      "domain": "blue_archive"
+    },
+    "ไว้ชวาส": {
+      "en": "Weiß Schwarz",
+      "domain": "weiss_schwarz"
+    },
+    "ไวซ์ชวาร์ซ": {
+      "en": "Weiß Schwarz",
+      "domain": "weiss_schwarz"
+    },
+    "ลเมล": {
+      "en": "Remielle Dan",
+      "th": "เรมิเอล",
+      "domain": "zzz"
+    },
+    "เป็นลเมล": {
+      "en": "Remielle Dan",
+      "th": "เรมิเอล",
+      "domain": "zzz"
+    },
+    "ลเมลดิ": {
+      "en": "Remielle Dan",
+      "th": "เรมิเอล",
+      "domain": "zzz"
+    },
+    "กราฟก้า": {
+      "en": "Kafka",
+      "th": "คาฟกา",
+      "domain": "zzz"
+    },
+    "โหมดทาคอ": {
+      "en": "Hollow Zero",
+      "th": "ฮอลโลว์ซีโร่ (โหมดทาคอฟ)",
+      "domain": "zzz"
+    },
+    "เริเอล": {
+      "en": "Remielle Dan",
+      "th": "เรมิเอล",
+      "domain": "zzz"
+    },
+    "ละเมอ": {
+      "en": "Remielle Dan",
+      "th": "เรมิเอล",
+      "domain": "zzz"
+    },
+    "สringer": {
+      "en": "Sunbringer",
+      "th": "ซันบริงเกอร์",
+      "domain": "zzz"
+    },
+    "สingเกอร์": {
+      "en": "Sunbringer",
+      "th": "ซันบริงเกอร์",
+      "domain": "zzz"
+    },
+    "สิเกอร์": {
+      "en": "Sunbringer",
+      "th": "ซันบริงเกอร์",
+      "domain": "zzz"
+    },
+    "ซันเกอร์": {
+      "en": "Sunbringer",
+      "th": "ซันบริงเกอร์",
+      "domain": "zzz"
+    },
+    "โพลีโครม": {
+      "en": "Polychrome",
+      "th": "โพลีโครม (สกุลเงินสุ่มกาชา ZZZ)",
+      "domain": "zzz"
+    },
+    "โรลฟรี": {
+      "en": "Cashback Free Pull",
+      "th": "โรลฟรี (แต้มแลกสุ่มฟรี ZZZ)",
+      "domain": "zzz"
+    },
+    "โรฟี": {
+      "en": "Cashback Free Pull",
+      "th": "โรลฟรี (แต้มแลกสุ่มฟรี ZZZ)",
+      "domain": "zzz"
+    },
+    "โลฟรี": {
+      "en": "Cashback Free Pull",
+      "th": "โรลฟรี (แต้มแลกสุ่มฟรี ZZZ)",
+      "domain": "zzz"
+    },
+    "โหมดทาคอฟ": {
+      "en": "Hollow Zero",
+      "th": "ฮอลโลว์ซีโร่ (โหมดทาคอฟ)",
+      "domain": "zzz"
+    },
+    "โหมดทกอฟ": {
+      "en": "Hollow Zero",
+      "th": "ฮอลโลว์ซีโร่ (โหมดทาคอฟ)",
+      "domain": "zzz"
+    },
+    "โปโกเปีย": {
+      "en": "Pokémon Pokopia",
+      "th": "โปเกมอน โปโคเปีย",
+      "domain": "pokemon"
+    },
+    "โปเกเปีย": {
+      "en": "Pokémon Pokopia",
+      "th": "โปเกมอน โปโคเปีย",
+      "domain": "pokemon"
+    },
+    "bernal bl": {
+      "en": "Burn Nor Blaze",
+      "domain": "burn_nor_blaze"
+    },
+    "เบิร์นนส": {
+      "en": "Burn Nor Blaze",
+      "domain": "burn_nor_blaze"
+    },
+    "เnorblสึ": {
+      "en": "Burn Nor Blaze",
+      "domain": "burn_nor_blaze"
+    },
+    "pettl planet": {
+      "en": "Petit Planet",
+      "domain": "petit_planet"
+    },
+    "py planet": {
+      "en": "Petit Planet",
+      "domain": "petit_planet"
+    },
+    "my eye": {
+      "en": "MindsEye",
+      "domain": "mindseye"
+    },
+    "virgin wave": {
+      "en": "Wuthering Waves",
+      "domain": "wuwa"
+    },
+    "vortิ": {
+      "en": "Valor Mortis",
+      "domain": "valor_mortis"
+    },
+    "เ mortis": {
+      "en": "Valor Mortis",
+      "domain": "valor_mortis"
+    },
+    "เtis": {
+      "en": "Valor Mortis",
+      "domain": "valor_mortis"
+    },
+    "ฮิวโก้": {
+      "en": "Hugo Vlad",
+      "domain": "zzz"
+    },
+    "ฮิโก้": {
+      "en": "Hugo Vlad",
+      "th": "ฮิวโก้",
+      "domain": "zzz"
+    },
+    "ฮิวโก้ วลาด": {
+      "en": "Hugo Vlad",
+      "domain": "zzz"
+    },
+    "ม็อกกิ้งเบิร์ด": {
+      "en": "Mockingbird",
+      "domain": "zzz"
+    },
+    "ซุนนะ": {
+      "en": "Sunna",
+      "domain": "zzz"
+    },
+    "อาเรีย": {
+      "en": "Aria",
+      "domain": "zzz"
+    },
+    "หนานกงหยู่": {
+      "en": "Nangong Yu",
+      "domain": "zzz"
+    },
+    "ซิสเซีย": {
+      "en": "Cissia",
+      "domain": "zzz"
+    },
+    "โพรเมีย": {
+      "en": "Promeia",
+      "domain": "zzz"
+    },
+    "ไพรอส": {
+      "en": "Pyrois",
+      "domain": "zzz"
+    },
+    "เซซิเลีย ลอเรย์": {
+      "en": "Cecilia Lorei",
+      "domain": "zzz"
+    },
+    "ฮิวกี้ เฮอร์มอนด์": {
+      "en": "Hugie Hermond",
+      "domain": "zzz"
+    },
+    "โคมะโนะ มานาโตะ": {
+      "en": "Komano Manato",
+      "domain": "zzz"
+    },
+    "หยุนขุยซัมมิต": {
+      "en": "Yunkui Summit",
+      "domain": "zzz"
+    },
+    "avenue": {
+      "en": "Comic Avenue",
+      "th": "คอมมิค อเวนิว",
+      "domain": "thai_book_fair"
+    },
+    "คอมมิค อเวนิว": {
+      "en": "Comic Avenue",
+      "th": "คอมมิค อเวนิว",
+      "domain": "thai_book_fair"
+    },
+    "ซิมส์": {
+      "en": "The Sims",
+      "th": "เดอะซิมส์",
+      "domain": "the_sims"
+    },
+    "ลาซาด้า": {
+      "en": "Lazada",
+      "th": "ลาซาด้า",
+      "domain": "platform"
+    },
+    "จีทีเอ": {
+      "en": "GTA",
+      "th": "จีทีเอ",
+      "domain": "gta"
+    },
+    "shif up": {
+      "en": "Shift Up",
+      "domain": "nikke"
+    },
+    "ชิฟท์อัพ": {
+      "en": "Shift Up",
+      "domain": "nikke"
+    },
+    "down of war": {
+      "en": "Dawn of War",
+      "domain": "dawn_of_war"
+    },
+    "เอ็มเอ็มโอ": {
+      "en": "MMO (Massively Multiplayer Online)",
+      "domain": "gaming"
+    },
+    "ทวิตช์": {
+      "en": "Twitch",
+      "th": "ทวิตช์",
+      "domain": "platform"
+    },
+    "กาแลคชี่เหอเชี่ย": {
+      "en": "Petit Planet",
+      "domain": "petit_planet"
+    },
+    "galaxี่เหอเชี่": {
+      "en": "Petit Planet",
+      "domain": "petit_planet"
+    },
+    "galaxี่ท": {
+      "en": "Petit Planet",
+      "domain": "petit_planet"
+    },
+    "sชิ up": {
+      "en": "Shift Up",
+      "domain": "nikke"
+    },
+    "don of war": {
+      "en": "Dawn of War",
+      "domain": "dawn_of_war"
+    },
+    "มิฟา": {
+      "en": "Mipha",
+      "th": "เจ้าหญิงมิฟา",
+      "domain": "zelda"
+    },
+    "pgr": {
+      "en": "Punishing: Gray Raven (PGR)",
+      "domain": "kuro"
     }
   }
 }

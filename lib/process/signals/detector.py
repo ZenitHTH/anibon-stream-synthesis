@@ -378,6 +378,27 @@ def discover_workspace_chunks(chunks_dir: Path) -> list[dict]:
 
 _ASCII_KW_RE_CACHE: dict[str, re.Pattern[str]] = {}
 _THAI_KW_RE_CACHE: dict[str, re.Pattern[str]] = {}
+_THAI_TRAILING_MARKS = "\u0E30\u0E31\u0E32\u0E33\u0E34\u0E35\u0E36\u0E37\u0E38\u0E39\u0E47\u0E48\u0E49\u0E4A\u0E4B\u0E4C\u0E4D\u0E4E"
+
+
+def _thai_short_pattern(kw_l: str) -> Optional[re.Pattern[str]]:
+    """Return cached boundary-guarded regex for <=5 char Thai tokens, or None."""
+    if len(kw_l) > 5 or kw_l.isascii() or not any("\u0E00" <= ch <= "\u0E7F" for ch in kw_l):
+        return None
+    pat = _THAI_KW_RE_CACHE.get(kw_l)
+    if pat is not None:
+        return pat
+    first, last = kw_l[0], kw_l[-1]
+    if "\u0E40" <= first <= "\u0E44" or (len(kw_l) == 5 and "\u0E00" <= first <= "\u0E7F"):
+        lead = r"(?<![\u0E31\u0E3A\u0E40-\u0E44])"
+    elif "\u0E00" <= first <= "\u0E7F":
+        lead = r"(?<![\u0E00-\u0E7F])"
+    else:
+        lead = r"(?<![a-z0-9])" if first.isalnum() else ""
+    trail = r"(?![\u0E30-\u0E3A\u0E47-\u0E4E])" if last not in _THAI_TRAILING_MARKS else ""
+    pat = re.compile(rf"{lead}{re.escape(kw_l)}{trail}")
+    _THAI_KW_RE_CACHE[kw_l] = pat
+    return pat
 
 
 def _count_keyword_hits(text: str, kw_l: str) -> int:
@@ -390,12 +411,9 @@ def _count_keyword_hits(text: str, kw_l: str) -> int:
             pat = re.compile(rf"(?<![a-z0-9]){re.escape(kw_l)}(?![a-z0-9])")
             _ASCII_KW_RE_CACHE[kw_l] = pat
         return len(pat.findall(text))
-    if len(kw_l) <= 5 and not kw_l.isascii() and kw_l[-1] not in "\u0E30\u0E31\u0E32\u0E33\u0E34\u0E35\u0E36\u0E37\u0E38\u0E39\u0E47\u0E48\u0E49\u0E4A\u0E4B\u0E4C\u0E4D\u0E4E":
-        pat = _THAI_KW_RE_CACHE.get(kw_l)
-        if pat is None:
-            pat = re.compile(rf"{re.escape(kw_l)}(?![\u0E30-\u0E3A\u0E47-\u0E4E])")
-            _THAI_KW_RE_CACHE[kw_l] = pat
-        return len(pat.findall(text))
+    thai_pat = _thai_short_pattern(kw_l)
+    if thai_pat is not None:
+        return len(thai_pat.findall(text))
     return text.count(kw_l)
 
 
@@ -509,28 +527,43 @@ def _rank_chained_candidates(
     return ranked, best_file, confidence, primary_topic
 
 
-def _evaluate_single_chunk_signal(
-    chunk: dict,
-    entries: dict,
-    df_counts: dict[str, int],
-    idf_weights: dict[str, float],
-    chained_weights: dict[str, float],
-    chain_decay: float,
-    meta_anchors: Optional[dict[str, float]] = None,
-) -> dict:
-    """Evaluate signals for a single chunk, updating chained weights in place."""
-    raw_scores, matched_kws, special_kws = _score_chunk_keywords(
-        chunk["filtered_text"], entries, df_counts, idf_weights
-    )
+_MAX_CARRYOVER_WEIGHT = 25.0
+_STRONG_STANDING_WORDS: set[str] = {
+    "กาชา", "gacha", "บอส", "boss", "ดาเมจ", "damage", "คอมโบ",
+    "สกิล", "ท่าไม้ตาย", "ดีบัฟ", "debuff", "เนิร์ฟ", "เนิฟ", "nerf",
+    "คริ", "crit", "atk", "def", "hp", "sp", "mp", "หลุดเรท",
+    "การันตี", "สเตตัส", "parry", "dodge", "ultimate", "ult", "บัฟ", "buff",
+}
 
-    # Propagate temporal chaining weights across chunks; decay stale non-matching games faster
+
+def _has_gaming_continuity_signal(matched_kws: dict[str, dict], standing_kws: list[str]) -> bool:
+    """Return True when a no-direct-game chunk still shows gaming or combat continuity cues."""
+    if any(info.get("file") == "references/stream/gaming-stream.md" for info in matched_kws.values()):
+        return True
+    if len(standing_kws) >= 2:
+        return True
+    return any(kw in _STRONG_STANDING_WORDS for kw in standing_kws)
+
+
+def _effective_decay(chain_decay: float, has_direct_game: bool, curr: float, has_continuity: bool) -> float:
+    """Select temporal decay factor based on direct game matches and continuity cues."""
+    if has_direct_game:
+        return chain_decay if curr > 0.0 else chain_decay * 0.55
+    if has_continuity:
+        return chain_decay * 0.78
+    return chain_decay * 0.35
+
+
+def _update_chained_weights(
+    chained_weights: dict[str, float], raw_scores: dict[str, float],
+    chain_decay: float, has_continuity: bool, meta_anchors: Optional[dict[str, float]],
+) -> None:
+    """Update temporal chaining weights in place with faster decay on non-game gaps."""
     has_direct_game = bool(raw_scores)
-    all_candidate_files = set(chained_weights.keys()) | set(raw_scores.keys())
-    for f in all_candidate_files:
-        prev = chained_weights.get(f, 0.0)
+    for f in set(chained_weights) | set(raw_scores):
+        prev = min(chained_weights.get(f, 0.0), _MAX_CARRYOVER_WEIGHT)
         curr = raw_scores.get(f, 0.0)
-        effective_decay = chain_decay * 0.55 if (has_direct_game and curr <= 0.0) else (chain_decay * 0.78 if not has_direct_game else chain_decay)
-        updated = effective_decay * prev + curr
+        updated = _effective_decay(chain_decay, has_direct_game, curr, has_continuity) * prev + curr
         if meta_anchors and f in meta_anchors:
             updated = max(updated, meta_anchors[f])
         elif not has_direct_game and updated < 3.0:
@@ -540,33 +573,37 @@ def _evaluate_single_chunk_signal(
         else:
             chained_weights.pop(f, None)
 
-    ranked_cands, best_file, confidence, primary_topic = _rank_chained_candidates(
-        chained_weights, matched_kws
-    )
 
-    # Compute ranked weighted files from direct chunk matches
-    file_weighted = {}
+def _build_weighted_files(matched_kws: dict[str, dict]) -> list[dict]:
+    """Compute ranked weighted files from direct chunk keyword matches."""
+    file_weighted: dict[str, float] = {}
     for kw_info in matched_kws.values():
         f_ref = kw_info.get("file")
         if f_ref:
             file_weighted[f_ref] = file_weighted.get(f_ref, 0.0) + kw_info["count"] * kw_info["weight"]
-
-    weighted_files = sorted(
+    return sorted(
         [{"file": f, "score": round(s, 4)} for f, s in file_weighted.items()],
         key=lambda x: x["score"],
         reverse=True,
     )
 
+
+def _evaluate_single_chunk_signal(
+    chunk: dict, entries: dict, df_counts: dict[str, int], idf_weights: dict[str, float],
+    chained_weights: dict[str, float], chain_decay: float, meta_anchors: Optional[dict[str, float]] = None,
+) -> dict:
+    """Evaluate signals for a single chunk, updating chained weights in place."""
+    raw_scores, matched_kws, special_kws = _score_chunk_keywords(
+        chunk["filtered_text"], entries, df_counts, idf_weights
+    )
+    has_cont = bool(raw_scores) or bool(meta_anchors) or _has_gaming_continuity_signal(matched_kws, chunk["standing_kws"])
+    _update_chained_weights(chained_weights, raw_scores, chain_decay, has_cont, meta_anchors)
+    cands, best_file, conf, topic = _rank_chained_candidates(chained_weights if has_cont else {}, matched_kws)
     return {
-        "start_sec": chunk["start_sec"],
-        "primary_topic": primary_topic,
-        "best_file": best_file,
-        "confidence": confidence,
-        "candidates": ranked_cands,
-        "special_keywords": special_kws,
-        "standing_keywords": chunk["standing_kws"],
-        "matched_keywords": matched_kws,
-        "weighted_files": weighted_files,
+        "start_sec": chunk["start_sec"], "primary_topic": topic, "best_file": best_file,
+        "confidence": conf, "candidates": cands, "special_keywords": special_kws,
+        "standing_keywords": chunk["standing_kws"], "matched_keywords": matched_kws,
+        "weighted_files": _build_weighted_files(matched_kws),
     }
 
 

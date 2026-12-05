@@ -1,7 +1,7 @@
 ---
 title: "Blue Archive (บลูอาร์ไคฟ์)"
 category: "game"
-updated: "2026-11-24"
+updated: "2026-12-03"
 tags: ["game", "nexon", "yostar", "blue-archive", "gacha", "tactical-rpg"]
 sources: ["[[stream-y3b5i2uqbqg]]", "[[stream-7-4jzpb0nok]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-ymfjdsqwk6i]]", "[[stream-kcfkhrhqfva]]", "[[stream-vforj0ybxfw]]", "[[stream-dchunu4fbxq]]", "[[stream-ppmkimyqeye]]", "[[stream-ox-pnz84mc8]]", "[[stream-uzr_uziyh84]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-ccx7sw0dnmm]]", "[[stream-jjlklxm2mwq]]", "[[stream-wsonitq1iqm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-usszvrlzbxu]]", "[[stream-pmfdxsv7zca]]", "[[stream-fc1vgf4l-q0]]", "[[stream-2ydpc5g-dpy]]", "[[stream-o8d4bpcva9s]]", "[[stream-ujgtmzls7vy]]", "[[stream-soc6jzfd_j8]]"]
 status: "active"
@@ -81,3 +81,8 @@ status: "active"
   - `02:42:39`, `03:50:08` — ชำแหละดราม่าการแยกทางระหว่าง Yostar และ Nexon ผู้ดูแล *Blue Archive*, เปรียบเทียบแนวทางธุรกิจกับ [[project-moon]], และเจาะลึกอนาคต *Blue Archive* ใต้เงา Nexon.
 - **2026-11-22** — [[stream-soc6jzfd_j8]]:
   - `02:24:04`, `04:17:04` — สับดราม่าเปลี่ยนระบบกาชา *Blue Archive* กับการมาของคู่แข่ง *Astraea: Oratio (AO)* และอัปเดตตัวละครใหม่ *มานามิ (Manami)*.
+- **2026-12-01** — [[stream-yjljrzr2ffy]] (`ไปเรื่อย ไม่มีแผน Ver. Nexon เปิดศึก Dynamis One...`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_YJlJrzR2FfY_workspace/anibon_timestamps.md#L4-L14)):
+  - `00:03:40`–`01:01:27` — เจาะลึกศึก Nexon vs Dynamis One หลังข่าว *GAMER OMTEEN* เปิดหลักฐานเอกสาร OneNote กล่าวหาแผนถ่วงเนื้อเรื่อง *Blue Archive* หลังบท Final เพื่อดึงคนเข้า *Project KV*; ถกจรรยาบรรณวงการ, ทิศทางงาน AGF 2026, คาดการณ์ NCSoft ตัดชื่อ Dynamis One ออกจาก *Astrae Oratio*, และชมงานอาร์ตโลกเวทมนตร์ยุคโชวะ.
+  - `04:10:37` — เทียบคัลเจอร์สายเปย์เกมเมอร์เกาหลีของ *Blue Archive* กับดราม่า [[limbus-company]].
+- **2026-12-03** — [[stream-pno1mz_qd3i]] (`ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_PNo1MZ_QD3I_workspace/anibon_timestamps.md#L40-L41)):
+  - `03:08:25`–`03:13:06` — ติดตามความคืบหน้าดราม่า *Project KV* ระหว่าง Nexon Games (*Blue Archive*) และการโต้กลับของ Dynamis One.

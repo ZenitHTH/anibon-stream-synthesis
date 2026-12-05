@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Callable, List, Optional, Sequence, Tuple
 
+from video.chunk_webcam import is_verified_webcam_frame
 from video.dynamic_balance import decode_tile_box
 from video.face_motion_metrics import compute_frame_delta
 from video.live_corner_score import is_suspect_tight_crop, tight_crop_live_quality
@@ -62,9 +63,19 @@ def _compute_consecutive_deltas(bufs: Sequence[bytes]) -> List[float]:
     return [compute_frame_delta(bufs[i - 1], bufs[i])[0] for i in range(1, len(bufs))]
 
 
-def _partition_runs(deltas: Sequence[float], bufs: Sequence[bytes]) -> List[Tuple[int, int]]:
-    """Partition [0..N) into visual runs split at MAD jumps or livechat/UI transitions."""
-    bad = [is_suspect_tight_crop(b, _BLANK_FACE_TONE_CEIL) for b in bufs]
+def _is_bad_crop(img_path: Path, rgb: bytes) -> bool:
+    """Return True when crop fails pixel sanity or streamer/AFK cue verification."""
+    return is_suspect_tight_crop(rgb, _BLANK_FACE_TONE_CEIL) or not is_verified_webcam_frame(img_path)
+
+
+def _partition_runs(
+    deltas: Sequence[float], bufs: Sequence[bytes], frames: Sequence[Tuple[str, Path, str, str]] = ()
+) -> List[Tuple[int, int]]:
+    """Partition [0..N) into visual runs split at MAD jumps or invalid/UI transitions."""
+    bad = [
+        _is_bad_crop(Path(frames[i][1]), b) if i < len(frames) else is_suspect_tight_crop(b, _BLANK_FACE_TONE_CEIL)
+        for i, b in enumerate(bufs)
+    ]
     runs: List[Tuple[int, int]] = []
     start = 0
     for idx, delta in enumerate(deltas, start=1):
@@ -106,6 +117,11 @@ def _swap_if_better(
         if not new_rgb or is_suspect_tight_crop(new_rgb, _BLANK_FACE_TONE_CEIL):
             bak_path.replace(old_path)
             return None
+        old_verified = bak_path.is_file() and is_verified_webcam_frame(bak_path)
+        new_verified = is_verified_webcam_frame(fresh_path)
+        if not old_verified and new_verified:
+            bak_path.unlink(missing_ok=True)
+            return fresh
         if tight_crop_live_quality(new_rgb) <= tight_crop_live_quality(old_rgb) + 0.02:
             if green_chat_fraction(old_rgb) < _CHAT_GREEN_MAX_FLOOR or green_chat_fraction(new_rgb) >= _CHAT_GREEN_MAX_FLOOR:
                 bak_path.replace(old_path)
@@ -142,19 +158,32 @@ def _is_chat_run(bufs: Sequence[bytes], bounds: Tuple[int, int]) -> bool:
     return bool(greens) and (sum(greens) / len(greens) >= _CHAT_GREEN_MEAN_FLOOR or max(greens) >= _CHAT_GREEN_MAX_FLOOR)
 
 
-def _run_needs_reprobe(bufs: Sequence[bytes], deltas: Sequence[float], bounds: Tuple[int, int]) -> bool:
-    """Return True when rendered frames look dead, blank-face, UI-covered, or LiveChat-barred."""
+def _run_needs_reprobe(
+    bufs: Sequence[bytes],
+    deltas: Sequence[float],
+    bounds: Tuple[int, int],
+    frames: Sequence[Tuple[str, Path, str, str]] = (),
+) -> bool:
+    """Return True when rendered frames look dead, blank-face, UI-covered, or unverified."""
     lo, hi = bounds
-    return _is_dead_run(deltas, bounds) or _is_chat_run(bufs, bounds) or any(is_suspect_tight_crop(b, _BLANK_FACE_TONE_CEIL) for b in bufs[lo:hi])
+    return (
+        _is_dead_run(deltas, bounds)
+        or _is_chat_run(bufs, bounds)
+        or any(
+            _is_bad_crop(Path(frames[i][1]), bufs[i]) if i < len(frames) else is_suspect_tight_crop(bufs[i], _BLANK_FACE_TONE_CEIL)
+            for i in range(lo, hi)
+        )
+    )
 
 
 def _select_runs_to_check(
     runs: Sequence[Tuple[int, int]],
     deltas: Sequence[float],
     bufs: Sequence[bytes],
+    frames: Sequence[Tuple[str, Path, str, str]] = (),
 ) -> List[Tuple[int, int]]:
     """Pick broken runs plus isolated 1-frame islands next to them."""
-    bad_idx = {i for i, r in enumerate(runs) if _run_needs_reprobe(bufs, deltas, r)}
+    bad_idx = {i for i, r in enumerate(runs) if _run_needs_reprobe(bufs, deltas, r, frames)}
     if not bad_idx:
         return []
     keep = set(bad_idx) | {i for i, r in enumerate(runs) if r[1] - r[0] == 1 and ((i - 1) in bad_idx or (i + 1) in bad_idx)}
@@ -193,7 +222,7 @@ def reprobe_switched_frames(
     if not bufs:
         return frames
     deltas = _compute_consecutive_deltas(bufs)
-    to_check = _select_runs_to_check(_partition_runs(deltas, bufs), deltas, bufs)
+    to_check = _select_runs_to_check(_partition_runs(deltas, bufs, frames), deltas, bufs, frames)
     if not to_check:
         return frames
     return _apply_segment_reprobes(req, list(frames), to_check, (plan, bufs))

@@ -1,7 +1,7 @@
 ---
 title: "อุตสาหกรรมอนิเมะ มังงะ ภาพยนตร์ และการวิเคราะห์สื่อบันเทิงญี่ปุ่น-เอเชีย"
 category: "topic"
-updated: "2026-12-01"
+updated: "2026-12-03"
 tags: ["topic", "anime", "manga", "cinema", "bleach", "one-piece", "mappa", "godzilla", "ramayana"]
 sources:
   - "[[stream-cqll7dq35bw]]"
@@ -95,6 +95,7 @@ sources:
   - "[[stream-lcw3zgmrchu]]"
   - "[[stream-gkut2ek_4gy]]"
   - "[[stream-asm-lj9ydl8]]"
+  - "[[stream-ui9qxpetnaa]]"
 status: "active"
 ---
 
@@ -117,6 +118,8 @@ status: "active"
   - วิจารณ์ระบบแบ่ง Cour ของอนิเมะญี่ปุ่นเทียบความต่อเนื่องของตงฮัวและเสน่ห์การดูรายสัปดาห์แบบ *Cyberpunk: Edgerunners* (`2026-10-28` [[stream-l00khggzmig]] `02:43:31`–`02:47:44`), ติดตามข่าว **Bandai Namco เข้าซื้อหุ้น 42.1% ของสตรีมมิ่ง POPS** (`2026-11-15` [[stream-jj2j51qi0ow]] `03:00:47`), และเหตุค่าย GoHands ยกเลิกโปรเจกต์อนิเมะจากประเด็นดีไซน์ชุดคล้าย *Frieren* (`2026-11-17` [[stream-b6dg3jk6yjg]] `04:21:30`)
   - ในวันงาน **MAPPA 15th Anniversary Lineup Reveal** (`2026-06-19` [[stream-pnchj_cbzoo]] `00:15:20`–`04:01:31`) เจาะโมเดลระดมทุน *OSHI* ของมารุยามะ (*GATE 2: Tides of Conflict*, *Living in a World without Magic*), ช็อกกับการเปิดตัวเกมมือถือ *Chainsaw Man* ควบคู่ *Assassins Arc*, วิจารณ์ *Lord of the Mysteries* ตงฮัวเฟรมเรตสูง `60–120 FPS` (`01:54:45`), สับโปรเจกต์เรี่ยไรเงินไร้ลิขสิทธิ์ของ *Studio Eclipse* (*Berserk* & *Attack on Titan Requiem*) เทียบโดจิน *Manpuku Jinja* ของ *Touhou* (`03:33:59`–`04:01:31`), รวมถึงประเมิน *Shrek 5*, *Hexed*, *Forgotten Island* (*Wild Robot* vs *Flow*) และ CGI ของ *Moana* คนแสดง (`05:01:54`–`05:49:39`)
   - ใน [[stream-asm-lj9ydl8]] (`2026-11-30`, `01:21:20`, `01:48:13`, `02:13:05`, `04:05:26`–`04:08:40`, `05:11:24`, `06:18:17`) ถกการแข่งขันสูงในวงการอนิเมะที่ส่งผลต่อการเลือกโปรเจกต์ของค่าย *J.C.Staff*, ชี้ว่าสื่ออนิเมะไม่จำเป็นต้องตอบโจทย์คนดูทุกคน, วิพากษ์กระแส Woke ต่อความสร้างสรรค์ของอนิเมะญี่ปุ่น, ข่าวยืนยันภาคต่อภาพยนตร์ *Mahoutsukai no Yoru (ราตรีของจอมเวท)* เทียบข้อจำกัดกับ *Heaven's Feel* (`chunk_109`), และคุยแผนไปดู *Avengers: Doomsday* (`chunk_168`).
+  - ใน [[stream-ui9qxpetnaa]] (`2026-11-29`, `01:09:45`–`01:18:23`, `03:47:35`–`03:52:30`, `04:07:55`–`04:16:10`) ถกสมดุลโมเดลปล่อยคอนเทนต์ฟรีกับโฆษณาแทรกของ *Heroes Cartoon Club*, วิเคราะห์ธุรกิจสตรีมมิ่งอนิเมะกับงาน *Animonium*, และเตือนประเด็นลิขสิทธิ์/ข้อห้ามการฉายและไลฟ์บน *Bilibili* จีน.
+  - ใน [[stream-yjljrzr2ffy]] (`2026-12-01`, `01:01:27`, `02:03:07`–`02:18:21`, `05:55:30`–`06:00:58`) ชมงานอาร์ตเวทมนตร์ยุคโชวะของ *Astrae Oratio*, ส่องทีเซอร์ *Star Wars: Starfighter* (Ryan Gosling), ชมงานอนิเมชัน *TFT Set 19* จาก [[mappa]], เล่ารากเหง้า *Voltron* ยุค *Getter Robo* ก่อนชมทีเซอร์ลง Prime Video 5 พ.ค., และส่องโฆษณา *NISSIN x Hatsune Miku* (`01:38:17`).
 
 ---
 

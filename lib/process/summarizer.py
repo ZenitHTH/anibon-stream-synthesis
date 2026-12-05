@@ -7,6 +7,8 @@ Supports local LLM summarizer pass with heuristic fallback and double-border for
 """
 from __future__ import annotations
 
+import json
+import re
 from pathlib import Path
 from typing import List, Optional
 
@@ -90,7 +92,7 @@ def assemble_parts(
     workspace: Optional[Path] = None,
     block_size: int = DEFAULT_BLOCK_SIZE,
     deduplicate: bool = True,
-    enforce_byte_limit: bool = False,
+    enforce_byte_limit: bool = True,
 ) -> str:
     """Group timestamps into sequential integer parts with double borders and topic boundary snapping."""
     if not all_stamps:
@@ -111,6 +113,53 @@ def assemble_parts(
     return enforce_byte_cap(assembled) if enforce_byte_limit else assembled
 
 
+_PART_GAME_PREP_RE = re.compile(
+    r"\s*(?:ใน|ของ)\s+([A-Z][A-Za-z0-9:'\-]*(?:\s+[A-Z0-9][A-Za-z0-9:'\-]*)+)"
+)
+
+
+def _load_stream_title(workspace: Optional[Path]) -> str:
+    """Read stream title from workspace info.json when available."""
+    if not workspace:
+        return ""
+    info_path = Path(workspace) / "info.json"
+    if not info_path.is_file():
+        return ""
+    try:
+        return str(json.loads(info_path.read_text(encoding="utf-8")).get("title", "")).strip()
+    except Exception:
+        return ""
+
+
+def _title_grounded_in_stamps(title: str, part_text_lower: str) -> bool:
+    """Return True when title or its standard initialism appears inside part_text_lower."""
+    t_low = title.lower()
+    if t_low in part_text_lower:
+        return True
+    words = re.findall(r"[A-Za-z0-9]+", t_low)
+    if len(words) >= 2:
+        initials = "".join(w[0] for w in words)
+        if len(initials) >= 3 and re.search(rf"\b{re.escape(initials)}\b", part_text_lower):
+            return True
+    if t_low == "wuthering waves" and "wuwa" in part_text_lower:
+        return True
+    return False
+
+
+def _strip_ungrounded_part_game_suffix(summary: str, part_stamps: List[str]) -> str:
+    """Strip 'ใน/ของ <MultiWordTitle>' phrases absent from part_stamps."""
+    if not summary or not part_stamps:
+        return summary
+    part_lower = "\n".join(part_stamps).lower()
+
+    def _replace(match: re.Match[str]) -> str:
+        title = match.group(1).strip()
+        return match.group(0) if _title_grounded_in_stamps(title, part_lower) else ""
+
+    cleaned = _PART_GAME_PREP_RE.sub(_replace, summary)
+    return " ".join(cleaned.split()).strip(" ,") or summary
+
+
 def _render_summarized_parts(matches: list, stamps: List[str]) -> Optional[str]:
     """Assemble formatted markdown parts with cleaned Caveman headers and timestamps."""
     if len(matches) < 2:
@@ -124,7 +173,8 @@ def _render_summarized_parts(matches: list, stamps: List[str]) -> Optional[str]:
         part_stamps = [s for s in stamps if start_sec <= parse_ts(s[:8]) < next_sec]
         if not part_stamps:
             continue
-        header = f" ส่วนที่ {curr_num}: {clean_caveman_text(p_summary)} (⏱ เริ่ม: {effective_start})"
+        safe_summary = _strip_ungrounded_part_game_suffix(clean_caveman_text(p_summary), part_stamps)
+        header = f" ส่วนที่ {curr_num}: {safe_summary} (⏱ เริ่ม: {effective_start})"
         cleaned_stamps = [clean_caveman_text(s) for s in part_stamps]
         rendered.append(f"{border}\n{header}\n{border}\n" + "\n".join(cleaned_stamps))
         curr_num += 1
@@ -138,6 +188,7 @@ def run_local_summarizer_pass(
     workspace: Optional[Path] = None,
     temperature: float = DEFAULT_TEMPERATURE,
     max_tokens: int = SUMMARIZER_MAX_TOKENS,
+    enforce_byte_limit: bool = True,
 ) -> Optional[str]:
     """Call local LLM to partition timestamps into macro-thematic Parts with Caveman summaries."""
     if not all_stamps:
@@ -146,12 +197,13 @@ def run_local_summarizer_pass(
     if not stamps:
         return None
 
-    prompt = build_summarizer_prompt(stamps)
+    prompt = build_summarizer_prompt(stamps, stream_title=_load_stream_title(workspace))
     log_info("summarize", f"grouping {len(stamps)} timestamps into thematic parts")
     try:
         content = call_local(endpoint, model, prompt, max_tokens, temperature, timeout=SUMMARIZER_TIMEOUT_SEC)
         matches = parse_summarizer_matches(content, stamps=stamps)
-        return _render_summarized_parts(matches, stamps)
+        rendered = _render_summarized_parts(matches, stamps)
+        return enforce_byte_cap(rendered) if (rendered and enforce_byte_limit) else rendered
     except Exception as e:
         log_warn("summarize", f"failed ({e}); falling back to heuristic assembly")
         return None

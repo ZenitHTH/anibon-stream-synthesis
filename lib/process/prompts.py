@@ -227,8 +227,14 @@ _SOURCE_STEM_TO_DOMAINS: Dict[str, Set[str]] = {
     "yu_gi_oh": {"yugioh"},
     "ygo_cards": {"yugioh"},
     "pokemon_names": {"pokemon"},
+    "pokemon_pokopia": {"pokemon"},
     "pokemon_pvp": {"pokemon"},
     "pokemon_radical_red": {"pokemon"},
+    "burn_nor_blaze": {"burn_nor_blaze"},
+    "petit_planet": {"petit_planet"},
+    "mindseye": {"mindseye"},
+    "valor_mortis": {"valor_mortis"},
+    "the_game_awards_2026": {"tga"},
 }
 
 _DB_SOURCE_TO_DOMAINS: Dict[str, Set[str]] = {
@@ -426,7 +432,7 @@ def _format_recent_timestamps(
         if used_verbs else ""
     )
     gap_note = _compute_gap_predicate(recent_timestamps, chunk_start_ts)
-    return f"Recent Emitted Timestamps (DO NOT re-stamp the same ongoing topic):\n{stamps}{ban_note}{gap_note}\n"
+    return f"Recent Emitted Timestamps (DO NOT re-stamp the same ongoing topic, and NEVER copy or recycle phrasing/entities from these lines onto a new chunk event unless they literally occur in this chunk):\n{stamps}{ban_note}{gap_note}\n"
 
 
 def _format_previous_topic_section(
@@ -447,8 +453,9 @@ def _format_previous_topic_section(
     prev_idx = max(0, chunk_idx - 1)
     lines = [
         f"## PREVIOUS TOPIC STATE (Chunk {prev_idx:02d})",
-        f"Active Topic: {current_topic}",
+        f"Prior Anchor Topic (override if current chunk starts a new topic/game): {current_topic}",
         f"Rolling Context Chain (last 15m): {rolling_summary}",
+        "PRIORITY OVERRIDE: Rolling Context Chain and Prior Anchor Topic are prior-chunk memory ONLY — if the current-chunk transcript or on-screen frames explicitly show a different spelling, title, character, or topic state, trust the current chunk and override/correct the chain.",
     ]
     if chunk_idx <= 4:
         lines.append(
@@ -590,7 +597,7 @@ def _format_keyframe_section(keyframes: list) -> str:
         + "\nIMAGE RULES:\n"
         + "- Deictic speech ('อันนี้', 'ตัวนี้', 'ดูนี่', 'ในจอ'): name the on-screen subject from the matching frame; use that frame's timestamp.\n"
         + "- Pure visual event -> frame timestamp. Spoken topic shift -> first spoken sentence.\n"
-        + "- BROWSER/DESKTOP VS GAMEPLAY: If STORYBOARD SCREEN shows a browser, X/Twitter, Facebook, Steam store, or news page (even about a game), tag [Talk] — NEVER [Gameplay].\n"
+        + "- BROWSER/DESKTOP VS GAMEPLAY: If STORYBOARD SCREEN shows a browser, YouTube video/trailer player, X/Twitter, Facebook, Steam store, or news page (even showing gameplay clips when streamer is only watching), tag [Talk] — NEVER [Gameplay].\n"
         + "- NO HALLUCINATED MENUS: NEVER claim 'เมนูหลัก', 'เลือกโหมด', or 'เข้าสู่หน้าจอ Episode N' unless actual menu buttons (New Game, Continue, Options, Episode) are visibly legible on screen; in-game HUD = active [Gameplay].\n"
         + "- Showcase/livestream chapter or season titles belong to the showcased game. Confirm game via player title/channel badge.\n"
         + "- STRICT VISUAL HUD & BOSS NAME GROUNDING: copy legible on-screen text exactly (weapon cards, banners, boss HP bars, e.g. Rapier, Lothaire, Slaughtermill). Never invent names."
@@ -702,16 +709,16 @@ You are an expert livestream editor analyzing Chunk {chunk.get('_idx', 0):02d} (
 ## YOUR TASK
 Analyze Chunk {chunk.get('_idx', 0):02d} ({start_ts} - {end_ts}) against the Previous Topic State.
 
-1. is_continuation: true = same subject/game/activity thread. false = new subject, game, or major pivot (even mid-chunk). Explicit Q&A frames ("เดี๋ยวตอบคำถามนี้", "คำถามสุดท้าย") = shift.
+1. is_continuation: true = same subject/game/activity thread. false = new subject, game, or major pivot (even mid-chunk). If opening overlap lines wrap up Topic A and the chunk pivots mid-chunk (>45s or substantive review/news) to Topic B, set is_continuation=false and NEVER suppress Topic B or bleed Topic A's game/subject into Topic B. Explicit Q&A frames ("เดี๋ยวตอบคำถามนี้", "คำถามสุดท้าย") = shift.
 
 2. timestamps:
-   - TOPIC START ANCHOR (LEAD-IN RULE - CRITICAL): HH:MM:SS = the first sentence where Pu Boat starts the new topic ("เดี๋ยวพูดเรื่อง...", "มาดู...", "อีกเรื่องนึง..."). Scan backward from the keyword; never stamp mid-discussion.
+   - TOPIC START ANCHOR (LEAD-IN RULE - CRITICAL): HH:MM:SS = the first sentence where Pu Boat starts the new topic ("เดี๋ยวพูดเรื่อง...", "มาดู...", "อีกเรื่องนึง..."). Scan backward from the keyword; never stamp mid-discussion, and never let leftover opening overlap lines hijack a mid-chunk pivot.
    - BUDGET: 0 stamps on ongoing continuation (unless GAP PREDICATE is shown above -> emit 1 stamp); 1 stamp on a real topic shift (2 max only for two distinct shifts).
    - GAP RULE: if GAP PREDICATE is shown above -> emit exactly 1 stamp (tactical shift, boss phase, progress, or new sub-angle). Otherwise, if this is an ongoing continuation -> [].
    - WORTH A STAMP only if: (a) Pu Boat dwells on it > 1-2 min, or (b) a milestone happens (boss start, victory/defeat, gacha, donation). Passing remarks (< 30s, chat reads, 1-3 sentence mentions) -> skip. Same-thread points -> wrap into one stamp.
    - REACTION VISUAL ONSET: keep separate `[Reaction]` lines when distinct reveals, crashes, physical camera gags (leaning into camera, slumping on desk, showing items, or getting up to lie on the bed behind the chair), or emotional swings occur even 45–120s apart. When a webcam frame captures acute jaw-drop/startle matching a sudden vocal exclamation or audio peak, anchor `HH:MM:SS` directly on that shock onset rather than the follow-up explanation 20–30s later; match genuine anger (`หัวร้อน`/`เดือดจัด`/`สับแหลก`) vs stunned silence (`ชะงักนิ่ง`) vs playful camera/bed acting (`แซว`/`ขำ`/`เล่นกล้อง`/`ลงไปนอนเตียง`). Always open with a Thai verb (e.g. 'ชะงักนิ่งเมื่อ...', 'โวยลั่นเมื่อ...') — never 'ปู่โบ๊ตแสดงอาการอ้าปากค้าง...'. NEVER invent 'ชะงักนิ่งเมื่อเกิดความเงียบกริบ' or 'เห็นเหตุการณ์บางอย่าง' from `[ASR_LOOP]` or silent ASR; during quiet building/grinding with GAP PREDICATE, emit `[Gameplay]` grounded in visible HUD counters and LiveChat Highlights.
    - BOSS FIGHTS / VICTORY GUARD (STRICT): stamp boss start ([Boss] ปะทะบอส <Name>), major weapon/phase change, and final outcome only. No stamps for repeated deaths/retries. '[Victory]', 'จนจบการต่อสู้', 'เอาชนะสำเร็จ' require explicit proof (victory banner, reward drop, leaving arena); until then use [Boss]/[Gameplay].
-   - Tags: {tags_list} (allowed tags only). TAG ROUTING: use [Gameplay] whenever active play, gacha pulls, team building, dungeon/endgame runs, or PvP combat drives the chunk; use [Talk] only for pure commentary/chat/news unrelated to on-screen play.
+   - Tags: {tags_list} (allowed tags only). TAG ROUTING: use [Donation] when a timestamp covers a SuperChat/donation shoutout or viewer donation Q&A; use [Ending] ONLY for a true final end-of-stream sign-off (NEVER for a fake-out goodbye if the speaker immediately stays live or says "แป๊บนึง เดี๋ยวแวะดู..."); use [Gameplay] whenever active play, gacha pulls, team building, dungeon/endgame runs, or PvP combat drives the chunk; use [Talk] for commentary/chat/news or watching YouTube game trailers/videos.
    - HEADLINE RECIPE (3 REQUIRED SLOTS IN ORDER — 8-16 words (50-95 Thai characters)):
      `HH:MM:SS - [Tag] <Verb> <Specific entity> <Concrete takeaway>` (Slot 1 MUST be a Thai verb; NEVER start with 'แสดงอาการ'.)
      * Verb: rotate. STRICT VERB DIVERSITY: never reuse any opening verb from the last 3 stamps in Recent Timestamps (avoid overusing วิพากษ์ / บ่นยับ).
@@ -721,16 +728,16 @@ Analyze Chunk {chunk.get('_idx', 0):02d} ({start_ts} - {end_ts}) against the Pre
      * Takeaway: the outcome or critique (e.g. 'ปะทะบอส Red Archer พร้อมจับจังหวะแพร์รี่และหลบธนูไฟ').
      * Plain line: no 'ใน <ActiveGame>' suffix, NEVER prepend 'เฝ้า <Game/Action> พร้อม...', no filler ('เรื่องการ...', 'พร้อมกับ...'), no inner brackets.
    - FULL LIST REVEAL: describe multi-item reveals accurately across chunks; don't truncate counts.
-   - ACTIVE GAME & WATCHPARTY GROUND TRUTH (CRITICAL): the active game/show comes from Active Topic, CANDIDATE DOMAIN WEIGHTS, and WORLD IDENTITY REFERENCE. A passing comparison or joke about another title is NOT a switch — keep the active title as subject.
+   - ACTIVE GAME & WATCHPARTY GROUND TRUTH (CRITICAL): the active game/show comes from CANDIDATE DOMAIN WEIGHTS and WORLD IDENTITY REFERENCE (use Prior Anchor Topic only when the current chunk hasn't pivoted). A passing comparison or joke about another title is NOT a switch — keep the active title as subject.
    - VISUAL SIGNATURE CHECK: verify `Visual Signature` (`Art`, `HUD`, `Trap`) in WORLD IDENTITY REFERENCE against storyboard frames before naming a game.
    - BROADCAST HIATUS VS. STREAMER SCHEDULE GUARD: 'งดฉาย'/'งดออกอากาศ' = show broadcast break -> 'แจ้งข่าวการงดฉาย...'. Only 'งดไลฟ์'/'งดสตรีม' = Pu Boat's schedule.
-   - GROUNDING: every name, chapter/Canto number, and entity must appear in the transcript or WORLD IDENTITY REFERENCE (cross-check phonetic ASR homophones against WORLD IDENTITY REFERENCE and VERIFIED DOMAIN ENTITIES; never let half-cut syllables or unrelated franchises override the active context). STREAM TITLE ARC PRIORITY: if the stream title/dialogue names an earlier chapter/Intervallo (e.g. `บทที่ 9.5 - Mnestic Experience`), anchor labels to that active arc and NEVER backfill a later `Current Live Patch` / `Current Main Story` chapter from WORLD IDENTITY unless discussing future teasers. Attribute quotes to the named speaker. Names after 'ขอบคุณ / donate / ซุป ... คุณ <Name>' (e.g. คุณ The Foundation) are viewer/donor handles — NEVER treat them as game factions or characters. Mentions of EasyDonate/TrueMoney/โดเนทไม่ขึ้น = donation alert troubleshooting (not general internet outage); keep Thai gaming slang exact ('มอบ' = ยอมแพ้/GG, 'อัพปี้'/uppies = อุ้ม/ยกขึ้น, not upgrade). Unsure -> [Talk] + plain description.
-   - SELF-CORRECTION GUARD: if the speaker corrects an initial slip or accepts a chat correction within 15–30s (e.g. 'ไม่ใช่ X สิ Y', 'อ๋อมันเป็น...'), ALWAYS summarize the final corrected state/fact — never the retracted slip.
+   - GROUNDING: every name, chapter/Canto number, and entity must appear in the transcript or WORLD IDENTITY REFERENCE (cross-check phonetic ASR homophones against WORLD IDENTITY REFERENCE and VERIFIED DOMAIN ENTITIES; never let half-cut syllables or unrelated franchises override the active context). Current-chunk transcript and on-screen frames ALWAYS override Rolling Context Chain whenever a title or spelling conflicts (never carry an earlier typo forward). STREAM TITLE ARC PRIORITY: if the stream title/dialogue names an earlier chapter/Intervallo (e.g. `บทที่ 9.5 - Mnestic Experience`), anchor labels to that active arc and NEVER backfill a later `Current Live Patch` / `Current Main Story` chapter from WORLD IDENTITY unless discussing future teasers. Attribute quotes to the named speaker. Names after 'ขอบคุณ / donate / ซุป ... คุณ <Name>' (e.g. คุณ The Foundation) are viewer/donor handles — NEVER treat them as game factions or characters. Mentions of EasyDonate/TrueMoney/โดเนทไม่ขึ้น = donation alert troubleshooting (not general internet outage); keep Thai gaming slang exact ('มอบ' = ยอมแพ้/GG, 'อัพปี้'/uppies = อุ้ม/ยกขึ้น, not upgrade). Unsure -> [Talk] + plain description.
+   - SELF-CORRECTION GUARD: if the speaker corrects an initial slip or accepts a chat correction within 15–30s (e.g. 'ไม่ใช่ X สิ Y', 'อ๋อมันเป็น...'), ALWAYS summarize the final corrected state/fact — never the retracted slip. Distinguish gacha wishes/hopes ('ขอ X ตัว', 'อยากได้') from actual pull results, and distinguish pull-count/currency terms ('โรลน้อย', 'โรลฟรี', 'พิตี้') from combat damage or character names.
    - STREAMER IDENTITY: 'ปู่โบ๊ต' only — ห้ามสะกดว่า 'ปู่บอท', 'บอท', 'โบต'. Don't start a line with 'ปู่โบ๊ต'.
    - NO HALLUCINATED SUBTITLES CONSTRAINT: ห้ามแปลคำทับศัพท์ภาษาไทยเป็นภาษาอังกฤษโดยพลการ, ห้าม auto-correct ชื่อเฉพาะเป็นคำอังกฤษอื่น, ห้ามเติมสร้อยชื่อ (เช่น ': Rise of a Legend'), ห้ามแทรกคำประเภทในชื่อทางการ, ห้ามตัดคำแหว่ง. ไม่อยู่ใน VERIFIED DOMAIN ENTITIES -> เขียนทับศัพท์ไทย.
    - Pokémon: 'ชื่อไทย (English Name)'.
    - LIVECHAT: not literal ("เบื่อว่ะ" after a gacha win = envy/celebration; trash-unit hype = banter).
-   - DUAL TRACK: track gameplay state AND spoken topic in updated_summary; stamps name only the primary spoken topic or gameplay milestone. Spoken discourse beats casual crafting/inventory. Memes get canonical source: 'เพลงอิมาเดโมะ (Ao no Sumika - JJK)'.
+   - DUAL TRACK: track gameplay state AND spoken topic in updated_summary; stamps name only the primary spoken topic or gameplay milestone. When the streamer has a sustained spoken discussion/Q&A/news/monologue while playing routine combat/crafting/farming in the background without narrating the fight, spoken discourse ALWAYS wins — emit only the spoken topic (or [] if continuing), NEVER emit standalone [Gameplay] stamps from passive HUD skill/card text. Memes get canonical source: 'เพลงอิมาเดโมะ (Ao no Sumika - JJK)'.
 
 3. garbled_notes: real phonetic garbles only (e.g. "ดองซam") as ["word @ HH:MM:SS"]; not normal loanwords (FGO, YouTube). No guessed fixes. [] if none. NEVER copy `[ASR_LOOP ...]` or repeated stutter syllables (ต้องต้อง..., อืม, อ่ะ, โอ้, คิดสิ) into garbled_notes; keep <= 3 distinct tokens (< 25 chars each). If an unknown proper noun looks garbled in Thai ASR (e.g. "เกลียอ"), log it in garbled_notes and NEVER invent a fake English parenthetical like "(Galeoa)".
 4. chunk_summary: 1 concise Thai sentence naming both active on-screen game/activity AND spoken topic.
@@ -892,7 +899,7 @@ Rules:
   * Slot 2 MUST name the specific weapon, item, skill, boss, stage, or topic (e.g. 'พัดขนนกยูง', 'เควสคุณยายสมองเสื่อม', 'บอสร่างสอง', 'โหมดเนื้อเรื่อง'). Naming the specific entity satisfies the proper-noun rule without repeating the stream's main game title at the end of the line.
   * Good: `02:02:27 - [Gameplay] ทดสอบอาวุธลับพัดขนนกยูงยิงตอดระยะไกลแต่ดาเมจเบาจึงสลับกลับไปใช้ขวานไฟ`
   * Bad: `02:02:27 - [Gameplay] ทดสอบอาวุธลับยิงไกลแต่ดาเมจเบาใน Phantom Blade Zero` (omits specific item 'พัดขนนกยูง' and pads with 'ใน <Game>').
-- Tags: {tags_list} (Strictly use allowed tags; do NOT invent new tags).
+- Tags: {tags_list} (Strictly use allowed tags; do NOT invent new tags; use [Donation] for SuperChat/donation shoutouts/Q&As and [Ending] for closing farewells).
 - CONTINUITY & DEDUPLICATION RULE:
   * If consecutive chunks discuss the same topic or review the same game/subject, emit ONLY ONE timestamp when the topic starts.
   * Do NOT emit micro-stamps for minor conversational pauses within the same topic.
@@ -904,7 +911,7 @@ Rules:
 - PROPER NOUN IN EVERY STAMP: Every timestamp must name its specific proper noun (e.g. actual game title, anime title, or character name from context). Never use vague pronouns ("เกมนี้", "คนนี้"). The summarizer must NEVER drop proper nouns to fit limits; trim adjectives or emotional filler instead.
 - FULL LIST REVEAL RULE: If streamer reveals a multi-item list or update across chunks, do not prematurely truncate count; describe the accurate ongoing reveal.
 - ACTIVE GAME GROUND TRUTH (CRITICAL): The primary game of this livestream is defined by the CANDIDATE DOMAIN WEIGHTS and WORLD IDENTITY REFERENCE above. If the streamer mentions another game merely in passing or makes a comparative remark, DO NOT hallucinate that the streamer switched games — the streamer remains in the active game.
-- ANTI-HALLUCINATION & WORLD IDENTITY GROUNDING: Every game/character name, story Canto/Chapter number, and entity MUST appear in or be verified against transcript text or the WORLD IDENTITY REFERENCE above. STREAM TITLE ARC PRIORITY: If the stream title or dialogue explicitly names an earlier chapter/Intervallo (e.g. `บทที่ 9.5 - Mnestic Experience`), anchor labels to THAT active chapter and NEVER backfill a newer `Current Live Patch` / `Current Main Story` chapter from WORLD IDENTITY unless explicitly discussing future teasers. Cross-check ASR phonetic homophones strictly against WORLD IDENTITY REFERENCE; never backfill an unrelated franchise from half-cut tokens. When unsure, use [Talk] with event description only.
+- ANTI-HALLUCINATION & WORLD IDENTITY GROUNDING: Every game/character name, story Canto/Chapter number, and entity MUST appear in or be verified against transcript text or the WORLD IDENTITY REFERENCE above. Current-chunk transcript and on-screen frames ALWAYS override Previous Group Topic whenever a title or spelling conflicts. STREAM TITLE ARC PRIORITY: If the stream title or dialogue explicitly names an earlier chapter/Intervallo (e.g. `บทที่ 9.5 - Mnestic Experience`), anchor labels to THAT active chapter and NEVER backfill a newer `Current Live Patch` / `Current Main Story` chapter from WORLD IDENTITY unless explicitly discussing future teasers. Cross-check ASR phonetic homophones strictly against WORLD IDENTITY REFERENCE; never backfill an unrelated franchise from half-cut tokens. When unsure, use [Talk] with event description only.
 - SELF-CORRECTION GUARD: If the speaker corrects an initial slip or accepts a chat correction within 15–30s (e.g. "ไม่ใช่ X สิ Y", "อ๋อมันเป็น..."), always summarize the final corrected fact rather than the initial slip.
 - STREAMER IDENTITY: สตรีมเมอร์คือ 'ปู่โบ๊ต' (Boat) เท่านั้น ห้ามสะกดว่า 'ปู่บอท', 'บอท', หรือ 'โบต' ห้ามขึ้นต้นบรรทัด Timestamp หรือหัวข้อด้วยคำว่า 'ปู่โบ๊ต' (ผู้ชมรู้อยู่แล้วว่าเป็นไลฟ์ปู่โบ๊ต) และห้ามขึ้นต้นด้วยคำกริยาเดิมซ้ำๆ ติดกัน (เช่น 'พูดถึง...', 'วิเคราะห์...' ซ้ำทุกบรรทัด) ให้เขียนแบบ Caveman กระชับ ตรงประเด็น ขึ้นต้นด้วยกริยาหลากหลายหรือชื่อเรื่อง/ประเด็นทันที
 - ANTI-GUESSING CONSTRAINT: ห้ามแปลคำทับศัพท์ภาษาไทยเป็นภาษาอังกฤษโดยพลการเด็ดขาด หากไม่มีใน VERIFIED DOMAIN ENTITIES ให้เขียนทับศัพท์ภาษาไทยหรือบรรยายการกระทำเป็นภาษาไทย ห้ามแต่งชื่อภาษาอังกฤษใหม่

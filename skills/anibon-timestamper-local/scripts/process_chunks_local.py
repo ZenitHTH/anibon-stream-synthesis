@@ -141,6 +141,9 @@ def run_knowledge_discovery(
     glossary = enrich_with_sqlite_databases(glossary, signals_map)
     out_file = save_entity_glossary(glossary, workspace)
     log_info("knowledge", f"generated entity glossary -> {out_file.name} ({len(glossary)} entries)")
+    from process.unknown_entities import save_unknown_entities
+    unknown_file = save_unknown_entities(workspace, signals_map, glossary)
+    log_info("knowledge", f"pre-flight unknown entities -> {unknown_file.name}")
     return out_file
 
 

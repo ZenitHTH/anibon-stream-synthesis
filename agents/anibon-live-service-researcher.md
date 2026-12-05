@@ -76,6 +76,8 @@ Execute these steps in strict order whenever researching or updating a live-serv
 When updating or creating local knowledge files in `/Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis`:
 
 1. **Update or Scaffold `skills/anibon-world-identity/references/<Game>.md`**:
+   - **Mandatory Visual Signature (every game/app/tool reference)**: Place a single-line visual signature directly below `# <Title>`:
+     `> **Visual Signature:** **Art:** <art style & palette> | **HUD:** <key UI layout/elements> | **Trap:** <similar-looking games not to confuse it with>`
    - Format tables so `lib/process/knowledge/reader.py` (`parse_markdown_entities`) parses every character and entity cleanly:
      - **Version & Character Table**:
        `| **X.Y (DD Mon YYYY)** | **English Name (ชื่อไทย)** | Role / Path / Weapon | Element / Faction | Patch Changes, Story, & Meta Details |`
@@ -86,7 +88,7 @@ When updating or creating local knowledge files in `/Users/zenithth/.gemini/conf
    - If `<Game>.md` is newly created, add `- [<Game> Reference](<Game>.md)` in alphabetical order.
 3. **Sync Thai Phonetics & Signal Keywords**:
    - Add new character/version Thai Whisper phonemes to `skills/anibon-world-identity/references/thai_phonetic_bridge.json`.
-   - Add lowercase distinctive character/patch keywords to `resources/knowledge.json` pointing to `../anibon-world-identity/references/<Game>.md`.
+   - Add **only distinctive multi-word titles, canonical proper nouns, or unambiguous abbreviations** (e.g. `"duet night abyss"`, `"silver palace"`, `"helldivers 2"`, `"teamfight tactics"`) to `resources/knowledge.json` pointing to `../anibon-world-identity/references/<Game>.md`. **NEVER** add generic single words (`"cat"`, `"silver"`, `"line"`, `"battle"`, `"range"`) that cause false-positive signal bleed and bloat context across unrelated chunks.
    - If ASR garbled patterns are known, use `python3 skills/cleaning-auto-transcripts/scripts/update_garbled_dictionary.py --add "<CanonicalTarget>" "<noise_pattern>"` (NEVER raw-edit `garbled_replacements.json`).
 
 ---

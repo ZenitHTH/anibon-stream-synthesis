@@ -1,9 +1,9 @@
 ---
 title: "Genshin Impact (เกนชิน)"
 category: "game"
-updated: "2026-11-28"
+updated: "2026-12-05"
 tags: ["game", "hoyoverse", "genshin-impact", "gacha", "open-world"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-3_-zytbrnj8]]", "[[stream-xe0ojsyun2a]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-wijzq6dhgte]]", "[[stream-biowg1rscku]]", "[[stream-2curilieeng]]", "[[stream-vrypqgcdrje]]", "[[stream-hcyqx3l3dk0]]", "[[stream-rp8ahwoixti]]", "[[stream-z_trtd0budk]]", "[[stream-787pxcgt30y]]", "[[stream-2scoaderiu4]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-iqt2r7wa_za]]", "[[stream-vforj0ybxfw]]", "[[stream-6mm49gdpb1a]]", "[[stream-rtpds5w1_xo]]", "[[stream-njn2zwndkeu]]", "[[stream-tarxqe-d4ui]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-bv5ywlad1nc]]", "[[stream-wsonitq1iqm]]", "[[stream-lwuo8q2-2i8]]", "[[stream-htivjfannly]]", "[[stream-s27pvllgbww]]", "[[stream-zznwhgi16so]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-vwu3sjkfx6g]]", "[[stream-a3inbyms-jq]]", "[[stream-pmfdxsv7zca]]", "[[stream-hcygeyr2imk]]", "[[stream-swtn-x-raz4]]", "[[stream-kgu4f_azoxe]]", "[[stream-jduuyrfqwss]]", "[[stream-dhinvifhksq]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-mcpyupv_d_y]]", "[[stream-pn-9jhuiq60]]", "[[stream-0otxy2_ti5u]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-3_-zytbrnj8]]", "[[stream-xe0ojsyun2a]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-wijzq6dhgte]]", "[[stream-biowg1rscku]]", "[[stream-2curilieeng]]", "[[stream-vrypqgcdrje]]", "[[stream-hcyqx3l3dk0]]", "[[stream-rp8ahwoixti]]", "[[stream-z_trtd0budk]]", "[[stream-787pxcgt30y]]", "[[stream-2scoaderiu4]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-iqt2r7wa_za]]", "[[stream-vforj0ybxfw]]", "[[stream-6mm49gdpb1a]]", "[[stream-rtpds5w1_xo]]", "[[stream-njn2zwndkeu]]", "[[stream-tarxqe-d4ui]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-bv5ywlad1nc]]", "[[stream-wsonitq1iqm]]", "[[stream-lwuo8q2-2i8]]", "[[stream-htivjfannly]]", "[[stream-s27pvllgbww]]", "[[stream-zznwhgi16so]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-vwu3sjkfx6g]]", "[[stream-a3inbyms-jq]]", "[[stream-pmfdxsv7zca]]", "[[stream-hcygeyr2imk]]", "[[stream-swtn-x-raz4]]", "[[stream-kgu4f_azoxe]]", "[[stream-jduuyrfqwss]]", "[[stream-dhinvifhksq]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-mcpyupv_d_y]]", "[[stream-pn-9jhuiq60]]", "[[stream-0otxy2_ti5u]]", "[[stream-xx8xcjnufyi]]"]
 status: "active"
 ---
 
@@ -76,3 +76,6 @@ status: "active"
   - `00:31:52` (`11-02`) — ย้อนรำลึกความท็อกซิกของคอมมูเกนชินและเหตุการณ์โดนแฮกไอดี.
   - `01:08:56` (`11-06`) — ถกประเด็นการเล่าเรื่องของ *Genshin Impact* เทียบกับ [[limbus-company]].
   - `01:21:02` (`11-18`) — เม้าท์ประเด็นเกนชินลง Switch.
+- **2026-12-01** — [[stream-yjljrzr2ffy]]: ชม [[hoyoverse]] ฟ้องชนะคดีเซิร์ฟเวอร์เถื่อน *Genshin Impact* เรียกค่าเสียหาย 10 ล้านบาท (`05:41:01`).
+- **2026-12-04** — [[stream-xx8xcjnufyi]] (`ไปเรื่อย ไม่มีแผน Ver. พอเพียง ใน Petit Planet + อัพเดทใหม่ ท่าน Tsaritsa ใน Genshin 7.3` — *ส่วนที่ 3 & 4*):
+  - `00:06:16`, `02:21:46`–`03:39:23` — เกาะติดอัปเดต **Genshin Impact 7.3**: เปิดตัวเทพน้ำแข็ง **Anastasya (The Tsaritsa)**, ตัวละคร **Danica**, บอสใหม่สุดอลังการ, ตารางอีเวนต์สิ้นปี, คาดการณ์กฎสวรรค์ *Heavenly Principles*, โหมดการ์ด/Roblox, และบ่นระบบสลับจอย-คีย์บอร์ดเทียบความยากเก็บ 100% กับ [[wuthering-waves]].

@@ -575,6 +575,40 @@ class TestPrompts(unittest.TestCase):
         shift = {"is_continuation": False, "new_topic_title": "สลับไปเล่น Digimon Alysion", "chunk_summary": "เปิดเกม"}
         self.assertEqual(_resolve_next_topic_title(shift, "ข่าว Dawn of War IV"), "สลับไปเล่น Digimon Alysion")
 
+    def test_prompts_include_donation_ending_routing_and_rolling_override(self):
+        chunk = {"_idx": 55, "items": [{"timestamp": "02:03:56", "start": 7436.0, "text": "Star Fighter นะครับ"}]}
+        rec = build_recursive_prompt(
+            chunk=chunk,
+            current_topic="คุยข่าวเกม",
+            rolling_summary="Screen: Browser/Talk | Topic: ดูทีเซอร์ Star Wars: Starlighter",
+            lang="th",
+        )
+        grp = build_group_prompt(
+            chunks=[chunk], group_idx=1, prev_tail="ดูทีเซอร์ Star Wars: Starlighter",
+            lang="th", signals_map={}, workspace=Path(self.tmp_dir.name),
+        )
+        for p in (rec, grp):
+            self.assertIn("[Donation]", p)
+            self.assertIn("[Ending]", p)
+            self.assertIn("ALWAYS override", p)
+        self.assertIn("PRIORITY OVERRIDE: Rolling Context Chain", rec)
+
+    def test_prompts_include_anti_copy_youtube_talk_dual_track_and_gacha_rules(self):
+        chunk = {"_idx": 17, "items": [{"timestamp": "00:40:24", "start": 2424.0, "text": "โลน้อยมากเลยครับ"}]}
+        rec = build_recursive_prompt(
+            chunk=chunk,
+            current_topic="ทำนา ZZZ",
+            rolling_summary="Screen: Zenless Zone Zero | Topic: คุยเรื่องกาชา",
+            recent_timestamps=["00:39:11 - [Talk] ส่องโมเดลตัวละคร"],
+            keyframes=[("00:40:24", "a.jpg")],
+            lang="th",
+        )
+        self.assertIn("NEVER copy or recycle phrasing/entities", rec)
+        self.assertIn("YouTube video/trailer player", rec)
+        self.assertIn("spoken discourse ALWAYS wins", rec)
+        self.assertIn("Distinguish gacha wishes/hopes", rec)
+        self.assertIn("fake-out goodbye", rec)
+
 
 if __name__ == "__main__":
     unittest.main()

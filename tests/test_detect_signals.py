@@ -9,6 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "skills" / "anibon-timestamper" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "lib"))
 from detect_signals import (
     _process_single_chunk,
     load_chunk_json,
@@ -16,6 +17,11 @@ from detect_signals import (
     load_chunks,
     load_knowledge,
     match_chunk,
+)
+from process.signals.detector import (
+    _count_keyword_hits,
+    detect_signals_for_chunks,
+    get_domain_guidance,
 )
 
 
@@ -117,6 +123,55 @@ class TestDetectSignals(unittest.TestCase):
         self.assertTrue(results[0][2])
         self.assertEqual(results[1][0], "chunk_02")
         self.assertFalse(results[1][2])
+
+    def _run_chunks_signal_detection(self, chunk_texts: list[str]) -> dict:
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            chunks_dir = ws / "chunks"
+            chunks_dir.mkdir()
+            for idx, text in enumerate(chunk_texts):
+                (chunks_dir / f"chunk_{idx:02d}.txt").write_text(text, encoding="utf-8")
+            return detect_signals_for_chunks(ws)
+
+    def test_ghost_carryover_cleared_on_nongame_and_talk_outro_chunks(self):
+        signals = self._run_chunks_signal_detection([
+            "โปเกมอน pokemon โปเกมอน pokemon โปเกมอน pokemon โปเกมอน",
+            "บะหมี่เผ็ดอร่อยมากเลยครับ นิชินคอลแลปส์มิกุ เพชร",
+            "วันนี้กินขนมอร่อยมาก นิชินคอลแลปส์มิกุ เพชร",
+            "kamen rider zeztz gavan infinity kamen rider",
+            "ขอบคุณทุกคนที่มาดูนะครับ ชวน คุย ซูเปอร์แชทก่อนปิดไลฟ์",
+        ])
+        self.assertIn("pokemon_pvp", (signals["chunk_00"]["best_file"] or "").lower())
+        self.assertIsNone(signals["chunk_01"]["best_file"])
+        self.assertIsNone(signals["chunk_02"]["best_file"])
+        self.assertIn("tokusatsu_project_red", (signals["chunk_03"]["best_file"] or "").lower())
+        self.assertIsNone(signals["chunk_04"]["best_file"])
+        self.assertEqual(signals["chunk_04"]["confidence"], 0.0)
+        self.assertEqual(get_domain_guidance(signals["chunk_04"]), ([], ""))
+
+    def test_short_ingame_dialogue_lull_preserves_continuity(self):
+        signals = self._run_chunks_signal_detection([
+            "เปิด weiss schwarz ลงการ์ด waiting room จั่วการ์ด",
+            "เล่นการ์ด waiting room เล่นเกมต่อเลยครับ",
+            "เอ้ยอันนี้เล่นไงวะ กลับขึ้นมือได้ป่ะ",
+            "ถ้าไม่โดนแคนเซิลทำคอมโบดาเมจเล่นต่อ",
+        ])
+        self.assertIn("weiss_schwarz", (signals["chunk_00"]["best_file"] or "").lower())
+        self.assertIn("weiss_schwarz", (signals["chunk_02"]["best_file"] or "").lower())
+        self.assertIn("weiss_schwarz", (signals["chunk_03"]["best_file"] or "").lower())
+
+    def test_thai_short_keyword_leading_and_trailing_boundaries(self):
+        self.assertEqual(_count_keyword_hits("นึกว่ารส โอริโอ อ่ะครับ", "ริโอ"), 0)
+        self.assertEqual(_count_keyword_hits("มาริโอ กับ ลูคาริโอ และ ริโอะ", "ริโอ"), 0)
+        self.assertEqual(_count_keyword_hits("พูดถึง ริโอ ครับ", "ริโอ"), 1)
+        self.assertEqual(_count_keyword_hits("ดูดีดู แบบยอดเยี่ยม", "ดีดู"), 0)
+        self.assertEqual(_count_keyword_hits("พูดถึง ดีดู ครับ", "ดีดู"), 1)
+        self.assertEqual(_count_keyword_hits("เล่นเกม", "เกม"), 1)
+        self.assertEqual(_count_keyword_hits("นี้เล่นไงวะ", "เล่น"), 1)
+        self.assertEqual(_count_keyword_hits("ทีมเฮโซ แบบเฮโซ", "เฮโซ"), 2)
+        self.assertEqual(_count_keyword_hits("ลงเววูฟ", "เววูฟ"), 1)
+        self.assertEqual(_count_keyword_hits("เก่งเวอร์มากอีซัง", "อีซัง"), 1)
+        self.assertEqual(_count_keyword_hits("ไปทำงาน", "ทำงาน"), 1)
 
 
 if __name__ == "__main__":

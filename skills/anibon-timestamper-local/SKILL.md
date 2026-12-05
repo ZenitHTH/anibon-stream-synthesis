@@ -41,14 +41,19 @@ All commands run from plugin root (`anibon-stream-synthesis`). Shared utilities 
 
 ## Golden-Path Commands
 
-**Pre-Flight Domain Check**: For unindexed topics (cinema, mythology, indie games), scaffold `skills/anibon-world-identity/references/<Topic>.md` and `INDEX.md` **before** `prepare_video.py`. For single-game streams, inspect `<workspace>/signals.json` after Step 1 and lock non-intro chunks' `allowed_sources` to that game's reference file.
+**Pre-Flight Domain & Unknown-Entity Gate (MANDATORY after Step 1)**:
+1. Run `/tmp/pythainlp_lab/bin/python lib/process/unknown_entities.py ~/youtube_<VIDEO_ID>_workspace --top 30 --save` after `prepare_video.py`.
+2. If unknown game/entity/person terms appear -> **STOP** before `enrich_chunks.py` / `process_chunks_local.py`, research & update `skills/anibon-world-identity/references/<Topic>.md`, `INDEX.md`, and `resources/knowledge.json` (plus `garbled_replacements.json` for ASR garbles).
+3. Only then run `enrich_chunks.py` -> `process_chunks_local.py`. For single-game streams, inspect `<workspace>/signals.json` and lock non-intro chunks' `allowed_sources` to that game's reference file.
 
 ### 1. Prepare & Chunk (Skip if `chunks/chunk_00.txt` exists)
 
 ```bash
 python3 scripts/prepare_video.py "https://www.youtube.com/watch?v=<VIDEO_ID>" \
   --workspace ~/youtube_<VIDEO_ID>_workspace --format txt --block 150 --overlap 15 --live-chat
-yt-dlp --extractor-args "youtube:player_client=android" -f 18 -o ~/youtube_<VIDEO_ID>_workspace/video_360p.mp4 "https://www.youtube.com/watch?v=<VIDEO_ID>"
+yt-dlp --extractor-args "youtube:player_client=android" \
+  -f "bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height<=720][ext=mp4]/18/best[ext=mp4]" \
+  --merge-output-format mp4 -o ~/youtube_<VIDEO_ID>_workspace/video_720p.mp4 "https://www.youtube.com/watch?v=<VIDEO_ID>"
 ```
 
 > **No `detect_signals.py` on `--format txt`**: Targets `.xml` (`chunks_processed: 0`); let `process_chunks_local.py` build `signals.json` (`--overlap 20` vlogs). If YouTube lacks captions or ASR loops, run `batch_transcribe_slices.py` + `fix_hallucinations.py` ([`references/troubleshooting.md`](references/troubleshooting.md)).
@@ -69,21 +74,23 @@ curl -s --max-time 8 http://100.115.25.30:1234/api/v1/models | jq '.models[] | s
 WHISPER_ENDPOINT="http://100.115.25.30:8082/inference" \
 AUDIOCPP_URL="http://100.115.25.30:8080/v1/tasks/run" USE_AUDIOCPP=1 \
 python3 -X utf8 scripts/enrich_chunks.py ~/youtube_<VIDEO_ID>_workspace \
-  --video-file ~/youtube_<VIDEO_ID>_workspace/video_360p.mp4 \
+  --video-file ~/youtube_<VIDEO_ID>_workspace/video_720p.mp4 \
   --audiocpp-url "http://100.115.25.30:8080/v1/tasks/run"
 
-# Foreground (verify-first default: storyboard + cached enrichment + --reaction-verify on local video_360p.mp4):
+# Foreground (verify-first default: storyboard + cached enrichment + --reaction-verify on local video_720p.mp4):
 WHISPER_ENDPOINT="http://100.115.25.30:8082/inference" \
 AUDIOCPP_URL="http://100.115.25.30:8080/v1/tasks/run" USE_AUDIOCPP=1 \
 python3 -X utf8 skills/anibon-timestamper-local/scripts/process_chunks_local.py ~/youtube_<VIDEO_ID>_workspace \
   --mode recursive --lang th --reaction-verify \
-  --video-file ~/youtube_<VIDEO_ID>_workspace/video_360p.mp4 \
+  --video-file ~/youtube_<VIDEO_ID>_workspace/video_720p.mp4 \
   --video-url "https://www.youtube.com/watch?v=<VIDEO_ID>"
 
 # End-to-end launcher (accepts <VIDEO_ID>, URL, or workspace; scans yt-dlp player_client; runs prepare -> process -> gates):
 bash skills/anibon-timestamper-local/scripts/launch_local.sh <VIDEO_ID> 100.115.25.30 auto th
 
 # Cooperative pause / status / continue (NEVER kill/SIGTERM worker PID or write timestamper.log):
+# NOTE: `pause` holds the active PID asleep (it does NOT exit). When reloading knowledge.json mid-run,
+# ensure the previous worker task/PID is stopped before launching a fresh process_chunks_local.py.
 python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtube_<VIDEO_ID>_workspace pause
 python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtube_<VIDEO_ID>_workspace status
 python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtube_<VIDEO_ID>_workspace continue
@@ -132,6 +139,7 @@ python3 scripts/check_sections.py ~/youtube_<VIDEO_ID>_workspace/anibon_timestam
 **Red Flags — STOP and Reset:**
 - Delivering timestamps without completing `anibon-world-identity` and [`references/stage5-audit-checklist.md`](references/stage5-audit-checklist.md).
 - Killing `process_chunks_local.py` PID (`kill`, `SIGTERM`, `Ctrl-C`) or writing `timestamper.log` instead of calling `control_chunks_local.py`.
+- Spawning a second `process_chunks_local.py` while a paused worker task is still alive on the same workspace.
 - Running timestamper before `whisper-corruption-recovery`, or forgetting `-X utf8`.
 - Emitting `>35` stamps for a 2h stream, `>6–8` micro-parts, or non-whitelisted tags (`[วิเคราะห์]`, `[เปิดตัว]`).
 - Omitting `[Ending]`, hallucinating unstated next-stream schedules, or mistaking pre-roll waiting BGM for an anime watchparty.

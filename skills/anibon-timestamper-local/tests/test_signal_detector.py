@@ -281,6 +281,31 @@ class TestSignalDetector(unittest.TestCase):
             self.assertNotIn("heaven burns red", [k.lower() for k in cands["roblox.md"]])
             self.assertNotIn("roblox", [k.lower() for k in cands["Heaven_Burns_Red.md"]])
 
+    def test_pokopia_valor_mortis_and_new_references_route_accurately(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            (chunks / "chunk_00.txt").write_text(
+                "สรุป Pokémon วันนี้มี expansion ของ โปโกเปีย แล้วก็ expansion โปโกเปีย นะครับ",
+                encoding="utf-8",
+            )
+            (chunks / "chunk_01.txt").write_text(
+                "ถ้าผิดหวังสุดคือ เ Mortis กับ Vortิ ที่พยายามทำเป็น First Person",
+                encoding="utf-8",
+            )
+            (chunks / "chunk_02.txt").write_text(
+                "ดูข่าว Kuro ทำเกมใหม่ Bernal BL แล้วก็ Petit Planet กับ MindsEye ฟ้องสตรีมเมอร์",
+                encoding="utf-8",
+            )
+            signals = detect_signals_for_chunks(ws)
+            self.assertIn("pokemon_pokopia", (signals["chunk_00"]["best_file"] or "").lower())
+            self.assertIn("valor_mortis", (signals["chunk_01"]["best_file"] or "").lower())
+            c2_files = [w["file"].lower() for w in signals["chunk_02"]["weighted_files"]]
+            self.assertTrue(any("burn_nor_blaze.md" in f for f in c2_files))
+            self.assertTrue(any("petit_planet.md" in f for f in c2_files))
+            self.assertTrue(any("mindseye.md" in f for f in c2_files))
+
 
 if __name__ == "__main__":
     unittest.main()

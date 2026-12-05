@@ -230,9 +230,11 @@ def _clean_topic_candidate(raw_title: Any) -> str:
     return "" if cleaned.lower() in ("null", "none", "n/a", "-") else cleaned
 
 
-def _resolve_next_topic_title(res: dict, current_topic_title: str) -> str:
-    """Update topic title only on genuine non-continuation topic shifts."""
-    if res.get("is_continuation", False) and current_topic_title:
+def _resolve_next_topic_title(
+    res: dict, current_topic_title: str, pivoted: bool = False
+) -> str:
+    """Update topic title on non-continuation shifts or signal/screen pivots."""
+    if not pivoted and res.get("is_continuation", False) and current_topic_title:
         return current_topic_title
     new_title = _clean_topic_candidate(res.get("new_topic_title"))
     if new_title:
@@ -241,14 +243,136 @@ def _resolve_next_topic_title(res: dict, current_topic_title: str) -> str:
     return ch_sum or current_topic_title
 
 
-def _chain_rolling_summary(rolling_summary: str, res: dict) -> str:
-    """Maintain a 3-chunk sliding window summary chain on continuations; reset on clean topic break."""
-    next_entry = (res.get("updated_summary") or res.get("chunk_summary") or "").strip()
+_NON_GAME_SIGNAL_FILES = frozenset({
+    "talk-stream.md",
+    "phuboat-anime-talking-style.md",
+    "donation-classifier.md",
+    "story-enrichment.md",
+})
+
+
+def _extract_signal_best_file(signal: Optional[dict]) -> str:
+    """Return normalized signal best_file name, or empty string when absent."""
+    if not isinstance(signal, dict):
+        return ""
+    raw = (signal.get("best_file") or "").strip()
+    return Path(raw).name.lower() if raw else ""
+
+
+def _find_recent_best_file(
+    signals_map: Optional[dict],
+    ch_num: int,
+    prev_signal: Optional[dict] = None,
+    lookback: int = 3,
+) -> str:
+    """Find most recent non-empty best_file from prev_signal or recent chunks."""
+    if prev_signal is not None:
+        return _extract_signal_best_file(prev_signal)
+    if not isinstance(signals_map, dict) or ch_num <= 0:
+        return ""
+    for prev_idx in range(ch_num - 1, max(-1, ch_num - 1 - lookback), -1):
+        bf = _extract_signal_best_file(signals_map.get(f"chunk_{prev_idx:02d}"))
+        if bf:
+            return bf
+    return ""
+
+
+def _is_clear_non_game_signal_pivot(signal: Optional[dict]) -> bool:
+    """Return True when cleared-best_file signal has only non-gaming talk/anime files."""
+    if not isinstance(signal, dict) or _extract_signal_best_file(signal):
+        return False
+    wf = signal.get("weighted_files") or []
+    files = {Path(str(item.get("file") or "")).name.lower() for item in wf if isinstance(item, dict)}
+    files.discard("")
+    return bool(files) and files.issubset(_NON_GAME_SIGNAL_FILES)
+
+
+def _should_reset_rolling_summary_pre(
+    signal: Optional[dict],
+    signals_map: Optional[dict],
+    ch_num: int,
+    prev_signal: Optional[dict] = None,
+) -> bool:
+    """Reset stale rolling summary before inference on game shift or clear non-game pivot."""
+    curr_best = _extract_signal_best_file(signal)
+    if curr_best:
+        prev_best = _find_recent_best_file(signals_map, ch_num, prev_signal=prev_signal)
+        return bool(prev_best and prev_best != curr_best)
+    imm_prev = prev_signal if prev_signal is not None else (
+        signals_map.get(f"chunk_{ch_num - 1:02d}") if isinstance(signals_map, dict) and ch_num > 0 else None
+    )
+    return bool(_extract_signal_best_file(imm_prev)) and _is_clear_non_game_signal_pivot(signal)
+
+
+def _extract_summary_screen(summary: str) -> str:
+    """Extract normalized Screen label from 'Screen: X | Topic: Y' summary text."""
+    m = re.match(r"^\s*Screen:\s*([^|]+)", summary or "", re.IGNORECASE)
+    return m.group(1).strip().lower() if m else ""
+
+
+_SCREEN_ALIASES = {
+    "zzz": "zenless zone zero",
+    "hsr": "honkai star rail",
+    "honkai: star rail": "honkai star rail",
+    "wuwa": "wuthering waves",
+    "czn": "chaos zero nightmare",
+    "talk": "browser/talk",
+    "browser": "browser/talk",
+    "nikke": "goddess of victory: nikke",
+}
+_GENERIC_SCREENS = frozenset({"", "gameplay", "game", "unknown"})
+
+
+def _normalize_screen_name(screen: str) -> str:
+    """Normalize screen labels and collapse generic placeholders to empty."""
+    norm = re.sub(r"\s+", " ", (screen or "").strip().lower())
+    if norm in _GENERIC_SCREENS:
+        return ""
+    return _SCREEN_ALIASES.get(norm, norm)
+
+
+def _is_clear_response_pivot(
+    rolling_summary: str,
+    res: dict,
+    next_entry: str,
+    signal: Optional[dict] = None,
+    prev_signal: Optional[dict] = None,
+) -> bool:
+    """Detect topic/game pivot from non-continuation break, shifted signal, or screen change."""
+    if not res.get("is_continuation", False):
+        return True
+    prev_best = _extract_signal_best_file(prev_signal)
+    curr_best = _extract_signal_best_file(signal)
+    if prev_best and curr_best and prev_best != curr_best:
+        return True
+    if prev_best and not curr_best and _is_clear_non_game_signal_pivot(signal):
+        return True
+    prev_tail = rolling_summary.split(" -> ")[-1] if rolling_summary else ""
+    prev_scr = _normalize_screen_name(_extract_summary_screen(prev_tail))
+    next_scr = _normalize_screen_name(_extract_summary_screen(next_entry))
+    return bool(prev_scr and next_scr and prev_scr != next_scr)
+
+
+def _chain_rolling_summary(
+    rolling_summary: str,
+    res: dict,
+    reset: bool = False,
+    signal: Optional[dict] = None,
+    prev_signal: Optional[dict] = None,
+) -> str:
+    """Maintain a 3-chunk sliding window summary chain; reset on breaks or signal pivots."""
+    updated = (res.get("updated_summary") or "").strip()
+    chunk_sum = (res.get("chunk_summary") or "").strip()
+    next_entry = updated or chunk_sum
     if not next_entry:
-        return rolling_summary
-    if not res.get("is_continuation", False) or not rolling_summary:
+        return "" if reset else rolling_summary
+    if reset or not rolling_summary or _is_clear_response_pivot(
+        rolling_summary, res, next_entry, signal, prev_signal
+    ):
         return next_entry
     parts = [p.strip() for p in rolling_summary.split(" -> ") if p.strip()]
+    if parts and parts[-1] == next_entry and chunk_sum and chunk_sum != parts[-1]:
+        next_entry = chunk_sum
     if not parts or parts[-1] != next_entry:
         parts.append(next_entry)
     return " -> ".join(parts[-3:])
@@ -276,6 +400,9 @@ def _update_topic_flow(
     all_timestamps: List[str],
     current_topic_title: str,
     rolling_summary: str,
+    signal: Optional[dict] = None,
+    prev_signal: Optional[dict] = None,
+    reset_summary: bool = False,
 ) -> Tuple[List[str], bool, str, str]:
     """Update topic state-machine and append sorted timestamps."""
     is_cont = res.get("is_continuation", False)
@@ -289,8 +416,14 @@ def _update_topic_flow(
     chunk_label = chunk.get("_log_header") or f"chunk_{int(chunk.get('_idx', 0)):02d}"
     _log_chunk_outcome(chunk_label, is_cont, v_ts_sorted, new_title or ch_sum)
 
-    next_title = _resolve_next_topic_title(res, current_topic_title)
-    next_summary = _chain_rolling_summary(rolling_summary, res)
+    next_entry = (res.get("updated_summary") or res.get("chunk_summary") or "").strip()
+    pivoted = reset_summary or _is_clear_response_pivot(
+        rolling_summary, res, next_entry, signal=signal, prev_signal=prev_signal,
+    )
+    next_title = _resolve_next_topic_title(res, current_topic_title, pivoted=pivoted)
+    next_summary = _chain_rolling_summary(
+        rolling_summary, res, reset=reset_summary, signal=signal, prev_signal=prev_signal,
+    )
     return v_ts_sorted, is_cont, next_title, next_summary
 
 
@@ -414,6 +547,9 @@ def _execute_and_persist_chunk(
     rolling_summary: str,
     workspace: Path,
     out_path: Path,
+    signal: Optional[dict] = None,
+    prev_signal: Optional[dict] = None,
+    reset_summary: bool = False,
 ) -> Tuple[str, str]:
     """Run model inference with redo retries and persist valid topic updates."""
     t0 = time.monotonic()
@@ -424,13 +560,14 @@ def _execute_and_persist_chunk(
     elapsed = format_duration(time.monotonic() - t0)
     if not res:
         log_error("chunk", f"{chunk_idx} failed after all retries ({elapsed})")
-        return current_topic_title, rolling_summary
+        return current_topic_title, "" if reset_summary else rolling_summary
 
     chunk["_elapsed"] = elapsed
     if chunk.get("_log_header"):
         chunk["_log_header"] = f"{chunk['_log_header']} | {elapsed}"
     v_ts_sorted, is_cont, current_topic_title, rolling_summary = _update_topic_flow(
-        res, chunk, all_timestamps, current_topic_title, rolling_summary
+        res, chunk, all_timestamps, current_topic_title, rolling_summary,
+        signal=signal, prev_signal=prev_signal, reset_summary=reset_summary,
     )
     _save_chunk_garbled_notes(res, workspace, chunk_idx)
     _persist_chunk_output(
@@ -493,79 +630,99 @@ def _estimate_prompt_tokens(prompt: str, keyframes: list) -> int:
     return (thai_chars // 2) + (other_chars // 4) + (len(keyframes) * TOKENS_PER_IMAGE)
 
 
-def _process_single_recursive_chunk(
-    chunk_path: Path,
-    ch_num: int,
+def _gather_chunk_keyframes(
     workspace: Path,
-    output_dir: Path,
-    endpoint: str,
-    model: str,
-    lang: str,
-    max_tokens: int,
-    temperature: float,
-    signals_map: dict,
-    mappings: Optional[list],
+    chunk: dict,
+    ch_num: int,
     slides_dir: Optional[Path],
     tiles_dir: Path,
     is_multimodal: bool,
-    world_identity_dir: Optional[Path],
-    glossary: Optional[dict],
-    args: Optional[argparse.Namespace],
-    all_timestamps: List[str],
-    current_topic_title: str,
+    webcam_source: Optional[Path | str],
     rolling_summary: str,
-    total_chunks: int,
-    webcam_source: Optional[Path | str] = None,
-) -> Tuple[str, str]:
-    """Execute inference and topic state-machine update for a single chunk."""
-    chunk_idx = f"chunk_{ch_num:02d}"
-    out_path = output_dir / f"{chunk_idx}.json"
-
-    chunk, sig, lc, act, mood, wi_ref = _load_chunk_context(
-        chunk_path, ch_num, mappings, signals_map, workspace, world_identity_dir
-    )
-    if not chunk:
-        return current_topic_title, rolling_summary
-
-    prog = format_progress(ch_num + 1, total_chunks)
-    enrichment = load_chunk_enrichment(workspace, chunk_idx)
-    if lang == "th" and _is_non_thai_bgm_chunk(chunk, enrichment):
-        return _short_circuit_bgm_chunk(
-            ch_num, chunk_idx, prog, out_path, all_timestamps, current_topic_title, rolling_summary
-        )
-
+    args: Optional[argparse.Namespace],
+) -> Tuple[list, str, int, str]:
+    """Collect and balance storyboard and webcam keyframes for a single chunk."""
     sb_raw = _load_cached_storyboard(workspace, chunk) if is_multimodal else []
     if not sb_raw:
         sb_raw = _sample_chunk_multimodal_frames(
             chunk, ch_num, slides_dir if is_multimodal else None, tiles_dir, rolling_summary, args
         )
     sb_frames, wc_frames, tier = _balance_dynamic_chunk_frames(workspace, chunk, sb_raw, webcam_source, args)
-    keyframes = sb_frames + wc_frames
-    start_sec = float(chunk.get("start_sec", 0) or 0)
-    end_sec = float(chunk.get("end_sec", 0) or 0)
-    song_context = format_song_prompt_section(load_chunk_songs(workspace, start_sec, end_sec, chunk_idx))
-    mood_context = load_chunk_mood_context(workspace, chunk_idx)
+    return sb_frames + wc_frames, tier, len(sb_frames), format_webcam_count(wc_frames)
+
+
+def _prepare_chunk_prompt_and_frames(
+    chunk: dict, ch_num: int, chunk_idx: str, prog: str, workspace: Path,
+    slides_dir: Optional[Path], tiles_dir: Path, is_multimodal: bool,
+    webcam_source: Optional[Path | str], args: Optional[argparse.Namespace], lang: str,
+    sig: Optional[dict], lc: any, act: any, mood: any, wi_ref: any, glossary: Optional[dict],
+    enrichment: Optional[dict], all_timestamps: List[str], current_topic_title: str, rolling_summary: str,
+) -> Tuple[str, list]:
+    """Sample chunk keyframes, build recursive prompt, and log token budget."""
+    keyframes, tier, sb_cnt, wc_cnt = _gather_chunk_keyframes(
+        workspace, chunk, ch_num, slides_dir, tiles_dir, is_multimodal, webcam_source, rolling_summary, args
+    )
+    s_sec, e_sec = float(chunk.get("start_sec", 0) or 0), float(chunk.get("end_sec", 0) or 0)
+    song_ctx = format_song_prompt_section(load_chunk_songs(workspace, s_sec, e_sec, chunk_idx))
     prompt = build_recursive_prompt(
         chunk=chunk, current_topic=current_topic_title, rolling_summary=rolling_summary,
-        lang=lang, signal=sig, livechat=lc, activity=act, mood=mood,
-        world_identity_ref=wi_ref, glossary=glossary, keyframes=keyframes if keyframes else None,
-        recent_timestamps=all_timestamps[-5:], enrichment=enrichment,
-        song_context=song_context, mood_context=mood_context,
+        lang=lang, signal=sig, livechat=lc, activity=act, mood=mood, world_identity_ref=wi_ref,
+        glossary=glossary, keyframes=keyframes or None, recent_timestamps=all_timestamps[-5:],
+        enrichment=enrichment, song_context=song_ctx, mood_context=load_chunk_mood_context(workspace, chunk_idx),
     )
-
-    prompt_tokens = _estimate_prompt_tokens(prompt, keyframes)
     chunk["_log_header"] = f"{prog} {chunk_idx}"
-    tier_prefix = f"{tier} | " if tier != "static" else ""
-    log_info(
-        "chunk",
-        f"{chunk['_log_header']} | ~{prompt_tokens} tok | {tier_prefix}storyboard={len(sb_frames)} webcam={format_webcam_count(wc_frames)} -> running",
-    )
+    tier_pfx = f"{tier} | " if tier != "static" else ""
+    log_info("chunk", f"{chunk['_log_header']} | ~{_estimate_prompt_tokens(prompt, keyframes)} tok | {tier_pfx}storyboard={sb_cnt} webcam={wc_cnt} -> running")
+    return prompt, keyframes
 
+
+def _resolve_signal_reset_and_prev(
+    sig: Optional[dict], signals_map: dict, ch_num: int, prev_signal: Optional[dict],
+    prog: str, chunk_idx: str, rolling_summary: str,
+) -> Tuple[bool, str, Optional[dict]]:
+    """Determine pre-inference summary reset and effective previous chunk signal."""
+    reset = _should_reset_rolling_summary_pre(sig, signals_map, ch_num, prev_signal=prev_signal)
+    if reset:
+        log_info("chunk", f"{prog} {chunk_idx} | reset stale rolling_summary on signal pivot")
+        rolling_summary = ""
+    eff_prev = prev_signal if prev_signal is not None else (
+        signals_map.get(f"chunk_{ch_num - 1:02d}") if isinstance(signals_map, dict) and ch_num > 0 else None
+    )
+    return reset, rolling_summary, eff_prev
+
+
+def _process_single_recursive_chunk(
+    chunk_path: Path, ch_num: int, workspace: Path, output_dir: Path, endpoint: str, model: str,
+    lang: str, max_tokens: int, temperature: float, signals_map: dict, mappings: Optional[list],
+    slides_dir: Optional[Path], tiles_dir: Path, is_multimodal: bool, world_identity_dir: Optional[Path],
+    glossary: Optional[dict], args: Optional[argparse.Namespace], all_timestamps: List[str],
+    current_topic_title: str, rolling_summary: str, total_chunks: int,
+    webcam_source: Optional[Path | str] = None, prev_signal: Optional[dict] = None,
+) -> Tuple[str, str]:
+    """Execute inference and topic state-machine update for a single chunk."""
+    chunk_idx, out_path = f"chunk_{ch_num:02d}", output_dir / f"chunk_{ch_num:02d}.json"
+    chunk, sig, lc, act, mood, wi_ref = _load_chunk_context(
+        chunk_path, ch_num, mappings, signals_map, workspace, world_identity_dir
+    )
+    if not chunk:
+        return current_topic_title, rolling_summary
+    prog, enrichment = format_progress(ch_num + 1, total_chunks), load_chunk_enrichment(workspace, chunk_idx)
+    if lang == "th" and _is_non_thai_bgm_chunk(chunk, enrichment):
+        return _short_circuit_bgm_chunk(ch_num, chunk_idx, prog, out_path, all_timestamps, current_topic_title, rolling_summary)
+    reset_summary, rolling_summary, eff_prev = _resolve_signal_reset_and_prev(
+        sig, signals_map, ch_num, prev_signal, prog, chunk_idx, rolling_summary
+    )
+    if reset_summary:
+        current_topic_title = ""
+    prompt, keyframes = _prepare_chunk_prompt_and_frames(
+        chunk, ch_num, chunk_idx, prog, workspace, slides_dir, tiles_dir, is_multimodal, webcam_source,
+        args, lang, sig, lc, act, mood, wi_ref, glossary, enrichment, all_timestamps, current_topic_title, rolling_summary,
+    )
     return _execute_and_persist_chunk(
         endpoint=endpoint, model=model, prompt=prompt, keyframes=keyframes, max_tokens=max_tokens,
-        temperature=temperature, chunk_idx=chunk_idx, args=args, chunk=chunk,
-        all_timestamps=all_timestamps, current_topic_title=current_topic_title,
-        rolling_summary=rolling_summary, workspace=workspace, out_path=out_path,
+        temperature=temperature, chunk_idx=chunk_idx, args=args, chunk=chunk, all_timestamps=all_timestamps,
+        current_topic_title=current_topic_title, rolling_summary=rolling_summary, workspace=workspace,
+        out_path=out_path, signal=sig, prev_signal=eff_prev, reset_summary=reset_summary,
     )
 
 
