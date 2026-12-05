@@ -89,3 +89,43 @@ class TestWorldIdentityStore(unittest.TestCase):
             out = store.match_transcript('คุยเรื่อง "แคสโทเรีย" (Arts*)!', max_chars=140)
             self.assertIn("Artoria Caster", out)
             self.assertLessEqual(len(out), 140)
+
+    def test_10k_entities_performance_targets(self):
+        import time
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            refs = root / "references"
+            refs.mkdir()
+            db_path = root / "world_identity.db"
+            for f_idx in range(200):
+                cards = [f"---\nfranchise: Franchise{f_idx}\ndomain: game\n---\n"]
+                for e_idx in range(50):
+                    cards.append(
+                        f"## Hero_{f_idx}_{e_idx}\n"
+                        f"- **aliases:** Alias_{f_idx}_{e_idx}, ฮีโร่_{f_idx}_{e_idx}\n"
+                        f"- **type:** Unit\n"
+                        f"- **identity:** Synthetic benchmark unit {f_idx}-{e_idx}.\n"
+                    )
+                (refs / f"franchise_{f_idx:03d}.md").write_text("\n".join(cards), encoding="utf-8")
+
+            t0 = time.perf_counter()
+            stats = build_bundle(refs, db_path, rebuild=True)
+            full_sec = time.perf_counter() - t0
+            self.assertEqual(stats["entities_total"], 10000)
+            self.assertLess(full_sec, 3.0)
+
+            target_file = refs / "franchise_000.md"
+            target_file.write_text(target_file.read_text(encoding="utf-8") + "\n", encoding="utf-8")
+            t1 = time.perf_counter()
+            inc_stats = build_bundle(refs, db_path)
+            inc_sec = time.perf_counter() - t1
+            self.assertEqual(inc_stats["files_indexed"], 1)
+            self.assertLess(inc_sec, 0.25)
+
+            store = WorldIdentityStore(db_path)
+            t2 = time.perf_counter()
+            out = store.match_transcript("วันนี้เล่น ฮีโร่_199_49 และ Hero_150_25")
+            lookup_sec = time.perf_counter() - t2
+            self.assertIn("Hero_199_49", out)
+            self.assertLess(lookup_sec, 0.05)
