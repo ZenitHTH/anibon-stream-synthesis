@@ -1,18 +1,18 @@
 ---
 title: "Anibon Stream & Engineering Wiki — Overview"
 category: "overview"
-updated: "2026-12-05"
+updated: "2026-12-07"
 tags: ["overview", "synthesis"]
 status: "active"
 ---
 
 # Anibon Stream & Engineering Wiki — Overview
 
-วิกินี้เป็นคลังความรู้สะสมระยะยาว (Compounding Knowledge Base) ระดับ **Heavy Tier** ของโปรเจกต์ `anibon-stream-synthesis` ครอบคลุมสตรีมของ **`ปู่โบ๊ต` (ANIBON)** จำนวน **233 ไลฟ์สตรีม (ม.ค. 2025 – 4 ธ.ค. 2026)** และเอกสารวิศวกรรมของระบบ **Python Pipeline (21 หน้า)**
+วิกินี้เป็นคลังความรู้สะสมระยะยาว (Compounding Knowledge Base) ระดับ **Heavy Tier** ของโปรเจกต์ `anibon-stream-synthesis` ครอบคลุมสตรีมของ **`ปู่โบ๊ต` (ANIBON)** จำนวน **234 ไลฟ์สตรีม (ม.ค. 2025 – 6 ธ.ค. 2026)** และเอกสารวิศวกรรมของระบบ **Python Pipeline (22 หน้า)**
 
 ---
 
-## 1. แกนเนื้อหาไลฟ์สตรีมปู่โบ๊ต & จักรวาลเกม (233 Streams · `2025-01` ถึง `2026-12-04`)
+## 1. แกนเนื้อหาไลฟ์สตรีมปู่โบ๊ต & จักรวาลเกม (234 Streams · `2025-01` ถึง `2026-12-06`)
 
 ### เกมกาชา & RPG (`28` เกมหลักใน [[index]])
 - **เสาหลักฝั่ง Type-Moon & HoYoverse**:
@@ -20,7 +20,7 @@ status: "active"
   - [[zenless-zone-zero]] (`39` สตรีม) & [[honkai-star-rail]] (`55` สตรีม) & [[genshin-impact]] (`46` สตรีม) & [[petit-planet]] (`2` สตรีม): ติดตามแพตช์ [[hoyoverse]] ยาวถึง ZZZ 3.4 *The Finality of the Day*, *Genshin Impact 7.3* (*Tsaritsa / Anastasya* & *Danica* ใน [[stream-xx8xcjnufyi]]), และวันเปิดตัว *Petit Planet* พร้อมคอลแลบ [[kafka]], [[robin]], [[jing-yuan]], [[firefly]], [[sunday]], [[castorice]], [[phainon]], [[miyabi]], [[ellen-joe]].
 - **Project Moon & กาชารุ่นใหม่**:
   - [[limbus-company]] (`57` สตรีม): วิเคราะห์เนื้อเรื่อง Canto/Intervallo 9.5/Walpurgis Night, โหมด **Schemacraft Beta** & **E.G.O Synergy** ([[stream-alk-cfk3sbw]], [[stream-asm-lj9ydl8]]), โครงสร้างหุ้น 94.4% ของคิมจีฮุน ([[stream-yjljrzr2ffy]]), [[yi-sang]], [[faust]], [[don-quixote]], และค่าย [[project-moon]].
-  - [[wuthering-waves]] (`59` สตรีม — รวม [[chisa]]), [[arknights]] (`40` สตรีม — รวม [[talulah]] & Endfield 2.0), [[blue-archive]] (`27`), [[nikke]] (`21`), [[chaos-zero-nightmare]] (`19`), [[azur-promilia]] (`9` สตรีมรวมไลฟ์ลองเล่นเซิร์ฟเวอร์ JP ใน [[stream-r9h_wkty-b8]]), [[uma-musume]] (`8`), [[reverse-1999]] (`8`), [[chaotic-plartima]] (`3`), และ [[resonance-solstice]] (`2`).
+  - [[wuthering-waves]] (`59` สตรีม — รวม [[chisa]]), [[arknights]] (`41` สตรีม — รวม [[talulah]], *Endfield 1.7 World o'Shrooms* ใน [[stream-uygk08wrczc]], & Endfield 2.0), [[blue-archive]] (`27`), [[nikke]] (`21`), [[chaos-zero-nightmare]] (`19`), [[azur-promilia]] (`9` สตรีมรวมไลฟ์ลองเล่นเซิร์ฟเวอร์ JP ใน [[stream-r9h_wkty-b8]]), [[uma-musume]] (`8`), [[reverse-1999]] (`8`), [[chaotic-plartima]] (`3`), และ [[resonance-solstice]] (`2`).
 
 ### เกมคอนโซล / Action / PC (`15` หน้าเกม)
 - [[pokemon]] (`62` สตรีม — *Radical Red*, *Champions*, *Legends Z-A*, *Pokémon Center Bangkok*), [[zelda]] (`26` สตรีม — *BotW No-Guide* & *TotK*), [[minecraft]] (`22` สตรีม — Modpack *Cisco's RPG* / *Dragonfyre*), [[gta-6]] (`25` สตรีม — ถึงวันวางขาย & ข่าวหลุด 200GB), [[monster-hunter]] (`20`), [[deadlock]] (`19`), [[fire-emblem]] (`17` — *Three Houses* พร้อมตำนานคดีโดนโกงตลับ), [[phantom-blade-zero]] (`16`), [[re9-marathon-mewgenics]] (`13`), [[sekiro]] (`10`), [[cyberpunk]] (`9`), [[the-sims]] (`4`), [[roblox]] (`24`), [[variety-and-indie-games]] (*Loop Hero*, *Family Time* [[stream-_jqjve5albg]], *Digimon Alysion*, *Yu-Gi-Oh! Master Duel*), [[weiss-schwarz]] (`1` สตรีมเต็ม 2+ ชม. [[stream-yjljrzr2ffy]]), [[teamfight-tactics]] (`2` สตรีมรวมไลฟ์ลุย Double Up / Double Trouble 3+ ชม. [[stream-pno1mz_qd3i]]), และ [[heartopia]] (`3`).
@@ -35,7 +35,7 @@ status: "active"
 
 ---
 
-## 2. แกนวิศวกรรมและเครื่องมือ Python (`wiki/engineering/` — `21` หน้า)
-- **สถาปัตยกรรมหลัก**: [[prep-first-full-context-48k]] ([[code-change-prep-first-48k]], [[code-change-stage5-guards-fgo-np-2026-11-25]], [[code-change-visual-signatures-summary-2026-12-02]]), [[auto-lyrics-and-music-pipeline]] ([[code-change-auto-lyrics-and-music-tags-2026-11-29]]), และผลตรวจ [[post-mortem-scrutinize-cqll7dq35bw]] / [[post-mortem-gemma4-prompt-and-summary-asm-lj9ydl8]] / [[post-mortem-signal-and-chain-drift-yjlrzr2ffy]].
+## 2. แกนวิศวกรรมและเครื่องมือ Python (`wiki/engineering/` — `22` หน้า)
+- **สถาปัตยกรรมหลัก**: [[prep-first-full-context-48k]] ([[code-change-prep-first-48k]], [[code-change-stage5-guards-fgo-np-2026-11-25]], [[code-change-visual-signatures-summary-2026-12-02]]), [[auto-lyrics-and-music-pipeline]] ([[code-change-auto-lyrics-and-music-tags-2026-11-29]]), [[knowledge-gated-local-lm-and-exa-search]], และผลตรวจ [[post-mortem-scrutinize-cqll7dq35bw]] / [[post-mortem-gemma4-prompt-and-summary-asm-lj9ydl8]] / [[post-mortem-signal-and-chain-drift-yjlrzr2ffy]].
 - **Stage 1–5 Pipeline Scripts**: [[prepare-video-py]], [[update-garbled-dictionary-py]], [[chunk-enrichment-py]], [[chunk-storyboard-prep-py]], [[audio-webcam-cues-py]], [[obs-layout-py]], [[webcam-storyboard-py]], [[chunk-scanner-py]], [[signal-detector-py]], [[process-chunks-local-py]], [[dynamic-chunk-py]], [[prompts-py]], [[domain-db-and-fgo-py]], [[assembly-py]], [[audit-gaps-and-check-sections]].
 - **Wiki Automation Scripts**: [[anibon-wiki-tools]] (`wiki_tool.py`, `wiki_search.py`, `acquire_streams.py`, `ingest_streams_batch.py`, `stream_taxonomy.py`).

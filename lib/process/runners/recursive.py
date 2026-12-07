@@ -11,12 +11,12 @@ import sys
 import time
 import urllib.error
 from pathlib import Path
-from typing import Any, List, Optional, Tuple
+from typing import Any, Callable, Dict, List, Optional, Tuple
 from urllib.parse import urlparse
 
 from process.assembly import finalize_and_assemble_timestamps
 from common.config import PRIMARY_HOST, STAMP_COLLISION_SEC, TOKENS_PER_IMAGE
-from common.lmstudio import is_host_reachable
+from common.lmstudio import CHUNK_GATE_JSON_SCHEMA, SYSTEM_PROMPT, call_local_messages, is_host_reachable
 from common.log import (
     format_duration,
     format_progress,
@@ -27,9 +27,16 @@ from common.log import (
     log_stage,
     log_warn,
 )
+from process.knowledge.exa_resolver import resolve_unknowns_with_exa
+from process.knowledge.updater import KnowledgeUpdate, upsert_knowledge_and_triggers
 from process.mood_context import load_chunk_mood_context
 from process.music.song_context import format_song_prompt_section, load_chunk_songs
-from process.prompts import build_recursive_prompt, load_world_identity_context
+from process.prompts import (
+    CLOSED_WORLD_GATE_RULE,
+    build_recursive_prompt,
+    format_resolved_knowledge_followup,
+    load_world_identity_context,
+)
 from process.runners.common import (
     _balance_dynamic_chunk_frames,
     _call_chunk_model,
@@ -39,6 +46,7 @@ from process.runners.common import (
     _load_cached_storyboard,
     _sample_chunk_multimodal_frames,
     _sample_chunk_webcam_grounding,
+    build_multimodal_content,
 )
 from chunk.pause import clear_pause, wait_if_paused
 from chunk.state import (
@@ -502,6 +510,16 @@ def _handle_inference_error(
     return True
 
 
+def _build_gate_messages(prompt: str, keyframes: list) -> List[Dict[str, Any]]:
+    """Build system + multimodal user messages for closed-world knowledge-gate calls."""
+    sys_msg = (
+        f"{SYSTEM_PROMPT}\n\n{CLOSED_WORLD_GATE_RULE}\n"
+        "In visual_context, state the game/app name AND copy any exact character/UI/banner text visible on the storyboard."
+    )
+    user_content: Any = build_multimodal_content(prompt, keyframes) if keyframes else prompt
+    return [{"role": "system", "content": sys_msg}, {"role": "user", "content": user_content}]
+
+
 def _call_chunk_model_with_retry(
     endpoint: str,
     model: str,
@@ -516,10 +534,17 @@ def _call_chunk_model_with_retry(
 ) -> Optional[dict]:
     """Execute model inference with automatic network recovery and redo on failure."""
     attempt = 0
+    gate_on = bool(getattr(args, "strict_unknown_gate", False) or getattr(args, "knowledge_gate", False))
     while attempt < max_retries:
         try:
-            call_fn = _get_runtime_hook("_call_chunk_model", _call_chunk_model)
-            raw_text = call_fn(endpoint, model, prompt, keyframes, max_tokens, temperature, chunk_idx, args)
+            if gate_on:
+                raw_text = call_local_messages(
+                    endpoint, model, _build_gate_messages(prompt, keyframes),
+                    max_tokens=max(8192, max_tokens), temperature=temperature, response_format=CHUNK_GATE_JSON_SCHEMA,
+                )
+            else:
+                call_fn = _get_runtime_hook("_call_chunk_model", _call_chunk_model)
+                raw_text = call_fn(endpoint, model, prompt, keyframes, max_tokens, temperature, chunk_idx, args)
             res = _parse_model_chunk_json(raw_text)
             if res:
                 return res
@@ -530,6 +555,196 @@ def _call_chunk_model_with_retry(
             if _handle_inference_error(e, chunk_idx, endpoint, attempt, max_retries, workspace=workspace):
                 attempt += 1
     return None
+
+
+def _record_pending_unknowns(workspace: Path, chunk_idx: str, unknowns: list) -> None:
+    """Persist unresolved unknown terms for offline review when no resolver is configured."""
+    pending_path = workspace / "pending_unknowns.json"
+    data: Dict[str, Any] = {}
+    if pending_path.exists():
+        raw = pending_path.read_text(encoding="utf-8").strip()
+        if raw:
+            data = json.loads(raw)
+    data[chunk_idx] = unknowns
+    pending_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def _append_knowledge_gate_log(workspace: Path, entry: dict) -> None:
+    """Append local LM rejection and resolution trace to knowledge_gate_log.jsonl and pretty JSON."""
+    log_path = workspace / "knowledge_gate_log.jsonl"
+    with log_path.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    rows = [json.loads(ln) for ln in log_path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    (workspace / "knowledge_gate_log.pretty.json").write_text(
+        json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+
+def _apply_knowledge_updates(
+    updates: List[KnowledgeUpdate], refs_dir: Path, workspace: Path
+) -> Tuple[List[Dict[str, str]], List[str]]:
+    """Upsert resolved knowledge entries and format Turn-2 prompt items."""
+    resolved_items: List[Dict[str, str]] = []
+    snippets: List[str] = []
+    for update in updates:
+        upsert_knowledge_and_triggers(update, refs_dir, workspace=workspace)
+        resolved_items.append({"word": update.unknown_word, "meaning": update.summary})
+        snippets.append(f"- {update.title}: {update.summary}")
+    return resolved_items, snippets
+
+
+def _format_chunk_excerpt(chunk: dict) -> str:
+    """Format chunk transcript lines for Exa context fallback."""
+    if chunk.get("raw_text") or chunk.get("text"):
+        return str(chunk.get("raw_text") or chunk.get("text"))
+    items = chunk.get("items") or []
+    return "\n".join(f"({it.get('ts', '')}) {it.get('text', '')}" for it in items if it.get("text"))
+
+
+def _log_exa_gate_event(
+    chunk_idx: str, unknowns: list, exa_out: Optional[dict] = None, visual_ctx: str = "",
+) -> None:
+    """Print visual context, search words, Exa prompt, and Exa answer to console."""
+    if exa_out is None:
+        if visual_ctx:
+            log_info("visual", f"{chunk_idx} | {visual_ctx}")
+        words = ", ".join(str(u.get("word", "")).strip() for u in unknowns if u.get("word"))
+        log_info("exa", f"{chunk_idx} | search_words=[{words}]")
+        return
+    if exa_out.get("query"):
+        log_info("exa", f"{chunk_idx} | prompt: {exa_out['query']}")
+    res = exa_out.get("raw_resolutions") or []
+    if not res:
+        log_warn("exa", f"{chunk_idx} | answer: 0 resolutions returned")
+        return
+    for r in res:
+        w = ", ".join(r.get("words") or [])
+        log_ok("exa", f"{chunk_idx} | answer [{r.get('confidence', '?')}]: {r.get('title', '?')} ({w}) -> {r.get('summary', '')}")
+
+
+def _partition_cached_unknowns(
+    unknowns: list, exa_cache: Optional[Dict[str, Any]]
+) -> Tuple[list, List[Dict[str, str]], List[str]]:
+    """Split unknowns into uncached terms and already-cached Turn-2 items."""
+    if exa_cache is None:
+        return unknowns, [], []
+    uncached, items, snippets = [], [], []
+    for u in unknowns:
+        word = str(u.get("word") or "").strip()
+        cached = exa_cache.get(word.lower())
+        if cached:
+            items.append(cached["item"])
+            snippets.append(cached["snippet"])
+        else:
+            uncached.append(u)
+    return uncached, items, snippets
+
+
+def _cache_exa_results(exa_cache: Optional[Dict[str, Any]], exa_out: dict) -> None:
+    """Cache high-confidence updates and medium tentative answers by normalized term."""
+    if exa_cache is None:
+        return
+    for upd in exa_out.get("updates") or []:
+        entry = {"item": {"word": upd.unknown_word, "meaning": upd.summary}, "snippet": f"- {upd.title}: {upd.summary}"}
+        for key in [upd.unknown_word, *(upd.trigger_words or [])]:
+            norm = str(key).strip().lower()
+            if norm:
+                exa_cache[norm] = entry
+    for item in exa_out.get("pending") or []:
+        if item.get("confidence") == "medium":
+            w = ", ".join(item.get("words") or [])
+            entry = {"item": {"word": w, "meaning": f"[TENTATIVE] {item.get('summary', '')}"}, "snippet": f"- [TENTATIVE] {item.get('title', w)}: {item.get('summary', '')}"}
+            for key in item.get("words") or []:
+                norm = str(key).strip().lower()
+                if norm and norm not in exa_cache:
+                    exa_cache[norm] = entry
+
+
+def _merge_live_glossary(glossary: Optional[dict], updates: List[KnowledgeUpdate]) -> None:
+    """Merge newly resolved high-confidence terms into in-memory glossary."""
+    if glossary is None:
+        return
+    for upd in updates:
+        for key in (upd.title, upd.unknown_word):
+            k = str(key).strip()
+            if k and k not in glossary:
+                glossary[k] = upd.summary
+
+
+def _resolve_with_exa_cache(
+    unknowns: list, t1_res: dict, workspace: Path, chunk_idx: str,
+    transcript_excerpt: str, exa_cache: Optional[Dict[str, Any]],
+) -> Tuple[List[KnowledgeUpdate], Dict[str, Any], List[Dict[str, str]], List[str]]:
+    """Resolve uncached unknowns via Exa and reuse cached hits across chunks."""
+    uncached, cached_items, cached_snippets = _partition_cached_unknowns(unknowns, exa_cache)
+    vis_ctx = str(t1_res.get("visual_context") or "")
+    if not uncached:
+        if vis_ctx:
+            log_info("visual", f"{chunk_idx} | {vis_ctx}")
+        log_ok("exa", f"{chunk_idx} | cache hit ({len(cached_items)} terms) — skipped Exa call")
+        return [], {"exa_cache_hit": True}, cached_items, cached_snippets
+    _log_exa_gate_event(chunk_idx, uncached, visual_ctx=vis_ctx)
+    exa_out = resolve_unknowns_with_exa(
+        uncached, visual_context=vis_ctx,
+        situation=" | ".join(t1_res.get("timestamps", [])[:4]),
+        transcript_excerpt=transcript_excerpt,
+    )
+    _log_exa_gate_event(chunk_idx, uncached, exa_out)
+    _cache_exa_results(exa_cache, exa_out)
+    if exa_out["pending"]:
+        _record_pending_unknowns(workspace, chunk_idx, exa_out["pending"])
+    meta = {"exa_query": exa_out["query"], "exa_resolutions": exa_out["raw_resolutions"], "pending": exa_out["pending"]}
+    return exa_out["updates"], meta, cached_items, cached_snippets
+
+
+def resolve_and_retry_unknowns(
+    endpoint: str, model: str, messages: List[Dict[str, Any]], t1_res: dict,
+    workspace: Path, chunk_idx: str, resolver_fn: Optional[Callable] = None,
+    refs_dir: Optional[Path] = None, max_tokens: int = 8192, temperature: float = 0.1,
+    exa_enabled: bool = False, transcript_excerpt: str = "",
+    exa_cache: Optional[Dict[str, Any]] = None, glossary: Optional[dict] = None,
+) -> dict:
+    """Resolve unknown terms via resolver_fn or cached Exa and run a single Turn-2 retry."""
+    if t1_res.get("status") != "rejected_unknown":
+        return t1_res
+    unknowns = [u for u in (t1_res.get("unknown_words") or []) if isinstance(u, dict) and str(u.get("word") or "").strip()]
+    if not unknowns:
+        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "empty_unknown_bypass", "t1": t1_res})
+        return {**t1_res, "status": "ok"}
+    exa_meta: Dict[str, Any] = {}
+    cached_items: List[Dict[str, str]] = []
+    cached_snippets: List[str] = []
+    if resolver_fn is not None:
+        updates = resolver_fn(unknowns, chunk_idx) or []
+    elif exa_enabled:
+        updates, exa_meta, cached_items, cached_snippets = _resolve_with_exa_cache(
+            unknowns, t1_res, workspace, chunk_idx, transcript_excerpt, exa_cache
+        )
+    else:
+        _record_pending_unknowns(workspace, chunk_idx, unknowns)
+        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "pending", "t1": t1_res})
+        return t1_res
+    resolved_items, snippets = _apply_knowledge_updates(updates, refs_dir or (workspace / "references"), workspace)
+    _merge_live_glossary(glossary, updates)
+    resolved_items = [*cached_items, *resolved_items]
+    snippets = [*cached_snippets, *snippets]
+    for item in exa_meta.get("pending") or []:
+        if item.get("confidence") == "medium":
+            w = ", ".join(item.get("words") or [])
+            resolved_items.append({"word": w, "meaning": f"[TENTATIVE] {item.get('summary', '')}"})
+            snippets.append(f"- [TENTATIVE] {item.get('title', w)}: {item.get('summary', '')}")
+    if not resolved_items:
+        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "unresolved", "t1": t1_res, **exa_meta})
+        return t1_res
+    followup = format_resolved_knowledge_followup(resolved_items, snippets)
+    turn2_msgs = [*messages, {"role": "assistant", "content": json.dumps(t1_res, ensure_ascii=False)}, {"role": "user", "content": followup}]
+    raw = call_local_messages(
+        endpoint, model, turn2_msgs,
+        max_tokens=max(8192, max_tokens), temperature=temperature, response_format=CHUNK_GATE_JSON_SCHEMA,
+    )
+    t2_res = _parse_model_chunk_json(raw) or t1_res
+    _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "retried", "t1": t1_res, "resolved": resolved_items, "t2": t2_res, **exa_meta})
+    return t2_res
 
 
 def _execute_and_persist_chunk(
@@ -550,6 +765,8 @@ def _execute_and_persist_chunk(
     signal: Optional[dict] = None,
     prev_signal: Optional[dict] = None,
     reset_summary: bool = False,
+    exa_cache: Optional[Dict[str, Any]] = None,
+    glossary: Optional[dict] = None,
 ) -> Tuple[str, str]:
     """Run model inference with redo retries and persist valid topic updates."""
     t0 = time.monotonic()
@@ -557,6 +774,26 @@ def _execute_and_persist_chunk(
         endpoint=endpoint, model=model, prompt=prompt, keyframes=keyframes,
         max_tokens=max_tokens, temperature=temperature, chunk_idx=chunk_idx, args=args, workspace=workspace,
     )
+    gate_on = bool(getattr(args, "strict_unknown_gate", False) or getattr(args, "knowledge_gate", False))
+    if res and gate_on:
+        res = resolve_and_retry_unknowns(
+            endpoint, model, _build_gate_messages(prompt, keyframes),
+            res, workspace, chunk_idx,
+            resolver_fn=getattr(args, "unknown_resolver", None),
+            refs_dir=getattr(args, "refs_dir", None),
+            max_tokens=max_tokens, temperature=temperature,
+            exa_enabled=bool(getattr(args, "knowledge_gate", False)),
+            transcript_excerpt=_format_chunk_excerpt(chunk),
+            exa_cache=exa_cache, glossary=glossary,
+        )
+    if res and "status" in res:
+        vis = str(res.get("visual_context") or "").strip()
+        if vis and res.get("status") == "ok":
+            log_info("visual", f"{chunk_idx} | {vis}")
+        first_ts = (res.get("timestamps") or [""])[0]
+        topic_hint = first_ts.split("]", 1)[-1].strip() if "]" in str(first_ts) else ""
+        res.setdefault("is_continuation", not bool(res.get("timestamps")))
+        res.setdefault("chunk_summary", topic_hint or vis)
     elapsed = format_duration(time.monotonic() - t0)
     if not res:
         log_error("chunk", f"{chunk_idx} failed after all retries ({elapsed})")
@@ -698,6 +935,7 @@ def _process_single_recursive_chunk(
     glossary: Optional[dict], args: Optional[argparse.Namespace], all_timestamps: List[str],
     current_topic_title: str, rolling_summary: str, total_chunks: int,
     webcam_source: Optional[Path | str] = None, prev_signal: Optional[dict] = None,
+    exa_cache: Optional[Dict[str, Any]] = None,
 ) -> Tuple[str, str]:
     """Execute inference and topic state-machine update for a single chunk."""
     chunk_idx, out_path = f"chunk_{ch_num:02d}", output_dir / f"chunk_{ch_num:02d}.json"
@@ -723,6 +961,7 @@ def _process_single_recursive_chunk(
         temperature=temperature, chunk_idx=chunk_idx, args=args, chunk=chunk, all_timestamps=all_timestamps,
         current_topic_title=current_topic_title, rolling_summary=rolling_summary, workspace=workspace,
         out_path=out_path, signal=sig, prev_signal=eff_prev, reset_summary=reset_summary,
+        exa_cache=exa_cache, glossary=glossary,
     )
 
 
@@ -792,6 +1031,8 @@ def run_recursive_mode(
 
     is_multimodal, slides_dir, tiles_dir = _init_multimodal_grounding(workspace, args)
     webcam_source = _init_webcam_source(workspace, args)
+    glossary = dict(glossary) if glossary is not None else {}
+    exa_cache: Dict[str, Any] = {}
     processed_count = 0
 
     for i, chunk_path in enumerate(chunk_files):
@@ -815,6 +1056,7 @@ def run_recursive_mode(
             is_multimodal=is_multimodal, world_identity_dir=world_identity_dir, glossary=glossary,
             args=args, all_timestamps=all_timestamps, current_topic_title=current_topic_title,
             rolling_summary=rolling_summary, total_chunks=total, webcam_source=webcam_source,
+            exa_cache=exa_cache,
         )
 
         _save_recursive_loop_state(workspace, i + 1, total, all_timestamps, current_topic_title, rolling_summary)

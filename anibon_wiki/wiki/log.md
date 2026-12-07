@@ -152,3 +152,12 @@
 - Updated knowledge base: enriched `skills/anibon-world-identity/references/Petit_Planet.md` with launch gameplay details (MBTI, Thai font, AI NPC café/band, house loan/furniture combo, no auto/controller) and added `"Pettit Planet"` → `"Petit Planet"` to `resources/garbled_replacements.json`.
 - Pipeline fixes: updated `skills/anibon-timestamper-local/scripts/launch_local.sh` to scan all clients for 480p–720p (`FMT_720`) before 360p fallback; updated `lib/process/prune.py` (`prune_essential`, `_build_prune_prompt`) to curate by context & same-situation neighbor wrapping (`x-1, x, x+1`) instead of a forced `len // 4` math cap; updated `lib/process/summarizer_prompt.py` and `lib/process/byte_cap.py` for cohesive 8–15 stamp Part headers.
 - Rebuilt `wiki/index.md` via `build_index.py` and verified `wiki_tool.py lint` + `audit_visual_signatures.py`.
+
+## [2026-12-07] ingest | Added `stream-uygk08wrczc` (Arknights: Endfield 1.7, Pickmos, ZZZ, WuWa)
+- Ran `acquire_streams.py` -> acquired `raw/streams/stream-uygk08wrczc.md` (`236` unique raw streams).
+- Created source page [[stream-uygk08wrczc]] (`2026-12-06` — `ทำนา 🧑🏻‍🌾 เพื่อแมวรัสเซีย 🐈‍⬛💥`).
+- Updated [[arknights]], [[overview]], rebuilt `wiki/index.md` via `build_index.py`, and verified `wiki_tool.py lint`.
+
+## [2026-12-07] engineering | Documented Knowledge-Gated Local LM & Batched Exa Search
+- Created [[knowledge-gated-local-lm-and-exa-search]] covering `CHUNK_GATE_JSON_SCHEMA`, `CLOSED_WORLD_GATE_RULE`, `exa_resolver.py`, `knowledge_gate_log.jsonl`/`.pretty.json`, and `[[stream-uygk08wrczc]]` benchmark.
+- Updated [[overview]] (`22` engineering pages), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.

@@ -202,6 +202,7 @@ def build_argument_parser() -> argparse.ArgumentParser:
     ap.add_argument("--enrich", dest="enrich", action="store_true", default=True, help="Run pre-chunk storyboard/audio/webcam/Shazam prep before timestamping (default: on)")
     ap.add_argument("--no-enrich", dest="enrich", action="store_false", help="Skip pre-chunk enrichment prep stage")
     ap.add_argument("--no-lyrics-search", action="store_true", help="Skip LM-gated lyrics search on unresolved stem_rms anchors")
+    ap.add_argument("--knowledge-gate", action="store_true", help="Enable closed-world knowledge gate with batched Exa search and knowledge_gate_log.jsonl")
     ap.add_argument("--api-key", default=os.environ.get("TOKENME_API_KEY") or os.environ.get("LM_API_KEY"))
     return ap
 

@@ -96,6 +96,8 @@ python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtub
 python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtube_<VIDEO_ID>_workspace continue
 ```
 
+- **Knowledge-Gated Exa Search (`--knowledge-gate`)**: Enables closed-world Turn-1 unknown-entity detection (`visual_context` + `unknown_words`), batched 4-part Exa `deep` search (`EXA_API_KEY` from env or `~/.zshrc`), and Turn-2 retry (`max_tokens >= 8192`). Logs full Turn-1/Exa/Turn-2 trace to `<workspace>/knowledge_gate_log.jsonl` and low/medium items to `<workspace>/pending_unknowns.json`; permanent `skills/anibon-world-identity/references/*.md` updates remain **manual** (never auto-written from Exa).
+
 ### 4. Garbled Collector (Automatic Pre-Pass 2 / Post-Pass 1)
 
 Runs `whisper.cpp` on `<workspace>/garbled_notes_raw/` automatically after Pass 1 / before Pass 2 summarization (`--video-url` enables on-the-fly stream slicing; `--no-garbled-collector` skips).
@@ -140,6 +142,7 @@ python3 scripts/check_sections.py ~/youtube_<VIDEO_ID>_workspace/anibon_timestam
 - Delivering timestamps without completing `anibon-world-identity` and [`references/stage5-audit-checklist.md`](references/stage5-audit-checklist.md).
 - Killing `process_chunks_local.py` PID (`kill`, `SIGTERM`, `Ctrl-C`) or writing `timestamper.log` instead of calling `control_chunks_local.py`.
 - Spawning a second `process_chunks_local.py` while a paused worker task is still alive on the same workspace.
+- Launching `process_chunks_local.py` after canceling a task without checking `ps aux | grep process_chunks_local` first (an orphaned worker causes duplicate chunk runs and duplicate entries in `knowledge_gate_log.jsonl`).
 - Running timestamper before `whisper-corruption-recovery`, or forgetting `-X utf8`.
 - Emitting `>35` stamps for a 2h stream, `>6–8` micro-parts, or non-whitelisted tags (`[วิเคราะห์]`, `[เปิดตัว]`).
 - Omitting `[Ending]`, hallucinating unstated next-stream schedules, or mistaking pre-roll waiting BGM for an anime watchparty.

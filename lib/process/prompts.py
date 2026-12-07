@@ -963,3 +963,35 @@ Rules:
 {full_group_transcript}
 """
     return prompt.strip()
+
+
+CLOSED_WORLD_GATE_RULE = (
+    "CLOSED-WORLD KNOWLEDGE GATE:\n"
+    "- Known entities are ONLY those listed in GLOSSARY / WORLD_IDENTITY or standard common Thai/English words.\n"
+    "- Coherence check: verify all entities and events in the chunk fit together as one logical topic/game world (unless the speaker clearly pivots games).\n"
+    "- If a core topic depends on a proper noun, character name, game term, or garbled ASR word NOT in GLOSSARY/WORLD_IDENTITY, DO NOT guess.\n"
+    "- Set status=\"rejected_unknown\", timestamps=[], and list the unknown word(s) verbatim in unknown_words.\n"
+    "- Do NOT reject on normal Thai/English filler, particles, or minor typos that do not affect the topic."
+)
+
+
+def format_resolved_knowledge_followup(
+    resolved_items: List[Dict[str, str]],
+    knowledge_snippets: List[str],
+) -> str:
+    """Format Turn-2 follow-up message with resolved terms and updated knowledge snippets."""
+    lines = ["## RESOLVED UNKNOWN TERMS"]
+    for item in resolved_items:
+        word = item.get("word", "").strip()
+        meaning = item.get("meaning", "").strip()
+        if word:
+            lines.append(f"- {word}: {meaning}" if meaning else f"- {word}")
+    snippets = [s.strip() for s in knowledge_snippets if s and s.strip()]
+    if snippets:
+        lines.append("\n## UPDATED KNOWLEDGE")
+        lines.extend(snippets)
+    lines.append(
+        "\nCoherence check: ensure all timestamps and entity names make sense together in the same active game/topic context; "
+        "do NOT mix unrelated fandoms or literal mistranslations. All terms are now known. Output status='ok'."
+    )
+    return "\n".join(lines)

@@ -19,3 +19,5 @@
 - **Silvernia (ซิลเวอร์เนีย)**: Main Victorian-steampunk metropolis setting.
 - **Silverium (ซิลเวอร์เรียม)**: Core mysterious energy source driving the world's technology and plot.
 - **Elementa Games**: Publisher of Silver Palace.
+- **Hilbert's Hotel**: Weekly roguelike endgame mode in Silver Palace.
+- **ASR Triggers**: `Silver P`, `Sil P`, `Silver PES`, `sliverbot` -> **Silver Palace**

@@ -104,3 +104,10 @@
 *   **หมอวอฟาริน / แวมไพร์ป้า:** **Warfarin** ผู้นำ Rhodes Island บน Talos-II ที่เผยโฉมในทีเซอร์ **2.0**
 *   **เอ็มทรี (M3):** **Mon3tr** ร่างรีดีไซน์ใหม่ที่เผยโฉมในทีเซอร์ **2.0**
 *   **สัญญาความเสี่ยง / CC อินดิโก้:** โหมด **Contingency Contract: Indigo Experimental Operation**
+
+---
+
+## 🧩 เควสต์ บอส และคำพ้องเสียง ASR เพิ่มเติม (1.7+)
+*   **บอส & เอนด์เกม:** **Nefarious Revealed: Triaggelos III** (*Umbral Monument*), **Silent Horizon: Agony**, **Echoes of War** (*Season of Scattering*, *Season of Wariness*), **Energy Alluvium**, **OMV Dijiang**, **Wuling AIC Plan**, **Originium Circuit**
+*   **เควสต์ & ตัวละครรอง (1.7):** **Waffles to the Rescue: Adventure / Return** (เควสต์ของ **Kay** กับเมนู *Honey Waffles* — ไม่ใช่เกมแยก), บอสเห็ด **Malignant Mycelium** & **Malignant Hyphal Mass**, **Sword Vault Dale** (`เดล คลังดาบ`), **Rhodagn**
+*   **ASR Triggers:** `Enfield / Infield`->**Arknights: Endfield**; `มิมิโนะ`->**Mimino**; `Endmin / มุงมิง`->**Endministrator**; `จวง`->**Zhuang Fangyi**; `เซิเคต`->**Originium Circuit**; `Alvium`->**Energy Alluvium**; `วาลเฟิล`->**Honey Waffles**

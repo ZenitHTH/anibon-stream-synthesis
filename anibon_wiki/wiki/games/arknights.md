@@ -1,9 +1,9 @@
 ---
 title: "Arknights & Arknights: Endfield"
 category: "game"
-updated: "2026-12-05"
+updated: "2026-12-07"
 tags: ["game", "hypergryph", "yostar", "arknights", "endfield", "gacha", "tower-defense"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-y3b5i2uqbqg]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-cgf29jergnu]]", "[[stream-aayd6tu9puy]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-g5vuwyr8qw4]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-p5ma0a_ees0]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ccx7sw0dnmm]]", "[[stream-f5fi3an-fjm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-a3inbyms-jq]]", "[[stream-0gzbszpmmia]]", "[[stream-2ydpc5g-dpy]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]", "[[stream-asm-lj9ydl8]]", "[[stream-xx8xcjnufyi]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-y3b5i2uqbqg]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-cgf29jergnu]]", "[[stream-aayd6tu9puy]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-g5vuwyr8qw4]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-p5ma0a_ees0]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ccx7sw0dnmm]]", "[[stream-f5fi3an-fjm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-a3inbyms-jq]]", "[[stream-0gzbszpmmia]]", "[[stream-2ydpc5g-dpy]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]", "[[stream-asm-lj9ydl8]]", "[[stream-xx8xcjnufyi]]", "[[stream-uygk08wrczc]]"]
 status: "active"
 ---
 
@@ -103,3 +103,6 @@ status: "active"
   - `00:34:45`, `02:29:31`, `03:23:30` — บ่นความลำบากในการเล่น *Endfield* บนมือถือ และเปรียบเทียบความลึกของระบบเกมกับสัตว์ขี่ Utility ใน [[azur-promilia]] ว่าสะดวกกว่า *Endfield*.
 - **2026-11-30** — [[stream-asm-lj9ydl8]] (`ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส`):
   - `02:26:38` — เปรียบเทียบแนวทางการวางเนื้อเรื่องและเวิลด์บิลดิงระหว่าง [[limbus-company]] กับ *Arknights*.
+- **2026-12-06** — [[stream-uygk08wrczc]] (`ทำนา 🧑🏻‍🌾 เพื่อแมวรัสเซีย 🐈‍⬛💥`)
+  - `00:21:13`–`00:44:00` — ลุยบอส *Silent Horizon: Agony* และ *Triaggelos III* ใน *Umbral Monument* พร้อมบ่น/ชมระบบโรงงาน *Endfield* และวิจารณ์ระบบกาชา (`02:10:30`).
+  - `02:27:45`–`02:56:33` — ลุยเควส *Waffles to the Rescue* ของ Kay และบอสเห็ด *Malignant Mycelium* / *Malignant Hyphal Mass* ก่อนสำรวจ *Yinglung Pass* และเปิดกาชาตั๋วฟรี (`04:42:18`, `05:01:30`).

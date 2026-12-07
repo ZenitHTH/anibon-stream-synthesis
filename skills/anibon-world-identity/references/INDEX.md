@@ -28,6 +28,7 @@ Game reference files live alongside this index in `references/`.
 - [Fate/Grand Order Reference](Fate_Grand_Order.md)
 - [Fire Emblem: Fortune's Weave Reference](Fire_Emblem_Fortunes_Weave.md)
 - [Fire Emblem: Three Houses Reference](Fire_Emblem_Three_Houses.md)
+- [Fourteen Years of Flames Reference](Fourteen_Years_of_Flames.md)
 - [FX Senshi Kurumi-chan (FX Fighter Kurumi-chan) Reference](FX_Senshi_Kurumi_chan.md)
 - [Genshin Impact Reference](Genshin_Impact.md)
 - [Godzilla Minus Zero & Godzilla Reference](Godzilla_Minus_Zero.md)
@@ -59,6 +60,7 @@ Game reference files live alongside this index in `references/`.
 - [Mahou Shoujo Ikusei Keikaku (Magical Girl Raising Project) Reference](Mahou_Shoujo_Ikusei_Keikaku.md)
 - [Mahou Shoujo Madoka Magica & Movie 4 Reference](Mahou_Shoujo_Madoka_Magica.md)
 - [Mahoutsukai no Yoru (Witch on the Holy Night) Reference](Mahoutsukai_no_Yoru.md)
+- [Manchester United FC Crisis (December 2026) Reference](Manchester_United_Crisis.md)
 - [Mato Seihei no Slave (Chained Soldier) Reference](Mato_Seihei_no_Slave.md)
 - [MindsEye Reference](MindsEye.md)
 - [Minecraft Vanilla & Mod Community (CurseForge) Reference](Minecraft.md)
@@ -127,6 +129,7 @@ Game reference files live alongside this index in `references/`.
 - [The Great Villainess: Strategy of Lily (เผด็จการยูริ) Reference](The_Great_Villainess_Strategy_of_Lily.md)
 - [Valor Mortis Reference](Valor_Mortis.md)
 - [Weiß Schwarz Reference](Weiss_Schwarz.md)
+- [Pickmos Reference](Pickmos.md)
 
 - [Channel Crew, Co-Hosts & Film News Reference](../../../references/stream/channel-and-news-knowledge.md)
 
@@ -134,3 +137,4 @@ Game reference files live alongside this index in `references/`.
 
 - **Fate/Grand Order**: Markdown chronology & entity glossary at [`Fate_Grand_Order.md`](Fate_Grand_Order.md); SQLite DB at `skills/reference/FGO and DATA/atlas_fgo.db` (deep mechanics: [`FGO and DATA/fgo_knowledge_base.md`](FGO%20and%20DATA/fgo_knowledge_base.md); query & naming guide: [`../../../references/stream/fgo-knowledge.md`](../../../references/stream/fgo-knowledge.md))
 - **Yu-Gi-Oh!**: Markdown lore & pack/ASR glossary at [`Yu_Gi_Oh.md`](Yu_Gi_Oh.md); SQLite DB at `skills/reference/Yu-Gi-Oh DATA/ygo_cards.db`
+
