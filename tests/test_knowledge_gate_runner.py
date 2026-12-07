@@ -217,3 +217,48 @@ def test_resolve_and_retry_unknowns_reuses_exa_cache_and_merges_glossary(tmp_pat
 def test_format_chunk_excerpt_reads_timestamp_and_ts_keys():
     chunk = {"items": [{"timestamp": "00:05:14", "text": "hello"}, {"ts": "00:05:20", "text": "world"}]}
     assert _format_chunk_excerpt(chunk) == "(00:05:14) hello\n(00:05:20) world"
+
+
+def test_gate_filter_drops_non_essential_and_keeps_real_entities():
+    from process.knowledge.gate_filter import filter_gate_unknowns, find_fuzzy_cached_entry
+
+    raw = [
+        {"word": "มะเร็ง"},
+        {"word": "เทรดมาร์ค"},
+        {"word": "ลาอ"},
+        {"word": "Projectเนี่ย"},
+        {"word": "แปงเร็วก็แตกเรอีโน"},
+        {"word": "อคังตุกะ"},
+        {"word": "เมชียกาเละ"},
+        {"word": "Godave"},
+    ]
+    kept, dropped = filter_gate_unknowns(raw, glossary={"already": {}})
+    assert [x["word"] for x in kept] == ["เมชียกาเละ", "Godave"]
+    assert len(dropped) == 6
+
+    cache = {"เมชียกาเละ": {"item": {"word": "เมชียกาเละ", "meaning": "Mesiaga-Lade"}, "snippet": "- Mesiaga-Lade"}}
+    assert find_fuzzy_cached_entry("เมเชียกาเลเดะ", cache) is not None
+
+
+def test_resolve_and_retry_unknowns_bypasses_non_essential_without_exa(tmp_path: Path, monkeypatch):
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    t1 = {
+        "status": "rejected_unknown",
+        "unknown_words": [{"word": "มะเร็ง", "quote": "แต่มะเร็ง"}, {"word": "Projectเนี่ย", "quote": "Projectเนี่ย"}],
+        "timestamps": ["01:55:19 - [Talk] เล่าทฤษฎีการต่อสู้ของ Mesiaga-Lade"],
+    }
+
+    def fail_resolver(*args, **kwargs):
+        raise AssertionError("resolver must not be called for non-essential words")
+
+    monkeypatch.setattr("process.runners.recursive.call_local_messages", fail_resolver)
+    res = resolve_and_retry_unknowns(
+        "http://localhost:1234/v1/chat/completions", "gemma-4",
+        [{"role": "user", "content": "chunk"}], t1, ws, "chunk_51",
+        resolver_fn=fail_resolver,
+    )
+    assert res["status"] == "ok"
+    assert res["timestamps"] == t1["timestamps"]
+    log_entry = json.loads((ws / "knowledge_gate_log.jsonl").read_text(encoding="utf-8").splitlines()[0])
+    assert log_entry["stage"] == "filtered_unknown_bypass"

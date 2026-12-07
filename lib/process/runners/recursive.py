@@ -629,12 +629,14 @@ def _partition_cached_unknowns(
     unknowns: list, exa_cache: Optional[Dict[str, Any]]
 ) -> Tuple[list, List[Dict[str, str]], List[str]]:
     """Split unknowns into uncached terms and already-cached Turn-2 items."""
+    from process.knowledge.gate_filter import find_fuzzy_cached_entry
+
     if exa_cache is None:
         return unknowns, [], []
     uncached, items, snippets = [], [], []
     for u in unknowns:
         word = str(u.get("word") or "").strip()
-        cached = exa_cache.get(word.lower())
+        cached = find_fuzzy_cached_entry(word, exa_cache)
         if cached:
             items.append(cached["item"])
             snippets.append(cached["snippet"])
@@ -714,6 +716,16 @@ def resolve_and_retry_unknowns(
     if not unknowns:
         _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "empty_unknown_bypass", "t1": t1_res})
         return {**t1_res, "status": "ok"}
+    from process.knowledge.gate_filter import filter_gate_unknowns
+
+    unknowns, dropped = filter_gate_unknowns(unknowns, glossary=glossary)
+    if not unknowns:
+        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "filtered_unknown_bypass", "t1": t1_res, "dropped": dropped})
+        if t1_res.get("timestamps") or t1_res.get("is_continuation"):
+            return {**t1_res, "status": "ok"}
+        turn2_msgs = [*messages, {"role": "assistant", "content": json.dumps(t1_res, ensure_ascii=False)}, {"role": "user", "content": "All flagged tokens are common or non-essential words. Output status='ok' with the final timestamps using WORLD_IDENTITY and GLOSSARY."}]
+        raw = call_local_messages(endpoint, model, turn2_msgs, max_tokens=max(8192, max_tokens), temperature=temperature, response_format=CHUNK_GATE_JSON_SCHEMA)
+        return _parse_model_chunk_json(raw) or {**t1_res, "status": "ok"}
     exa_meta: Dict[str, Any] = {}
     cached_items: List[Dict[str, str]] = []
     cached_snippets: List[str] = []
