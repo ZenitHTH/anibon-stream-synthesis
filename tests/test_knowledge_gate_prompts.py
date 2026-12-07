@@ -8,6 +8,9 @@ def test_closed_world_rule_and_followup_formatting():
     assert "Coherence check" in CLOSED_WORLD_GATE_RULE
     assert "GLOSSARY" in CLOSED_WORLD_GATE_RULE
     assert "WORLD_IDENTITY" in CLOSED_WORLD_GATE_RULE
+    assert "HEADLINE-BLOCKING" in CLOSED_WORLD_GATE_RULE
+    assert "ASR SPELLING DRIFT" in CLOSED_WORLD_GATE_RULE
+    assert "multi-word Thai clauses" in CLOSED_WORLD_GATE_RULE
     msg = format_resolved_knowledge_followup(
         [{"word": "ชีชุน", "meaning": "เจียซีชุน (Jia Xichun)"}],
         ["# Limbus Company\nเจียซีชุน (Jia Xichun)"],

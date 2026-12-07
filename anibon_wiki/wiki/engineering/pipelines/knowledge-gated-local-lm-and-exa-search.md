@@ -3,7 +3,7 @@ title: "Knowledge-Gated Local LM & Batched Exa Search"
 category: "engineering-pipeline"
 updated: "2026-12-07"
 tags: ["engineering", "pipeline", "knowledge-gate", "exa", "lm-studio", "gemma-4", "closed-world"]
-sources: ["[[prep-first-full-context-48k]]", "[[process-chunks-local-py]]", "[[prompts-py]]", "[[stream-uygk08wrczc]]"]
+sources: ["[[prep-first-full-context-48k]]", "[[process-chunks-local-py]]", "[[prompts-py]]", "[[stream-uygk08wrczc]]", "[[stream-7bmvdkj2os0]]"]
 status: "active"
 ---
 
@@ -57,3 +57,11 @@ flowchart LR
 - **Trigger & Recovery**: `137 / 139` chunks triggered (`144` log entries: `97 retried` → `97/97 ok`, `47 unresolved`; Exa confidence `40 high`, `58 medium`, `43 low`).
 - **Key Wins**: Resolved `วาฟริน` → *Warfarin (Arknights)*, `เensซีer` → *Zenless Zone Zero*, `Silver P` → *Silver Palace*, `He Kิen Thailand` → *Hell's Kitchen Thailand*, `พิกมอส` → *Pickmos*, and self-corrected `chunk_14` (*Wuthering Waves* → *Arknights: Endfield*).
 - **Known Follow-ups**: `medium`-confidence Exa guesses (`Dracaene` for ZZZ `โหมดทาคอ`) still require Stage 5 LiveChat audit (`stage5-audit-checklist.md`); adding an in-memory per-run `exa_cache` will avoid re-searching recurring titles across chunks.
+
+## 4. `7BmVDKJ2os0` Upgrades: Caching, Watch Party Pacing & Gate Tightening
+- **Per-Run `exa_cache` & Live `glossary` Merge (`recursive.py`)**: Added `_partition_cached_unknowns`, `_cache_exa_results`, `_merge_live_glossary`, `_resolve_with_exa_cache`, and `empty_unknown_bypass` (when `status == "rejected_unknown"` with empty `unknown_words`), plus fixed `_format_chunk_excerpt` to read `it.get("timestamp") or it.get("ts")`.
+- **Watch Party & Tokusatsu Grounding (`prompts.py`)**:
+  - Auto-injected `tokusatsu-stream.md` as `SECONDARY WORLD IDENTITY REFERENCE` whenever `Tokusatsu_Project_RED.md` is primary (`load_world_identity_context`), preventing Watch Party rules from being skipped.
+  - Added `[WatchParty]` tag routing, `is_continuation=true` + `[]` during ongoing single-episode playback, and explicit Tokusatsu vs. Anime / *Demon Slayer* disambiguation (fixing the `นักล่าอสูร` YouTube title bleed when `signals.json` missed `chunk_12`).
+- **Headline-Blocking & ASR Drift Guards (`CLOSED_WORLD_GATE_RULE`)**: Tightened Turn-1 rejection criteria (`HEADLINE-BLOCKING TEST`, common Thai/typo/slang/multi-word guard, `ASR SPELLING DRIFT` reuse) so passing ASR syllables (`เยด`, `มูตกะ`, `Projectเนี่ย`, `อคังตุกะ`/`อคาตุกะ`) stop triggering redundant Exa searches (`62 passed` in pytest).
+- **Stage 5 Benchmark (`[[stream-7bmvdkj2os0]]`, 102 chunks -> 39 stamps)**: Zero non-Tokusatsu drift after locking `signals.json`; Stage 5 caught `To Alleria` -> *Tom and Jerry* (`to แอเจอี่`) and `Dex Martin Rangel` -> *เด็ค Magiranger* (Cardfight!! Vanguard Thai). Added 23 Tokusatsu signal entries (`constants.py`, `resources/knowledge.json`) and 12 ASR patterns (`garbled_replacements.json`).

@@ -161,3 +161,9 @@
 ## [2026-12-07] engineering | Documented Knowledge-Gated Local LM & Batched Exa Search
 - Created [[knowledge-gated-local-lm-and-exa-search]] covering `CHUNK_GATE_JSON_SCHEMA`, `CLOSED_WORLD_GATE_RULE`, `exa_resolver.py`, `knowledge_gate_log.jsonl`/`.pretty.json`, and `[[stream-uygk08wrczc]]` benchmark.
 - Updated [[overview]] (`22` engineering pages), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-07] ingest & engineering | Added `stream-7bmvdkj2os0` & Watch Party / Exa Cache Upgrades
+- Backed up `~/youtube_7BmVDKJ2os0_workspace` (`39` audited stamps) to `~/timestamp_workspace` & `~/youtube_workspaces/backed_up/`; ran `acquire_streams.py` (`237` unique raw streams).
+- Created [[stream-7bmvdkj2os0]] (`2026-12-06` — Project R.E.D. #3 *Tekka Superchef Mesiaga-Lade*, *Omegahorn* EP 17, *My-Th* EP 13, *Vanguard* Thai *Magiranger*, *52TOYS Iron Frontier*).
+- Updated [[tokusatsu-watch-party]], [[knowledge-gated-local-lm-and-exa-search]], [[overview]] (`235` streams), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+- Updated `Tokusatsu_Project_RED.md`, `INDEX.md`, `resources/garbled_replacements.json` (`+12` ASR patterns), `lib/process/signals/constants.py`, `resources/knowledge.json` (`+23` Tokusatsu signals), `lib/process/runners/recursive.py` (`exa_cache`, live `glossary`, `empty_unknown_bypass`, `_format_chunk_excerpt`), and `lib/process/prompts.py` (Watch Party rules, `tokusatsu-stream.md` fallback, `HEADLINE-BLOCKING TEST`).

@@ -180,6 +180,10 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "pitterus", "therizirus", "degora", "เดโกร่า", "ultraseven", "อุลตร้าเซเว่น",
         "ultrametal", "animonium", "gt trinity", "kamen rider my-th",
         "kamen rider zeztz", "zeztz", "เซสซึ", "มาสค์ไรเดอร์ เซสซึ",
+        "นักล่าอสูรราชันผงาด", "นักล่าอสูร", "เมชียกาเละ", "mesiaga-lade", "tekka superchef",
+        "ฟุคาชิกิ", "fukashigi", "อีเกิลเฟรม", "eagle frame", "อามาตากะ", "อคังตุกะ", "อคาตุกะ",
+        "นิจูโดเม", "เอโกร์เกียร์", "egorgear", "เครื่องปลุก", "zetsu-enkaku", "เซ็ตสึเอ็นคาคุ",
+        "บาร์ซ่า", "barsa", "โทคุซัตสึ", "โทคุซัทสึ", "ทุกสึ", "heroes cartoon club", "การ์ตูนคลับ",
     ],
     "Limbus_Company.md": [
         "limbus company", "limbus", "dante", "golden bough", "mephistopheles", "sinners", "canto",

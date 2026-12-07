@@ -122,7 +122,7 @@ Game reference files live alongside this index in `references/`.
 - [gamescom asia x Thailand Game Show 2026 Reference](Thailand_Game_Show_2026.md)
 - [Zenless Zone Zero Reference](Zenless_Zone_Zero.md)
 - [Yu-Gi-Oh! Master Duel Reference](Yu_Gi_Oh.md)
-- [Tokusatsu & Project R.E.D. Reference](Tokusatsu_Project_RED.md)
+- [Tokusatsu & Project R.E.D. (นักล่าอสูรราชันผงาด โอเมก้าฮอร์น / Kamen Rider My-Th / Ultraman Teo) Reference](Tokusatsu_Project_RED.md)
 - [Trees Hate You Reference](Trees_Hate_You.md)
 - [miHoYo Connected Lore Reference](miHoYo_Connected_Lore.md)
 - [The Legend of Zelda: Breath of the Wild Reference](Zelda_Breath_of_the_Wild.md)

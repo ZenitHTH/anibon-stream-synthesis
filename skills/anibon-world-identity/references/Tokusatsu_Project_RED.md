@@ -51,8 +51,8 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 | **Enkaku / Kyoukaku (เอ็นคาคุ / เคียวคาคุ)** | Kakusei Hunter Omegahorn | ราชันอสูรเขา DX **Enkaku** รวมร่าง 5 เขาศักดิ์สิทธิ์ **Cho Kakuseiyo** |
 | **Ibaru of Despair (อิบารุแห่งความสิ้นหวัง)** | Kakusei Hunter Omegahorn | ตัวร้ายหลักควบคู่กับ **Setsuaku / Zetsu-Enkaku (เซสึอาคุ)** |
 | **Setsuaku (เซสึอาคุ)** | Kakusei Hunter Omegahorn | ร่างคู่/อีกชื่อของ Zetsu-Enkaku |
-| **Heroes Cartoon Club (การ์ตูนคลับ)** | Thai Broadcast | ฉายทางช่อง 9 MCOT HD (*Super Hero Time Thailand*) และ YouTube (ตอน 3 *Omegahorn* ซับไทย "ศึกแท็กแบตเทิล") |
-| **Barsa / Kiriko (บาร์ซ่า / คิริโกะ)** | Kakusei Hunter Omegahorn | หัวหน้าเมืองสายเปย์ **Barsa** ในกลุ่ม Ibaru และฮันเตอร์ **Kiriko** (สายสวมเกราะ vs สายอัญเชิญอาวุธ) |
+| **Heroes Cartoon Club (การ์ตูนคลับ)** | Thai Broadcast | ฉายทางช่อง 9 MCOT HD (*Super Hero Time Thailand*) และ YouTube (ชื่อไทยทางการ: **นักล่าอสูรราชันผงาด โอเมก้าฮอร์น** — *ไม่ใช่ Demon Slayer / ดาบพิฆาตอสูร*) |
+| **Eir & Al / Eval Alliance (เอียร์ & อาล)** | Kakusei Hunter Omegahorn | สองฮันเตอร์ฝาแฝดชุดนักเรียน (ASR: `อารึ`, `อาล`, `เอียร์`) และกลุ่มตัวร้าย **Eval Alliance** / **Barsa** / **Kiriko** (สายสวมเกราะ vs สายอัญเชิญอาวุธ) |
 
 ---
 
@@ -115,3 +115,16 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 - **Kamen Rider Kuuga / Geats / Ghost (คูกะ / กีทส์ / โกสต์)**: ซีรีส์มาสค์ไรเดอร์ที่ถูกพูดถึงเทียบเคียงในการวิเคราะห์ของเล่นและบทละคร
 - **Heroes Cartoon Club (การ์ตูนคลับ)**: ผู้ถือลิขสิทธิ์และฉาย Tokusatsu ในไทย (DEX / Flixer / Cartoon Club Channel)
 - **BARABARIDE (บาราบาไรด์ / バラバライド)**: แบรนด์ของเล่นรถแข่งชนแนว *Crush Gear* ของ Bandai (เช่น `BR-01 Storm Falcon` vs `BR-02 Rush Stallion`; ASR: `บารี่บารไรโด`, `บาริบาริไลท์`, `บาริบาไรท`)
+
+---
+
+## 6. December 2026 Broadcast & Watch Party Updates (`7BmVDKJ2os0`)
+
+| English Name (Thai Name) | Series / Line | Attribute / Note |
+|---|---|---|
+| **Tekka Superchef Mesiaga-Lade (鉄火ノ超理人 メシアガレイド)** | Project R.E.D. #3 | ซีรีส์ลำดับที่ 3 ของ Project R.E.D. (เปิดตัว ธ.ค. 2026) ธีมพ่อครัว × ดาบ (ASR: `เมชียกาเละ`, `เมชียกาเล`, `เมชียกาเร`) |
+| **Egorgear / Cosmo Gavarion GC-R (เอโกร์เกียร์ / คอสโม กาวาเรียน)** | Kakusei Hunter Omegahorn | อุปกรณ์ปลุกอสูรเขา (ASR: `เครื่องปลุก`, `เครื่องปลุกอสุรเขา`) และหุ่น **Cosmo Gavarion GC-R / Omega** ในตอน 18 (ASR: `คักซันเตอร์`) |
+| **Amataka Akira (天多可昭 / อามาตากะ อากิระ)** | Kamen Rider My-Th | อาจารย์ของ Sora และ **Kamen Rider Valtz** (ม้าใน **Jūnishi Dōmei** / `นิจูโดเม`), ผู้ถือ **Seed X-Egg** (ASR: `อคังตุกะ`, `อคาตุกะ`, `อาคตุกะ`) |
+| **Eagle Frame / Mizuki Yuna / Kijin** | Kamen Rider My-Th (EP 13) | ฟอร์มนกอินทรี **Eagle Frame** (`อีเกิลเฟรม`), **Mizuki Yuna (瑞生優菜)**, และเผ่าโบราณ **Kijin (稀人)** |
+| **Deck Magiranger (เด็ค Magiranger)** | Cardfight!! Vanguard Thai | เด็คสายออร์เดอร์/เวทมนตร์จากชุดคอลแลบ Super Sentai ในแวนการ์ดไทย (ASR: `Dex Martin RAngela`, `Dex Martin Rangel`) |
+| **52TOYS Iron Frontier (52TOYS ไอรอนฟรอนเทียร์)** | 52TOYS Mecha Model | โมเดลหุ่นยนต์ค่ายจีน 52TOYS สเกล 1:12 (ASR: `Iron Ferีย`) |

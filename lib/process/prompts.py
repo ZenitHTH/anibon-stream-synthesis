@@ -146,6 +146,8 @@ def load_world_identity_context(
 
     out = f"## WORLD IDENTITY REFERENCE: {primary.stem}\n{snippet}"
     sec_target = _pick_secondary_target(signal, signal.get("best_file") or str(primary))
+    if not sec_target and "tokusatsu" in primary.stem.lower():
+        sec_target = "tokusatsu-stream.md"
     sec_file = _resolve_wi_reference(sec_target, search_dirs) if sec_target else None
     if sec_file and sec_file.is_file() and sec_file.resolve() != primary.resolve():
         sec_snippet = _format_reference_snippet(sec_file, ref_dir, min(limit or 1500, 1500))
@@ -636,7 +638,7 @@ def _format_keyframe_section(keyframes: list) -> str:
         + "\nIMAGE RULES:\n"
         + "- Deictic speech ('อันนี้', 'ตัวนี้', 'ดูนี่', 'ในจอ'): name the on-screen subject from the matching frame; use that frame's timestamp.\n"
         + "- Pure visual event -> frame timestamp. Spoken topic shift -> first spoken sentence.\n"
-        + "- BROWSER/DESKTOP VS GAMEPLAY: If STORYBOARD SCREEN shows a browser, YouTube video/trailer player, X/Twitter, Facebook, Steam store, or news page (even showing gameplay clips when streamer is only watching), tag [Talk] — NEVER [Gameplay].\n"
+        + "- BROWSER/DESKTOP VS GAMEPLAY: If STORYBOARD SCREEN shows a browser, X/Twitter, Facebook, Steam store, or news/trailer page (even showing gameplay clips when streamer is only watching), tag [Talk] — NEVER [Gameplay] (if watching a full Watch Party episode/movie, tag [WatchParty]).\n"
         + "- NO HALLUCINATED MENUS: NEVER claim 'เมนูหลัก', 'เลือกโหมด', or 'เข้าสู่หน้าจอ Episode N' unless actual menu buttons (New Game, Continue, Options, Episode) are visibly legible on screen; in-game HUD = active [Gameplay].\n"
         + "- Showcase/livestream chapter or season titles belong to the showcased game. Confirm game via player title/channel badge.\n"
         + "- STRICT VISUAL HUD & BOSS NAME GROUNDING: copy legible on-screen text exactly (weapon cards, banners, boss HP bars, e.g. Rapier, Lothaire, Slaughtermill). Never invent names."
@@ -757,7 +759,7 @@ Analyze Chunk {chunk.get('_idx', 0):02d} ({start_ts} - {end_ts}) against the Pre
    - WORTH A STAMP only if: (a) Pu Boat dwells on it > 1-2 min, or (b) a milestone happens (boss start, victory/defeat, gacha, donation). Passing remarks (< 30s, chat reads, 1-3 sentence mentions) -> skip. Same-thread points -> wrap into one stamp.
    - REACTION VISUAL ONSET: keep separate `[Reaction]` lines when distinct reveals, crashes, physical camera gags (leaning into camera, slumping on desk, showing items, or getting up to lie on the bed behind the chair), or emotional swings occur even 45–120s apart. When a webcam frame captures acute jaw-drop/startle matching a sudden vocal exclamation or audio peak, anchor `HH:MM:SS` directly on that shock onset rather than the follow-up explanation 20–30s later; match genuine anger (`หัวร้อน`/`เดือดจัด`/`สับแหลก`) vs stunned silence (`ชะงักนิ่ง`) vs playful camera/bed acting (`แซว`/`ขำ`/`เล่นกล้อง`/`ลงไปนอนเตียง`). Always open with a Thai verb (e.g. 'ชะงักนิ่งเมื่อ...', 'โวยลั่นเมื่อ...') — never 'ปู่โบ๊ตแสดงอาการอ้าปากค้าง...'. NEVER invent 'ชะงักนิ่งเมื่อเกิดความเงียบกริบ' or 'เห็นเหตุการณ์บางอย่าง' from `[ASR_LOOP]` or silent ASR; during quiet building/grinding with GAP PREDICATE, emit `[Gameplay]` grounded in visible HUD counters and LiveChat Highlights.
    - BOSS FIGHTS / VICTORY GUARD (STRICT): stamp boss start ([Boss] ปะทะบอส <Name>), major weapon/phase change, and final outcome only. No stamps for repeated deaths/retries. '[Victory]', 'จนจบการต่อสู้', 'เอาชนะสำเร็จ' require explicit proof (victory banner, reward drop, leaving arena); until then use [Boss]/[Gameplay].
-   - Tags: {tags_list} (allowed tags only). TAG ROUTING: use [Donation] when a timestamp covers a SuperChat/donation shoutout or viewer donation Q&A; use [Ending] ONLY for a true final end-of-stream sign-off (NEVER for a fake-out goodbye if the speaker immediately stays live or says "แป๊บนึง เดี๋ยวแวะดู..."); use [Gameplay] whenever active play, gacha pulls, team building, dungeon/endgame runs, or PvP combat drives the chunk; use [Talk] for commentary/chat/news or watching YouTube game trailers/videos.
+   - Tags: {tags_list} (allowed tags only). TAG ROUTING: use [WatchParty] when starting a Watch Party episode/movie (Tokusatsu, anime, Netflix, YouTube full episode); use [Donation] when a timestamp covers a SuperChat/donation shoutout or viewer donation Q&A; use [Ending] ONLY for a true final end-of-stream sign-off (NEVER for a fake-out goodbye if the speaker immediately stays live or says "แป๊บนึง เดี๋ยวแวะดู..."); use [Gameplay] whenever active play, gacha pulls, team building, dungeon/endgame runs, or PvP combat drives the chunk; use [Talk] for commentary/chat/news or watching YouTube trailers/clips.
    - HEADLINE RECIPE (3 REQUIRED SLOTS IN ORDER — 8-16 words (50-95 Thai characters)):
      `HH:MM:SS - [Tag] <Verb> <Specific entity> <Concrete takeaway>` (Slot 1 MUST be a Thai verb; NEVER start with 'แสดงอาการ'.)
      * Verb: rotate. STRICT VERB DIVERSITY: never reuse any opening verb from the last 3 stamps in Recent Timestamps (avoid overusing วิพากษ์ / บ่นยับ).
@@ -768,6 +770,7 @@ Analyze Chunk {chunk.get('_idx', 0):02d} ({start_ts} - {end_ts}) against the Pre
      * Plain line: no 'ใน <ActiveGame>' suffix, NEVER prepend 'เฝ้า <Game/Action> พร้อม...', no filler ('เรื่องการ...', 'พร้อมกับ...'), no inner brackets.
    - FULL LIST REVEAL: describe multi-item reveals accurately across chunks; don't truncate counts.
    - ACTIVE GAME & WATCHPARTY GROUND TRUTH (CRITICAL): the active game/show comes from CANDIDATE DOMAIN WEIGHTS and WORLD IDENTITY REFERENCE (use Prior Anchor Topic only when the current chunk hasn't pivoted). A passing comparison or joke about another title is NOT a switch — keep the active title as subject.
+   - WATCH PARTY PACING & TOKUSATSU GUARD: While the SAME Watch Party episode keeps playing across consecutive chunks, set is_continuation=true and timestamps=[] even when Pu Boat reacts to fights or character dialogue. Only emit a new stamp (is_continuation=false) when: (a) a NEW episode or show starts (`[WatchParty] ดู <Title> EP <N>`), (b) Pu Boat pauses >=30s for deep lore/review/news (`[Talk]`/`[Review]`), (c) a major hype/shock `[Reaction]` burst (1 stamp max per burst; skip routine fight cheers/banter), or (d) `GAP PREDICATE`. Never label live-action Tokusatsu (*Kamen Rider*, *Super Sentai*, *Ultraman*, *Project R.E.D.*) as Anime or *Demon Slayer* (*ดาบพิฆาตอสูร*).
    - VISUAL SIGNATURE CHECK: verify `Visual Signature` (`Art`, `HUD`, `Trap`) in WORLD IDENTITY REFERENCE against storyboard frames before naming a game.
    - BROADCAST HIATUS VS. STREAMER SCHEDULE GUARD: 'งดฉาย'/'งดออกอากาศ' = show broadcast break -> 'แจ้งข่าวการงดฉาย...'. Only 'งดไลฟ์'/'งดสตรีม' = Pu Boat's schedule.
    - GROUNDING: every name, chapter/Canto number, and entity must appear in the transcript or WORLD IDENTITY REFERENCE (cross-check phonetic ASR homophones against WORLD IDENTITY REFERENCE and VERIFIED DOMAIN ENTITIES; never let half-cut syllables or unrelated franchises override the active context). Current-chunk transcript and on-screen frames ALWAYS override Rolling Context Chain whenever a title or spelling conflicts (never carry an earlier typo forward). STREAM TITLE ARC PRIORITY: if the stream title/dialogue names an earlier chapter/Intervallo (e.g. `บทที่ 9.5 - Mnestic Experience`), anchor labels to that active arc and NEVER backfill a later `Current Live Patch` / `Current Main Story` chapter from WORLD IDENTITY unless discussing future teasers. Attribute quotes to the named speaker. Names after 'ขอบคุณ / donate / ซุป ... คุณ <Name>' (e.g. คุณ The Foundation) are viewer/donor handles — NEVER treat them as game factions or characters. Mentions of EasyDonate/TrueMoney/โดเนทไม่ขึ้น = donation alert troubleshooting (not general internet outage); keep Thai gaming slang exact ('มอบ' = ยอมแพ้/GG, 'อัพปี้'/uppies = อุ้ม/ยกขึ้น, not upgrade). Unsure -> [Talk] + plain description.
@@ -938,7 +941,7 @@ Rules:
   * Slot 2 MUST name the specific weapon, item, skill, boss, stage, or topic (e.g. 'พัดขนนกยูง', 'เควสคุณยายสมองเสื่อม', 'บอสร่างสอง', 'โหมดเนื้อเรื่อง'). Naming the specific entity satisfies the proper-noun rule without repeating the stream's main game title at the end of the line.
   * Good: `02:02:27 - [Gameplay] ทดสอบอาวุธลับพัดขนนกยูงยิงตอดระยะไกลแต่ดาเมจเบาจึงสลับกลับไปใช้ขวานไฟ`
   * Bad: `02:02:27 - [Gameplay] ทดสอบอาวุธลับยิงไกลแต่ดาเมจเบาใน Phantom Blade Zero` (omits specific item 'พัดขนนกยูง' and pads with 'ใน <Game>').
-- Tags: {tags_list} (Strictly use allowed tags; do NOT invent new tags; use [Donation] for SuperChat/donation shoutouts/Q&As and [Ending] for closing farewells).
+- Tags: {tags_list} (Strictly use allowed tags; do NOT invent new tags; use [WatchParty] for Watch Party episode/movie starts, [Donation] for SuperChat/donation shoutouts/Q&As, and [Ending] for closing farewells). While the same Watch Party episode keeps playing, emit only 1 stamp at episode start unless pausing >=30s for deep discussion/review or a major [Reaction] burst; never label live-action Tokusatsu as Anime or Demon Slayer.
 - CONTINUITY & DEDUPLICATION RULE:
   * If consecutive chunks discuss the same topic or review the same game/subject, emit ONLY ONE timestamp when the topic starts.
   * Do NOT emit micro-stamps for minor conversational pauses within the same topic.
@@ -969,9 +972,11 @@ CLOSED_WORLD_GATE_RULE = (
     "CLOSED-WORLD KNOWLEDGE GATE:\n"
     "- Known entities are ONLY those listed in GLOSSARY / WORLD_IDENTITY or standard common Thai/English words.\n"
     "- Coherence check: verify all entities and events in the chunk fit together as one logical topic/game world (unless the speaker clearly pivots games).\n"
-    "- If a core topic depends on a proper noun, character name, game term, or garbled ASR word NOT in GLOSSARY/WORLD_IDENTITY, DO NOT guess.\n"
-    "- Set status=\"rejected_unknown\", timestamps=[], and list the unknown word(s) verbatim in unknown_words.\n"
-    "- Do NOT reject on normal Thai/English filler, particles, or minor typos that do not affect the topic."
+    "- TIMESTAMP-NEEDED & HEADLINE-BLOCKING ONLY: ONLY set status=\"rejected_unknown\" if the chunk requires a new timestamp (`is_continuation=false` or `GAP PREDICATE`) AND a core proper noun/title/character/item actually needed as the subject of that headline is unknown. If you can already write an accurate headline from WORLD_IDENTITY / GLOSSARY / context without that token, DO NOT reject — set status=\"ok\".\n"
+    "- If the chunk is `is_continuation=true` (0 timestamps needed), NEVER reject on passing ASR noise — set status=\"ok\", is_continuation=true, timestamps=[].\n"
+    "- NEVER reject on: (a) Thai slang/exclamations (e.g. เยด, เหยด, เชี่ย), (b) common Thai words or minor Thai ASR typos of common words (e.g. แปง->แปลง, มะเร็ง), (c) known English words + Thai particles (e.g. Projectเนี่ย), (d) multi-word Thai clauses/sentences (unknown_words must be single entity tokens only), or (e) random passing ASR syllables unrelated to a new topic.\n"
+    "- ASR SPELLING DRIFT: If a token is a minor Thai vowel/consonant ASR drift of an entity ALREADY in GLOSSARY, WORLD_IDENTITY, or Previous Context (e.g. อคังตุกะ / อคาตุกะ / อาคตุกะ), treat it as that known entity — do NOT re-reject it.\n"
+    "- When rejecting, MUST set status=\"rejected_unknown\", timestamps=[], and list only the core unknown entity token(s) verbatim in unknown_words."
 )
 
 

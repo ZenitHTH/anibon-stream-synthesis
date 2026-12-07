@@ -604,7 +604,8 @@ class TestPrompts(unittest.TestCase):
             lang="th",
         )
         self.assertIn("NEVER copy or recycle phrasing/entities", rec)
-        self.assertIn("YouTube video/trailer player", rec)
+        self.assertIn("news/trailer page", rec)
+        self.assertIn("[WatchParty]", rec)
         self.assertIn("spoken discourse ALWAYS wins", rec)
         self.assertIn("Distinguish gacha wishes/hopes", rec)
         self.assertIn("fake-out goodbye", rec)
@@ -667,6 +668,23 @@ class TestPrompts(unittest.TestCase):
                 )
             self.assertIn("Artoria Caster", out)
             self.assertNotIn("Shiroko", out)
+
+    def test_load_world_identity_context_injects_tokusatsu_stream_secondary(self):
+        signal = {
+            "best_file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md",
+            "confidence": 1.0,
+            "candidates": [
+                {
+                    "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md",
+                    "prob": 1.0,
+                }
+            ],
+            "weighted_files": [],
+        }
+        wi = load_world_identity_context(signal)
+        self.assertIn("WORLD IDENTITY REFERENCE: Tokusatsu_Project_RED", wi)
+        self.assertIn("SECONDARY WORLD IDENTITY REFERENCE: tokusatsu-stream", wi)
+        self.assertIn("Watch party", wi)
 
 
 if __name__ == "__main__":

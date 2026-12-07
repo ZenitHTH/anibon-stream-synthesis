@@ -6,7 +6,7 @@ from pathlib import Path
 
 from common.lmstudio import CHUNK_GATE_JSON_SCHEMA
 from process.knowledge.updater import KnowledgeUpdate
-from process.runners.recursive import _execute_and_persist_chunk, resolve_and_retry_unknowns
+from process.runners.recursive import _execute_and_persist_chunk, _format_chunk_excerpt, resolve_and_retry_unknowns
 
 
 def test_resolve_and_retry_unknowns_runs_turn2_and_updates_knowledge(tmp_path: Path, monkeypatch):
@@ -212,3 +212,8 @@ def test_resolve_and_retry_unknowns_reuses_exa_cache_and_merges_glossary(tmp_pat
     )
     assert r2["status"] == "ok"
     assert len(exa_calls) == 1
+
+
+def test_format_chunk_excerpt_reads_timestamp_and_ts_keys():
+    chunk = {"items": [{"timestamp": "00:05:14", "text": "hello"}, {"ts": "00:05:20", "text": "world"}]}
+    assert _format_chunk_excerpt(chunk) == "(00:05:14) hello\n(00:05:20) world"

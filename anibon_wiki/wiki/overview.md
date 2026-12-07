@@ -8,11 +8,11 @@ status: "active"
 
 # Anibon Stream & Engineering Wiki — Overview
 
-วิกินี้เป็นคลังความรู้สะสมระยะยาว (Compounding Knowledge Base) ระดับ **Heavy Tier** ของโปรเจกต์ `anibon-stream-synthesis` ครอบคลุมสตรีมของ **`ปู่โบ๊ต` (ANIBON)** จำนวน **234 ไลฟ์สตรีม (ม.ค. 2025 – 6 ธ.ค. 2026)** และเอกสารวิศวกรรมของระบบ **Python Pipeline (22 หน้า)**
+วิกินี้เป็นคลังความรู้สะสมระยะยาว (Compounding Knowledge Base) ระดับ **Heavy Tier** ของโปรเจกต์ `anibon-stream-synthesis` ครอบคลุมสตรีมของ **`ปู่โบ๊ต` (ANIBON)** จำนวน **235 ไลฟ์สตรีม (ม.ค. 2025 – 6 ธ.ค. 2026)** และเอกสารวิศวกรรมของระบบ **Python Pipeline (22 หน้า)**
 
 ---
 
-## 1. แกนเนื้อหาไลฟ์สตรีมปู่โบ๊ต & จักรวาลเกม (234 Streams · `2025-01` ถึง `2026-12-06`)
+## 1. แกนเนื้อหาไลฟ์สตรีมปู่โบ๊ต & จักรวาลเกม (235 Streams · `2025-01` ถึง `2026-12-06`)
 
 ### เกมกาชา & RPG (`28` เกมหลักใน [[index]])
 - **เสาหลักฝั่ง Type-Moon & HoYoverse**:
@@ -30,7 +30,7 @@ status: "active"
 - [[anime-manga-cinema]] (`146` สตรีม): [[mappa]] (*Chainsaw Man*), *Bleach TYBW*, *Steel Ball Run*, *One Piece*, *Godzilla Minus Zero*, และ HBO *Harry Potter*.
 - [[thai-politics-and-economy]] (`104` สตรีม + ประวัติศาสตร์ [[stream-iyufnybnjze]]): ม็อบ Gen Z, MOU 43/44, กยศ. เทียบประกันสังคมฝรั่งเศส, เลือกตั้ง 2026 (ใช้ safe metaphor Masking ครบถ้วน).
 - [[vlogs-hardware-and-personal-life]] (`88` สตรีม): Nintendo Switch 2, MRT/งานหนังสือ/TGS/Comiket, สุขภาพ, และประสบการณ์ชีวิต.
-- [[tokusatsu-watch-party]] (`40` สตรีม): Watch Party รายสัปดาห์ *Super Hero Time Thailand* ([[kamen-rider-zeztz]], *My-Th*, *Ultraman Arc/Teo*, Project R.E.D., และเบื้องหลังพัก *Super Sentai*).
+- [[tokusatsu-watch-party]] (`41` สตรีม): Watch Party รายสัปดาห์ *Super Hero Time Thailand* ([[kamen-rider-zeztz]], *My-Th*, *Ultraman Arc/Teo*, Project R.E.D. #3 *Mesiaga-Lade* ใน [[stream-7bmvdkj2os0]], และเบื้องหลังพัก *Super Sentai*).
 - [[live-mai-lap-documentary]] (`24` สตรีม): สารคดีประวัติศาสตร์ รามายณะ, คดีประวัติศาสตร์ *ท่านอิมู รุ่นที่ 8* (masked), และเคสดังโซเชียล.
 
 ---

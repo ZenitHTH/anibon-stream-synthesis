@@ -8,7 +8,7 @@ status: "active"
 
 # Anibon Stream & Engineering Wiki — Master Index
 
-- **Total Knowledge Base**: `234` Livestreams | `34` Games | `25` Entities | `6` Topics | `22` Engineering Docs | `4` Code Snapshots
+- **Total Knowledge Base**: `235` Livestreams | `34` Games | `25` Entities | `6` Topics | `22` Engineering Docs | `4` Code Snapshots
 - **High-Level Synthesis**: [[overview]]
 - **Operation Log**: [[log]]
 - **Schema & Rules**: [CLAUDE.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/CLAUDE.md) | [AGENTS.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/AGENTS.md)
@@ -119,11 +119,12 @@ status: "active"
 - [[code-change-stage5-guards-fgo-np-2026-11-25]] — Code Change: Stage 5 Guards, FGO --with-np & Wiki Search (dev vs origin/main 532fdee)
 - [[code-change-visual-signatures-summary-2026-12-02]] — Code Change: 960x540 Storyboard, Visual Signatures, Summary Overhaul & Test Fixes (2026-12-02)
 
-## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 234, Newest First)
+## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 235, Newest First)
 
 | Upload Date | Wiki Page | Stream Title |
 | :---: | :--- | :--- |
 | `2026-12-06` | [[stream-uygk08wrczc]] | Stream UYgk08WrcZc — ทำนา 🧑🏻‍🌾 เพื่อแมวรัสเซีย 🐈‍⬛💥 |
+| `2026-12-06` | [[stream-7bmvdkj2os0]] | Stream 7BmVDKJ2os0 — เปิดตัว Project R.E.D. ลำดับที่ 3 ยอดพ่อครัว 🔪🔥 Watch Party - Tokusatsu - สัปดาห์ที่ 6 ธันวาคม 2026 |
 | `2026-12-04` | [[stream-xx8xcjnufyi]] | Stream xX8xcjNUFyI — ไปเรื่อย ไม่มีแผน Ver. พอเพียง ใน Petit Planet + อัพเดทใหม่ ท่าน Tsaritsa ใน Genshin 7.3 |
 | `2026-12-03` | [[stream-pno1mz_qd3i]] | Stream PNo1MZ_QD3I — ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง |
 | `2026-12-01` | [[stream-yjljrzr2ffy]] | Stream YJlJrzR2FfY — ไปเรื่อย ไม่มีแผน Ver. Nexon เปิดศึก Dynamis One, รีเซลโปเกม่อน, ดราม่า Kim Jihoon, ลอง Weiß Schwarz |

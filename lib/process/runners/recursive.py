@@ -598,7 +598,10 @@ def _format_chunk_excerpt(chunk: dict) -> str:
     if chunk.get("raw_text") or chunk.get("text"):
         return str(chunk.get("raw_text") or chunk.get("text"))
     items = chunk.get("items") or []
-    return "\n".join(f"({it.get('ts', '')}) {it.get('text', '')}" for it in items if it.get("text"))
+    return "\n".join(
+        f"({it.get('timestamp') or it.get('ts') or ''}) {it.get('text', '')}"
+        for it in items if it.get("text")
+    )
 
 
 def _log_exa_gate_event(
