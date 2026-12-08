@@ -13,15 +13,6 @@ _TONE_MARKS_RE = re.compile(r"[\u0E47-\u0E4E]")
 _PREFIX_RE = re.compile(r"^(?:ไอ้|อี|ตัว|คุณ|พี่|น้อง|to\s+)+", re.I)
 _SUFFIX_RE = re.compile(r"(?:เนี่ย|อ่ะ|วะ|เลย|ป่าว|ป่ะ|สิ|นะ|ครับ|ค่ะ|ๆ)+$")
 
-_NON_ESSENTIAL_WORDS = frozenset({
-    "มะเร็ง", "คดลอก", "คัดลอก", "เด็ก", "เดก", "คอร์ด", "เทรดมาร์ค",
-    "คอลแลปส์", "แคอลแลปส์", "นัรีเซล", "รีเซล", "พีอเดอร์", "พรีออเดอร์",
-    "คบอร์ด", "การ์ด", "แปง", "แปลง", "เยด", "เหยด", "เชี่ย", "เครื่องปลูก",
-    "อาคันตุกะ", "อคังตุกะ", "อคาตุกะ", "อาคตุกะ", "ไซิ่ง", "aposis",
-    "vto", "project", "transformers", "ทฟอรเมอร์", "bandai", "บันได",
-    "doubo", "ab case",
-})
-
 
 def normalize_gate_token(word: str) -> str:
     """Strip conversational Thai prefixes, particles, and outer punctuation."""
@@ -56,16 +47,14 @@ def _is_short_thai_fragment(norm: str) -> bool:
 
 
 def is_non_essential_unknown(word: str, glossary: Optional[dict] = None) -> bool:
-    """Return True if unknown token is non-essential noise, common word, or already known."""
+    """Return True if unknown token is structural ASR noise, stopword, or already in glossary."""
     raw = str(word or "").strip()
     norm = normalize_gate_token(raw)
     if not norm:
         return True
-    low_raw, low_norm = raw.lower(), norm.lower()
-    if low_raw in _NON_ESSENTIAL_WORDS or low_norm in _NON_ESSENTIAL_WORDS:
-        return True
     if _is_entity_stopword(norm) or _is_multi_word_thai_clause(raw, norm) or _is_short_thai_fragment(norm):
         return True
+    low_raw, low_norm = raw.lower(), norm.lower()
     if glossary and (low_raw in glossary or low_norm in glossary or raw in glossary or norm in glossary):
         return True
     return False

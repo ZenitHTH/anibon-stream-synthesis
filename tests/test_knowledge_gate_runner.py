@@ -223,18 +223,16 @@ def test_gate_filter_drops_non_essential_and_keeps_real_entities():
     from process.knowledge.gate_filter import filter_gate_unknowns, find_fuzzy_cached_entry
 
     raw = [
-        {"word": "มะเร็ง"},
-        {"word": "เทรดมาร์ค"},
         {"word": "ลาอ"},
-        {"word": "Projectเนี่ย"},
         {"word": "แปงเร็วก็แตกเรอีโน"},
-        {"word": "อคังตุกะ"},
+        {"word": "บั๊ก"},
+        {"word": "already"},
         {"word": "เมชียกาเละ"},
         {"word": "Godave"},
     ]
     kept, dropped = filter_gate_unknowns(raw, glossary={"already": {}})
     assert [x["word"] for x in kept] == ["เมชียกาเละ", "Godave"]
-    assert len(dropped) == 6
+    assert len(dropped) == 4
 
     cache = {"เมชียกาเละ": {"item": {"word": "เมชียกาเละ", "meaning": "Mesiaga-Lade"}, "snippet": "- Mesiaga-Lade"}}
     assert find_fuzzy_cached_entry("เมเชียกาเลเดะ", cache) is not None
@@ -245,7 +243,7 @@ def test_resolve_and_retry_unknowns_bypasses_non_essential_without_exa(tmp_path:
     ws.mkdir()
     t1 = {
         "status": "rejected_unknown",
-        "unknown_words": [{"word": "มะเร็ง", "quote": "แต่มะเร็ง"}, {"word": "Projectเนี่ย", "quote": "Projectเนี่ย"}],
+        "unknown_words": [{"word": "ลาอ", "quote": "ลาอ"}, {"word": "แปงเร็วก็แตกเรอีโน", "quote": "แปงเร็วก็แตกเรอีโน"}],
         "timestamps": ["01:55:19 - [Talk] เล่าทฤษฎีการต่อสู้ของ Mesiaga-Lade"],
     }
 

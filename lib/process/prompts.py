@@ -210,33 +210,14 @@ def build_candidate_weights_block(signal: Optional[dict]) -> str:
 
 
 _SOURCE_STEM_TO_DOMAINS: Dict[str, Set[str]] = {
-    "chaos_zero_nightmare": {"czn"},
-    "blue_archive": {"bluearchive"},
-    "limbus_company": {"limbus"},
-    "heaven_burns_red": {"hbr", "heaven_burns_red"},
     "fate_grand_order": {"fgo", "typemoon"},
     "fgo-knowledge": {"fgo", "typemoon"},
-    "honkai_star_rail": {"hsr"},
-    "zenless_zone_zero": {"zzz"},
-    "genshin_impact": {"genshin"},
-    "wuthering_waves": {"wuwa"},
-    "arknights": {"arknights"},
-    "arknights_endfield": {"endfield", "arknights"},
-    "honkai_impact_3": {"hi3"},
-    "honkai_impact_3_part2": {"hi3"},
-    "phantom_blade_zero": {"pbz"},
-    "tokusatsu_project_red": {"tokusatsu"},
     "yu_gi_oh": {"yugioh"},
     "ygo_cards": {"yugioh"},
     "pokemon_names": {"pokemon"},
     "pokemon_pokopia": {"pokemon"},
     "pokemon_pvp": {"pokemon"},
     "pokemon_radical_red": {"pokemon"},
-    "burn_nor_blaze": {"burn_nor_blaze"},
-    "petit_planet": {"petit_planet"},
-    "mindseye": {"mindseye"},
-    "valor_mortis": {"valor_mortis"},
-    "the_game_awards_2026": {"tga"},
 }
 
 _DB_SOURCE_TO_DOMAINS: Dict[str, Set[str]] = {
