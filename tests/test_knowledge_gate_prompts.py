@@ -38,6 +38,8 @@ def test_followup_formatting_multiple_items_and_empty_snippets():
 def test_closed_world_gate_rule_avoids_ok_collapse_and_requires_do_not_guess():
     assert 'Default to status="ok"' not in CLOSED_WORLD_GATE_RULE
     assert "Default to status='ok'" not in CLOSED_WORLD_GATE_RULE
+    assert 'set status="ok"' not in CLOSED_WORLD_GATE_RULE
+    assert "well-known global brands" not in CLOSED_WORLD_GATE_RULE
     assert "your own reliable knowledge" not in CLOSED_WORLD_GATE_RULE
     assert "DO NOT guess" in CLOSED_WORLD_GATE_RULE
     assert "headline" in CLOSED_WORLD_GATE_RULE.lower()

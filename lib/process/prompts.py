@@ -951,12 +951,11 @@ Rules:
 
 CLOSED_WORLD_GATE_RULE = (
     "CLOSED-WORLD KNOWLEDGE GATE (HEADLINE-BLOCKING RECALL):\n"
-    "- Known entities are ONLY those listed in GLOSSARY / WORLD_IDENTITY, well-known global brands/franchises, or standard Thai/English words & loanwords.\n"
+    "- Known entities are ONLY those listed in GLOSSARY / WORLD_IDENTITY or standard common Thai/English words.\n"
     "- Coherence check: verify all entities and events in the chunk fit together as one logical topic/game world (unless the speaker clearly pivots topics).\n"
-    "- HEADLINE-BLOCKING SHIFTS ONLY: When a chunk requires a new timestamp (`is_continuation=false` or `GAP PREDICATE`) and a core proper noun, title, character, or toy name needed as the headline subject is NOT in GLOSSARY / WORLD_IDENTITY, DO NOT guess — MUST set status=\"rejected_unknown\", timestamps=[], and list 1-2 core unknown entity token(s) verbatim in unknown_words.\n"
-    "- If `is_continuation=true` (0 timestamps needed) or an accurate headline can already be written from GLOSSARY / WORLD_IDENTITY without guessing, set status=\"ok\".\n"
-    "- Skip common Thai slang/particles, short <=3-char fragments, common loanwords/ASR typos of known words, and multi-word Thai clauses (unknown_words must be single entity tokens only).\n"
-    "- ASR SPELLING DRIFT: Treat minor Thai vowel/consonant ASR drift of an entity ALREADY in GLOSSARY, WORLD_IDENTITY, or Previous Context as that known entity — do NOT re-reject it."
+    "- HEADLINE-BLOCKING: If a core topic, new shift (`is_continuation=false` or `GAP PREDICATE`), character, card, toy, or game term NOT in GLOSSARY / WORLD_IDENTITY appears, DO NOT guess — set status=\"rejected_unknown\", timestamps=[], and list the unknown word(s) verbatim in unknown_words (single entity tokens only, NEVER multi-word Thai clauses).\n"
+    "- ASR SPELLING DRIFT: Treat minor Thai vowel/consonant ASR drift of an entity ALREADY in GLOSSARY, WORLD_IDENTITY, or Previous Context as that known entity.\n"
+    "- Do NOT reject solely on normal Thai/English filler or particles."
 )
 
 
