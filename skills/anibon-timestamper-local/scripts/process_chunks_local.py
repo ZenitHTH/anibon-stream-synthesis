@@ -203,6 +203,8 @@ def build_argument_parser() -> argparse.ArgumentParser:
     ap.add_argument("--no-enrich", dest="enrich", action="store_false", help="Skip pre-chunk enrichment prep stage")
     ap.add_argument("--no-lyrics-search", action="store_true", help="Skip LM-gated lyrics search on unresolved stem_rms anchors")
     ap.add_argument("--knowledge-gate", action="store_true", help="Enable closed-world knowledge gate with batched Exa search and knowledge_gate_log.jsonl")
+    ap.add_argument("--strict-unknown-gate", action="store_true", help="Enable strict unknown-entity gating in recursive mode without Exa search")
+    ap.add_argument("--lock-topic", action="store_true", help="Anchor stream topic from video title during signal detection and recompute signals.json")
     ap.add_argument("--api-key", default=os.environ.get("TOKENME_API_KEY") or os.environ.get("LM_API_KEY"))
     return ap
 
@@ -288,10 +290,10 @@ def _discover_workspace_chunks(workspace: Path) -> List[Path]:
         sys.exit(1)
 
 
-def _load_or_detect_signals(workspace: Path) -> dict:
+def _load_or_detect_signals(workspace: Path, lock_topic: bool = False) -> dict:
     """Load existing workspace signals or trigger fresh detection and persist signals.json."""
     signals_file = workspace / "signals.json"
-    if signals_file.exists():
+    if not lock_topic and signals_file.exists():
         try:
             with open(signals_file, encoding="utf-8") as f:
                 data = json.load(f)
@@ -300,7 +302,7 @@ def _load_or_detect_signals(workspace: Path) -> dict:
         except Exception:
             pass
     log_info("signals", "detecting domain signals across chunks")
-    signals = detect_signals_for_chunks(workspace)
+    signals = detect_signals_for_chunks(workspace, lock_topic=lock_topic)
     if signals:
         signals_file.write_text(json.dumps(signals, ensure_ascii=False, indent=2), encoding="utf-8")
     return signals
@@ -375,6 +377,12 @@ def _print_run_header(args: argparse.Namespace, model: str, total_chunks: int) -
     log_kv("init", "total_chunks", total_chunks)
 
 
+def _warn_group_gate_flags(args: argparse.Namespace) -> None:
+    """Warn when recursive-only knowledge-gate flags are used with --mode group."""
+    if getattr(args, "knowledge_gate", False) or getattr(args, "strict_unknown_gate", False):
+        log_warn("gate", "--knowledge-gate / --strict-unknown-gate only run in --mode recursive; ignored in --mode group")
+
+
 def _dispatch_pipeline_mode(
     args: argparse.Namespace,
     workspace: Path,
@@ -395,6 +403,7 @@ def _dispatch_pipeline_mode(
             block_size=args.block_size, world_identity_dir=world_identity_dir, args=args, glossary=glossary,
         )
     else:
+        _warn_group_gate_flags(args)
         run_group_mode(
             workspace=workspace, chunk_files=chunk_files, endpoint=args.endpoint, model=model,
             lang=args.lang, max_tokens=args.max_tokens, temperature=args.temperature,
@@ -490,7 +499,7 @@ def _run_active_pipeline(ctx: _PipelineContext) -> None:
         mappings, _, clean_enabled = _prepare_transcript_mappings(ctx.workspace)
         if clean_enabled:
             clean_workspace_chunks(ctx.workspace)
-        signals_map = _load_or_detect_signals(ctx.workspace)
+        signals_map = _load_or_detect_signals(ctx.workspace, getattr(ctx.args, "lock_topic", False))
         glossary = _load_or_discover_glossary(
             ctx.workspace, signals_map, ctx.world_identity_dir, ctx.args.no_knowledge_reader
         )

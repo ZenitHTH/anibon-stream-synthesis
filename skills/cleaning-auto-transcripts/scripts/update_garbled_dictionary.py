@@ -109,7 +109,12 @@ _EXACT_BLOCKED_PATTERNS = {
     "where we meet",
     "where meet",
     "wherein meet",
+    "อคังตุกะ",
+    "อคาตุกะ",
+    "อาคตุกะ",
+    "อาคันตุกะ",
 }
+_PARTICLE_POLLUTION_TOKENS = ("งั้นเหรอ", "งั้นหรอ")
 
 
 def _starts_thai_combining_mark(text: str) -> bool:
@@ -122,6 +127,8 @@ def _starts_thai_combining_mark(text: str) -> bool:
 _NON_THAI_CHAR_RE = re.compile(r"[A-Za-z\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]")
 _THAI_LETTER_RE = re.compile(r"[\u0E00-\u0E7F]")
 _ASCII_LETTER_RE = re.compile(r"[A-Za-z]")
+_ASCII_ALNUM_RE = re.compile(r"[A-Za-z0-9]")
+_REGEX_META_RE = re.compile(r"\\b|\\B|\\d|\\w|\\s|[\[\]()^$?*+{|]")
 
 
 def _destroys_intact_ascii_word(pattern: str, target: str) -> bool:
@@ -136,26 +143,72 @@ def _destroys_intact_ascii_word(pattern: str, target: str) -> bool:
     )
 
 
+def _has_embedded_canonical(
+    target: str,
+    p_clean: str,
+    canonical_keys: set[str] | frozenset[str] | None,
+) -> bool:
+    """Return True when pattern glues an unrelated canonical key to adjacent letters."""
+    if not canonical_keys:
+        return False
+    p_low, t_low = p_clean.lower(), target.strip().lower()
+    for ck in canonical_keys:
+        if (len(ck) >= 6 or " " in ck) and ck in p_low and ck not in t_low:
+            if re.search(rf"[a-z\u0e00-\u0e7f]{re.escape(ck)}|{re.escape(ck)}[a-z\u0e00-\u0e7f]", p_low):
+                return True
+    return False
+
+
+def _is_unsafe_mixed_or_short(p_clean: str) -> tuple[bool, str]:
+    """Reject combining-mark starts, short ASCII, and single-ASCII mixed fragments."""
+    if _starts_thai_combining_mark(p_clean):
+        return True, f"combining-mark prefix '{p_clean}'"
+    if _REGEX_META_RE.search(p_clean):
+        return False, ""
+    if p_clean.isascii() and len(p_clean) < 5:
+        return True, f"pure-ASCII pattern '{p_clean}' is shorter than 5 chars"
+    if not p_clean.isascii() and _ASCII_ALNUM_RE.search(p_clean):
+        if len(p_clean) < 4 or len(_NON_THAI_CHAR_RE.findall(p_clean)) < 2:
+            return True, f"mixed pattern '{p_clean}' lacks >= 4 chars and >= 2 non-Thai chars"
+    elif not p_clean.isascii() and len(p_clean) < 4:
+        return True, f"non-ASCII pattern '{p_clean}' shorter than 4 chars"
+    return False, ""
+
+
 def _is_strict_import_blocked(
     target: str,
     p_clean: str,
     canonical_keys: set[str] | frozenset[str] | None,
 ) -> tuple[bool, str]:
     """Enforce stricter auto-import guards against mixed single-letter and pre-corrupted tokens."""
-    p_lower, t_lower = p_clean.lower(), target.strip().lower()
+    t_lower = target.strip().lower()
     if _THAI_LETTER_RE.search(target) and _ASCII_LETTER_RE.search(target):
         if not canonical_keys or t_lower not in canonical_keys:
             return True, f"unverified mixed Thai+Latin target '{target}'"
     if _destroys_intact_ascii_word(p_clean, target):
         return True, f"pattern '{p_clean}' drops intact ASCII word in '{target}'"
-    if not p_clean.isascii() and (len(p_clean) < 4 or len(_NON_THAI_CHAR_RE.findall(p_clean)) < 2):
-        return True, f"mixed pattern '{p_clean}' lacks >= 4 chars and >= 2 non-Thai chars"
-    if canonical_keys:
-        for ck in canonical_keys:
-            if (len(ck) >= 6 or " " in ck) and ck in p_lower and ck not in t_lower:
-                if re.search(rf"[a-z\u0e00-\u0e7f]{re.escape(ck)}|{re.escape(ck)}[a-z\u0e00-\u0e7f]", p_lower):
-                    return True, f"pre-corrupted compound embeds canonical '{ck}'"
     return False, ""
+
+
+def _matches_blocked_substring(target: str, p_lower: str) -> tuple[bool, str]:
+    """Check protected game/brand substrings."""
+    for bs in _BLOCKED_SUBSTRINGS:
+        if bs.lower() in p_lower and bs.lower() not in target.lower():
+            return True, f"contains protected game/brand name '{bs}'"
+    return False, ""
+
+
+def _matches_basic_block(target: str, pattern: str) -> tuple[bool, str]:
+    """Check blocked exact phrases, target substrings, and particle pollution."""
+    p_clean = pattern.strip()
+    p_lower = p_clean.lower()
+    if p_lower in _EXACT_BLOCKED_PATTERNS or (
+        p_lower in target.lower() and len(p_lower) < len(target.strip())
+    ):
+        return True, "blocked common phrase or target substring"
+    if any(tok in p_clean and tok not in target for tok in _PARTICLE_POLLUTION_TOKENS):
+        return True, f"particle-polluted compound '{pattern}'"
+    return _is_unsafe_mixed_or_short(p_clean)
 
 
 def is_blocked_pattern(
@@ -167,62 +220,80 @@ def is_blocked_pattern(
     """Check if a pattern is unsafe, too short, inverted canonical, or a real brand."""
     p_clean = pattern.strip()
     p_lower = p_clean.lower()
-    if p_lower in _EXACT_BLOCKED_PATTERNS:
-        return True, "matches blocked common phrase / false positive"
-    if p_lower in target.lower() and len(p_lower) < len(target.strip()):
-        return True, f"pattern '{pattern}' is a substring of target '{target}'"
-    if p_clean.isascii() and len(p_clean) < 5:
-        return True, f"pure-ASCII pattern '{pattern}' is shorter than 5 chars"
-    if _starts_thai_combining_mark(p_clean) and len(p_clean) < 4:
-        return True, f"combining-mark prefix '{pattern}' shorter than 4 chars"
-    if not p_clean.isascii() and len(p_clean) < 3 and "\\b" not in p_clean:
-        return True, f"mixed/non-ASCII pattern '{pattern}' shorter than 3 chars"
+    basic_bad, basic_reason = _matches_basic_block(target, p_clean)
+    if basic_bad:
+        return True, basic_reason
+    if _has_embedded_canonical(target, p_clean, canonical_keys):
+        return True, f"pre-corrupted compound embeds canonical in '{p_clean}'"
     if canonical_keys and p_lower in canonical_keys and target.strip().lower() not in canonical_keys:
         return True, f"pattern '{pattern}' is already a canonical key (inverted rule)"
     if strict_import:
         strict_bad, strict_reason = _is_strict_import_blocked(target, p_clean, canonical_keys)
         if strict_bad:
             return True, strict_reason
-    for bs in _BLOCKED_SUBSTRINGS:
-        if bs.lower() in p_lower and bs.lower() not in target.lower():
-            return True, f"contains protected game/brand name '{bs}'"
-    return False, ""
+    return _matches_blocked_substring(target, p_lower)
+
+
+def _merge_case_variant_targets(mappings: dict[str, list[str]]) -> dict[str, list[str]]:
+    """Merge case-variant target keys while dropping combining-mark-initial keys."""
+    grouped: dict[str, list[str]] = {}
+    for target in mappings:
+        t_clean = target.strip()
+        if t_clean and not _starts_thai_combining_mark(t_clean):
+            grouped.setdefault(t_clean.lower(), []).append(target)
+    merged: dict[str, list[str]] = {}
+    for keys in grouped.values():
+        best = max(keys, key=lambda k: (sum(c.isupper() for c in k), len(mappings[k]), k))
+        seen: set[str] = set()
+        merged[best] = []
+        for k in keys:
+            for p in mappings[k]:
+                p_clean = p.strip()
+                if p_clean and p_clean.lower() not in seen:
+                    seen.add(p_clean.lower())
+                    merged[best].append(p_clean)
+    return merged
+
+
+def _drop_ambiguous_duplicates(mappings: dict[str, list[str]]) -> dict[str, list[str]]:
+    """Drop patterns appearing under multiple distinct targets and sort remaining rules."""
+    pat_targets: dict[str, set[str]] = {}
+    for target, pats in mappings.items():
+        for p in pats:
+            pat_targets.setdefault(p.lower(), set()).add(target)
+    result: dict[str, list[str]] = {}
+    for target in sorted(mappings.keys(), key=lambda s: s.lower()):
+        kept = [p for p in mappings[target] if len(pat_targets[p.lower()]) == 1]
+        if kept:
+            kept.sort(key=len, reverse=True)
+            result[target] = kept
+    return result
 
 
 def validate_and_sort_mappings(mappings: dict[str, list[str]]) -> dict[str, list[str]]:
     """Validate all regex patterns, filter false-positives, and sort canonical words & patterns."""
+    merged = _merge_case_variant_targets(mappings)
+    canon = {k.lower().strip() for k in merged}
     clean_mappings: dict[str, list[str]] = {}
-
-    for target in sorted(mappings.keys(), key=lambda s: s.lower()):
-        patterns = mappings[target]
+    for target in sorted(merged.keys(), key=lambda s: s.lower()):
         valid_patterns = []
-        for p in patterns:
-            p_clean = p.strip()
-            if not p_clean:
-                continue
-
-            blocked, reason = is_blocked_pattern(target, p_clean)
+        for p_clean in merged[target]:
+            blocked, reason = is_blocked_pattern(target, p_clean, canonical_keys=canon)
             if blocked:
                 print(f"[!] Blocked bad pattern for '{target}': '{p_clean}' ({reason}) - Skipping", file=sys.stderr)
                 continue
-
             try:
                 re.compile(p_clean, re.IGNORECASE)
-                if p_clean not in valid_patterns:
-                    valid_patterns.append(p_clean)
+                valid_patterns.append(p_clean)
             except re.error as err:
                 print(f"[!] Invalid regex pattern for '{target}': '{p_clean}' ({err}) - Skipping", file=sys.stderr)
-
         if valid_patterns:
-            # Sort patterns by length descending (more specific patterns first)
-            valid_patterns.sort(key=lambda s: len(s), reverse=True)
             clean_mappings[target] = valid_patterns
-
-    return clean_mappings
-
+    return _drop_ambiguous_duplicates(clean_mappings)
 
 
-def save_dictionary(mappings: dict[str, list[str]], description: str = "") -> None:
+
+def save_dictionary(mappings: dict[str, list[str]], description: str = "") -> dict[str, list[str]]:
     """Save sorted & validated dictionary to all target files atomically."""
     clean_mappings = validate_and_sort_mappings(mappings)
     total_patterns = sum(len(pats) for pats in clean_mappings.values())
@@ -242,6 +313,7 @@ def save_dictionary(mappings: dict[str, list[str]], description: str = "") -> No
         temp_path.write_text(formatted_json, encoding="utf-8")
         temp_path.replace(target_path)
         print(f"[+] Synchronized {target_path} ({len(clean_mappings)} words, {total_patterns} patterns)")
+    return clean_mappings
 
 
 def add_patterns(
@@ -388,7 +460,7 @@ def main():
             print(f"[+] Wrote consolidated notes to {out_notes}")
 
     if args.sync_only or modified or not any([args.add, args.from_notes, args.from_raw_dir]):
-        save_dictionary(mappings, description)
+        mappings = save_dictionary(mappings, description)
 
     final_patterns = sum(len(pats) for pats in mappings.values())
     print(f"[*] Completed! Master dictionary now has {len(mappings)} canonical words, {final_patterns} patterns.")

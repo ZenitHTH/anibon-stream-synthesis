@@ -13,7 +13,7 @@ import sys
 import time
 import urllib.error
 from pathlib import Path
-from typing import Any, Callable, Dict, List, Optional, Tuple
+from typing import Any, Callable, Dict, List, Optional, Tuple, Union
 from urllib.parse import urlparse
 
 from process.assembly import finalize_and_assemble_timestamps
@@ -706,7 +706,7 @@ def _resolve_with_exa_cache(
 
 def _resolve_franken_via_whisper(
     franken_items: List[Dict[str, Any]], chunk: Optional[dict], workspace: Path,
-    glossary: Optional[dict], whisper_endpoint: Optional[str],
+    glossary: Optional[dict], whisper_endpoint: Optional[Union[str, "_LazyWhisperEndpoint"]],
     whisper_transcribe_fn: Optional[Callable],
 ) -> List[Dict[str, str]]:
     """Attempt local Whisper resolution for mixed-script Franken-tokens when audio/server exist."""
@@ -714,11 +714,14 @@ def _resolve_franken_via_whisper(
         return []
     if not (whisper_endpoint or os.environ.get("WHISPER_ENDPOINT") or whisper_transcribe_fn):
         return []
+    endpoint = whisper_endpoint.get() if (whisper_transcribe_fn is None and hasattr(whisper_endpoint, "get")) else whisper_endpoint
+    if not (endpoint or os.environ.get("WHISPER_ENDPOINT") or whisper_transcribe_fn):
+        return []
     from process.knowledge.whisper_bridge import try_resolve_unknowns_via_whisper
 
     resolved, _ = try_resolve_unknowns_via_whisper(
         franken_items, chunk, workspace, glossary or {},
-        server_endpoint=whisper_endpoint, transcribe_fn=whisper_transcribe_fn,
+        server_endpoint=endpoint, transcribe_fn=whisper_transcribe_fn,
     )
     return resolved
 
@@ -786,9 +789,9 @@ def _resolve_essential_unknowns(
         return (resolver_fn(unknowns, chunk_idx) or []), {}, [], []
     if exa_enabled:
         return _resolve_with_exa_cache(unknowns, t1_res, workspace, chunk_idx, transcript_excerpt, exa_cache)
+    _record_pending_unknowns(workspace, chunk_idx, unknowns)
+    _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "pending", "t1": t1_res})
     if not has_whisper_hits:
-        _record_pending_unknowns(workspace, chunk_idx, unknowns)
-        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "pending", "t1": t1_res})
         return None, {}, [], []
     return [], {}, [], []
 
@@ -1103,21 +1106,46 @@ def _save_recursive_completion_state(
     })
 
 
+class _LazyWhisperEndpoint:
+    """Lazy WhisperServerSession provider booted on first Franken-token resolution."""
+
+    def __init__(self, stack: contextlib.ExitStack, workspace: Path, model_bin: str) -> None:
+        self._stack = stack
+        self._workspace = workspace
+        self._model_bin = model_bin
+        self._resolved = False
+        self._endpoint: Optional[str] = None
+
+    def get(self) -> Optional[str]:
+        """Boot and cache WhisperServerSession inside stack on first lookup."""
+        if self._resolved:
+            return self._endpoint
+        from process.whisper_dispatcher import HardwareProfile
+        from process.whisper_server import WhisperServerSession, build_whisper_initial_prompt
+
+        self._resolved = True
+        self._endpoint = self._stack.enter_context(
+            WhisperServerSession(
+                self._model_bin,
+                hardware=HardwareProfile(),
+                prompt_bias=build_whisper_initial_prompt(self._workspace),
+            )
+        )
+        return self._endpoint
+
+
 def _init_gate_whisper_endpoint(
     stack: contextlib.ExitStack, workspace: Path, args: Optional[argparse.Namespace]
-) -> Optional[str]:
-    """Open a shared WhisperServerSession for knowledge-gate fallback when local audio & model exist."""
+) -> Optional[Union[str, _LazyWhisperEndpoint]]:
+    """Return env endpoint or lazy WhisperServerSession provider when local audio & model exist."""
     if env_ep := os.environ.get("WHISPER_ENDPOINT"):
         return env_ep
     if not (getattr(args, "strict_unknown_gate", False) or getattr(args, "knowledge_gate", False)):
         return None
     from process.whisper_dispatcher import _resolve_local_audio_source, find_whisper_model
-    from process.whisper_server import WhisperServerSession, build_whisper_initial_prompt
 
     model_bin = find_whisper_model() if _resolve_local_audio_source(str(workspace)) else None
-    if not model_bin:
-        return None
-    return stack.enter_context(WhisperServerSession(model_bin, prompt_bias=build_whisper_initial_prompt(workspace)))
+    return _LazyWhisperEndpoint(stack, workspace, model_bin) if model_bin else None
 
 
 def run_recursive_mode(

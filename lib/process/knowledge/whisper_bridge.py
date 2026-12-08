@@ -8,7 +8,12 @@ import tempfile
 from typing import Any, Callable, Dict, Iterable, List, Optional, Tuple
 
 from process.knowledge.gate_filter import is_franken_token
-from process.whisper_dispatcher import _resolve_local_audio_source, parse_time_str, slice_audio
+from process.whisper_dispatcher import (
+    _resolve_local_audio_source,
+    load_cached_offset,
+    parse_time_str,
+    slice_audio,
+)
 from process.whisper_phonetic import normalize_phonetic_thai, sliding_phonetic_match
 from process.whisper_server import build_whisper_initial_prompt, query_whisper_server_http
 
@@ -31,12 +36,13 @@ def _find_unknown_timestamp_sec(item: Dict[str, Any], chunk: dict) -> Optional[i
 
 
 def _transcribe_audio_window(workspace: Path, sec: int, server_endpoint: str) -> str:
-    """Slice [sec-4, sec+4] from local workspace audio and query whisper-server."""
+    """Slice [sec-4, sec+4] (offset-aligned) from local audio and query whisper-server."""
     audio_path = _resolve_local_audio_source(str(workspace))
     if not audio_path:
         return ""
-    start_sec = max(0, sec - 4)
-    duration = max(1, sec + 4 - start_sec)
+    aligned_sec = int(sec + (load_cached_offset(workspace) or 0.0))
+    start_sec = max(0, aligned_sec - 4)
+    duration = max(1, aligned_sec + 4 - start_sec)
     fd, tmp_wav = tempfile.mkstemp(suffix=".wav")
     os.close(fd)
     try:

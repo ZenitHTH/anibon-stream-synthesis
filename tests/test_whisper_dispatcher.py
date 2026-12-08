@@ -42,6 +42,18 @@ def test_cached_offset_roundtrip_preserves_existing_state(tmp_path: Path):
     assert saved["audio_offset_sec"] == 42.5
 
 
+def test_save_state_preserves_cached_audio_offset(tmp_path: Path):
+    from chunk.state import load_state, save_state
+
+    save_cached_offset(tmp_path, 42.5)
+    save_state(tmp_path, {"phase": "recursive_loop"})
+
+    saved = load_state(tmp_path)
+    assert saved["phase"] == "recursive_loop"
+    assert saved["audio_offset_sec"] == 42.5
+    assert load_cached_offset(tmp_path) == 42.5
+
+
 def test_resolve_local_audio_source_prefers_audio_opus_and_m4a_over_video(tmp_path: Path):
     (tmp_path / "video_720p.mp4").write_bytes(b"mp4")
     (tmp_path / "audio.m4a").write_bytes(b"m4a")

@@ -1,5 +1,7 @@
 """Knowledge file and trigger-word updater for unknown-word resolution."""
 
+from __future__ import annotations
+
 from dataclasses import dataclass
 import json
 from pathlib import Path

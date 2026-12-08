@@ -90,6 +90,17 @@ class TestCleanerV2(unittest.TestCase):
         self.assertNotIn("Nintendo Direct", cleaned)
         self.assertEqual(count, 0)
 
+    def test_boundary_rules_for_thai_ascii_and_mixed_literals(self):
+        from common.cleaner import compile_mapping_entries
+
+        self.assertEqual(clean_text("ของเซนฟุ ในDiscord"), "ของเซโนลู (Xenolhu) ในDiscord")
+        ascii_short = compile_mapping_entries([{"correct": "2XKO", "patterns": ["2SKO"]}])
+        self.assertEqual(clean_text("เล่น2SKO", ascii_short), "เล่น 2XKO")
+        self.assertEqual(clean_text("12SKO99", ascii_short), "12SKO99")
+        mixed = compile_mapping_entries([{"correct": "Super Chat", "patterns": ["superช"]}])
+        self.assertEqual(clean_text("เทกะsuperชฟช", mixed), "เทกะsuperชฟช")
+        self.assertEqual(clean_text("เทกะsuperชฟช"), "เทกะsuperชฟช")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -6,7 +6,13 @@ from pathlib import Path
 
 from common.lmstudio import CHUNK_GATE_JSON_SCHEMA
 from process.knowledge.updater import KnowledgeUpdate
-from process.runners.recursive import _execute_and_persist_chunk, _format_chunk_excerpt, resolve_and_retry_unknowns
+from process.runners.recursive import (
+    _execute_and_persist_chunk,
+    _format_chunk_excerpt,
+    _resolve_essential_unknowns,
+    resolve_and_retry_unknowns,
+    run_recursive_mode,
+)
 
 
 def test_resolve_and_retry_unknowns_runs_turn2_and_updates_knowledge(tmp_path: Path, monkeypatch):
@@ -399,6 +405,163 @@ def test_whisper_bridge_slices_and_queries_http_server(tmp_path: Path, monkeypat
     assert "TegaSword" in calls["query"][1]
     assert resolved == [{"word": "เทกะSuper Chatฟช", "meaning": "TegaSword (เทกะซอร์ด)"}]
     assert rem == []
+
+
+def test_resolve_essential_unknowns_records_pending_even_with_whisper_hits(tmp_path: Path):
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    unknowns = [{"word": "ชีชุน", "quote": "สกิลของชีชุน"}]
+    t1 = {"status": "rejected_unknown", "unknown_words": unknowns, "timestamps": []}
+
+    updates, meta, cached_items, cached_snippets = _resolve_essential_unknowns(
+        unknowns, t1, ws, "chunk_05", "", {}, None, exa_enabled=False, has_whisper_hits=True,
+    )
+    assert updates == []
+    assert (meta, cached_items, cached_snippets) == ({}, [], [])
+    pending = json.loads((ws / "pending_unknowns.json").read_text(encoding="utf-8"))
+    assert pending["chunk_05"] == unknowns
+    log_row = json.loads((ws / "knowledge_gate_log.jsonl").read_text(encoding="utf-8").splitlines()[0])
+    assert log_row["stage"] == "pending"
+
+
+def test_resolve_and_retry_unknowns_proceeds_to_turn2_with_whisper_and_records_pending(tmp_path: Path, monkeypatch):
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    (ws / "audio.opus").write_bytes(b"fake")
+    chunk = {"items": [{"timestamp": "00:09:41", "text": "เทกะSuper Chatฟช กับ ชีชุน"}]}
+    glossary = {"TegaSword": {"en": "TegaSword", "th": "เทกะซอร์ด"}}
+    t1 = {
+        "status": "rejected_unknown",
+        "unknown_words": [
+            {"word": "เทกะSuper Chatฟช", "quote": "00:09:41"},
+            {"word": "ชีชุน", "quote": "สกิลของชีชุน"},
+        ],
+        "timestamps": [],
+    }
+    captured = {}
+    monkeypatch.setattr(
+        "process.runners.recursive.call_local_messages",
+        lambda ep, m, msgs, **kw: (captured.setdefault("msgs", msgs) and '{"status": "ok", "unknown_words": [], "timestamps": ["00:09:41 - [Talk] TegaSword"]}'),
+    )
+    res = resolve_and_retry_unknowns(
+        "http://localhost:1234/v1/chat/completions", "gemma-4",
+        [{"role": "user", "content": "chunk"}], t1, ws, "chunk_05",
+        exa_enabled=False, glossary=glossary, chunk=chunk,
+        whisper_endpoint="http://127.0.0.1:8080/inference",
+        whisper_transcribe_fn=lambda w, sec, ep: "เทกะซอร์ด",
+    )
+    assert res["status"] == "ok"
+    assert "TegaSword (เทกะซอร์ด)" in captured["msgs"][-1]["content"]
+    pending = json.loads((ws / "pending_unknowns.json").read_text(encoding="utf-8"))
+    assert pending["chunk_05"] == [{"word": "ชีชุน", "quote": "สกิลของชีชุน"}]
+
+
+def _write_thai_chunk(chunks_dir: Path, idx: int, ts_start: str, ts_end: str) -> Path:
+    cp = chunks_dir / f"chunk_{idx:02d}.txt"
+    cp.write_text(
+        f"CHUNK {idx:02d} | {ts_start}–{ts_end} | cutoff={ts_end}\n"
+        f"({ts_start}) สวัสดีครับทุกคน วันนี้มาดูเรื่องนี้กันต่อเลยนะครับ\n",
+        encoding="utf-8",
+    )
+    return cp
+
+
+def _patch_recursive_whisper_env(monkeypatch, ws: Path, session_events: dict):
+    monkeypatch.delenv("WHISPER_ENDPOINT", raising=False)
+    monkeypatch.setattr("process.whisper_dispatcher._resolve_local_audio_source", lambda _ws: str(ws / "audio.opus"))
+    monkeypatch.setattr("process.whisper_dispatcher.find_whisper_model", lambda: "/fake/ggml-model.bin")
+    monkeypatch.setattr("process.whisper_dispatcher.HardwareProfile", lambda: "fake-hw")
+    monkeypatch.setattr("process.whisper_server.build_whisper_initial_prompt", lambda _ws: "TegaSword")
+    monkeypatch.setattr("process.runners.recursive._init_multimodal_grounding", lambda _ws, _args: (False, None, ws / "frames"))
+    monkeypatch.setattr("process.runners.recursive._init_webcam_source", lambda _ws, _args: None)
+    monkeypatch.setattr("process.runners.recursive.finalize_and_assemble_timestamps", lambda **kw: (ws / "out.md", []))
+
+    class FakeSession:
+        def __init__(self, model_bin, hardware=None, prompt_bias=""):
+            session_events["inits"].append((model_bin, hardware, prompt_bias))
+
+        def __enter__(self):
+            session_events["enters"] += 1
+            return "http://127.0.0.1:9999/inference"
+
+        def __exit__(self, exc_type, exc, tb):
+            session_events["exits"] += 1
+
+    monkeypatch.setattr("process.whisper_server.WhisperServerSession", FakeSession)
+
+
+def test_run_recursive_mode_skips_whisper_session_without_franken_token(tmp_path: Path, monkeypatch):
+    ws = tmp_path / "ws"
+    chunks_dir = ws / "chunks"
+    chunks_dir.mkdir(parents=True)
+    (ws / "audio.opus").write_bytes(b"fake")
+    c0 = _write_thai_chunk(chunks_dir, 0, "00:00:00", "00:01:00")
+    c1 = _write_thai_chunk(chunks_dir, 1, "00:01:00", "00:02:00")
+    events = {"inits": [], "enters": 0, "exits": 0}
+    _patch_recursive_whisper_env(monkeypatch, ws, events)
+    monkeypatch.setattr(
+        "process.runners.recursive.call_local_messages",
+        lambda *a, **kw: json.dumps({"status": "ok", "unknown_words": [], "timestamps": ["00:00:05 - [Talk] ok"]}),
+    )
+
+    run_recursive_mode(
+        ws, [c0, c1], "http://127.0.0.1:1234", "gemma-4", "th", 512, 0.1,
+        {}, None, True, None, True, 5,
+        args=argparse.Namespace(knowledge_gate=True, strict_unknown_gate=False),
+        glossary={"TegaSword": {"en": "TegaSword", "th": "เทกะซอร์ด"}},
+    )
+    assert events == {"inits": [], "enters": 0, "exits": 0}
+
+
+def test_run_recursive_mode_boots_whisper_session_lazily_once_and_closes(tmp_path: Path, monkeypatch):
+    ws = tmp_path / "ws"
+    chunks_dir = ws / "chunks"
+    chunks_dir.mkdir(parents=True)
+    (ws / "audio.opus").write_bytes(b"fake")
+    chunks = [
+        _write_thai_chunk(chunks_dir, 0, "00:00:00", "00:01:00"),
+        _write_thai_chunk(chunks_dir, 1, "00:01:00", "00:02:00"),
+        _write_thai_chunk(chunks_dir, 2, "00:02:00", "00:03:00"),
+    ]
+    events = {"inits": [], "enters": 0, "exits": 0}
+    _patch_recursive_whisper_env(monkeypatch, ws, events)
+
+    turn1_idx = {"n": 0}
+    enters_during_turn1 = []
+
+    def fake_call_local(endpoint, model, messages, **kw):
+        if len(messages) > 2:
+            return json.dumps({"status": "ok", "unknown_words": [], "timestamps": ["00:01:05 - [Talk] TegaSword"]})
+        enters_during_turn1.append(events["enters"])
+        idx = turn1_idx["n"]
+        turn1_idx["n"] += 1
+        if idx == 0:
+            return json.dumps({"status": "ok", "unknown_words": [], "timestamps": ["00:00:05 - [Talk] intro"]})
+        ts = "00:01:05" if idx == 1 else "00:02:05"
+        return json.dumps({
+            "status": "rejected_unknown",
+            "unknown_words": [{"word": "เทกะSuper Chatฟช", "quote": ts}],
+            "timestamps": [],
+        })
+
+    transcribe_eps = []
+    monkeypatch.setattr("process.runners.recursive.call_local_messages", fake_call_local)
+    monkeypatch.setattr(
+        "process.knowledge.whisper_bridge._transcribe_audio_window",
+        lambda _ws, _sec, ep: (transcribe_eps.append(ep) or "เทกะซอร์ด"),
+    )
+
+    run_recursive_mode(
+        ws, chunks, "http://127.0.0.1:1234", "gemma-4", "th", 512, 0.1,
+        {}, None, True, None, True, 5,
+        args=argparse.Namespace(knowledge_gate=True, strict_unknown_gate=False),
+        glossary={"TegaSword": {"en": "TegaSword", "th": "เทกะซอร์ด"}},
+    )
+    assert enters_during_turn1 == [0, 0, 1]
+    assert transcribe_eps == ["http://127.0.0.1:9999/inference", "http://127.0.0.1:9999/inference"]
+    assert events["inits"] == [("/fake/ggml-model.bin", "fake-hw", "TegaSword")]
+    assert events["enters"] == 1
+    assert events["exits"] == 1
 
 
 

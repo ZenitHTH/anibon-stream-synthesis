@@ -16,16 +16,20 @@ from common.resources import resource_path
 _REGEX_META_RE = re.compile(r"\\b|\\B|\\d|\\w|\\s|[\[\]()^$?*+{|]")
 _THAI_RE = re.compile(r"[\u0E00-\u0E7F]")
 _ASCII_ALNUM_RE = re.compile(r"[A-Za-z0-9]")
+_ASCII_BOUNDARY_CHARS = r"A-Za-z0-9"
 _BOUNDARY_CHARS = r"A-Za-z0-9\u0E00-\u0E7F"
 _SPEAKER_SCRUB_RE = re.compile(r"(?:ปู่บอท|ลุงบอท|ปู่โบต)")
 _CACHE: dict[Path, list[tuple[re.Pattern, str]]] = {}
 _MAPPINGS_CACHE: dict[tuple, list[tuple[re.Pattern, str]]] = {}
 
 
-def _needs_boundary(pat: str) -> bool:
-    """Return True when a plain pattern is short or mixes Thai and ASCII."""
-    has_mixed = bool(_THAI_RE.search(pat) and _ASCII_ALNUM_RE.search(pat))
-    return has_mixed or len(pat) <= 6
+def _boundary_chars(pat: str) -> str | None:
+    """Return lookaround character class for plain literals, or None if unbounded."""
+    if not _ASCII_ALNUM_RE.search(pat):
+        return None
+    if _THAI_RE.search(pat):
+        return _BOUNDARY_CHARS
+    return _ASCII_BOUNDARY_CHARS if len(pat) <= 6 else None
 
 
 def compile_pattern(pat: str, flags: int = re.IGNORECASE) -> re.Pattern:
@@ -33,8 +37,9 @@ def compile_pattern(pat: str, flags: int = re.IGNORECASE) -> re.Pattern:
     if _REGEX_META_RE.search(pat):
         return re.compile(pat, flags)
     expr = re.escape(pat)
-    if _needs_boundary(pat):
-        expr = f"(?<![{_BOUNDARY_CHARS}]){expr}(?![{_BOUNDARY_CHARS}])"
+    chars = _boundary_chars(pat)
+    if chars:
+        expr = f"(?<![{chars}]){expr}(?![{chars}])"
     return re.compile(expr, flags)
 
 
