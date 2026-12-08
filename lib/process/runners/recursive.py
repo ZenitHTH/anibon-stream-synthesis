@@ -5,7 +5,9 @@ anibon.runners.recursive — Dynamic rolling summary topic state-machine runner.
 from __future__ import annotations
 
 import argparse
+import contextlib
 import json
+import os
 import re
 import sys
 import time
@@ -702,64 +704,148 @@ def _resolve_with_exa_cache(
     return exa_out["updates"], meta, cached_items, cached_snippets
 
 
-def resolve_and_retry_unknowns(
-    endpoint: str, model: str, messages: List[Dict[str, Any]], t1_res: dict,
-    workspace: Path, chunk_idx: str, resolver_fn: Optional[Callable] = None,
-    refs_dir: Optional[Path] = None, max_tokens: int = 8192, temperature: float = 0.1,
-    exa_enabled: bool = False, transcript_excerpt: str = "",
-    exa_cache: Optional[Dict[str, Any]] = None, glossary: Optional[dict] = None,
-) -> dict:
-    """Resolve unknown terms via resolver_fn or cached Exa and run a single Turn-2 retry."""
-    if t1_res.get("status") != "rejected_unknown":
-        return t1_res
-    unknowns = [u for u in (t1_res.get("unknown_words") or []) if isinstance(u, dict) and str(u.get("word") or "").strip()]
-    if not unknowns:
-        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "empty_unknown_bypass", "t1": t1_res})
-        return {**t1_res, "status": "ok"}
-    from process.knowledge.gate_filter import filter_gate_unknowns
+def _resolve_franken_via_whisper(
+    franken_items: List[Dict[str, Any]], chunk: Optional[dict], workspace: Path,
+    glossary: Optional[dict], whisper_endpoint: Optional[str],
+    whisper_transcribe_fn: Optional[Callable],
+) -> List[Dict[str, str]]:
+    """Attempt local Whisper resolution for mixed-script Franken-tokens when audio/server exist."""
+    if not franken_items or chunk is None:
+        return []
+    if not (whisper_endpoint or os.environ.get("WHISPER_ENDPOINT") or whisper_transcribe_fn):
+        return []
+    from process.knowledge.whisper_bridge import try_resolve_unknowns_via_whisper
 
-    unknowns, dropped = filter_gate_unknowns(unknowns, glossary=glossary)
-    if not unknowns:
-        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "filtered_unknown_bypass", "t1": t1_res, "dropped": dropped})
-        if t1_res.get("timestamps") or t1_res.get("is_continuation"):
-            return {**t1_res, "status": "ok"}
-        turn2_msgs = [*messages, {"role": "assistant", "content": json.dumps(t1_res, ensure_ascii=False)}, {"role": "user", "content": "All flagged tokens are common or non-essential words. Output status='ok' with the final timestamps using WORLD_IDENTITY and GLOSSARY."}]
-        raw = call_local_messages(endpoint, model, turn2_msgs, max_tokens=max(8192, max_tokens), temperature=temperature, response_format=CHUNK_GATE_JSON_SCHEMA)
-        return _parse_model_chunk_json(raw) or {**t1_res, "status": "ok"}
-    exa_meta: Dict[str, Any] = {}
-    cached_items: List[Dict[str, str]] = []
-    cached_snippets: List[str] = []
-    if resolver_fn is not None:
-        updates = resolver_fn(unknowns, chunk_idx) or []
-    elif exa_enabled:
-        updates, exa_meta, cached_items, cached_snippets = _resolve_with_exa_cache(
-            unknowns, t1_res, workspace, chunk_idx, transcript_excerpt, exa_cache
-        )
-    else:
-        _record_pending_unknowns(workspace, chunk_idx, unknowns)
-        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "pending", "t1": t1_res})
-        return t1_res
-    resolved_items, snippets = _apply_knowledge_updates(updates, refs_dir or (workspace / "references"), workspace)
-    _merge_live_glossary(glossary, updates)
-    resolved_items = [*cached_items, *resolved_items]
-    snippets = [*cached_snippets, *snippets]
-    for item in exa_meta.get("pending") or []:
-        if item.get("confidence") == "medium":
-            w = ", ".join(item.get("words") or [])
-            resolved_items.append({"word": w, "meaning": f"[TENTATIVE] {item.get('summary', '')}"})
-            snippets.append(f"- [TENTATIVE] {item.get('title', w)}: {item.get('summary', '')}")
-    if not resolved_items:
-        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "unresolved", "t1": t1_res, **exa_meta})
-        return t1_res
+    resolved, _ = try_resolve_unknowns_via_whisper(
+        franken_items, chunk, workspace, glossary or {},
+        server_endpoint=whisper_endpoint, transcribe_fn=whisper_transcribe_fn,
+    )
+    return resolved
+
+
+def _run_gate_turn2_retry(
+    endpoint: str, model: str, messages: List[Dict[str, Any]], t1_res: dict,
+    resolved_items: List[Dict[str, str]], snippets: List[str],
+    max_tokens: int, temperature: float,
+) -> dict:
+    """Invoke Turn-2 structured gate completion with resolved knowledge items."""
     followup = format_resolved_knowledge_followup(resolved_items, snippets)
     turn2_msgs = [*messages, {"role": "assistant", "content": json.dumps(t1_res, ensure_ascii=False)}, {"role": "user", "content": followup}]
     raw = call_local_messages(
         endpoint, model, turn2_msgs,
         max_tokens=max(8192, max_tokens), temperature=temperature, response_format=CHUNK_GATE_JSON_SCHEMA,
     )
-    t2_res = _parse_model_chunk_json(raw) or t1_res
+    return _parse_model_chunk_json(raw) or t1_res
+
+
+def _bypass_filtered_unknowns(
+    endpoint: str, model: str, messages: List[Dict[str, Any]], t1_res: dict,
+    workspace: Path, chunk_idx: str, dropped: List[str], max_tokens: int, temperature: float,
+) -> dict:
+    """Bypass Turn-2 Exa when all flagged tokens are non-essential or filtered."""
+    _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "filtered_unknown_bypass", "t1": t1_res, "dropped": dropped})
+    if t1_res.get("timestamps") or t1_res.get("is_continuation"):
+        return {**t1_res, "status": "ok"}
+    turn2_msgs = [
+        *messages,
+        {"role": "assistant", "content": json.dumps(t1_res, ensure_ascii=False)},
+        {"role": "user", "content": "All flagged tokens are common or non-essential words. Output status='ok' with the final timestamps using WORLD_IDENTITY and GLOSSARY."},
+    ]
+    raw = call_local_messages(endpoint, model, turn2_msgs, max_tokens=max(8192, max_tokens), temperature=temperature, response_format=CHUNK_GATE_JSON_SCHEMA)
+    return _parse_model_chunk_json(raw) or {**t1_res, "status": "ok"}
+
+
+def _collect_resolved_items(
+    updates: List[KnowledgeUpdate], refs_dir: Path, workspace: Path, glossary: Optional[dict],
+    whisper_resolved: List[Dict[str, str]], cached_items: List[Dict[str, str]],
+    cached_snippets: List[str], exa_meta: Dict[str, Any],
+) -> Tuple[List[Dict[str, str]], List[str]]:
+    """Apply knowledge updates and merge Whisper, cached, Exa, and tentative snippets."""
+    resolved_items, snippets = _apply_knowledge_updates(updates, refs_dir, workspace)
+    _merge_live_glossary(glossary, updates)
+    w_snippets = [f"- {it['word']}: {it['meaning']}" for it in whisper_resolved]
+    items = [*whisper_resolved, *cached_items, *resolved_items]
+    all_snippets = [*w_snippets, *cached_snippets, *snippets]
+    for item in exa_meta.get("pending") or []:
+        if item.get("confidence") == "medium":
+            w = ", ".join(item.get("words") or [])
+            items.append({"word": w, "meaning": f"[TENTATIVE] {item.get('summary', '')}"})
+            all_snippets.append(f"- [TENTATIVE] {item.get('title', w)}: {item.get('summary', '')}")
+    return items, all_snippets
+
+
+def _resolve_essential_unknowns(
+    unknowns: List[Dict[str, Any]], t1_res: dict, workspace: Path, chunk_idx: str,
+    transcript_excerpt: str, exa_cache: Optional[Dict[str, Any]],
+    resolver_fn: Optional[Callable], exa_enabled: bool, has_whisper_hits: bool,
+) -> Tuple[Optional[List[KnowledgeUpdate]], Dict[str, Any], List[Dict[str, str]], List[str]]:
+    """Resolve remaining essential unknowns via resolver_fn or Exa, or record pending."""
+    if not unknowns:
+        return [], {}, [], []
+    if resolver_fn is not None:
+        return (resolver_fn(unknowns, chunk_idx) or []), {}, [], []
+    if exa_enabled:
+        return _resolve_with_exa_cache(unknowns, t1_res, workspace, chunk_idx, transcript_excerpt, exa_cache)
+    if not has_whisper_hits:
+        _record_pending_unknowns(workspace, chunk_idx, unknowns)
+        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "pending", "t1": t1_res})
+        return None, {}, [], []
+    return [], {}, [], []
+
+
+def _prepare_gate_unknowns(
+    endpoint: str, model: str, messages: List[Dict[str, Any]], t1_res: dict,
+    workspace: Path, chunk_idx: str, glossary: Optional[dict], chunk: Optional[dict],
+    whisper_endpoint: Optional[str], whisper_transcribe_fn: Optional[Callable],
+    max_tokens: int, temperature: float,
+) -> Tuple[Optional[dict], List[Dict[str, Any]], List[Dict[str, str]]]:
+    """Filter non-essential/grounded unknowns and attempt Whisper bridge for Franken-tokens."""
+    raw_unknowns = [u for u in (t1_res.get("unknown_words") or []) if isinstance(u, dict) and str(u.get("word") or "").strip()]
+    if not raw_unknowns:
+        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "empty_unknown_bypass", "t1": t1_res})
+        return {**t1_res, "status": "ok"}, [], []
+    from process.knowledge.gate_filter import has_grounded_headline_bypass, partition_gate_unknowns
+    unknowns, dropped, franken_items = partition_gate_unknowns(raw_unknowns, glossary=glossary)
+    whisper_resolved = _resolve_franken_via_whisper(franken_items, chunk, workspace, glossary, whisper_endpoint, whisper_transcribe_fn)
+    if not unknowns and not whisper_resolved:
+        return _bypass_filtered_unknowns(endpoint, model, messages, t1_res, workspace, chunk_idx, dropped, max_tokens, temperature), [], []
+    if not whisper_resolved and has_grounded_headline_bypass(t1_res, unknowns, glossary):
+        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "grounded_headline_bypass", "t1": t1_res, "unknowns": unknowns})
+        return {**t1_res, "status": "ok"}, [], []
+    return None, unknowns, whisper_resolved
+
+
+def _finalize_gate_turn2(
+    endpoint: str, model: str, messages: List[Dict[str, Any]], t1_res: dict,
+    workspace: Path, chunk_idx: str, resolved_items: List[Dict[str, str]],
+    snippets: List[str], exa_meta: Dict[str, Any], max_tokens: int, temperature: float,
+) -> dict:
+    """Run Turn-2 gate retry if any resolutions exist, otherwise log unresolved and return t1_res."""
+    if not resolved_items:
+        _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "unresolved", "t1": t1_res, **exa_meta})
+        return t1_res
+    t2_res = _run_gate_turn2_retry(endpoint, model, messages, t1_res, resolved_items, snippets, max_tokens, temperature)
     _append_knowledge_gate_log(workspace, {"chunk": chunk_idx, "stage": "retried", "t1": t1_res, "resolved": resolved_items, "t2": t2_res, **exa_meta})
     return t2_res
+
+
+def resolve_and_retry_unknowns(
+    endpoint: str, model: str, messages: List[Dict[str, Any]], t1_res: dict, workspace: Path, chunk_idx: str,
+    resolver_fn: Optional[Callable] = None, refs_dir: Optional[Path] = None, max_tokens: int = 8192,
+    temperature: float = 0.1, exa_enabled: bool = False, transcript_excerpt: str = "", exa_cache: Optional[Dict[str, Any]] = None,
+    glossary: Optional[dict] = None, chunk: Optional[dict] = None, whisper_endpoint: Optional[str] = None, whisper_transcribe_fn: Optional[Callable] = None,
+) -> dict:
+    """Resolve unknown terms via Whisper/resolver_fn/cached Exa and run a single Turn-2 retry."""
+    if t1_res.get("status") != "rejected_unknown":
+        return t1_res
+    short_res, unknowns, whisper_resolved = _prepare_gate_unknowns(endpoint, model, messages, t1_res, workspace, chunk_idx, glossary, chunk, whisper_endpoint, whisper_transcribe_fn, max_tokens, temperature)
+    if short_res is not None:
+        return short_res
+    updates, exa_meta, cached_items, cached_snippets = _resolve_essential_unknowns(unknowns, t1_res, workspace, chunk_idx, transcript_excerpt, exa_cache, resolver_fn, exa_enabled, bool(whisper_resolved))
+    if updates is None:
+        return t1_res
+    resolved_items, snippets = _collect_resolved_items(updates, refs_dir or (workspace / "references"), workspace, glossary, whisper_resolved, cached_items, cached_snippets, exa_meta)
+    return _finalize_gate_turn2(endpoint, model, messages, t1_res, workspace, chunk_idx, resolved_items, snippets, exa_meta, max_tokens, temperature)
 
 
 def _execute_and_persist_chunk(
@@ -782,6 +868,7 @@ def _execute_and_persist_chunk(
     reset_summary: bool = False,
     exa_cache: Optional[Dict[str, Any]] = None,
     glossary: Optional[dict] = None,
+    whisper_endpoint: Optional[str] = None,
 ) -> Tuple[str, str]:
     """Run model inference with redo retries and persist valid topic updates."""
     t0 = time.monotonic()
@@ -800,6 +887,7 @@ def _execute_and_persist_chunk(
             exa_enabled=bool(getattr(args, "knowledge_gate", False)),
             transcript_excerpt=_format_chunk_excerpt(chunk),
             exa_cache=exa_cache, glossary=glossary,
+            chunk=chunk, whisper_endpoint=whisper_endpoint,
         )
     if res and "status" in res:
         vis = str(res.get("visual_context") or "").strip()
@@ -950,7 +1038,7 @@ def _process_single_recursive_chunk(
     glossary: Optional[dict], args: Optional[argparse.Namespace], all_timestamps: List[str],
     current_topic_title: str, rolling_summary: str, total_chunks: int,
     webcam_source: Optional[Path | str] = None, prev_signal: Optional[dict] = None,
-    exa_cache: Optional[Dict[str, Any]] = None,
+    exa_cache: Optional[Dict[str, Any]] = None, whisper_endpoint: Optional[str] = None,
 ) -> Tuple[str, str]:
     """Execute inference and topic state-machine update for a single chunk."""
     chunk_idx, out_path = f"chunk_{ch_num:02d}", output_dir / f"chunk_{ch_num:02d}.json"
@@ -976,7 +1064,7 @@ def _process_single_recursive_chunk(
         temperature=temperature, chunk_idx=chunk_idx, args=args, chunk=chunk, all_timestamps=all_timestamps,
         current_topic_title=current_topic_title, rolling_summary=rolling_summary, workspace=workspace,
         out_path=out_path, signal=sig, prev_signal=eff_prev, reset_summary=reset_summary,
-        exa_cache=exa_cache, glossary=glossary,
+        exa_cache=exa_cache, glossary=glossary, whisper_endpoint=whisper_endpoint,
     )
 
 
@@ -1015,6 +1103,23 @@ def _save_recursive_completion_state(
     })
 
 
+def _init_gate_whisper_endpoint(
+    stack: contextlib.ExitStack, workspace: Path, args: Optional[argparse.Namespace]
+) -> Optional[str]:
+    """Open a shared WhisperServerSession for knowledge-gate fallback when local audio & model exist."""
+    if env_ep := os.environ.get("WHISPER_ENDPOINT"):
+        return env_ep
+    if not (getattr(args, "strict_unknown_gate", False) or getattr(args, "knowledge_gate", False)):
+        return None
+    from process.whisper_dispatcher import _resolve_local_audio_source, find_whisper_model
+    from process.whisper_server import WhisperServerSession, build_whisper_initial_prompt
+
+    model_bin = find_whisper_model() if _resolve_local_audio_source(str(workspace)) else None
+    if not model_bin:
+        return None
+    return stack.enter_context(WhisperServerSession(model_bin, prompt_bias=build_whisper_initial_prompt(workspace)))
+
+
 def run_recursive_mode(
     workspace: Path,
     chunk_files: List[Path],
@@ -1044,41 +1149,46 @@ def run_recursive_mode(
     if not no_resume and all_timestamps:
         log_info("resume", f"loaded {len(all_timestamps)} timestamps (topic: '{current_topic_title}')")
 
+    from process.knowledge.gate_filter import seed_active_title_cache
+
     is_multimodal, slides_dir, tiles_dir = _init_multimodal_grounding(workspace, args)
     webcam_source = _init_webcam_source(workspace, args)
     glossary = dict(glossary) if glossary is not None else {}
     exa_cache: Dict[str, Any] = {}
+    seed_active_title_cache(exa_cache, signals_map, glossary)
     processed_count = 0
 
-    for i, chunk_path in enumerate(chunk_files):
-        m = re.search(r"chunk_(\d+)", chunk_path.stem)
-        ch_num = int(m.group(1)) if m else i
-        chunk_idx = f"chunk_{ch_num:02d}"
-        out_path = output_dir / f"{chunk_idx}.json"
+    with contextlib.ExitStack() as stack:
+        whisper_ep = _init_gate_whisper_endpoint(stack, workspace, args)
+        for i, chunk_path in enumerate(chunk_files):
+            m = re.search(r"chunk_(\d+)", chunk_path.stem)
+            ch_num = int(m.group(1)) if m else i
+            chunk_idx = f"chunk_{ch_num:02d}"
+            out_path = output_dir / f"{chunk_idx}.json"
 
-        skip, c_topic, c_summary = _should_skip_cached_chunk(out_path, no_resume, all_timestamps, chunk_idx)
-        if skip:
-            current_topic_title = c_topic or current_topic_title
-            rolling_summary = c_summary or rolling_summary
-            continue
+            skip, c_topic, c_summary = _should_skip_cached_chunk(out_path, no_resume, all_timestamps, chunk_idx)
+            if skip:
+                current_topic_title = c_topic or current_topic_title
+                rolling_summary = c_summary or rolling_summary
+                continue
 
-        wait_if_paused(workspace, active_phase="recursive_loop", label=f"{chunk_idx} ({i + 1}/{total})")
+            wait_if_paused(workspace, active_phase="recursive_loop", label=f"{chunk_idx} ({i + 1}/{total})")
 
-        current_topic_title, rolling_summary = _process_single_recursive_chunk(
-            chunk_path=chunk_path, ch_num=ch_num, workspace=workspace, output_dir=output_dir,
-            endpoint=endpoint, model=model, lang=lang, max_tokens=max_tokens, temperature=temperature,
-            signals_map=signals_map, mappings=mappings, slides_dir=slides_dir, tiles_dir=tiles_dir,
-            is_multimodal=is_multimodal, world_identity_dir=world_identity_dir, glossary=glossary,
-            args=args, all_timestamps=all_timestamps, current_topic_title=current_topic_title,
-            rolling_summary=rolling_summary, total_chunks=total, webcam_source=webcam_source,
-            exa_cache=exa_cache,
-        )
+            current_topic_title, rolling_summary = _process_single_recursive_chunk(
+                chunk_path=chunk_path, ch_num=ch_num, workspace=workspace, output_dir=output_dir,
+                endpoint=endpoint, model=model, lang=lang, max_tokens=max_tokens, temperature=temperature,
+                signals_map=signals_map, mappings=mappings, slides_dir=slides_dir, tiles_dir=tiles_dir,
+                is_multimodal=is_multimodal, world_identity_dir=world_identity_dir, glossary=glossary,
+                args=args, all_timestamps=all_timestamps, current_topic_title=current_topic_title,
+                rolling_summary=rolling_summary, total_chunks=total, webcam_source=webcam_source,
+                exa_cache=exa_cache, whisper_endpoint=whisper_ep,
+            )
 
-        _save_recursive_loop_state(workspace, i + 1, total, all_timestamps, current_topic_title, rolling_summary)
-        processed_count += 1
-        if max_chunks and processed_count >= max_chunks:
-            log_info("pause", f"reached --max-chunks {max_chunks}")
-            break
+            _save_recursive_loop_state(workspace, i + 1, total, all_timestamps, current_topic_title, rolling_summary)
+            processed_count += 1
+            if max_chunks and processed_count >= max_chunks:
+                log_info("pause", f"reached --max-chunks {max_chunks}")
+                break
 
     wait_if_paused(workspace, active_phase="assemble", label="before assembly")
     log_stage(f"PASS 2 :: ASSEMBLY & QUALITY GATES ({len(all_timestamps)} raw stamps)")

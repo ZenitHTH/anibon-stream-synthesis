@@ -173,6 +173,43 @@ class TestDetectSignals(unittest.TestCase):
         self.assertEqual(_count_keyword_hits("เก่งเวอร์มากอีซัง", "อีซัง"), 1)
         self.assertEqual(_count_keyword_hits("ไปทำงาน", "ทำงาน"), 1)
 
+    def test_detect_signals_retains_title_anchor_unless_strong_pivot(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            tmp_path = Path(tmp_dir)
+            (tmp_path / "info.json").write_text('{"title": "Tokusatsu Watch Party - Project R.E.D."}', encoding="utf-8")
+            chunks = tmp_path / "chunks"
+            chunks.mkdir()
+            for i in range(8):
+                if i < 5:
+                    txt = "(00:01:00) เซนไคเจอร์ Project RED"
+                elif i < 7:
+                    txt = "(00:20:00) คุยเรื่องทั่วไป ขอบคุณทุกคน"
+                else:
+                    txt = "(00:30:00) โลกิ ดูเหมือนตัวนั้นเลย"
+                (chunks / f"chunk_{i:02d}.txt").write_text(txt, encoding="utf-8")
+            sigs = detect_signals_for_chunks(tmp_path)
+            allowed = [Path(c["file"]).name for c in sigs["chunk_07"].get("candidates", [])]
+            if sigs["chunk_07"].get("best_file"):
+                allowed.append(Path(sigs["chunk_07"]["best_file"]).name)
+            self.assertIn("Tokusatsu_Project_RED.md", allowed)
+
+    def test_detect_signals_allows_multi_keyword_pivot_over_title_anchor(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            tmp_path = Path(tmp_dir)
+            (tmp_path / "info.json").write_text('{"title": "Tokusatsu Watch Party - Project R.E.D."}', encoding="utf-8")
+            chunks = tmp_path / "chunks"
+            chunks.mkdir()
+            for i in range(6):
+                (chunks / f"chunk_{i:02d}.txt").write_text("(00:01:00) เซนไคเจอร์ Project RED", encoding="utf-8")
+            (chunks / "chunk_06.txt").write_text("(00:25:00) Deadlock Vindicta Grey Talon Bebop", encoding="utf-8")
+            (chunks / "chunk_07.txt").write_text("(00:30:00) Deadlock Vindicta Grey Talon Bebop", encoding="utf-8")
+            sigs = detect_signals_for_chunks(tmp_path)
+            self.assertIn("deadlock", (sigs["chunk_07"]["best_file"] or "").lower())
+            sigs_locked = detect_signals_for_chunks(tmp_path, lock_topic=True)
+            w_unlocked = next(c["weight"] for c in sigs["chunk_07"]["candidates"] if "Tokusatsu_Project_RED.md" in c["file"])
+            w_locked = next(c["weight"] for c in sigs_locked["chunk_07"]["candidates"] if "Tokusatsu_Project_RED.md" in c["file"])
+            self.assertGreater(w_locked, w_unlocked)
+
 
 if __name__ == "__main__":
     unittest.main()

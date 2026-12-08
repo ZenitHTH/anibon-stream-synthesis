@@ -950,20 +950,13 @@ Rules:
 
 
 CLOSED_WORLD_GATE_RULE = (
-    "CLOSED-WORLD KNOWLEDGE GATE (HIGH-PRECISION ONLY):\n"
-    "- Known entities are ONLY those listed in GLOSSARY / WORLD_IDENTITY, well-known global brands/franchises (e.g. Bandai, Transformers, Netflix, Marvel), or standard Thai/English words & loanwords.\n"
-    "- Coherence check: verify all entities and events in the chunk fit together as one logical topic/game world (unless the speaker clearly pivots games).\n"
-    "- TIMESTAMP-NEEDED & HEADLINE-BLOCKING ONLY: Default to status=\"ok\". ONLY set status=\"rejected_unknown\" if the chunk requires a new timestamp (`is_continuation=false` or `GAP PREDICATE`) AND a core proper noun/title/character/toy/game name actually needed as the subject of that headline is unknown. If you can already write an accurate headline from WORLD_IDENTITY / GLOSSARY / context without that token, DO NOT reject — set status=\"ok\".\n"
-    "- If the chunk is `is_continuation=true` (0 timestamps needed), NEVER reject on passing ASR noise — set status=\"ok\", is_continuation=true, timestamps=[].\n"
-    "- NEVER reject on:\n"
-    "  (a) Thai slang/exclamations (e.g. เยด, เหยด, เชี่ย) or short <=3-char Thai ASR fragments/particles (e.g. ลาอ, เดก, ยูะ, ไอ้ค);\n"
-    "  (b) common Thai words, Thai ASR typos of common words, or common English loanwords (e.g. แปง->แปลง, คดลอก->คัดลอก, มะเร็ง, คอร์ด, เทรดมาร์ค, คอลแลปส์/แคอลแลปส์, รีเซล/นัรีเซล, พรีออเดอร์, การ์ด/คบอร์ด);\n"
-    "  (c) known English words + Thai particles/prefixes (e.g. Projectเนี่ย, ไอ้บันได, คุณ...);\n"
-    "  (d) multi-word Thai clauses/sentences (unknown_words must be single entity tokens only, NEVER full phrases);\n"
-    "  (e) random passing ASR syllables or non-headline chatter unrelated to the main topic.\n"
-    "- ASR SPELLING DRIFT: If a token is a minor Thai vowel/consonant ASR drift of an entity ALREADY in GLOSSARY, WORLD_IDENTITY, or Previous Context (e.g. อคังตุกะ / อคาตุกะ / อาคตุกะ), treat it as that known entity — do NOT re-reject it.\n"
-    "- Examples: REJECT `เมชียกาเละ` (unknown new series title needed for headline) or `Godave` (unknown studio name in toy news); DO NOT REJECT `เทรดมาร์ค`, `มะเร็ง`, `Projectเนี่ย`, `คดลอก`, `เดก`, `คอร์ด`, `ทฟอรเมอร์`.\n"
-    "- When rejecting, MUST set status=\"rejected_unknown\", timestamps=[], and list only 1-2 core unknown entity token(s) verbatim in unknown_words."
+    "CLOSED-WORLD KNOWLEDGE GATE (HEADLINE-BLOCKING RECALL):\n"
+    "- Known entities are ONLY those listed in GLOSSARY / WORLD_IDENTITY, well-known global brands/franchises, or standard Thai/English words & loanwords.\n"
+    "- Coherence check: verify all entities and events in the chunk fit together as one logical topic/game world (unless the speaker clearly pivots topics).\n"
+    "- HEADLINE-BLOCKING SHIFTS ONLY: When a chunk requires a new timestamp (`is_continuation=false` or `GAP PREDICATE`) and a core proper noun, title, character, or toy name needed as the headline subject is NOT in GLOSSARY / WORLD_IDENTITY, DO NOT guess — MUST set status=\"rejected_unknown\", timestamps=[], and list 1-2 core unknown entity token(s) verbatim in unknown_words.\n"
+    "- If `is_continuation=true` (0 timestamps needed) or an accurate headline can already be written from GLOSSARY / WORLD_IDENTITY without guessing, set status=\"ok\".\n"
+    "- Skip common Thai slang/particles, short <=3-char fragments, common loanwords/ASR typos of known words, and multi-word Thai clauses (unknown_words must be single entity tokens only).\n"
+    "- ASR SPELLING DRIFT: Treat minor Thai vowel/consonant ASR drift of an entity ALREADY in GLOSSARY, WORLD_IDENTITY, or Previous Context as that known entity — do NOT re-reject it."
 )
 
 

@@ -260,3 +260,145 @@ def test_resolve_and_retry_unknowns_bypasses_non_essential_without_exa(tmp_path:
     assert res["timestamps"] == t1["timestamps"]
     log_entry = json.loads((ws / "knowledge_gate_log.jsonl").read_text(encoding="utf-8").splitlines()[0])
     assert log_entry["stage"] == "filtered_unknown_bypass"
+
+
+def test_gate_filter_detects_franken_tokens_short_mixed_and_seeded_title():
+    from process.knowledge.gate_filter import (
+        filter_gate_unknowns,
+        find_fuzzy_cached_entry,
+        is_franken_token,
+        seed_active_title_cache,
+    )
+
+    assert is_franken_token("pontiชียล") is True
+    assert is_franken_token("เทกะSuper Chatฟช") is True
+    assert is_franken_token("Godave") is False
+    assert is_franken_token("เล่น Arknights") is False
+
+    raw = [{"word": "Gฟ"}, {"word": "Vy"}, {"word": "pontiชียล"}, {"word": "สายเลเพีย"}, {"word": "เมชียกาเละ"}]
+    kept, dropped = filter_gate_unknowns(raw, glossary={})
+    assert [x["word"] for x in kept] == ["เมชียกาเละ"]
+    assert len(dropped) == 4
+
+    cache = {}
+    seed_active_title_cache(cache, {"chunk_02": {"best_file": "../references/Arknights_Endfield.md"}}, {})
+    assert find_fuzzy_cached_entry("Enfield", cache) is not None
+    assert find_fuzzy_cached_entry("Infield", cache) is not None
+
+
+def test_has_grounded_headline_bypass_and_runner_hook(tmp_path: Path, monkeypatch):
+    from process.knowledge.gate_filter import has_grounded_headline_bypass
+
+    glossary = {"Arknights: Endfield": {"en": "Arknights: Endfield", "th": "อาร์กไนต์ เอนด์ฟิลด์"}}
+    t1_grounded = {
+        "status": "rejected_unknown",
+        "unknown_words": [{"word": "เรพิดัส", "quote": "เรพิดัส"}],
+        "timestamps": ["00:12:34 - [Game] ระบบโรงงานใน Arknights Endfield"],
+    }
+    assert has_grounded_headline_bypass(t1_grounded, t1_grounded["unknown_words"], glossary) is True
+    assert has_grounded_headline_bypass(t1_grounded, [{"word": "Endfield"}], glossary) is False
+    assert has_grounded_headline_bypass({**t1_grounded, "timestamps": []}, t1_grounded["unknown_words"], glossary) is False
+    assert has_grounded_headline_bypass(t1_grounded, [{"word": "ก"}, {"word": "ข"}], glossary) is False
+
+    ws = tmp_path / "ws"
+    ws.mkdir()
+
+    def fail_if_called(*args, **kwargs):
+        raise AssertionError("Exa or LLM must not be called on grounded headline bypass")
+
+    monkeypatch.setattr("process.runners.recursive.resolve_unknowns_with_exa", fail_if_called)
+    monkeypatch.setattr("process.runners.recursive.call_local_messages", fail_if_called)
+
+    res = resolve_and_retry_unknowns(
+        "http://localhost:1234/v1/chat/completions", "gemma-4",
+        [{"role": "user", "content": "chunk"}], t1_grounded, ws, "chunk_03",
+        exa_enabled=True, glossary=glossary,
+    )
+    assert res["status"] == "ok"
+    assert res["timestamps"] == t1_grounded["timestamps"]
+    row = json.loads((ws / "knowledge_gate_log.jsonl").read_text(encoding="utf-8").splitlines()[0])
+    assert row["stage"] == "grounded_headline_bypass"
+
+
+def test_whisper_bridge_resolves_franken_token_from_glossary_without_exa(tmp_path: Path):
+    from process.knowledge.whisper_bridge import try_resolve_unknowns_via_whisper
+
+    (tmp_path / "audio.opus").write_bytes(b"fake")
+    chunk = {"items": [{"timestamp": "00:09:41", "text": "เทกะSuper Chatฟช"}]}
+    glossary = {"TegaSword": {"en": "TegaSword", "th": "เทกะซอร์ด"}}
+    resolved, rem = try_resolve_unknowns_via_whisper(
+        [{"word": "เทกะSuper Chatฟช", "quote": "00:09:41"}],
+        chunk, tmp_path, glossary, server_endpoint="http://127.0.0.1:8080/inference",
+        transcribe_fn=lambda ws, sec, ep: "เทกะซอร์ด",
+    )
+    assert resolved == [{"word": "เทกะSuper Chatฟช", "meaning": "TegaSword (เทกะซอร์ด)"}]
+    assert rem == []
+
+
+def test_resolve_and_retry_unknowns_uses_whisper_bridge_before_exa(tmp_path: Path, monkeypatch):
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    (ws / "audio.opus").write_bytes(b"fake")
+    chunk = {"items": [{"timestamp": "00:09:41", "text": "เทกะSuper Chatฟช"}]}
+    glossary = {"TegaSword": {"en": "TegaSword", "th": "เทกะซอร์ด"}}
+    t1 = {
+        "status": "rejected_unknown",
+        "unknown_words": [{"word": "เทกะSuper Chatฟช", "quote": "00:09:41"}],
+        "timestamps": [],
+    }
+    captured = {}
+
+    def fail_exa(*args, **kwargs):
+        raise AssertionError("Exa must not be called when Whisper bridge resolves Franken-token")
+
+    def fake_call(endpoint, model, messages, max_tokens=8192, temperature=0.1, response_format=None):
+        captured["messages"] = messages
+        return '{"status": "ok", "unknown_words": [], "timestamps": ["00:09:41 - [Talk] พูดถึง TegaSword"]}'
+
+    monkeypatch.setattr("process.runners.recursive.resolve_unknowns_with_exa", fail_exa)
+    monkeypatch.setattr("process.runners.recursive.call_local_messages", fake_call)
+
+    res = resolve_and_retry_unknowns(
+        "http://localhost:1234/v1/chat/completions", "gemma-4",
+        [{"role": "user", "content": "chunk"}], t1, ws, "chunk_01",
+        exa_enabled=True, glossary=glossary, chunk=chunk,
+        whisper_endpoint="http://127.0.0.1:8080/inference",
+        whisper_transcribe_fn=lambda w, sec, ep: "เทกะซอร์ด",
+    )
+    assert res["status"] == "ok"
+    assert "TegaSword (เทกะซอร์ด)" in captured["messages"][-1]["content"]
+
+
+def test_whisper_bridge_slices_and_queries_http_server(tmp_path: Path, monkeypatch):
+    from process.knowledge.whisper_bridge import try_resolve_unknowns_via_whisper
+
+    (tmp_path / "audio.opus").write_bytes(b"fake")
+    (tmp_path / "entity_glossary.json").write_text('{"TegaSword": {"en": "TegaSword", "th": "เทกะซอร์ด"}}', encoding="utf-8")
+    calls = {}
+
+    def fake_slice(audio_file, start_sec, duration, output_wav):
+        calls["slice"] = (start_sec, duration)
+        Path(output_wav).write_bytes(b"RIFFfake")
+        return True
+
+    def fake_query(endpoint, slice_wav, prompt_bias=""):
+        calls["query"] = (endpoint, prompt_bias)
+        return "เทกะซอร์ด", []
+
+    monkeypatch.setattr("process.knowledge.whisper_bridge.slice_audio", fake_slice)
+    monkeypatch.setattr("process.knowledge.whisper_bridge.query_whisper_server_http", fake_query)
+
+    chunk = {"items": [{"timestamp": "00:09:41", "text": "เทกะSuper Chatฟช"}]}
+    glossary = {"TegaSword": {"en": "TegaSword", "th": "เทกะซอร์ด"}}
+    resolved, rem = try_resolve_unknowns_via_whisper(
+        [{"word": "เทกะSuper Chatฟช", "quote": "00:09:41"}],
+        chunk, tmp_path, glossary, server_endpoint="http://127.0.0.1:8080/inference",
+    )
+    assert calls["slice"] == (577, 8)
+    assert calls["query"][0] == "http://127.0.0.1:8080/inference"
+    assert "TegaSword" in calls["query"][1]
+    assert resolved == [{"word": "เทกะSuper Chatฟช", "meaning": "TegaSword (เทกะซอร์ด)"}]
+    assert rem == []
+
+
+

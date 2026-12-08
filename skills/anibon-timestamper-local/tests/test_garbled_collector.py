@@ -242,7 +242,7 @@ class TestGarbledCollector(unittest.TestCase):
 
             raw_dir = ws / "garbled_notes_raw"
             raw_dir.mkdir()
-            (raw_dir / "chunk_00.txt").write_text('- "neกon" @ 00:05:00 (chunk_00)\n', encoding="utf-8")
+            (raw_dir / "chunk_00.txt").write_text('- "zqxกxy" @ 00:05:00 (chunk_00)\n', encoding="utf-8")
 
             with (
                 patch("process.whisper_dispatcher.find_whisper_cli", return_value="whisper-cli"),

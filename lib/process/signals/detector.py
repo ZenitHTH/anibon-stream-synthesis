@@ -608,36 +608,24 @@ def _evaluate_single_chunk_signal(
 
 
 def detect_signals_for_chunks(
-    workspace: Path,
-    knowledge_path: Optional[Path] = None,
-    chain_decay: float = 0.88,
+    workspace: Path, knowledge_path: Optional[Path] = None, chain_decay: float = 0.88, lock_topic: bool = False,
 ) -> dict:
     """Run corpus-level TF-IDF signal detection with forward chaining weights on workspace chunks."""
     entries = build_pruned_entries(knowledge_path)
-    if not entries:
-        return {}
-
     chunks_dir = workspace / "chunks"
-    if not chunks_dir.exists():
-        return {}
-
-    loaded_chunks = discover_workspace_chunks(chunks_dir)
+    loaded_chunks = discover_workspace_chunks(chunks_dir) if entries and chunks_dir.exists() else []
     if not loaded_chunks:
         return {}
-
     df_counts, idf_weights = compute_chunk_idf_weights(loaded_chunks, entries)
-    meta_signals = extract_metadata_signals(workspace)
-    chained_weights = seed_metadata_chained_weights(meta_signals, entries)
-    # Apply metadata anchors only during opening chunks so title games don't hijack late-stream pivots
+    chained_weights = seed_metadata_chained_weights(extract_metadata_signals(workspace), entries)
     meta_anchors = {f: w * 0.4 for f, w in chained_weights.items()}
-
+    late_anchors = {f: w * (0.4 if lock_topic else 0.25) for f, w in chained_weights.items()}
     signals = {}
     for idx, chunk in enumerate(loaded_chunks):
-        active_anchors = meta_anchors if idx < 5 else None
+        active_anchors = meta_anchors if idx < 5 else (late_anchors or None)
         signals[chunk["id"]] = _evaluate_single_chunk_signal(
             chunk, entries, df_counts, idf_weights, chained_weights, chain_decay, active_anchors
         )
-
     return signals
 
 
