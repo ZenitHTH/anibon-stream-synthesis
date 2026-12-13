@@ -1,9 +1,9 @@
 ---
 title: "Kamen Rider Zeztz (มาสค์ไรเดอร์ เซสซึ)"
 category: "entity"
-updated: "2026-11-25"
+updated: "2026-12-10"
 tags: ["entity", "tokusatsu", "kamen-rider", "zeztz", "watch-party"]
-sources: ["[[stream-w8vufeulgqi]]", "[[stream-rp8ahwoixti]]", "[[stream-ueqoifssy2y]]", "[[stream-pu_unvhygdc]]", "[[stream-6mm49gdpb1a]]", "[[stream-ox-pnz84mc8]]", "[[stream-uzr_uziyh84]]", "[[stream-ueq_vpkzk4c]]", "[[stream-gkut2ek_4gy]]", "[[stream-ayykwvskysi]]", "[[stream-spc1u4mdnfc]]"]
+sources: ["[[stream-w8vufeulgqi]]", "[[stream-aiir6utpgu4]]", "[[stream-rp8ahwoixti]]", "[[stream-ueqoifssy2y]]", "[[stream-pu_unvhygdc]]", "[[stream-6mm49gdpb1a]]", "[[stream-ox-pnz84mc8]]", "[[stream-uzr_uziyh84]]", "[[stream-ueq_vpkzk4c]]", "[[stream-gkut2ek_4gy]]", "[[stream-ayykwvskysi]]", "[[stream-spc1u4mdnfc]]"]
 status: "active"
 ---
 
@@ -19,6 +19,7 @@ status: "active"
 
 ## Chronological Appearances (`ปู่โบ๊ต`)
 - **2026-04-23 — [[stream-w8vufeulgqi]] (`00:01:17`+)**: เปิดไลฟ์พูดคุยข่าวร่างสุดยอดของ Zeztz และจัด Watch Party ตอนที่ 31.
+- **2026-06-15 — [[stream-aiir6utpgu4]] (`01:21:02`–`03:06:45`)**: Watch Party ตอนที่ 38–39 (Kamen Rider Nox ร่าง *Midnight Shadow*, *Phantom Gore Nightmare*, *The Lady* ปะทะ *Sieg*), กางทฤษฎี *Code: Somnia* / *Catastrophe* / *Nem* จากอนาคต, เทียบความสัมพันธ์ฟูจิมิ–บากุกับ *Breaking Bad*, และเทียบองค์กร *Hundred* กับ *Foundation X*.
 - **2026-06-22 — [[stream-rp8ahwoixti]] (`00:01:43`, `00:17:35`, `01:37:10`, `02:27:50`, `03:00:00`)**: เทียบการฉาย Simulcast ระดับ Global วิเคราะห์ของเล่นปืนสีทอง 9,000 เยนและหุ่นแรงค์ S/A จัด Watch Party ตอนที่ 40 และวิเคราะห์แนวคิดโลกคู่ขนานกับโลกแห่งความฝัน.
 - **2026-07-06 — [[stream-ueqoifssy2y]] (`00:25:38`, `00:27:01`, `01:04:38`, `01:08:28`)**: Watch Party พากย์สดตอนที่ 42 "Devour" รีแอ็กชันความจริงของ ZEZTZ Driver กับบากุ และคุยข่าวหนังโรงกับละครเวที *Zeztz Final Stage*.
 - **2026-07-20 — [[stream-pu_unvhygdc]] (`00:11:00`, `02:26:32`)**: ร่วมวงกับอีโคจัด Watch Party ตอนที่ 44 ปฐมบทและงานดีไซน์ของซีรีส์.

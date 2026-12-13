@@ -1,9 +1,9 @@
 ---
 title: "Arknights & Arknights: Endfield"
 category: "game"
-updated: "2026-12-07"
+updated: "2026-12-08"
 tags: ["game", "hypergryph", "yostar", "arknights", "endfield", "gacha", "tower-defense"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-y3b5i2uqbqg]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-cgf29jergnu]]", "[[stream-aayd6tu9puy]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-g5vuwyr8qw4]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-p5ma0a_ees0]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ccx7sw0dnmm]]", "[[stream-f5fi3an-fjm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-a3inbyms-jq]]", "[[stream-0gzbszpmmia]]", "[[stream-2ydpc5g-dpy]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]", "[[stream-asm-lj9ydl8]]", "[[stream-xx8xcjnufyi]]", "[[stream-uygk08wrczc]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-y3b5i2uqbqg]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-cgf29jergnu]]", "[[stream-aayd6tu9puy]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-g5vuwyr8qw4]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-p5ma0a_ees0]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ccx7sw0dnmm]]", "[[stream-f5fi3an-fjm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-a3inbyms-jq]]", "[[stream-0gzbszpmmia]]", "[[stream-2ydpc5g-dpy]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]", "[[stream-asm-lj9ydl8]]", "[[stream-xx8xcjnufyi]]", "[[stream-uygk08wrczc]]", "[[stream-grsoaqopaeq]]"]
 status: "active"
 ---
 
@@ -46,6 +46,8 @@ status: "active"
 - **2026-04-24** — [[stream-2curilieeng]] & **2026-04-28** — [[stream-vhsf4ov5mnm]] (`7 ปี ของ Arknights` — *ส่วนที่ 2 & 4*)
   - `01:28:47`, `03:43:56` (`04-24`) — แนะนำ *Arknights* เป็นเกมกาชาเหมาะสำหรับวัยทำงาน และเทียบกราฟิก *Endfield*.
   - `00:32:31`–`02:36:40`, `04:21:09` (`04-28`) — สรุปอีเวนต์ใหญ่ 7 ปี *Arknights* (PV, RA, IS7, โหมดฟุตบอลบอลโลก 2026, คอลแลบ Domino's Pizza จีน), ข่าว Hypergryph ฟ้องลีกเกอร์จนถูกสั่งขอโทษลงหนังสือพิมพ์ (`00:59:22`–`01:08:38`), และเล่น *Endfield* จัดการโรงงานอีเวนต์สู้บอสเจ๊จวง (`04:21:09`).
+- **2026-06-12** — [[stream-okuwdfrgbce]] (*ส่วนที่ 7–8*)
+  - `04:50:13`–`05:15:02` — เข้า *Endfield* เจอโรงงาน AIC ร้างจนไฟดับเกลี้ยง, เช็กการปลดล็อกแมพและ Battle Pass, เปิดตู้สุ่มหา **Mi Fu** (`04:57:15`–`05:01:59`), ทดสอบสกิล *Mi Fu* & *Zhuang Fangyi* ปิดมอนไวจนสตามิน่าหมด (`05:09:17`), และสั่งหยุดผลิตแร่แดงเพื่อเร่งปั๊มแบตเตอรี่กู้โรงงาน.
 - **2026-06-18** — [[stream-hcyqx3l3dk0]] & **2026-06-20** — [[stream-00z94nk_7ok]]
   - `02:03:09`–`02:13:16` (`06-18`) — วิเคราะห์สาเหตุกระแส *Endfield* เงียบ, เทียบ [[honkai-star-rail]] vs *Endfield*, และเจาะปัญหาความลึกของระบบโรงงาน.
   - `00:15:01`, `01:17:08` (`06-20`) — เหน็บกระแสแช่ง *Endfield* ยังไม่เจ๊ง.
@@ -106,3 +108,5 @@ status: "active"
 - **2026-12-06** — [[stream-uygk08wrczc]] (`ทำนา 🧑🏻‍🌾 เพื่อแมวรัสเซีย 🐈‍⬛💥`)
   - `00:21:13`–`00:44:00` — ลุยบอส *Silent Horizon: Agony* และ *Triaggelos III* ใน *Umbral Monument* พร้อมบ่น/ชมระบบโรงงาน *Endfield* และวิจารณ์ระบบกาชา (`02:10:30`).
   - `02:27:45`–`02:56:33` — ลุยเควส *Waffles to the Rescue* ของ Kay และบอสเห็ด *Malignant Mycelium* / *Malignant Hyphal Mass* ก่อนสำรวจ *Yinglung Pass* และเปิดกาชาตั๋วฟรี (`04:42:18`, `05:01:30`).
+- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_gRsoAqoPAeQ_workspace/anibon_timestamps.md#L47-L48)):
+  - `03:28:45`–`03:35:05` — เปิดกล่องวัสดุ *Tachyon Screening Lattice* อัปสกิล Rank 9 และ Artificing ให้ **Zhuang Fangyi (เจ๊จวง)** เต็ม ก่อนลงเคลียร์ด่าน **Withered Sea: Agony Stage 2**.

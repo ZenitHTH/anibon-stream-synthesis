@@ -1,7 +1,7 @@
 ---
 title: "Pokémon (โปเกมอน)"
 category: "game"
-updated: "2026-12-03"
+updated: "2026-12-09"
 tags: ["game", "nintendo", "game-freak", "pokemon", "rpg", "pvp", "radical-red", "pokemon-champions"]
 sources:
   [
@@ -66,6 +66,7 @@ sources:
     "[[stream-bewj0zh-kty]]",
     "[[stream-tr9jozvysj8]]",
     "[[stream-asm-lj9ydl8]]",
+    "[[stream-gktr_gli-mg]]",
   ]
 status: "active"
 ---
@@ -112,6 +113,7 @@ status: "active"
 - **2026-06-20** — [[stream-00z94nk_7ok]]: อธิบายเหตุผลพักเบรก *Pokémon Champions* ชั่วคราวเพราะกังวลเบื่อเมต้า PvP ดุเดือด (`00:08:32`).
 - **2026-06-21** — [[stream-gpn1xljs72m]]: เปิด *Pokémon Champions* สุ่มได้ **ไชนี มิมิล็อป (Lopunny) เพศเมีย** (`05:59:54`), จับคู่ **พรี่ Smart (`อิรุกะแมน / Palafin`)** + `โอนิวลา (Sneasler)` + `การูรา (Kangaskhan)` (`Scrappy` + `Fake Out` + `Last Resort` ตีทะลุผี `06:16:48`, `07:08:07`) + `เมกาเมกาเนียม (Mega Meganium)` ไต่แรงก์คู่, เจอทีมหลอก `โซโรอาร์ค (Zoroark)`/`ยาเรยูตัน (Oranguru)` (`07:03:38`), ทีมฝน `นิวโรโทโน (Politoed)` กับ `Phantom Force` ของ `มิมิคคิว (Mimikyu)` (`07:17:26`–`07:20:40`), เตรียมทีมเดี่ยว `คิราฟลอร์ (Glimmora)` + `มุคูฮอว์ก (Staraptor)` (`07:40:00`–`07:46:41`), และเช็กสถิติ *Battle Data* / `อิไดโต (Basculegion)` (`07:55:58`–`08:03:52`).
 - **2026-06-23** — [[stream-z_trtd0budk]] (*ส่วนที่ 1, 6, 7*): เทียบระบบ *Pokémon Champions* กับแผนหาเครื่อง Switch 2 (`00:18:38`, `00:25:53`), ก่อนกลับมาไต่แรงค์ Season M-3 ปั้น `มิมิคคิว (Mimikyu)`, `มุคูฮอว์ก (Staraptor)`, `คิวคอนอโลลา (Alolan Ninetales)`, `โรตอมวอช (Rotom Wash)`, `คิราฟลอร์ (Glimmora)` และคอมโบ `Population Bomb` 10 ฮิตของ `อิคคะเนซูมิ (Maushold / อนุทิน)` ยาวจนถึง `08:31:12` (`06:14:38`–`08:31:12`).
+- **2026-06-24** — [[stream-gktr_gli-mg]] (`ทำไม ผมถึงเลิกเล่น Pokémon Champions ไม่ได้ ?!` — ย้อนหลัง 5 เดือน): แนะนำ **LD Player 14**, เทียบ *Pokémon Champions* กับ *Showdown* / *Radical Red* / *Pokémon Rogue*, ใช้ **ไรชู (`Raichu`)** และ **โรตอม (`Rotom`)** แก้ทาง **อาเมอร์การ์ (`Corviknight` / "นกโควิด")**, ปั้น **อิกคาเนซูมิ (`Maushold` / "อนุทิน")**, **บาชาโม (`Blaziken`)**, **วิมซิคอตต์ (`Whimsicott`)**, **ฟุชิกิบานะ (`Venusaur`)** ไต่จาก Ultra Battler Rank 2 ขึ้น **Rank 1 (`03:53:45`)** จนคว้า **Master Rank อันดับ 1 (`07:20:08`–`07:24:45`)** ก่อนวางแผนกลับไปลุย *Radical Red* (`07:44:31`).
 - **2026-06-22** — [[stream-rp8ahwoixti]]: เปรียบเทียบรูปแบบหุ่นใน [[tokusatsu-watch-party|Project R.E.D.]] กับโปเกมอนในตำนานและซาโตชิเก็คโคกะ (`01:41:50`, `02:23:05`), ก่อนแจ้งงดไลฟ์โปเกมอนช่วงดึกเพราะเหนื่อยล้า (`04:57:40`).
 - **2026-06-29** — [[stream-b-cy_jpzwmu]]: คุยของเล่น *Pokémon Change* ของ Bandai เทียบกับ Digimon และ Getter Robo (`02:32:31`).
 - **2026-06-29** — [[stream-hmkhnwgjoz4]]: เริ่มต้นการผจญภัย *Pokémon Radical Red* อธิบายความโหดและค่า IV/EV (`00:11:32`, `00:41:59`), เลือก Starter แบบ Randomizer (`00:47:38`), พบบ้านปรับ Nature/เลเวล (`00:58:34`), แพ้เทรนเนอร์บน Route 22 (`01:09:29`), จับ Cyndaquil จัดทีมฟาร์มเวล (`01:52:30`), และดวลทีมสายป่วนฟื้นเลือด (`02:39:31`).

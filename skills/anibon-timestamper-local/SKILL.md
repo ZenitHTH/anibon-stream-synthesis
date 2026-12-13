@@ -42,7 +42,7 @@ All commands run from plugin root (`anibon-stream-synthesis`). Shared utilities 
 ## Golden-Path Commands
 
 **Pre-Flight Domain & Unknown-Entity Gate (MANDATORY after Step 1)**:
-1. Run `/tmp/pythainlp_lab/bin/python lib/process/unknown_entities.py ~/youtube_<VIDEO_ID>_workspace --top 30 --save` after `prepare_video.py`.
+1. Always check the **stream title** (`info.json` / `yt-dlp --dump-json`) against `anibon-world-identity/references/` **and** run `python3 lib/process/unknown_entities.py ~/youtube_<VIDEO_ID>_workspace --top 30 --save` after `prepare_video.py` (Thai Whisper fallback transcribes English game/DLC names phonetically into Thai, so `unknown_entities.json` can read `0` even when a title game/DLC is missing).
 2. If unknown game/entity/person terms appear -> **STOP** before `enrich_chunks.py` / `process_chunks_local.py`, research & update `skills/anibon-world-identity/references/<Topic>.md`, `INDEX.md`, and `resources/knowledge.json` (plus `garbled_replacements.json` for ASR garbles).
 3. Only then run `enrich_chunks.py` -> `process_chunks_local.py`. For single-game streams, inspect `<workspace>/signals.json` and lock non-intro chunks' `allowed_sources` to that game's reference file.
 
@@ -51,10 +51,11 @@ All commands run from plugin root (`anibon-stream-synthesis`). Shared utilities 
 ```bash
 python3 scripts/prepare_video.py "https://www.youtube.com/watch?v=<VIDEO_ID>" \
   --workspace ~/youtube_<VIDEO_ID>_workspace --format txt --block 150 --overlap 15 --live-chat
-yt-dlp --extractor-args "youtube:player_client=android" \
-  -f "bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height<=720][ext=mp4]/18/best[ext=mp4]" \
+yt-dlp -f "bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height<=720][ext=mp4]/18/best[ext=mp4]" \
   --merge-output-format mp4 -o ~/youtube_<VIDEO_ID>_workspace/video_720p.mp4 "https://www.youtube.com/watch?v=<VIDEO_ID>"
 ```
+
+> **Note**: Avoid forcing `--extractor-args "youtube:player_client=android"` unless default `yt-dlp` (`tv`/`visionos` + `deno`) fails; YouTube SABR-only experiments frequently block `android` HTTPS formats (`Requested format is not available`).
 
 > **No `detect_signals.py` on `--format txt`**: Targets `.xml` (`chunks_processed: 0`); let `process_chunks_local.py` build `signals.json` (`--overlap 20` vlogs). If YouTube lacks captions or ASR loops, run `batch_transcribe_slices.py` + `fix_hallucinations.py` ([`references/troubleshooting.md`](references/troubleshooting.md)).
 
@@ -89,8 +90,10 @@ python3 -X utf8 skills/anibon-timestamper-local/scripts/process_chunks_local.py 
 bash skills/anibon-timestamper-local/scripts/launch_local.sh <VIDEO_ID> 100.115.25.30 auto th
 
 # Cooperative pause / status / continue (NEVER kill/SIGTERM worker PID or write timestamper.log):
-# NOTE: `pause` holds the active PID asleep (it does NOT exit). When reloading knowledge.json mid-run,
-# ensure the previous worker task/PID is stopped before launching a fresh process_chunks_local.py.
+# NOTE: On user `pause`, ALWAYS run `control_chunks_local.py <ws> pause` (NEVER `manage_task kill`).
+# `pause` holds the active PID asleep; when reloading `knowledge.json` mid-run, stop the paused task first,
+# and if re-running only gameplay from chunk K onward, remove `recursive_outputs/chunk_{K..}.json`, reset `anibon_timestamper_state.json` `current_chunk` to K (keeping `0..K-1`), and remove `.pause` before relaunching.
+# On `pause`, also cancel any pending `schedule` progress timer (keep the worker task alive).
 python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtube_<VIDEO_ID>_workspace pause
 python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtube_<VIDEO_ID>_workspace status
 python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtube_<VIDEO_ID>_workspace continue

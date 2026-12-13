@@ -1,9 +1,9 @@
 ---
 title: "Digimon Alysion (Digimon Card Game Digital)"
 category: "game"
-updated: "2026-12-01"
+updated: "2026-12-08"
 tags: ["game", "card-game", "digimon", "bandai", "gacha"]
-sources: ["stream-sxlnd2ovv0k", "stream-asm-lj9ydl8"]
+sources: ["[[stream-sxlnd2ovv0k]]", "[[stream-asm-lj9ydl8]]", "[[stream-grsoaqopaeq]]"]
 status: "active"
 ---
 
@@ -33,5 +33,6 @@ Chaosmon, Omnimon (Alter S), Sunflamon, MagnaAngemon, WarGreymon (ดำ), Imper
 |---|---|---|
 | `2026-11-29` | [[stream-sxlnd2ovv0k]] | ลองเล่นครั้งแรก, เปิดซอง, จัดเด็ค, Ranked |
 | `2026-11-30` | [[stream-asm-lj9ydl8]] | เล่นช่วงท้าย (`06:31:10`–`06:45:10`): ติ UI ทุนต่ำใช้งานยาก, ฟาร์มด่าน, สู้ Daemon, เปิดการ์ด Imperialdramon |
+| `2026-12-07` | [[stream-grsoaqopaeq]] | ตอบแชทเรื่องวันเปิดเล่นและวิเคราะห์เมต้า Rookie Rush / ความหลากหลาย Deck (`05:29:33`) |
 
 ดูเพิ่ม: [[variety-and-indie-games]]

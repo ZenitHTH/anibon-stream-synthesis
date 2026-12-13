@@ -141,7 +141,8 @@
 *   **Decibel & Ultimate (เดซิเบลและท่าไม้ตาย):** เกจแต้มสะสม 3,000 แต้ม เพื่อเลือกให้ตัวละคร 1 ตัวปล่อยท่าไม้ตายสุดอลังการ
 *   **Bangboo (บังบู):** ผู้ช่วยกระต่ายหุ่นยนต์จิ๋วลำดับที่ 4 ช่วยสตั้น, บัฟ, ดาเมจ หรือฟื้นฟูเลือด
 *   **W-Engine (ดับเบิลยู-เอนจิน):** อาวุธประจำตัวเอเจนต์ ครบทุกสาย Attack, Stun, Anomaly, Defense, Support, Rupture, Armorer
-*   **Hollow Zero Extraction (Enigma of the Labyrinth / โหมดทาคอฟ):** โหมด Extraction 3 มิติใน Hollow Zero ที่ปู่โบ๊ตเรียกติดปากว่า "โหมดทาคอฟ" มีอัปเกรดฐานและ Tactical Prism Programs
+*   **Hollow Zero Extraction (Enigma of the Labyrinth / E.O.L. / โหมดทาคอฟ):** โหมด Extraction 3 มิติใน Hollow Zero ที่ปู่โบ๊ตเรียกติดปากว่า "โหมดทาคอฟ" (Season 04 ภาษาไทย: `โอเปอเรชั่นด้านหน้า`, `มิติลวงตา Janus`, `ศูนย์กลาง Porcelloy`, `ศูนย์วิจัย Dark Water`, ระบบประมูล `เจ้าแห่งการประมูล`, ศัตรู/ภารกิจ `Etheric Phantom: Golden Bangboo / Rampant Brute`, `Hound - Ulidim` และคราฟต์ `อุปกรณ์ต้านการกัดกร่อน`) — ASR Traps: `Sun Winger` → **Sunbringer**, `Operation Bagel` → **โอเปอเรชั่นด้านหน้า**
+*   **Stream Log (7 ธ.ค. 2026 — `gRsoAqoPAeQ`):** เล่น ZZZ โหมดทาคอฟ / เจ้าแห่งการประมูลยาวกว่า 2.5 ชม. (`00:35:53`–`03:14:23`) ทั้งเก็บเควส `Golden Bangboo`, `ศูนย์วิจัย Dark Water`, All-in ประมูลของระดับ Z ปลด Achievement และอัปฐาน Porcelloy ก่อนสลับไปเกมอื่น
 *   **Honkai: Star Rail × ZZZ Sibling Crossover:** โปรเจกต์คอลแลบข้ามเกมครั้งประวัติศาสตร์ของ HoYoverse ในแพตช์ 3.4 (Robin แจกฟรี & Kafka ใน ZZZ) และ HSR 4.8 (Ellen Joe, Astra Yao ใน HSR)
 *   **Fairy Team Recommendation & Discord Rich Presence:** ระบบผู้ช่วยแนะนำทีมอัตโนมัติของ Fairy และการเชื่อมต่อโปรไฟล์ Discord แสดงสถานะเล่นเกมแบบเรียลไทม์ (เพิ่มใน v3.3)
 

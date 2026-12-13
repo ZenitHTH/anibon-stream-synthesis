@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Tuple
@@ -66,7 +67,7 @@ def build_batched_exa_query(
     )
 
 
-def _post_exa_search(query: str, api_key: str, timeout: int = 45) -> Dict[str, Any]:
+def _post_exa_search(query: str, api_key: str, timeout: int = 90) -> Dict[str, Any]:
     """Execute Exa deep search via HTTPS POST and return parsed JSON response."""
     body = json.dumps({"query": query, "type": "deep", "outputSchema": BATCH_EXA_SCHEMA}).encode("utf-8")
     req = urllib.request.Request(
@@ -75,8 +76,12 @@ def _post_exa_search(query: str, api_key: str, timeout: int = 45) -> Dict[str, A
         headers={"Content-Type": "application/json", "x-api-key": api_key, "User-Agent": "anibon-timestamper/1.0"},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except (TimeoutError, urllib.error.URLError, OSError) as exc:
+        print(f"WARN | exa | search failed ({type(exc).__name__}: {exc}); continuing", flush=True)
+        return {}
 
 
 def _extract_resolutions(raw_resp: Dict[str, Any]) -> List[Dict[str, Any]]:

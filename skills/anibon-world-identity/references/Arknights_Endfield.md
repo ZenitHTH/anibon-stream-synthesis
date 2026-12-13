@@ -108,6 +108,7 @@
 ---
 
 ## 🧩 เควสต์ บอส และคำพ้องเสียง ASR เพิ่มเติม (1.7+)
-*   **บอส & เอนด์เกม:** **Nefarious Revealed: Triaggelos III** (*Umbral Monument*), **Silent Horizon: Agony**, **Echoes of War** (*Season of Scattering*, *Season of Wariness*), **Energy Alluvium**, **OMV Dijiang**, **Wuling AIC Plan**, **Originium Circuit**
+*   **บอส & เอนด์เกม:** **Nefarious Revealed: Triaggelos III** (*Umbral Monument*), **Silent Horizon: Agony**, **Withered Sea: Agony**, **Echoes of War** (*Season of Scattering*, *Season of Wariness*), **Energy Alluvium**, **OMV Dijiang**, **Wuling AIC Plan**, **Originium Circuit**
+*   **Stream Log (7 ธ.ค. 2026 — `gRsoAqoPAeQ`):** เปิดกล่องวัสดุ *Tachyon Screening Lattice* อัปสกิล Rank 9 และ Artificing ให้ **Zhuang Fangyi (เจ๊จวง)** จนเต็ม ก่อนลงเคลียร์ด่าน **Withered Sea: Agony Stage 2** (`03:28:45`–`03:35:05`)
 *   **เควสต์ & ตัวละครรอง (1.7):** **Waffles to the Rescue: Adventure / Return** (เควสต์ของ **Kay** กับเมนู *Honey Waffles* — ไม่ใช่เกมแยก), บอสเห็ด **Malignant Mycelium** & **Malignant Hyphal Mass**, **Sword Vault Dale** (`เดล คลังดาบ`), **Rhodagn**
 *   **ASR Triggers:** `Enfield / Infield`->**Arknights: Endfield**; `มิมิโนะ`->**Mimino**; `Endmin / มุงมิง`->**Endministrator**; `จวง`->**Zhuang Fangyi**; `เซิเคต`->**Originium Circuit**; `Alvium`->**Energy Alluvium**; `วาลเฟิล`->**Honey Waffles**

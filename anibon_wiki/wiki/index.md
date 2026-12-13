@@ -8,7 +8,7 @@ status: "active"
 
 # Anibon Stream & Engineering Wiki — Master Index
 
-- **Total Knowledge Base**: `235` Livestreams | `34` Games | `25` Entities | `6` Topics | `22` Engineering Docs | `4` Code Snapshots
+- **Total Knowledge Base**: `250` Livestreams | `35` Games | `25` Entities | `6` Topics | `22` Engineering Docs | `4` Code Snapshots
 - **High-Level Synthesis**: [[overview]]
 - **Operation Log**: [[log]]
 - **Schema & Rules**: [CLAUDE.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/CLAUDE.md) | [AGENTS.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/AGENTS.md)
@@ -23,7 +23,7 @@ status: "active"
 - [[tokusatsu-watch-party]] — Tokusatsu Watch Party: Kamen Rider, Ultraman, Project R.E.D. และตลาดของเล่น Bandai
 - [[vlogs-hardware-and-personal-life]] — Vlogs อีเวนต์ IRL ฮาร์ดแวร์ (Switch 2) คดีโดนโกง และชีวิตส่วนตัวของปู่โบ๊ต
 
-## 2. Games & Franchises (`wiki/games/` — 34)
+## 2. Games & Franchises (`wiki/games/` — 35)
 - [[arknights]] — Arknights & Arknights: Endfield
 - [[azur-promilia]] — Azur Promilia (อาซูร์ โพรมีเลีย)
 - [[blue-archive]] — Blue Archive (บลูอาร์ไคฟ์)
@@ -55,6 +55,7 @@ status: "active"
 - [[uma-musume]] — Uma Musume: Pretty Derby (สาวม้า)
 - [[variety-and-indie-games]] — เกมจิปาถะ อินดี้ ทดลองเดโม และเกมนอกกระแส (Variety & One-Off Games)
 - [[weiss-schwarz]] — Weiß Schwarz (ไวซ์ ชวาร์ซ / Weiß Schwarz Online)
+- [[wo-long]] — Wo Long: Fallen Dynasty (โว่หลง)
 - [[wuthering-waves]] — Wuthering Waves (WuWa)
 - [[zelda]] — The Legend of Zelda (เซลด้า)
 - [[zenless-zone-zero]] — Zenless Zone Zero (ZZZ)
@@ -119,14 +120,25 @@ status: "active"
 - [[code-change-stage5-guards-fgo-np-2026-11-25]] — Code Change: Stage 5 Guards, FGO --with-np & Wiki Search (dev vs origin/main 532fdee)
 - [[code-change-visual-signatures-summary-2026-12-02]] — Code Change: 960x540 Storyboard, Visual Signatures, Summary Overhaul & Test Fixes (2026-12-02)
 
-## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 235, Newest First)
+## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 250, Newest First)
 
 | Upload Date | Wiki Page | Stream Title |
 | :---: | :--- | :--- |
+| `unknown` | [[stream-x16nphflihs]] | Stream x16nPHFLiHs — ANIBON Stream x16nPHFLiHs |
+| `unknown` | [[stream-t9ffmkufmwk]] | Stream t9FFmKUfmWk — ANIBON Stream t9FFmKUfmWk |
+| `unknown` | [[stream-okuwdfrgbce]] | Stream oKuWDFRGBcE — ANIBON Stream oKuWDFRGBcE |
+| `unknown` | [[stream-hvcutcq_as0]] | Stream HVCutcQ_aS0 — ANIBON Stream HVCutcQ_aS0 |
+| `unknown` | [[stream-e0e6vqszuoi]] | Stream e0E6VqsZUoI — ANIBON Stream e0E6VqsZUoI |
+| `unknown` | [[stream-09pxncszzki]] | Stream 09PxNCsZzkI — ANIBON Stream 09PxNCsZzkI |
+| `unknown` | [[stream--bskb3ytpuq]] | Stream -BSKB3ytPuQ — ANIBON Stream -BSKB3ytPuQ |
+| `2026-12-08` | [[stream-dyi7al3krxw]] | ไปเรื่อย ไม่มีแผน Ver. ข่าวก็เยอะ เกมก็แยะ เทพก็เมา 🥴🍷 |
+| `2026-12-07` | [[stream-grsoaqopaeq]] | Stream gRsoAqoPAeQ — อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง |
 | `2026-12-06` | [[stream-uygk08wrczc]] | Stream UYgk08WrcZc — ทำนา 🧑🏻‍🌾 เพื่อแมวรัสเซีย 🐈‍⬛💥 |
 | `2026-12-06` | [[stream-7bmvdkj2os0]] | Stream 7BmVDKJ2os0 — เปิดตัว Project R.E.D. ลำดับที่ 3 ยอดพ่อครัว 🔪🔥 Watch Party - Tokusatsu - สัปดาห์ที่ 6 ธันวาคม 2026 |
+| `2026-12-05` | [[stream-ju_1lkqffdu]] | Stream jU_1lKQfFDU — พักเบรค ในวันพ่อ ย่ำยีแมนยู \| ANIBON |
 | `2026-12-04` | [[stream-xx8xcjnufyi]] | Stream xX8xcjNUFyI — ไปเรื่อย ไม่มีแผน Ver. พอเพียง ใน Petit Planet + อัพเดทใหม่ ท่าน Tsaritsa ใน Genshin 7.3 |
 | `2026-12-03` | [[stream-pno1mz_qd3i]] | Stream PNo1MZ_QD3I — ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง |
+| `2026-12-02` | [[stream-oxjvq_28098]] | Stream oXJvq_28098 — ทำนา 🧑🏻‍🌾 เพื่อเหล่า Sunbringer ☀️ \| ANIBON |
 | `2026-12-01` | [[stream-yjljrzr2ffy]] | Stream YJlJrzR2FfY — ไปเรื่อย ไม่มีแผน Ver. Nexon เปิดศึก Dynamis One, รีเซลโปเกม่อน, ดราม่า Kim Jihoon, ลอง Weiß Schwarz |
 | `2026-11-30` | [[stream-asm-lj9ydl8]] | Stream AsM-Lj9yDL8 — ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส |
 | `2026-11-29` | [[stream-ui9qxpetnaa]] | Stream ui9qXpEtNaA — ไอดอล 🎤 เข้าปะทะ 💥 ความลับมังกร 🐲 + Watch Party - Tokusatsu - สัปดาห์ที่ 29 พฤศจิกา 2026 |
@@ -322,6 +334,7 @@ status: "active"
 | `2026-06-27` | [[stream-7s_ruz81rls]] | Stream 7s_RUZ81Rls — พรุ่งนี้ #เลือกตั้งผู้ว่ากทม69 ... แต่เรื่องวุ่นวาย เพียบเลย ... |
 | `2026-06-26` | [[stream-y2yrzz33qnk]] | Stream Y2yRZZ33QNk — ตื่นมาคายส้ม 🤮🍊 เพื่อมาตาม #เลือกตั้งผู้ว่ากทม69 |
 | `2026-06-25` | [[stream-ptxppncbru0]] | Stream ptXPPnCBRu0 — ดำดิ่งค้นหาความทรงจำ ปรมาจารย์ แห่ง Blade Lineage ใน Limbus Company บทที่ 9.5 - Mnestic Experience - |
+| `2026-06-24` | [[stream-gktr_gli-mg]] | Stream GKTR_Gli-mg — ทำไม ผมถึงเลิกเล่น Pokémon Champions ไม่ได้ ?! |
 | `2026-06-23` | [[stream-z_trtd0budk]] | Stream z_trtD0BUDk — 👨‍🌾 ทำ นา เพื่อ Yao Guang 🌱 |
 | `2026-06-22` | [[stream-rp8ahwoixti]] | Stream rP8AHWOIXtI — เปิดตัว Kakuseihunter Omegahorn 🦖 โทคุลำดับที่ 2 ของ PROJECT R.E.D. 🔴 + Watch Party : Zeztz #40 |
 | `2026-06-21` | [[stream-gpn1xljs72m]] | Stream GPN1Xljs72M — ไปเรื่อย ไม่มีแผน Ver. ข่าวลือ BLEACH , ลองเล่น CC Endfield , ทรมานใน ZZZ , เอาพรี่ Smart ไต่แรงค์ |
@@ -330,6 +343,9 @@ status: "active"
 | `2026-06-19` | [[stream-pnchj_cbzoo]] | Stream PnCHj_cBzOo — ครบรอบ 15 ปี 🟢 สตูดิโอ MAPPA 🟢 - งานประกาศ , สถานการณ์ปัจจุบัน , โปรเจคอนาคต และ ข่าวอนิเมะใหม่ - |
 | `2026-06-18` | [[stream-hcyqx3l3dk0]] | Stream HCyQX3L3DK0 — ไปเรื่อย ไม่มีแผน Ver. เปิดกาชา ด่ากาชา แซะกาชา ตามอัพเดทกาชา และ น้ำเดินเพื่อ Sandrone จัง ~ 😘💖 \| ANIBON |
 | `2026-06-17` | [[stream-vrypqgcdrje]] | Stream VryPQgcdRjE — ปู่โบ๊ต ลองเล่น Pokémon Champions |
+| `2026-06-16` | [[stream-cjyxhzxxuke]] | ปู่โบ๊ต ลองเปิดโลก Souls-Like RPG เกม Minecraft |
+| `2026-06-15` | [[stream-aiir6utpgu4]] | Stream aiir6utpgU4 — เพราะว่าเขาคือ นาง (นาย) เอกที่แท้จริง ของซีรีย์นี้ 🌑 + Watch Party : Kamen Rider Zeztz ตอนที่ 38-39 |
+| `2026-06-11` | [[stream-zk0msvusevi]] | Stream zk0MSVUSevI — เคลียร์เกม นั่งคุยข่าวทั่วไป และ บ่นอยากกินไก่ทอด 🐔🧊 |
 | `2026-05-23` | [[stream-i7opp2rmfsg]] | Stream i7oPp2RmfSg — รางวัลอนิเมะ ' ถูกลืม ' มากที่สุดแห่งปี 2025 |
 | `2026-04-28` | [[stream-vhsf4ov5mnm]] | Stream VHsF4Ov5MnM — ไปเรื่อย มีแต่กาชา Ver. ไล่ตามข่าว เกมต่างๆ , DRIP ใหม่ของ ZZZ , ทรมานใน FGO , 7 ปี ของ Arknights \| ANIBON |
 | `2026-04-24` | [[stream-2curilieeng]] | Stream 2CURiliEeng — 📌 ส่วนที่ 1: Genshin & ZZZ News and Gameplay |

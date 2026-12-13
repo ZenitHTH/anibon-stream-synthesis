@@ -24,6 +24,7 @@ GAME_RULES: List[Tuple[str, Tuple[str, ...]]] = [
     ("deadlock", ("deadlock",)),
     ("phantom-blade-zero", ("phantom blade",)),
     ("sekiro", ("sekiro", "ฟุคุโร่", "ยักษ์แดง")),
+    ("wo-long", ("wo long", "สามก๊ก", "taotie", "lu bu", "ลิโป้", "diaochan", "เตียวเสี้ยน", "yuan shao", "อ้วนเสี้ยว", "dian wei", "yu ji")),
     ("re9-marathon-mewgenics", ("re9", "resident evil", "marathon", "mewgenics", "umigari", "lost soul aside", "tales runner")),
     ("azur-promilia", ("azur promilia", "promilia", "azur lane", "manjuu")),
     ("cyberpunk", ("cyberpunk", "edgerunners")),

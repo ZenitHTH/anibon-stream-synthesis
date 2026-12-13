@@ -8,6 +8,7 @@ sources:
     "[[stream-hcpy_jptzdo]]",
     "[[stream-7-4jzpb0nok]]",
     "[[stream-f2gqb7wfvj8]]",
+    "[[stream-cjyxhzxxuke]]",
     "[[stream-df0-ahbz-_a]]",
     "[[stream-nb5ddz5xfse]]",
     "[[stream-vusxnct6ur8]]",
@@ -43,6 +44,7 @@ status: "active"
 - **Canonical References**:
   - [Minecraft.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Minecraft.md) — ข้อมูล Vanilla Java/Bedrock และคอมมูนิตี้ CurseForge
   - [Minecraft_Cisco.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Minecraft_Cisco.md) — ข้อมูลม็อดแพ็ค *Cisco's Fantasy Medieval RPG*
+  - [Minecraft_Casket_of_Reveries.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Minecraft_Casket_of_Reveries.md) — ข้อมูลม็อดแพ็ค *NightfallCraft - The Casket of Reveries*
 
 ## Boat's Playstyle, Opinions & Challenges
 
@@ -56,6 +58,7 @@ status: "active"
 - **2025-11-09** — [[stream-hcpy_jptzdo]]: คุยเรื่องระบบและอัปเดตใหม่ของ Minecraft เช่น Copper Golem และอูฐ (`01:12:10`).
 - **2025-11-13** — [[stream-7-4jzpb0nok]]: ส่องมีม 67 ของ Gen Alpha พร้อมแซวมีมฟ้อง Minecraft และ Brain Rot (`02:07:00`).
 - **2026-03-11** — [[stream-f2gqb7wfvj8]]: ยก [[fate-grand-order]] เทียบเป็น "Minecraft ของวงการกาชา" ที่ไม่มีเกมไหนโค่นได้ (`02:42:00`).
+- **2026-06-16** — [[stream-cjyxhzxxuke]]: เปิดโลก Souls-Like RPG ใน Minecraft เต็มสตรีม 8 ชม. — ลองเล่นเซิร์ฟเวอร์ MMO *Wynncraft* (*King's Recruit*, *Spider Master Grave*, *Decrepit Sewers Key*) ก่อนย้ายไปลุยม็อดแพ็ค *NightfallCraft - The Casket of Reveries* ระดับ Hard (ฝึกมังกร, ดาบคู่ *Iron Sacred Sword*, *Eye of Desert*, *Ocean Chateau*) (`01:07:33`–`08:09:52`).
 - **2026-08-07** — [[stream-df0-ahbz-_a]]: แซวข่าวลือผู้ก่อเหตุติด Minecraft ตบมุกสื่อกระแสหลักที่ชอบโทษเกม (`03:46:43`).
 - **2026-08-11** — [[stream-nb5ddz5xfse]]: แชร์ไอเดียอยากกลับมาเล่น Minecraft ลงม็อดฮาๆ (`07:11:44`, `07:12:00`).
 - **2026-08-25** — [[stream-vusxnct6ur8]]: เล่าวีรกรรมความกลัวและประสบการณ์สตรีม Minecraft (`00:30:25`).

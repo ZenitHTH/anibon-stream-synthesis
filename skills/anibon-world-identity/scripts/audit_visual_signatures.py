@@ -22,6 +22,7 @@ NON_GAME_EXEMPTIONS: frozenset[str] = frozenset({
     "Ramayana_Indian_Cinema.md", "Seitokai_ni_mo_Ana_wa_Aru.md", "Shibou_Yuugi_de_Meshi_wo_Kuu.md", "Shonen_Jump.md", "Shonen_Jump_Plus.md", "Spice_and_Wolf.md", "Studio_A1_Pictures.md", "Studio_Arvo_Animation.md", "Studio_Asahi_Production.md", "Studio_Bones.md", "Studio_CloverWorks.md", "Studio_DEEN.md", "Studio_David_Production.md", "Studio_JC_Staff.md", "Studio_Kyoto_Animation.md", "Studio_Madhouse.md", "Studio_OLM.md", "Studio_PA_Works.md", "Studio_Passione.md", "Studio_Pierrot.md", "Studio_Production_IG.md", "Studio_Science_SARU.md", "Studio_Shaft.md", "Studio_TNK.md", "Studio_Toei_Animation.md", "Studio_Trigger.md", "Studio_WIT_Studio.md", "Studio_Zero_G.md", "Studio_ufotable.md", "Super_no_Ura_de_Yani_Suu_Futari.md", "Thai_Book_Fair_Convention.md",
     "TenSura_Slime.md", "Thailand_Game_Show_2026.md", "The_Apothecary_Diaries.md", "The_Game_Awards_2026.md",
     "Tokusatsu_Project_RED.md", "Umineko_no_Naku_Koro_ni.md", "miHoYo_Connected_Lore.md",
+    "Manchester_United_Crisis.md",
     "variety-and-indie-games.md",
 })
 

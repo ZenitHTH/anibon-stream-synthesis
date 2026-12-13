@@ -1,7 +1,7 @@
 ---
 title: "Tokusatsu Watch Party: Kamen Rider, Ultraman, Project R.E.D. และตลาดของเล่น Bandai"
 category: "topic"
-updated: "2026-12-07"
+updated: "2026-12-10"
 tags: ["topic", "tokusatsu", "watch-party", "kamen-rider", "ultraman", "project-red", "super-hero-time", "bandai"]
 sources:
   - "[[stream-cqll7dq35bw]]"
@@ -9,6 +9,7 @@ sources:
   - "[[stream-goji7k_j8ci]]"
   - "[[stream-w8vufeulgqi]]"
   - "[[stream-hcyqx3l3dk0]]"
+  - "[[stream-aiir6utpgu4]]"
   - "[[stream-rp8ahwoixti]]"
   - "[[stream-b-cy_jpzwmu]]"
   - "[[stream-ueqoifssy2y]]"
@@ -66,6 +67,7 @@ status: "active"
 ตลอดกลางปี 2026 `ปู่โบ๊ต` เกาะติด [[kamen-rider-zeztz]] ตั้งแต่ช่วงกลางเรื่อง (EP 31) จนถึงตอนจบ:
 
 - **ช่วงกลาง-ท้ายเรื่อง (EP 31–48)**:
+  - Watch Party EP 38–39 (`2026-06-15` [[stream-aiir6utpgu4]] `01:21:02`–`03:06:45`): ชำแหละพลัง *Kamen Rider Nox* ร่าง *Midnight Shadow*, กางทฤษฎี *The Lady*–*Phantom*–*Code: Somnia*–*Catastrophe*, เทียบฟูจิมิ–บากุกับ *Breaking Bad*, และเทียบองค์กร *Hundred* กับ *Foundation X* พร้อมเจาะตลาดโมเดลคิท *Blokees* (`00:45:12`–`00:50:04`) และข่าวลือ *Omegahorn* (`00:27:34`)
   - ชื่นชมคอนเซปต์เริ่มต้นและ Simulcast ระดับ Global (`2026-06-22` [[stream-rp8ahwoixti]] `00:17:35`) แต่เริ่มตั้งข้อสังเกตตั้งแต่ตอนที่ 40–45 ว่าองค์กรตัวร้ายดูธรรมดาเกินไปและทำไมตัวร้ายไม่เป็นไรเดอร์ (`2026-07-30` [[stream-6mm49gdpb1a]] `02:53:24`–`03:00:00`)
   - วิจารณ์การเขียนบทของ **ยูยะ ทากาฮาชิ (Yuya Takahashi)** ที่ช่วงหลังเน้นสเกลพลังระดับพระเจ้าแบบ *Evangelion* (`2026-06-22` [[stream-rp8ahwoixti]] `03:17:41`), ร่าง **Ex-Dream** โกงเกินเหตุ (`2026-08-18` [[stream-ueq_vpkzk4c]] `01:36:20`), การแบ่ง 4 Arc ที่โควต้าตอนไม่สมดุลจนปิด *Phantom* และ *The Lady* ห้วนในตอนที่ 49 (`2026-08-24` [[stream-gkut2ek_4gy]] `01:42:34`–`02:14:12`, ตัวอย่าง *Last Mission* / *Heart of Impact* / *Agent 8* `02:01:14`), รวมถึงดราม่ายอดวิว Bilibili จีน 100 ล้าน (`03:01:20`)
 - **ตอนอวสาน (EP 50, `2026-09-01` [[stream-ayykwvskysi]])**:

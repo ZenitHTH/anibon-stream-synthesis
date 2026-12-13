@@ -167,3 +167,69 @@
 - Created [[stream-7bmvdkj2os0]] (`2026-12-06` — Project R.E.D. #3 *Tekka Superchef Mesiaga-Lade*, *Omegahorn* EP 17, *My-Th* EP 13, *Vanguard* Thai *Magiranger*, *52TOYS Iron Frontier*).
 - Updated [[tokusatsu-watch-party]], [[knowledge-gated-local-lm-and-exa-search]], [[overview]] (`235` streams), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
 - Updated `Tokusatsu_Project_RED.md`, `INDEX.md`, `resources/garbled_replacements.json` (`+12` ASR patterns), `lib/process/signals/constants.py`, `resources/knowledge.json` (`+23` Tokusatsu signals), `lib/process/runners/recursive.py` (`exa_cache`, live `glossary`, `empty_unknown_bypass`, `_format_chunk_excerpt`), and `lib/process/prompts.py` (Watch Party rules, `tokusatsu-stream.md` fallback, `HEADLINE-BLOCKING TEST`).
+
+## [2026-12-08] ingest | Added `stream-grsoaqopaeq` (ZZZ E.O.L., Endfield, Limbus Schemacraft, Drunken Goddess Reflux)
+- Updated knowledge base: created `skills/anibon-world-identity/references/Drunken_Goddess_Reflux.md`, linked in `INDEX.md`, updated `Limbus_Company.md`, `Zenless_Zone_Zero.md`, and `Arknights_Endfield.md` (with top-1800-char Visual Signature budget preserved), added `+9` ASR patterns to `resources/garbled_replacements.json` (`2148` words, `3195` patterns), and `+11` terms to `resources/knowledge.json` (`1499` entries).
+- Ran `acquire_streams.py` -> acquired `raw/streams/stream-grsoaqopaeq.md` (`238` unique raw streams).
+- Created source page [[stream-grsoaqopaeq]] (`2026-12-07` — `อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`).
+- Updated [[limbus-company]], [[zenless-zone-zero]], [[arknights]], [[digimon-alysion]], [[variety-and-indie-games]], [[overview]] (`236` streams), rebuilt `wiki/index.md` via `build_index.py`, and verified `wiki_tool.py lint`.
+
+## [2026-12-09] ingest | Backfilled `stream-gktr_gli-mg` (`2026-06-24` Pokémon Champions)
+- Updated knowledge base: added `นกโควิด = อาเมอร์การ์ (Corviknight)` and `ช้าง / แมมอ = แมมมู (Mamoswine)` to `skills/anibon-world-identity/references/Pokemon_PvP.md` (historical 2026-06-24 stream context, preserving current patch data), and added `Ultra Battler` <- `Ultra Balltier` to `resources/garbled_replacements.json` (`2149` words, `3196` patterns).
+- Ran `acquire_streams.py` -> acquired `raw/streams/stream-gktr_gli-mg.md` (`239` unique raw streams).
+- Created source page [[stream-gktr_gli-mg]] (`2026-06-24` — `ทำไม ผมถึงเลิกเล่น Pokémon Champions ไม่ได้ ?!`).
+- Updated [[pokemon]] (`63` streams, inserted chronologically between `2026-06-23` and `2026-06-29`), [[overview]] (`237` streams), rebuilt `wiki/index.md` via `build_index.py`, and verified `wiki_tool.py lint`.
+
+## [2026-12-09] ingest | Added `stream-dyi7al3krxw` (Drunken Goddess Reflux, Jun Maeda, Racinfinity, LIMIT ZERO BREAKERS, Fourteen Years of Flames, Harry Potter HBO)
+- Updated knowledge base: created `skills/anibon-world-identity/references/Limit_Zero_Breakers.md` and `Racinfinity.md`, linked in `INDEX.md`, updated `Drunken_Goddess_Reflux.md` (`2026-12-08` playthrough) and `Fourteen_Years_of_Flames.md`, and added `Alliance Arts` <- `Arian Art` & `LIMIT ZERO BREAKERS` <- `Limit Zero Breaker` to `resources/garbled_replacements.json` (`2151` words, `3198` patterns).
+- Ran `acquire_streams.py` -> acquired `raw/streams/stream-dyi7al3krxw.md` (`240` unique raw streams).
+- Created source page [[stream-dyi7al3krxw]] (`2026-12-08` — `ไปเรื่อย ไม่มีแผน Ver. ข่าวก็เยอะ เกมก็แยะ เทพก็เมา 🥴🍷`).
+- Updated [[variety-and-indie-games]], [[gacha-business-and-endgame-philosophy]], [[anime-manga-cinema]], [[overview]] (`238` streams), rebuilt `wiki/index.md` via `build_index.py`, and verified `wiki_tool.py lint`.
+
+## [2026-12-09] ingest | Backfilled `stream-cjyxhzxxuke` (`2026-06-16` Minecraft Wynncraft & NightfallCraft)
+- Updated knowledge base: created `skills/anibon-world-identity/references/Minecraft_Casket_of_Reveries.md`, linked in `INDEX.md`, updated `Minecraft.md` (Wynncraft + NightfallCraft), registered `+6` terms in `resources/knowledge.json` (`1505` entries), and added `+8` ASR patterns to `resources/garbled_replacements.json` (`2156` words, `3205` patterns).
+- Ran `acquire_streams.py` -> acquired `raw/streams/stream-cjyxhzxxuke.md` (`241` unique raw streams).
+- Created source page [[stream-cjyxhzxxuke]] (`2026-06-16` — `ปู่โบ๊ต ลองเปิดโลก Souls-Like RPG เกม Minecraft`).
+- Updated [[minecraft]] (`23` streams, inserted chronologically between `2026-03-11` and `2026-08-07`), [[overview]] (`239` streams, preserving `2026-12-08` latest), rebuilt `wiki/index.md` via `build_index.py`, and verified `wiki_tool.py lint`.
+
+## [2026-12-10] ingest | Backfilled `stream-aiir6utpgu4` (`2026-06-15` Kamen Rider Zeztz Ep 38-39 Watch Party)
+- Updated knowledge base: created `skills/anibon-world-identity/references/Kamen_Rider_Zeztz.md`, linked in `INDEX.md`, registered `+13` terms in `resources/knowledge.json`, and added ASR patterns (`Blokees`, `Figure-rise Standard`, `Honor of Kings`, `Omegahorn`, `Kamen Rider Valen`, `Breaking Bad`) to `resources/garbled_replacements.json` (`2160` words, `3210` patterns).
+- Ran `wiki_tool.py acquire-stream` -> acquired `raw/streams/stream-aiir6utpgu4.md`.
+- Created source page [[stream-aiir6utpgu4]] (`2026-06-15` — `เพราะว่าเขาคือ นาง (นาย) เอกที่แท้จริง ของซีรีย์นี้ 🌑 + Watch Party : Kamen Rider Zeztz ตอนที่ 38-39`).
+- Updated [[kamen-rider-zeztz]] (inserted chronologically between `2026-04-23` and `2026-06-22`), [[tokusatsu-watch-party]] (`42` streams), [[overview]] (`240` streams, preserving `2026-12-08` latest), rebuilt `wiki/index.md` via `build_index.py`, and verified `wiki_tool.py lint`.
+
+## [2026-12-11] ingest | Backfilled `stream-t9ffmkufmwk` (`2026-12-09`) and `stream-e0e6vqszuoi` (`2026-06-14` Wo Long)
+- Archived `t9FFmKUfmWk` and `e0E6VqsZUoI` into `~/timestamp_workspace` (`6dd0fce`) and moved raw workspaces to `~/youtube_workspaces/backed_up/`.
+- Updated knowledge base: created `skills/anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md`, linked in `INDEX.md`, promoted `24` `_discovered` entries + added Wo Long / Three Kingdoms terms in `resources/knowledge.json`.
+- Added `wo-long` rule to `anibon_wiki/scripts/stream_taxonomy.py`, ran `wiki_tool.py acquire-stream` + `ingest_streams_batch.py`, created `wiki/games/wo-long.md`, updated `wiki/games/wuthering-waves.md`, rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-11] ingest | Backfilled `stream-hvcutcq_as0` (`2026-06-13` Wo Long Day 1)
+- Archived `HVCutcQ_aS0` into `~/timestamp_workspace` (`d4ef57c`) and moved raw workspace to `~/youtube_workspaces/backed_up/`.
+- Updated `skills/anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md` with Day 1 bosses (`Zhang Liang`, `Zhang Bao`, `Zhang Jiao`, `Zhang Rang`), updated `resources/knowledge.json` (`+8` terms), and added ASR garbles to `resources/garbled_replacements.json`.
+- Ran `wiki_tool.py acquire-stream` + `ingest_streams_batch.py`, updated [[wo-long]] chronologically, rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-11] ingest | Added `stream-09pxncszzki` (`2026-12-11` *ใจฟูววว์ 💙* — Thai Politics, Social Security, Arsenic Crisis)
+- Archived `09PxNCsZzkI` (`31` timestamps, `4553` transcript segments) into `~/timestamp_workspace` (`bb146e3`) and moved raw workspace to `~/youtube_workspaces/backed_up/`.
+- Ran `wiki_tool.py acquire-stream` + `ingest_streams_batch.py` -> acquired `raw/streams/stream-09pxncszzki.md` and created [[stream-09pxncszzki]].
+- Updated [[thai-politics-and-economy]] and [[overview]] (`2026-12-11`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-12] ingest | Backfilled `stream-okuwdfrgbce` (`2026-06-12` *⚪⚫* — ZZZ, NTE, Arknights: Endfield & Thai Politics)
+- Updated knowledge base: created `skills/anibon-world-identity/references/Neverness_to_Everness.md`, linked in `INDEX.md`, added `NTE`/`Neverness to Everness`/`Hethereau`/`Mnestic Experience` + `Sword Art Online: Echoes of Aincrad` + `Mi Fu` in `resources/knowledge.json`, and added ASR garbles (`Amnestic Experience`/`MNTIC`, `SAO Exodus of Rebirth`/`SEO E of CL`) to `resources/garbled_replacements.json`.
+- Ran `wiki_tool.py acquire-stream` + `ingest_streams_batch.py` -> acquired `raw/streams/stream-okuwdfrgbce.md` and created [[stream-okuwdfrgbce]].
+- Chronologically inserted `[[stream-okuwdfrgbce]]` (`2026-06-12`) into [[zenless-zone-zero]], [[arknights]], [[variety-and-indie-games]], and [[thai-politics-and-economy]] (enforcing `masking-royal-news`), updated [[overview]] (`247` streams, preserving `2026-12-11` end date), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+
+## [2026-12-12] ingest | Added `stream--bskb3ytpuq` (`2026-12-11` TGA 2026, WuWa 4.0, HSR 4.8, Silksong DLC, PoE 2)
+- Updated knowledge base: added WuWa 4.0 (`Anna`, `Lucielle`, `New Federation`) to `skills/anibon-world-identity/references/Wuthering_Waves.md`, Dec 10 TGA 2026 winners/announcements to `The_Game_Awards_2026.md`, registered `+8` terms in `resources/knowledge.json` (`1611` entries), cleaned poisoned `Blokees=บอกี้,Bอกี้` key and added `-BSKB3ytPuQ` ASR drifts (`Cygames`, `เหยากวง`, `The Duskbloods`, `Where Winds Meet`, `Mercy for the Scoured`, `Wish Promised`, `Squib Jigs`) in `resources/garbled_replacements.json` (`2184` words).
+- Ran `wiki_tool.py acquire-stream` + `ingest_streams_batch.py` -> acquired `raw/streams/stream--bskb3ytpuq.md` (`248` raw streams) and created [[stream--bskb3ytpuq]].
+- Updated [[wuthering-waves]], [[honkai-star-rail]], [[variety-and-indie-games]], and [[overview]] (`248` streams), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-13] ingest | Backfilled `stream-zk0msvusevi` (`2026-06-11` HSR Currency Wars, ZZZ Sanby Deadly Assault, Thai Politics & NTE)
+- Updated knowledge base: added `+9` terms (`manato`, `norma`, `serino`, `sanby`, `soldier 0 - anby`, `blade sp`, `neverness to everness`, `blood-c`, `red data girl`) to `resources/knowledge.json` (`1620` entries) and added ASR drifts (`Blood-C`, `ไนตริก`) to `resources/garbled_replacements.json` (`2186` words).
+- Ran `acquire_streams.py` + `ingest_streams_batch.py` -> acquired `raw/streams/stream-zk0msvusevi.md` (`249` raw streams) and created [[stream-zk0msvusevi]].
+- Chronologically inserted `[[stream-zk0msvusevi]]` (`2026-06-11`) into [[honkai-star-rail]] and [[zenless-zone-zero]], updated [[overview]] (`249` streams, preserving `2026-12-11` end date), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-13] ingest | Added `stream-x16nphflihs` (`2026-12-12` Hollow Knight: Silksong - Sea of Sorrow DLC & Path of Exile 2)
+- Updated knowledge base: created `skills/anibon-world-identity/references/Hollow_Knight_Silksong.md`, linked in `INDEX.md`, registered `+34` Silksong/*Sea of Sorrow*/PoE2 terms in `resources/knowledge.json` (`1654` entries), and added ASR drifts (`Sea of Sorrow`, `Gamorga`, `Scourer's Fort`, `Sharpshoal Reef`, `Drowned Depths`, `Hatchery Rock`, `Kai Cenat`, `Pain Offering`) to `resources/garbled_replacements.json` (`2194` words).
+- Ran `acquire_streams.py` + `ingest_streams_batch.py` -> acquired `raw/streams/stream-x16nphflihs.md` (`250` raw streams) and created [[stream-x16nphflihs]].
+- Updated [[variety-and-indie-games]] and [[overview]] (`250` streams, `2026-12-12`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.

@@ -1,7 +1,7 @@
 ---
 title: "อุตสาหกรรมอนิเมะ มังงะ ภาพยนตร์ และการวิเคราะห์สื่อบันเทิงญี่ปุ่น-เอเชีย"
 category: "topic"
-updated: "2026-12-03"
+updated: "2026-12-09"
 tags: ["topic", "anime", "manga", "cinema", "bleach", "one-piece", "mappa", "godzilla", "ramayana"]
 sources:
   - "[[stream-cqll7dq35bw]]"
@@ -33,6 +33,7 @@ sources:
   - "[[stream-h8yw6zszeme]]"
   - "[[stream-uikat-4prlq]]"
   - "[[stream-8x6hbiqqs3i]]"
+  - "[[stream-dyi7al3krxw]]"
   - "[[stream-pchy1_k4eku]]"
   - "[[stream-o_h8stlw-g0]]"
   - "[[stream-xgz6npkvvbm]]"
@@ -170,3 +171,7 @@ status: "active"
 - **ชาเลนจ์มาราธอน 72 ชม. & ซีรีส์ *Harry Potter* HBO (`2026-11-22`–`2026-11-23`)**:
   - ส่องกติกา *Major x Birdy Trollywood Movie Marathon 72 ชม.* (หนังไทย 34 เรื่อง ห้ามหลับ) แล้วคิดโปรเจกต์ **"Shit Anime Marathon"** จัดลิสต์อนิเมะคะแนนต่ำอย่าง *Gibiate*, *Regalia*, *Caligula*, *Isuca*, *Shoumetsu Toshi*, *Yosuga no Sora*, *Otome Dori*, และ *Euphoria* (`2026-11-22` [[stream-soc6jzfd_j8]] `05:10:49`–`06:18:24`).
   - วิจารณ์ซีรีส์ *Harry Potter* ทาง HBO (แคสต์สเนป, ไม้ดัมเบิลดอร์เทียบดาบปู่ยามะใน *Bleach*, โปรดักชันดูงบต่ำกว่าหนัง, และตำหนิคนบูลลี่นักแสดงเด็ก) (`2026-11-23` [[stream-7tpofoiphog]] `01:38:16`–`01:49:58`, `02:46:43`).
+- **ข่าว อ.จุน มาเอดะ, แอนิเมชันเกาหลีเหนือ, *Godzilla* & เทรลเลอร์ *Harry Potter* HBO (`2026-12-08` [[stream-dyi7al3krxw]])**:
+  - `00:12:35`–`00:18:15` — รายงานข่าวการเสียชีวิตของ **อ.จุน มาเอดะ (Jun Maeda)** วัย 51 ปี พร้อมไว้อาลัยผลงานที่สร้างมาอย่างยาวนาน.
+  - `02:41:12`, `03:37:44`–`04:11:07` — แนะนำ *Ramayana: Rise of a Legend* และเจาะลึกแอนิเมชันเกาหลีเหนือ *Squirrel and Hedgehog (Dalam-iwa Goseumdochi)* กับประเด็นการแฝงตัวรับจ้างทำอนิเมะหาเงินเข้าประเทศ.
+  - `06:18:25`, `06:32:19`–`07:05:10` — พูดถึง *Godzilla Minus Zero* / *Supernova* และวิจารณ์เทรลเลอร์ *Harry Potter* HBO ทั้งโทนเรื่อง อุปกรณ์เวทมนตร์ และการปรากฏตัวของ *Peeves*.

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-05",
+  "updated": "2026-12-13",
   "note": "Keyword → knowledge file mapping. Add new entries freely. detect_signals.py auto-discovers unknown words.",
   "entries": {
     "007 first light": {
@@ -30,6 +30,10 @@
     "35m dl": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "4 year flame": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fourteen_Years_of_Flames.md"
     },
     "4th anniversary": {
       "kind": "game",
@@ -151,6 +155,10 @@
       "kind": "anime",
       "file": "../anibon-world-identity/references/Mahoutsukai_no_Yoru.md"
     },
+    "aoye": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "arabella": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Chaos_Zero_Nightmare.md"
@@ -223,6 +231,10 @@
       "kind": "movie",
       "file": "../anibon-world-identity/references/Avengers_Doomsday.md"
     },
+    "awakening lion hero": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
+    },
     "ayanokouji": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
@@ -246,6 +258,14 @@
     "baahubali": {
       "kind": "event",
       "file": "../anibon-world-identity/references/Ramayana_Indian_Cinema.md"
+    },
+    "baishe": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "baku yorozu": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
     },
     "balatro": {
       "kind": "game",
@@ -282,6 +302,10 @@
     "battle cats": {
       "kind": "game",
       "file": "../anibon-world-identity/references/The_Battle_Cats.md"
+    },
+    "battle of zhongyuan": {
+      "kind": "dlc",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "beatrice": {
       "kind": "anime",
@@ -343,6 +367,14 @@
       "kind": "anime",
       "file": "../anibon-world-identity/references/Bleach.md"
     },
+    "blindfolded boy": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "blokees": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
+    },
     "blooming jadehaven": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Wuthering_Waves.md"
@@ -386,6 +418,10 @@
     "boonboomger": {
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
+    },
+    "boutique du rouge": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Limbus_Company.md"
     },
     "boutique du rouge ishmael": {
       "kind": "game",
@@ -435,6 +471,14 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Limbus_Company.md"
     },
+    "cao cao": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "capsem": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
+    },
     "cardfight": {
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
@@ -442,6 +486,10 @@
     "cardfight vanguard": {
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
+    },
+    "casket of reveries": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Minecraft_Casket_of_Reveries.md"
     },
     "castoria": {
       "kind": "game",
@@ -566,6 +614,10 @@
     "cloverworks": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/Anime_Studios.md"
+    },
+    "code: somnia": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
     },
     "comic avenue": {
       "kind": "event",
@@ -743,6 +795,14 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
     },
+    "dian wei": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "diaochan": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "dietrich": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Fire_Emblem_Fortunes_Weave.md"
@@ -814,6 +874,10 @@
     "donbrothers": {
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
+    },
+    "dong zhuo": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "doomsday archer": {
       "kind": "game",
@@ -891,6 +955,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Blue_Archive.md"
     },
+    "drunken goddess reflux": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Drunken_Goddess_Reflux.md"
+    },
     "duet night abyss": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Duet_Night_Abyss.md"
@@ -955,6 +1023,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
     },
+    "embodiment of demonic qi": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "emi yusa": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
@@ -970,6 +1042,10 @@
     "ephemeral waxing moon": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "epic fight": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Minecraft_Casket_of_Reveries.md"
     },
     "escape from tarkov": {
       "kind": "game",
@@ -991,6 +1067,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Eternal_Return.md"
     },
+    "etheric phantom": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
     "evanescia": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Honkai_Star_Rail.md"
@@ -1006,6 +1086,10 @@
     "exclusion zone rebuilding": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights_Endfield.md"
+    },
+    "exdream": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
     },
     "extra record": {
       "kind": "game",
@@ -1043,6 +1127,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Fire_Emblem_Three_Houses.md"
     },
+    "fengxi": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "ferrofluid": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Valor_Mortis.md"
@@ -1058,6 +1146,10 @@
     "fgo the dramalogue": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "figure-rise standard": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
     },
     "fire butterfly coffin": {
       "kind": "game",
@@ -1122,6 +1214,10 @@
     "fou 3000": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "fourteen years of flames": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fourteen_Years_of_Flames.md"
     },
     "frieza": {
       "kind": "anime",
@@ -1202,6 +1298,10 @@
     "general lothaire": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Valor_Mortis.md"
+    },
+    "general of heaven's illusion": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "genesis flare": {
       "kind": "game",
@@ -1367,6 +1467,14 @@
       "kind": "game",
       "file": "../../anibon_wiki/wiki/games/gta-6.md"
     },
+    "guan yu": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "guandu": {
+      "kind": "location",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "gudaguda": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
@@ -1426,6 +1534,10 @@
     "hataraku maou-sama": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/Hataraku_Maou_Sama.md"
+    },
+    "haute couture": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Limbus_Company.md"
     },
     "hbr": {
       "kind": "game",
@@ -1655,6 +1767,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Valor_Mortis.md"
     },
+    "iron sacred sword": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Minecraft_Casket_of_Reveries.md"
+    },
     "is5": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights.md"
@@ -1678,6 +1794,10 @@
     "japan expo": {
       "kind": "event",
       "file": "../anibon-world-identity/references/Japan_Event_Convention.md"
+    },
+    "jason wilcox left": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
     },
     "jeremy latcham": {
       "kind": "topic",
@@ -1774,6 +1894,10 @@
     "kamen rider my-th": {
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
+    },
+    "kamen rider nox": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
     },
     "kamen rider zen shinobi": {
       "kind": "tokusatsu",
@@ -1991,6 +2115,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Nikke.md"
     },
+    "liu bei": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "loki": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/One_Piece.md"
@@ -2015,6 +2143,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Valor_Mortis.md"
     },
+    "lu bu": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "lucia": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Eternal_Return.md"
@@ -2034,6 +2166,10 @@
     "lumiflux": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
+    "luoyang": {
+      "kind": "location",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "luxier": {
       "kind": "game",
@@ -2094,6 +2230,10 @@
     "malkuth": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Blue_Archive.md"
+    },
+    "manchester united": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
     },
     "manga": {
       "kind": "anime",
@@ -2206,6 +2346,10 @@
     "mi fu": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights_Endfield.md"
+    },
+    "midnight shadow": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
     },
     "miho nishizumi": {
       "kind": "anime",
@@ -2323,12 +2467,18 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
     },
+    "nemu": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
+    },
     "nephtoglobin": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Valor_Mortis.md"
     },
     "new federation": {
-      "kind": "game",
+      "category": "game_region",
+      "note": "Wuthering Waves 4.0 new region (Dec 22, 2026)",
+      "kind": "game_region",
       "file": "../anibon-world-identity/references/Wuthering_Waves.md"
     },
     "nexon": {
@@ -2338,6 +2488,10 @@
     "nexton": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Blue_Archive.md"
+    },
+    "nightfallcraft": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Minecraft_Casket_of_Reveries.md"
     },
     "nihilister": {
       "kind": "game",
@@ -2547,6 +2701,10 @@
       "kind": "game",
       "file": "references/stream/channel-and-news-knowledge.md"
     },
+    "phantom": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
+    },
     "phantom blade": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Phantom_Blade_Zero.md"
@@ -2599,6 +2757,10 @@
       "kind": "domain",
       "file": "references/stream/story-enrichment.md"
     },
+    "pochettino man utd": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
+    },
     "pogranichnik": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights_Endfield.md"
@@ -2638,6 +2800,10 @@
     "popular voice": {
       "kind": "event",
       "file": "../anibon-world-identity/references/The_Game_Awards_2026.md"
+    },
+    "porcelloy": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
     },
     "pragmata": {
       "kind": "game",
@@ -2843,6 +3009,10 @@
       "kind": "anime",
       "file": "../anibon-world-identity/references/TenSura_Slime.md"
     },
+    "ring pommel sabre": {
+      "kind": "weapon",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "ripples of the void": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Honkai_Impact_3_Part2.md"
@@ -2958,6 +3128,10 @@
     "scarlet: goddeath": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Nikke.md"
+    },
+    "schema deformation": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Limbus_Company.md"
     },
     "schemacraft": {
       "kind": "game",
@@ -3123,6 +3297,10 @@
     "si's painting": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights_Endfield.md"
+    },
+    "sieg": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
     },
     "sigrid": {
       "kind": "game",
@@ -3332,6 +3510,14 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
     },
+    "sun ce": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "sun jian": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "sunbringer": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
@@ -3424,6 +3610,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights_Endfield.md"
     },
+    "taotie": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "tatsumaki": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/One_Punch_Man.md"
@@ -3504,6 +3694,10 @@
       "kind": "anime",
       "file": "../anibon-world-identity/references/JoJo_The_JOJOLands.md"
     },
+    "the lady": {
+      "kind": "tokusatsu",
+      "file": "../anibon-world-identity/references/Kamen_Rider_Zeztz.md"
+    },
     "the sims": {
       "kind": "game",
       "file": "../../anibon_wiki/wiki/games/the-sims.md"
@@ -3535,6 +3729,10 @@
     "three houses": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Fire_Emblem_Three_Houses.md"
+    },
+    "three kingdoms": {
+      "kind": "lore",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "timekilling time": {
       "kind": "game",
@@ -3635,6 +3833,10 @@
     "umineko": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/Umineko_no_Naku_Koro_ni.md"
+    },
+    "universal sliver": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Limbus_Company.md"
     },
     "unspoken rue": {
       "kind": "game",
@@ -3800,6 +4002,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Weiss_Schwarz.md"
     },
+    "wen chou": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "white forest": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Yu_Gi_Oh.md"
@@ -3840,6 +4046,18 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Golden_Joystick_Awards_2026.md"
     },
+    "withered sea": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Arknights_Endfield.md"
+    },
+    "wo long": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "wo long: fallen dynasty": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "work": {
       "kind": "domain",
       "file": "references/stream/vlog-stream.md"
@@ -3851,6 +4069,10 @@
     "world o'shrooms": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights_Endfield.md"
+    },
+    "wraithon": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Minecraft_Casket_of_Reveries.md"
     },
     "wulfgard": {
       "kind": "game",
@@ -3876,9 +4098,17 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Wuthering_Waves.md"
     },
+    "wynncraft": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Minecraft.md"
+    },
     "xenolhu": {
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Godzilla_Minus_Zero.md"
+    },
+    "xiahou dun": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "xiukai": {
       "kind": "game",
@@ -3887,6 +4117,10 @@
     "xuanling": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Wuthering_Waves.md"
+    },
+    "yan liang": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "yao guang": {
       "kind": "game",
@@ -3899,6 +4133,10 @@
     "ye shunguang": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
+    "yellow turban champion's axe": {
+      "kind": "weapon",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "ygo": {
       "kind": "game",
@@ -3916,9 +4154,17 @@
       "kind": "anime",
       "file": "../anibon-world-identity/references/Classroom_of_the_Elite.md"
     },
+    "yu ji": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "yu-gi-oh": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Yu-Gi-Oh DATA/ygo_cards.db"
+    },
+    "yuan shao": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "yugioh": {
       "kind": "game",
@@ -3968,9 +4214,41 @@
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
     },
+    "zhang bao": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "zhang fei": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "zhang jiao": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "zhang liang": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "zhang liao": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "zhang rang": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "zhao yun": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "zhuang fangyi": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights_Endfield.md"
+    },
+    "zhuyan": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "zoro": {
       "kind": "anime",
@@ -4000,6 +4278,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
     },
+    "กวนอู": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "กวางทอง": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Fire_Emblem_Three_Houses.md"
@@ -4015,6 +4297,10 @@
     "กัลกิ": {
       "kind": "event",
       "file": "../anibon-world-identity/references/Ramayana_Indian_Cinema.md"
+    },
+    "กัวต๋อ": {
+      "kind": "location",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "กาฟ": {
       "kind": "tokusatsu",
@@ -4232,6 +4518,18 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/One_in_8_Billion_Life_Sim.md"
     },
+    "จางเจี่ยว": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "จางเปา": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "จางเหลียง": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "จิงหราน": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Wuthering_Waves.md"
@@ -4251,6 +4549,10 @@
     "จีทีเอ 6": {
       "kind": "game",
       "file": "../../anibon_wiki/wiki/games/gta-6.md"
+    },
+    "จูล่ง": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "ชิงเซียว": {
       "kind": "game",
@@ -4335,6 +4637,14 @@
     "ซุนนะ": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
+    "ซุนเกี๋ยน": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "ซุนเซ็ก": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "ซุปเปอร์เซนไต": {
       "kind": "tokusatsu",
@@ -4439,6 +4749,10 @@
     "ตรีมูรติ": {
       "kind": "event",
       "file": "../anibon-world-identity/references/Ramayana_Indian_Cinema.md"
+    },
+    "ตั๋งโต๊ะ": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "ตี้เฟิง": {
       "kind": "game",
@@ -4620,6 +4934,10 @@
       "kind": "event",
       "file": "../anibon-world-identity/references/Ramayana_Indian_Cinema.md"
     },
+    "ปอเชตติโน่": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
+    },
     "ปัสซิโอเน่": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/Studio_Passione.md"
@@ -4764,6 +5082,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Limbus_Company.md"
     },
+    "มาซราอุย": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
+    },
     "มาปป้า": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/MAPPA_Studio.md"
@@ -4807,6 +5129,10 @@
     "มิตยา": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Genshin_Impact.md"
+    },
+    "มิติลวงตา janus": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
     },
     "มิฟา": {
       "kind": "game",
@@ -4912,6 +5238,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Wuthering_Waves.md"
     },
+    "ลั่วหยาง": {
+      "kind": "location",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "ลาซาด้า": {
       "kind": "platform",
       "file": "references/stream/channel-and-news-knowledge.md"
@@ -4931,6 +5261,10 @@
     "ลิโกะ": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/Pokemon_Horizons.md"
+    },
+    "ลิโป้": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "ลีโน่": {
       "kind": "game",
@@ -5055,6 +5389,10 @@
     "สัปดาห์หนังสือแห่งชาติ": {
       "kind": "event",
       "file": "../anibon-world-identity/references/Thai_Book_Fair_Convention.md"
+    },
+    "สามก๊ก": {
+      "kind": "lore",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "สามเค": {
       "kind": "game",
@@ -5284,6 +5622,10 @@
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
     },
+    "อีเกียด": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "อีเวนท์": {
       "kind": "stream_type",
       "file": "references/stream/event-stream.md"
@@ -5303,6 +5645,10 @@
     "อโยธยากัณฑ์": {
       "kind": "event",
       "file": "../anibon-world-identity/references/Ramayana_Indian_Cinema.md"
+    },
+    "อ้วนเสี้ยว": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "ฮงรยอนก็อดเดธ": {
       "kind": "game",
@@ -5428,6 +5774,10 @@
       "kind": "event",
       "file": "../anibon-world-identity/references/Japan_Event_Convention.md"
     },
+    "เจ้าแห่งการประมูล": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
     "เชนซอว์แมน": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/Chainsaw_Man.md"
@@ -5459,6 +5809,10 @@
     "เซอร์แวนท์": {
       "kind": "game",
       "file": "references/stream/fgo-knowledge.md"
+    },
+    "เซิร์คซี": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
     },
     "เซเทธ": {
       "kind": "game",
@@ -5528,9 +5882,41 @@
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
     },
+    "เตียนอุย": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "เตียวก๊ก": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "เตียวหุย": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "เตียวเสี้ยน": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "เตียวเหยียง": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "เตียวโป้": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
+    "เทพขี้เมา": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Drunken_Goddess_Reflux.md"
+    },
     "เทร์ริโทริยา": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights.md"
+    },
+    "เทาเที่ย": {
+      "kind": "boss",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "เทียนเฉียน": {
       "kind": "weapon",
@@ -5648,6 +6034,10 @@
       "kind": "stream_type",
       "file": "references/stream/gaming-stream.md"
     },
+    "เล่าปี่": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
+    },
     "เวดจ์อูทิส": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Limbus_Company.md"
@@ -5728,6 +6118,10 @@
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
     },
+    "แพทริก ดอกู": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
+    },
     "แฟนทอม เบลด": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Phantom_Blade_Zero.md"
@@ -5739,6 +6133,14 @@
     "แฟนทอมเบลด": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Phantom_Blade_Zero.md"
+    },
+    "แมนยู": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
+    },
+    "แมนยูไนเต็ด": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
     },
     "แมปธรรมะ": {
       "kind": "location",
@@ -5767,6 +6169,10 @@
     "โจลีน": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/JoJo_Stone_Ocean.md"
+    },
+    "โจโฉ": {
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "โชเน็นจัมป์": {
       "kind": "anime",
@@ -5855,6 +6261,10 @@
     "โวเดียนิตซา": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Genshin_Impact.md"
+    },
+    "โว่หลง": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
     "โหมดทกอฟ": {
       "kind": "game",
@@ -5963,6 +6373,512 @@
     "心动小镇": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Heartopia.md"
+    },
+    "ชาดา ไทยเศรษฐ์": {
+      "kind": "person",
+      "file": null,
+      "note": "ส.ส. อุทัยธานี พรรคภูมิใจไทย (ASR: ชราไทยเส/ชราไทยเศษ)"
+    },
+    "ธนพงษ์ เชื้อเมืองพาน": {
+      "kind": "person",
+      "file": null,
+      "note": "ผู้สมัครทีมประกันสังคมก้าวหน้า (ปมถูกตัดสิทธิ์บอร์ดประกันสังคม)"
+    },
+    "รศ.ดร.ธำรงศักดิ์ เพชรเลิศอนันต์": {
+      "kind": "person",
+      "file": null,
+      "note": "นักวิชาการคณะรัฐศาสตร์ ม.รังสิต (ASR: ศาสตราจารย์ธรงศักดิ์)"
+    },
+    "ศ.ดร.ยศชนัน วงศ์สวัสดิ์": {
+      "kind": "person",
+      "file": null,
+      "note": "รองนายกรัฐมนตรี และ รมว.อว. (อาจารย์เชน/ดร.เชน)"
+    },
+    "Road 96": {
+      "kind": "game",
+      "file": null,
+      "note": "เกมผจญภัยการเมือง-เอาตัวรอด (DigixArt)"
+    },
+    "NTE": {
+      "kind": "game",
+      "file": "Neverness_to_Everness.md",
+      "note": "Neverness to Everness (NTE), supernatural urban open-world RPG by Hotta Studio (launched Apr 29, 2026)"
+    },
+    "Neverness to Everness": {
+      "kind": "game",
+      "file": "Neverness_to_Everness.md",
+      "note": "Neverness to Everness (NTE), supernatural urban open-world RPG by Hotta Studio"
+    },
+    "Hethereau": {
+      "kind": "game",
+      "file": "Neverness_to_Everness.md",
+      "note": "Main supernatural metropolis setting in Neverness to Everness (NTE)"
+    },
+    "Mnestic Experience": {
+      "kind": "game",
+      "file": "Limbus_Company.md",
+      "note": "Limbus Company Chapter 9.5 Intervallo event (released June 11, 2026)"
+    },
+    "Sword Art Online: Echoes of Aincrad": {
+      "kind": "game",
+      "file": null,
+      "note": "SAO action RPG launching July 10, 2026 (demo June 15, 2026)"
+    },
+    "Mi Fu": {
+      "kind": "character",
+      "file": "Arknights_Endfield.md",
+      "note": "6-Star Physical Guard operator in Arknights: Endfield"
+    },
+    "Zhuang Fangyi": {
+      "kind": "character",
+      "file": "Arknights_Endfield.md",
+      "note": "Playable operator in Arknights: Endfield"
+    },
+    "dead rising: wreckoning": {
+      "category": "game",
+      "note": "Capcom Frank West zombie game revealed at The Game Awards 2026 (2028)",
+      "kind": "game",
+      "file": "../anibon-world-identity/references/The_Game_Awards_2026.md"
+    },
+    "resident evil: code veronica": {
+      "category": "game",
+      "note": "Capcom Resident Evil Code: Veronica Remake gameplay trailer at TGA 2026 (Fall 2027)",
+      "kind": "game",
+      "file": "../anibon-world-identity/references/The_Game_Awards_2026.md"
+    },
+    "the simpsons: hit & run": {
+      "category": "game",
+      "note": "Modernized remaster announced at The Game Awards 2026 (Summer 2027)",
+      "kind": "game",
+      "file": "../anibon-world-identity/references/The_Game_Awards_2026.md"
+    },
+    "bioshock: memento mori": {
+      "category": "game",
+      "note": "New BioShock installment teaser at The Game Awards 2026 (2028)",
+      "kind": "game",
+      "file": "../anibon-world-identity/references/The_Game_Awards_2026.md"
+    },
+    "lucielle": {
+      "category": "character",
+      "note": "Wuthering Waves 4.0 Phase 2 5-star Spectro Pistols Resonator",
+      "kind": "character",
+      "file": "../anibon-world-identity/references/Wuthering_Waves.md"
+    },
+    "the duskbloods": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/The_Game_Awards_2026.md"
+    },
+    "where winds meet": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/The_Game_Awards_2026.md"
+    },
+    "the cube": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/The_Game_Awards_2026.md"
+    },
+    "cygames": {
+      "kind": "studio",
+      "file": "../anibon-world-identity/references/The_Game_Awards_2026.md"
+    },
+    "manato": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
+    "norma": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
+    "serino": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
+    "sanby": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
+    "soldier 0 - anby": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
+    },
+    "blade sp": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Honkai_Star_Rail.md"
+    },
+    "neverness to everness": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Neverness_to_Everness.md"
+    },
+    "blood-c": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/INDEX.md"
+    },
+    "red data girl": {
+      "kind": "anime",
+      "file": "../anibon-world-identity/references/INDEX.md"
+    },
+    "hollow knight: silksong": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "silksong": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "sea of sorrow": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "hornet": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "pharloom": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "pharloom bay": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "the salty shell": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "plasmalax": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "abersham the insatiable": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "captain blueblood": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "dreadclaw": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "plasmidia": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "reelbug": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "linecaster": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "lifeblood lure": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "lightning bulb": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "salt satchel": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "silk soar": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "mercy for the scoured": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "squib jigs": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "strength of the sea": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "the forgotten sea": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "gamorga": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "drowned depths": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "hatchery rock": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "scourer's fort": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "crest of the seafarer": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "pearl cluster": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "witch crest": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "sharpshoal reef": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Hollow_Knight_Silksong.md"
+    },
+    "path of exile 2": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "pain offering": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "currency stash tab": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "the hunting grounds": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "poe 2": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "poe2": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "conquerors of wraeclast": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "essence drain": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "contagion": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "clearfell encampment": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "the grelwood": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "duelist": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "wraeclast": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "grinding gear games": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "dawn of the hunt": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "the third edict": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "last of the druids": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "return of the ancients": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "forbidden rites": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "rise of the abyssals": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "runes of aldur": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "warbringer": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "smith of kitava": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "stormweaver": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "chronomancer": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "disciple of varashta": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "infernalist": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "blood mage": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "gemling legionnaire": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "witchhunter": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "acolyte of chayula": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "spiritwalker": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "count geonor": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "bloated miller": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "lachlann": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "king in the mists": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "ardura caravan": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "ziggurat encampment": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "ziggurat refuge": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "kingsmarch": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "trial of the sekhemas": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "trial of chaos": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "doryani": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "arbiter of ash": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "xesht": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "olroth": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "simulacrum": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "tangmazu": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "crisis fragments": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "burning monolith": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "uncut skill gem": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "uncut support gem": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "uncut spirit gem": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "weapon set": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "exalted orb": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "divine orb": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "chaos orb": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "regal orb": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "vaal orb": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "mirror of kalandra": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "currency exchange": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
     }
   },
   "_discovered": {
@@ -5981,50 +6897,6 @@
       "_confidence": 0.7,
       "_snippet": "Hunter × Hunter (pronounced &quot;hunter hunter&quot;) is a Japanese manga series written and illustrated by Yoshihiro Togashi. It has been serialized",
       "_added": "2026-07-27T09:08:06"
-    },
-    "manchester united": {
-      "kind": "event",
-      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
-    },
-    "pochettino man utd": {
-      "kind": "event",
-      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
-    },
-    "jason wilcox left": {
-      "kind": "event",
-      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
-    },
-    "แมนยู": {
-      "kind": "event",
-      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
-    },
-    "แมนยูไนเต็ด": {
-      "kind": "event",
-      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
-    },
-    "ปอเชตติโน่": {
-      "kind": "event",
-      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
-    },
-    "แพทริก ดอกู": {
-      "kind": "event",
-      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
-    },
-    "เซิร์คซี": {
-      "kind": "event",
-      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
-    },
-    "มาซราอุย": {
-      "kind": "event",
-      "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
-    },
-    "fourteen years of flames": {
-      "kind": "game",
-      "file": "../anibon-world-identity/references/Fourteen_Years_of_Flames.md"
-    },
-    "4 year flame": {
-      "kind": "game",
-      "file": "../anibon-world-identity/references/Fourteen_Years_of_Flames.md"
     }
   }
 }

@@ -37,3 +37,21 @@ Reference for `anibon-world-identity` and `anibon-timestamper-local` when stream
 | **Players' Voice (TGA 2026)** | Fan-Voted Award Category | รางวัลโหวตมหาชนของ The Game Awards (`AsM-Lj9yDL8` `04:24:49`, `06:04:48`; `YJlJrzR2FfY` `01:45:36`; ดราม่าปั่น/ถล่มโหวต *Wuthering Waves* ยอดพุ่ง 4,634 → 7,693 และข่าวลือแจกโรล; ASR: `Player Voice`, `Popular Voice`, `ถล่มโหวต`, `ปั๊มโหวต`, `Virgin Wave`) |
 | **Mina the Hollower (มินา เดอะ ฮอลโลเวอร์)** | Players' Voice Showcase | เกมแอคชันอินดี้จากผู้สร้าง *Shovel Knight* ที่ถูกส่องเทียบในโหวต TGA 2026 (`YJlJrzR2FfY` `01:53:45`) |
 | **Trails in the Sky (เทรลส์ อิน เดอะ สกาย)** | Players' Voice / RPG Showcase | รีเมค *Trails in the Sky 1st Chapter* ที่ถูกส่องร่วมในโผโหวต TGA 2026 (`YJlJrzR2FfY` `01:53:45`) |
+
+
+---
+
+## 2. Winners & Major Announcements (Dec 10, 2026 Ceremony)
+
+- **Game of the Year & 8 Wins:** *Grand Theft Auto VI (GTA 6)*
+- **Most Anticipated Game:** *The Witcher 4* (in-engine trailer: adult Ciri, Lady Gaga voices Aurelia, targeting 2028)
+- **Resident Evil: Code Veronica (Remake):** Capcom gameplay trailer featuring Claire Redfield on Rockfort Island (Fall 2027)
+- **The Simpsons: Hit & Run:** Modernized remaster/version announced (Summer 2027)
+- **Dead Rising: Wreckoning:** Capcom reveal starring Frank West at Hollywood movie studio complex Cinecadia (2028)
+- **Exodus:** Sci-fi RPG by Archetype Entertainment / Wizards of the Coast (launch April 7, 2027)
+- **BioShock: Memento Mori & BioShock Remake:** Frozen dystopian teaser + ground-up remake (2028)
+- **Star Wars: Knights of the Old Republic Remake:** Voice cast reveal (Ben Starr / Alix Wilton Regan, Jennifer Hale as Bastila)
+- **Kingdom Hearts 4:** New worlds (*Zootopia*, *The Haunted Mansion*)
+- **Ace Attorney: Next Chapter:** New entry for PC, consoles, and Nintendo Switch 2
+- **Secret Level:** New season / showcase teaser at TGA 2026
+- **Forza Horizon 6 ("Racers Paradise" Jan 21, 2027)**, **Witchfire 1.0 (Feb 2027)**, **Back 4 Blood 2 (May 27, 2027)**, **Turok Origins (Spring 2027)**

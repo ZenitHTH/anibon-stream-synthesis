@@ -113,6 +113,7 @@ _EXACT_BLOCKED_PATTERNS = {
     "อคาตุกะ",
     "อาคตุกะ",
     "อาคันตุกะ",
+    "มีฟา",
 }
 _PARTICLE_POLLUTION_TOKENS = ("งั้นเหรอ", "งั้นหรอ")
 

@@ -28,11 +28,24 @@
     "60 Stamina": [
       "60 amิน่า"
     ],
-    "a fucking crime": [
-      "a fucking เกซin"
-    ],
     "A Little Snow Fairy Sugar": [
       "ชิกซานะยิสึ ชิ้า"
+    ],
+    "AC Milan": [
+      "AC Mirาน"
+    ],
+    "AI slop": [
+      "BuูชิSlopอ",
+      "งานSLอ",
+      "AI SLอ",
+      "AI สลบ"
+    ],
+    "AMQ": [
+      "\\bAQ\\b"
+    ],
+    "AP Point": [
+      "เAK point",
+      "เิปint"
     ],
     "Abnormality": [
       "แอปnมาในที่เฟนอoma"
@@ -43,16 +56,8 @@
       "อุหลอม",
       "Uhlom"
     ],
-    "AC Milan": [
-      "AC Mirาน"
-    ],
     "Accelerator": [
       "accelatเตอร์"
-    ],
-    "account": [
-      "accเคา",
-      "accา์",
-      "accา"
     ],
     "Account Status": [
       "Acrossตัส",
@@ -74,28 +79,11 @@
     "Action Figure": [
       "Action Figer"
     ],
-    "adapt": [
-      "ad\\s*[ดดี]apt(?!ation)",
-      "ดิบadapt",
-      "Adapีed",
-      "adดap",
-      "adดป"
-    ],
-    "adaptation": [
-      "ad\\s*[ดดี]aptation",
-      "adapt\\s*ation"
-    ],
     "Adblock": [
       "แอบBlockอก",
       "แอบbl็og",
       "แอดog",
       "แbox"
-    ],
-    "addictive": [
-      "adิctive"
-    ],
-    "address": [
-      "addดest"
     ],
     "Admin": [
       "แminท"
@@ -129,12 +117,6 @@
     "Agree": [
       "agreี"
     ],
-    "AI slop": [
-      "BuูชิSlopอ",
-      "งานSLอ",
-      "AI SLอ",
-      "AI สลบ"
-    ],
     "Aikatsu!": [
       "ไอคาสึ",
       "อคัสสึ"
@@ -166,6 +148,9 @@
     ],
     "Allay": [
       "น้องอเล"
+    ],
+    "Alliance Arts": [
+      "Arian Art"
     ],
     "Ally": [
       "อลine"
@@ -202,9 +187,6 @@
     "Amphoreus": [
       "แรัส"
     ],
-    "AMQ": [
-      "\\bAQ\\b"
-    ],
     "Amsterdam": [
       "อstตดัม"
     ],
@@ -216,9 +198,6 @@
     ],
     "Analytics": [
       "anาติก"
-    ],
-    "anatomy": [
-      "anasตomี่"
     ],
     "Angela": [
       "Angองจล่า",
@@ -233,12 +212,12 @@
       "กโตไอิเกซา",
       "อิเกศ"
     ],
-    "Aniimo": [
-      "อนิimo"
-    ],
     "AniList": [
       "analist",
       "analิ"
+    ],
+    "Aniimo": [
+      "อนิimo"
     ],
     "Animation": [
       "anนิชันิดนึง",
@@ -275,15 +254,8 @@
       "Anซอร์",
       "anoer"
     ],
-    "AP Point": [
-      "เAK point",
-      "เิปint"
-    ],
     "Apostles of the Alien World (สาวกเทพต่างดาว)": [
       "Apostle Aian World"
-    ],
-    "apply": [
-      "ชapply"
     ],
     "AppMedia": [
       "แedia"
@@ -349,9 +321,6 @@
     "Artist Icon": [
       "Artทิไอคอน"
     ],
-    "artist กราฟิก": [
-      "artิสกราฟฟิก"
-    ],
     "Ascendance of a Bookworm": [
       "บุ๊กเวิม"
     ],
@@ -362,14 +331,14 @@
       "assassิน",
       "Assาิน"
     ],
-    "assume": [
-      "assูม"
-    ],
     "Astra": [
       "แสตra"
     ],
     "Astra Oratio": [
       "assal orิโอ"
+    ],
+    "AstraZeneca": [
+      "Asตraซica"
     ],
     "Astraea: Oratio": [
       "Rชid"
@@ -382,14 +351,8 @@
     "Astral Ship / Hail Maiden": [
       "AsraชipHมดen"
     ],
-    "AstraZeneca": [
-      "Asตraซica"
-    ],
     "Astro Bot": [
       "AstroบOT"
-    ],
-    "attitude": [
-      "แิูแก"
     ],
     "Audience": [
       "Audiนซ"
@@ -455,6 +418,12 @@
     "B.CMAY PICTURES": [
       "BC เม"
     ],
+    "BLACKPINK": [
+      "Black Kink"
+    ],
+    "BREED": [
+      "breีed"
+    ],
     "Baby Boomer": [
       "เจนBabyบูม"
     ],
@@ -488,8 +457,14 @@
       "Basaซa",
       "banซa"
     ],
+    "Bane of Arthropods": [
+      "Brain of Top"
+    ],
     "Banlist": [
       "Barิ"
+    ],
+    "Baphomet": [
+      "Baphometate"
     ],
     "Barbellinus": [
       "บาร์เบลลินัส",
@@ -516,9 +491,6 @@
     "Ben 10": [
       "Bทen",
       "Benท"
-    ],
-    "benefit": [
-      "Benfit"
     ],
     "Benefric": [
       "benฟเฟก"
@@ -553,17 +525,17 @@
       "บลี่บีย",
       "บินบรี"
     ],
-    "Biohazard": [
-      "ไโอฮาard"
+    "BioShock": [
+      "บชิคชima",
+      "ไโอชock",
+      "ไอชock",
+      "Biชock"
     ],
     "BioWare": [
       "Biแวร์"
     ],
-    "bisexual": [
-      "ไบซual"
-    ],
-    "bitch": [
-      "บิชacHall"
+    "Biohazard": [
+      "ไโอฮาard"
     ],
     "Bitcoin": [
       "บitคin"
@@ -617,9 +589,6 @@
     "Blackmail": [
       "Blackม"
     ],
-    "BLACKPINK": [
-      "Black Kink"
-    ],
     "Blade Lineage": [
       "เบดage"
     ],
@@ -648,8 +617,9 @@
     "Bleed": [
       "Breedฟ"
     ],
-    "blind run": [
-      "brunัน"
+    "Blokees": [
+      "บอกี้",
+      "Bอกี้"
     ],
     "Blood Chain (บลัดเชน)": [
       "blot chน"
@@ -704,9 +674,6 @@
     "Boomer": [
       "บูomer"
     ],
-    "boost": [
-      "บูost"
-    ],
     "Boring": [
       "บูบing"
     ],
@@ -719,13 +686,13 @@
     "Bot": [
       "บotอ่ะ่า"
     ],
-    "boys": [
-      "pู boys"
-    ],
     "Brand Director": [
       "แบรนด์ ไดคตor",
       "แบรนด์ไดคตor",
       "dirคตor"
+    ],
+    "Breaking Bad": [
+      "Breaking Band"
     ],
     "Breath": [
       "Breatฟ"
@@ -737,9 +704,6 @@
       "breฟ the wide",
       "BR of the W",
       "of theวนี่"
-    ],
-    "BREED": [
-      "breีed"
     ],
     "Brotherhood": [
       "Choฮู"
@@ -763,9 +727,6 @@
     "Budget": [
       "Buจet",
       "budัจ"
-    ],
-    "budget บาน": [
-      "budบ"
     ],
     "Buffer Zone": [
       "Buffอร์ซone"
@@ -791,9 +752,6 @@
       "เบอร์วิว",
       "เบอร์วิท"
     ],
-    "burnice white": [
-      "ไice burner"
-    ],
     "Burning Source Death of Sun": [
       "Burning Source Dead Sun"
     ],
@@ -810,6 +768,12 @@
     "Buster Brave Chain": [
       "Butter Brave Change",
       "Butter Brave Chain"
+    ],
+    "CITY The Animation": [
+      "Cityี้"
+    ],
+    "CZN Meta Deck": [
+      "K man dex"
     ],
     "Calamity": [
       "คalิumอน",
@@ -874,6 +838,10 @@
     ],
     "Cartridge (ตลับเกม)": [
       "การcคat"
+    ],
+    "Casket of Reveries": [
+      "Casket of Rivery",
+      "Cascet Del"
     ],
     "Caster": [
       "โมcasตอร",
@@ -953,11 +921,11 @@
     "Charge Gauge (ชาร์จเกจ)": [
       "ชารเกด"
     ],
-    "Chatbot": [
-      "แชatบot"
-    ],
     "ChatGPT confirm brother": [
       "แชท GVT แบบconfฟิร์m Brother"
+    ],
+    "Chatbot": [
+      "แชatบot"
     ],
     "Chevalier d'Eon": [
       "deออง"
@@ -993,9 +961,6 @@
     ],
     "City Camp": [
       "City Cม"
-    ],
-    "CITY The Animation": [
-      "Cityี้"
     ],
     "Clanker (แครงเกอร์)": [
       "แครangเกอร์"
@@ -1080,10 +1045,6 @@
     "Communist": [
       "commมอ"
     ],
-    "community": [
-      "คอมมิunity",
-      "คมity"
-    ],
     "Community Rider": [
       "Commuนิty RER"
     ],
@@ -1093,25 +1054,11 @@
     "Complain": [
       "compลน"
     ],
-    "complete": [
-      "compleพete"
-    ],
-    "compulsory": [
-      "compulsซารี่",
-      "compuloryี่",
-      "คซaryี่"
-    ],
-    "concentrate": [
-      "concentrรต"
-    ],
     "Contact Fusion": [
       "คact Fusion"
     ],
     "Contaminate": [
       "คaminate"
-    ],
-    "contamination": [
-      "คamination"
     ],
     "Contempt, Awe": [
       "คem all"
@@ -1122,10 +1069,6 @@
       "คทent",
       "คทest",
       "คent"
-    ],
-    "content creator": [
-      "Content creครเตอor",
-      "คact creator"
     ],
     "Contest": [
       "econtทest"
@@ -1260,8 +1203,17 @@
     "Cyber leak": [
       "cซyเบอร์ leag"
     ],
-    "CZN Meta Deck": [
-      "K man dex"
+    "Cygames": [
+      "Cygane"
+    ],
+    "DC Comic": [
+      "ซอมicเ"
+    ],
+    "DESPAIR": [
+      "deแพน"
+    ],
+    "DMCA": [
+      "\\bDMT\\b"
     ],
     "Daedalus": [
       "เดดaros",
@@ -1276,7 +1228,8 @@
       "Danny เคake"
     ],
     "Dark Kiga": [
-      "Dar K้า"
+      "Dar K้า",
+      "Darซ"
     ],
     "Dark Necrofear": [
       "Dark Nฟฟia"
@@ -1311,9 +1264,6 @@
     "Day One": [
       "oneว"
     ],
-    "DC Comic": [
-      "ซอมicเ"
-    ],
     "Deadlock": [
       "Deadl็อ",
       "deล็อ",
@@ -1328,9 +1278,6 @@
     "Death Mark": [
       "Dead Mark"
     ],
-    "debate": [
-      "ดีบate"
-    ],
     "Debby & Marlene": [
       "เดบิมาร์ลีน",
       "เดบิมาเน่",
@@ -1341,6 +1288,9 @@
     ],
     "Decide": [
       "deไซide"
+    ],
+    "Decrepit Silver Key": [
+      "Decpit Silver Key"
     ],
     "Deep state": [
       "ฟage"
@@ -1355,9 +1305,6 @@
     "Defense Skill": [
       "defens skิ"
     ],
-    "degenerate": [
-      "deerate"
-    ],
     "Depress": [
       "de prรess",
       "deพรess",
@@ -1365,9 +1312,6 @@
     ],
     "Derek Connolly": [
       "Derek คolี่"
-    ],
-    "DESPAIR": [
-      "deแพน"
     ],
     "Dev Listen": [
       "de len"
@@ -1434,9 +1378,6 @@
     ],
     "Distract มัน": [
       "disaคมัน"
-    ],
-    "DMCA": [
-      "\\bDMT\\b"
     ],
     "Dock": [
       "เdoอก",
@@ -1511,9 +1452,6 @@
     "Double Door": [
       "douบด"
     ],
-    "double down": [
-      "douบดาว"
-    ],
     "Double Parry": [
       "doubleิparry"
     ],
@@ -1559,6 +1497,13 @@
     "Drop": [
       "ดรop"
     ],
+    "Drunken Goddess Reflux": [
+      "Dunken God Deadly Flux",
+      "Ding God deadly reflux",
+      "ดัง God deck flux",
+      "God Dead Shot",
+      "ดังเคdeล flux"
+    ],
     "Duet Night Abyss": [
       "Do it abี",
       "ดูในabีis",
@@ -1589,6 +1534,9 @@
     "E.G.O Resource": [
       "อีresourอce"
     ],
+    "EFORESET": [
+      "effesset"
+    ],
     "EarthBound Beginnings": [
       "Earth บูซิบิน"
     ],
@@ -1606,14 +1554,8 @@
       "ไอเดกการ",
       "ซึดเร"
     ],
-    "educator": [
-      "educิเคเตอร์"
-    ],
     "Effect": [
       "effectเฟect"
-    ],
-    "EFORESET": [
-      "effesset"
     ],
     "Eighty-Six (86)": [
       "\\bXT6\\b"
@@ -1640,12 +1582,6 @@
     "Emporio": [
       "เอio"
     ],
-    "emulator": [
-      "ตัวulเตอร์",
-      "Elulator",
-      "อulator",
-      "เตor"
-    ],
     "Endfield": [
       "\\bNFIL\\b",
       "nฟfield"
@@ -1667,13 +1603,6 @@
     ],
     "Endurance": [
       "endurูรance"
-    ],
-    "energy": [
-      "enนerร์",
-      "Enนจี้"
-    ],
-    "engagement": [
-      "engกateจ"
     ],
     "Engine": [
       "Engจin"
@@ -1708,9 +1637,6 @@
       "โหมดทอฟมอ่ะ",
       "โหมดทอฟ",
       "ทอฟมอ่ะ"
-    ],
-    "eSports": [
-      "คิดอปอ"
     ],
     "Eternal": [
       "Eทanal",
@@ -1753,6 +1679,15 @@
     "Extreme": [
       "extrม"
     ],
+    "FANZA": [
+      "แฟนซ่า"
+    ],
+    "FGA (Fate/Grand Order Auto)": [
+      "M F MA"
+    ],
+    "FGO Arcade": [
+      "FGRด"
+    ],
     "Factor": [
       "faฟcเตอร์"
     ],
@@ -1777,14 +1712,11 @@
     "Familiar": [
       "famิ"
     ],
-    "family": [
-      "famี่"
+    "Fan Meet": [
+      "แฟนmeท"
     ],
     "Fan comic": [
       "แฟนคอมic"
-    ],
-    "Fan Meet": [
-      "แฟนmeท"
     ],
     "Fantastic Beasts": [
       "Fantastic Beat",
@@ -1796,9 +1728,6 @@
       "Fฟantนตy",
       "frนซี่",
       "fฟasy"
-    ],
-    "FANZA": [
-      "แฟนซ่า"
     ],
     "Farewell Mission": [
       "สยโรนิชion"
@@ -1848,14 +1777,11 @@
     "Fest Godzilla II: Tokyo Vanishing": [
       "Godzilla Tokusatsu II: Tokyo Vanishing"
     ],
-    "FGA (Fate/Grand Order Auto)": [
-      "M F MA"
-    ],
-    "FGO Arcade": [
-      "FGRด"
-    ],
     "Fight": [
       "ไฟight"
+    ],
+    "Figure-rise Standard": [
+      "figur standard"
     ],
     "Final": [
       "finฟal"
@@ -1942,21 +1868,10 @@
     "Foo Fighters": [
       "fighตอร"
     ],
-    "footage": [
-      "ฟ[ุู]ตเท[จก]",
-      "foทage",
-      "foage"
-    ],
-    "football": [
-      "foุบอ"
-    ],
     "Foreigner": [
       "CF Forer",
       "forนer",
       "Forer"
-    ],
-    "form": [
-      "[fฟ]อ[ื]?ม(?=[\\s,.]|$)"
     ],
     "Fortnite": [
       "Fortible"
@@ -1975,12 +1890,6 @@
       "แฟรนไชสdaที่",
       "แฟรนชise"
     ],
-    "friend": [
-      "friendี่"
-    ],
-    "friendly fire": [
-      "fer ไวเลยมอ่ะ"
-    ],
     "Frieren": [
       "ฟรีแลน"
     ],
@@ -1988,12 +1897,6 @@
       "ฟอร์มซ้อม",
       "fromซof",
       "Fromซอ"
-    ],
-    "frustrate": [
-      "frฟustเรต"
-    ],
-    "fucking dress": [
-      "เuckingdrส"
     ],
     "Fugo": [
       "Fugโก"
@@ -2028,6 +1931,9 @@
     ],
     "Fódlan": [
       "โฟรันเนส"
+    ],
+    "GTA 6": [
+      "GTAซ"
     ],
     "Gacha": [
       "Godช"
@@ -2073,10 +1979,6 @@
     "Gareth": [
       "กเลet"
     ],
-    "gaslight": [
-      "แก๊สไซแลab",
-      "แก๊สไร"
-    ],
     "Gaslighting": [
       "Gน Lightting",
       "Gส Lighting"
@@ -2098,12 +2000,10 @@
       "Gemิ"
     ],
     "Gen Alpha": [
+      "เจenalลฟ่า",
       "เจenalฟ่า",
       "พัalฟ่า",
       "GenฟA"
-    ],
-    "generation": [
-      "genชัน"
     ],
     "Genius Invokation": [
       "Genous Invocation"
@@ -2203,9 +2103,6 @@
     "Golden War teaser": [
       "Golden War teer"
     ],
-    "good vibe": [
-      "good viwel"
-    ],
     "Gotchardriver Memorial Edition": [
       "Godช Memmoryal Edition"
     ],
@@ -2278,22 +2175,20 @@
     "Grindelwald": [
       "กีดวอ แกนไร"
     ],
-    "GTA 6": [
-      "GTAซ"
+    "GuGuGaGa (กูกูกาก้า)": [
+      "กูกูากะ"
     ],
     "Guardian": [
       "guardเดีย",
       "Guardด",
-      "Guardน"
+      "Guardน",
+      "ไกard"
     ],
     "Guess Time": [
       "เส time"
     ],
     "Guesthouse": [
       "เกสเฮ์"
-    ],
-    "GuGuGaGa (กูกูกาก้า)": [
-      "กูกูากะ"
     ],
     "Gundam Extreme VS": [
       "Gั Extremeus"
@@ -2313,17 +2208,11 @@
     "Handheld": [
       "handล"
     ],
-    "Handheld console": [
-      "Handhil คอนโซล"
-    ],
     "Handheld PC": [
       "Handc PC"
     ],
-    "handicraft": [
-      "handนcft"
-    ],
-    "handmade": [
-      "handมade"
+    "Handheld console": [
+      "Handhil คอนโซล"
     ],
     "Hangout": [
       "แฮงout"
@@ -2355,9 +2244,6 @@
     "Heal": [
       "Healล",
       "heีล"
-    ],
-    "heal to all": [
-      "herี to all"
     ],
     "Heart of Unmaking": [
       "เฮart of unmaking"
@@ -2467,8 +2353,11 @@
     "Hitman": [
       "นิตan"
     ],
-    "hole in one": [
-      "ต้องู inone"
+    "HoYoPlay": [
+      "Hal Play"
+    ],
+    "HoYoverse": [
+      "มาHoYoverse"
     ],
     "Hollow Zero": [
       "Holl Zero"
@@ -2502,6 +2391,9 @@
       "โฮงไกซา",
       "ไกสตาร"
     ],
+    "Honor of Kings": [
+      "Hor of King"
+    ],
     "Horde Shooter": [
       "Hot Shootตอ"
     ],
@@ -2517,17 +2409,8 @@
     "Hotel California": [
       "Hotel Calิฟอร์เนีย"
     ],
-    "HoYoPlay": [
-      "Hal Play"
-    ],
-    "HoYoverse": [
-      "มาHoYoverse"
-    ],
     "Humankind": [
       "Human C"
-    ],
-    "hyper realistic": [
-      "hyปร์ realistic"
     ],
     "Hypergryph": [
       "แฮปป์กิฟ",
@@ -2538,14 +2421,14 @@
     "Hyundai Cup": [
       "คุณไดคup"
     ],
+    "ID Rodion": [
+      "IDโร"
+    ],
     "Ibuki Douji (Berserker)": [
       "อukิซerกอ"
     ],
     "IceFrog": [
       "อ่ะไox"
-    ],
-    "ID Rodion": [
-      "IDโร"
     ],
     "Identity": [
       "ไident"
@@ -2553,16 +2436,10 @@
     "Idoly Pride": [
       "Iy PR"
     ],
-    "illegal": [
-      "อิลกal"
-    ],
     "Immersive": [
       "อมersive",
       "อีมีive",
       "อมsive"
-    ],
-    "impact": [
-      "impพact"
     ],
     "Imperial Order": [
       "imal อord"
@@ -2613,9 +2490,6 @@
       "อrover์",
       "อover์"
     ],
-    "invite": [
-      "invวท"
-    ],
     "Iron Golem": [
       "omโกลE",
       "Omgole"
@@ -2630,17 +2504,16 @@
     "Item": [
       "ไอทem"
     ],
-    "i☆Ris": [
-      "ไออนยูินะครับ",
-      "ไอินะครับ",
-      "ครูi☆Ris",
-      "ไอสึ"
-    ],
     "J.C.Staff": [
       "Starฟ"
     ],
     "J.K. Rowling": [
       "JKUing"
+    ],
+    "JC Staff": [
+      "เจซี\\s*สตาฟ[ฟ]?",
+      "J\\.C\\.\\s*Star",
+      "JC\\s*Star"
     ],
     "Jack of all trades": [
       "All Trด"
@@ -2658,25 +2531,11 @@
     "Jason": [
       "Jจon"
     ],
-    "JC Staff": [
-      "เจซี\\s*สตาฟ[ฟ]?",
-      "J\\.C\\.\\s*Star",
-      "JC\\s*Star"
-    ],
     "Jekyll": [
       "แจคal"
     ],
     "Jigoku Sensei Nube": [
       "อาจารย์ดูเบ"
-    ],
-    "Joan of Arc": [
-      "โจนarารค"
-    ],
-    "Johnny Depp": [
-      "jy douดับ"
-    ],
-    "Johnny Silverhand": [
-      "Johอนี่"
     ],
     "JoJo": [
       "jจมยjจ"
@@ -2687,6 +2546,15 @@
     ],
     "JoJo no Kimyou na Bouken (JoJo's Bizarre Adventure)": [
       "โจโจ้คิมโบคนะฮะ"
+    ],
+    "Joan of Arc": [
+      "โจนarารค"
+    ],
+    "Johnny Depp": [
+      "jy douดับ"
+    ],
+    "Johnny Silverhand": [
+      "Johอนี่"
     ],
     "Joker": [
       "Jokกอร์"
@@ -2744,6 +2612,9 @@
     "Kamen Rider Shinobi": [
       "ชิรูบิตอนสุดท้าย"
     ],
+    "Kamen Rider Valen": [
+      "Kamen Rider Walun"
+    ],
     "Kamen Rider Zeztz The Movie": [
       "Marer Set M"
     ],
@@ -2796,6 +2667,9 @@
       "คิkิimson",
       "kิkิimsัน"
     ],
+    "King Rouzer": [
+      "King Rซอร"
+    ],
     "King in Binds": [
       "King inาย"
     ],
@@ -2804,9 +2678,6 @@
     ],
     "King of Sekigahara Academy": [
       "King of Smิกิฮาระ"
-    ],
-    "King Rouzer": [
-      "King Rซอร"
     ],
     "King's Shield": [
       "Kingชilli"
@@ -2845,9 +2716,6 @@
       "คลับoutไซide",
       "ขับoutไซide",
       "คลับoutไซด"
-    ],
-    "know-how": [
-      "nohา"
     ],
     "Kodomo no Jikan": [
       "โคโดโหมนชิกัน"
@@ -2917,6 +2785,16 @@
     "Kyoukaku (เคียวคาคุ)": [
       "เคี้ยวกาคึ"
     ],
+    "LEGO": [
+      "Leg Skyลน",
+      "Legyน"
+    ],
+    "LEGO Sim": [
+      "Legซิม"
+    ],
+    "LOTR": [
+      "L O R"
+    ],
     "Lady Dimitrescu": [
       "เจ๊แบบDBESส"
     ],
@@ -2963,23 +2841,12 @@
     "Leader": [
       "Leadดอร์"
     ],
-    "leak": [
-      "leีก",
-      "leีค"
-    ],
     "Leaker": [
       "ซีรีย์ league",
       "leกอร"
     ],
     "Learning Curve": [
       "เร่งเคve"
-    ],
-    "LEGO": [
-      "Leg Skyลน",
-      "Legyน"
-    ],
-    "LEGO Sim": [
-      "Legซิม"
     ],
     "Lei Heng": [
       "เล่เฮง"
@@ -3090,15 +2957,12 @@
     "Lost Technology": [
       "Los Teทคology"
     ],
-    "LOTR": [
-      "L O R"
+    "Love Live! Sunshine!!": [
+      "Love Sunชine"
     ],
     "Love and Deepspace": [
       "Love and Deepspaceace",
       "Love SP"
-    ],
-    "Love Live! Sunshine!!": [
-      "Love Sunชine"
     ],
     "Low Energy": [
       "L energy"
@@ -3127,11 +2991,12 @@
       "ตอรLaunchลี่",
       "lunchลี่"
     ],
-    "luxury": [
-      "luชurี่"
-    ],
     "Lycanroc": [
       "ไ len rock"
+    ],
+    "MAPPA": [
+      "แมป[ป]?[าa]",
+      "แppa"
     ],
     "Machikado Mazoku": [
       "มาจิคาโดะ"
@@ -3183,10 +3048,6 @@
     ],
     "Mannequin": [
       "มินิqueวีน"
-    ],
-    "MAPPA": [
-      "แมป[ป]?[าa]",
-      "แppa"
     ],
     "Marble Phantasm": [
       "สมาเบิลเusซึม",
@@ -3265,21 +3126,14 @@
     "Member": [
       "เมber"
     ],
-    "meme": [
-      "meมem",
-      "มีmeม"
-    ],
     "Memorial": [
       "เมมal"
-    ],
-    "memory": [
-      "mmory"
     ],
     "Memory of Londinium": [
       "Memmory of Londinum"
     ],
-    "mentality": [
-      "mนary"
+    "Mercy for the Scoured": [
+      "Mercy for the School"
     ],
     "Merlin (Prototype)": [
       "Merlินหญิง"
@@ -3337,9 +3191,6 @@
     "Michael Jackson": [
       "michel แจ็on"
     ],
-    "milking": [
-      "หมักมาก"
-    ],
     "Millennium Castle": [
       "นียalcrซิle"
     ],
@@ -3353,18 +3204,15 @@
     "Minakami": [
       "มินาคม"
     ],
+    "MindsEye": [
+      "มายไซน"
+    ],
     "Mindset": [
       "mindsซต",
       "mindซต"
     ],
-    "MindsEye": [
-      "มายไซน"
-    ],
     "Mini Cooper": [
       "มินิcoปอร"
-    ],
-    "minimal": [
-      "minิal"
     ],
     "Minus": [
       "minัซ"
@@ -3384,6 +3232,10 @@
     "Mizuki": [
       "มิซukิ"
     ],
+    "Mnestic Experience": [
+      "Amnestic Experience",
+      "MNTIC"
+    ],
     "Mo-cap": [
       "โมแคAP",
       "โมAP"
@@ -3394,9 +3246,6 @@
     ],
     "Modern": [
       "Modิ"
-    ],
-    "modern Bleach": [
-      "modิ bleach"
     ],
     "Modern Warfare": [
       "Modิ Warfare"
@@ -3457,9 +3306,6 @@
     "Mosh Pit": [
       "มอสพิce"
     ],
-    "motherfucker": [
-      "MF World"
-    ],
     "Motion Sickness": [
       "moal sidnet",
       "Signate"
@@ -3486,26 +3332,18 @@
     "Mukbanger": [
       "เวบมาBankเกอร์"
     ],
-    "multi-core": [
-      "mมัติคore",
-      "mัิคall",
-      "Multิคอ"
-    ],
     "Multiplayer": [
       "multิayer"
-    ],
-    "Muscle memory": [
-      "มาส์Merี่"
     ],
     "Muscle Memory (มาสเซิลเมมโมรี)": [
       "มาส์เมoryี่"
     ],
+    "Muscle memory": [
+      "มาส์Merี่"
+    ],
     "Mushoku Tensei": [
       "มุชนเซ",
       "มูจนเซ"
-    ],
-    "my cream": [
-      "my\\s+creีม"
     ],
     "My Hero Academia": [
       "ไม่ฮีโร่"
@@ -3594,6 +3432,10 @@
     "Night Magic": [
       "ไจic"
     ],
+    "NightfallCraft": [
+      "Night for CFT",
+      "Night for CTF"
+    ],
     "Nightingale": [
       "ไตingเกล"
     ],
@@ -3652,9 +3494,6 @@
     "Noir": [
       "Noออิซอยคนู้"
     ],
-    "non-Muslim": [
-      "non มmusุสlิ"
-    ],
     "Noragami": [
       "โนราamiิบก"
     ],
@@ -3703,8 +3542,8 @@
     "Omega": [
       "omeg้า"
     ],
-    "omegalul": [
-      "omeg้า la"
+    "Omegahorn": [
+      "OM Horn"
     ],
     "On sale": [
       "อซale"
@@ -3755,10 +3594,6 @@
     "Origin": [
       "originet"
     ],
-    "original": [
-      "\\borigal\\b",
-      "อริจินอ"
-    ],
     "Origins": [
       "origิ"
     ],
@@ -3777,9 +3612,8 @@
     "Overlord": [
       "โอเดหลอด"
     ],
-    "overpower": [
-      "Powerาเกินไป",
-      "overพาเไป"
+    "PUBG: DED.NET": [
+      "PUBG Deadnet"
     ],
     "Pagatio": [
       "Patio"
@@ -3803,9 +3637,6 @@
     ],
     "Parameter": [
       "พamิเตอร์"
-    ],
-    "parry": [
-      "parี่"
     ],
     "Party": [
       "partารตี้",
@@ -3847,9 +3678,6 @@
     ],
     "Perfect": [
       "เพfect"
-    ],
-    "perfection": [
-      "พีฟิชion"
     ],
     "Perlica": [
       "รูพลิก้า"
@@ -3943,12 +3771,12 @@
     "Play to look Beautiful": [
       "Play toลุ Beautiful"
     ],
-    "Player": [
-      "playยอร์"
-    ],
     "PlayStation 5": [
       "Playent 5",
       "Pent ไฟ"
+    ],
+    "Player": [
+      "playยอร์"
     ],
     "Playstyle": [
       "Playอ"
@@ -3958,9 +3786,6 @@
     ],
     "Pleasure": [
       "Pressชเอร"
-    ],
-    "plot twist": [
-      "พortทวส"
     ],
     "Pluto": [
       "Plูโต"
@@ -4002,9 +3827,6 @@
       "ตัว poon Pokémon Champions",
       "Poemon แชamp"
     ],
-    "politics": [
-      "poิtic"
-    ],
     "Polnareff": [
       "Harฟฟึเธอ",
       "PARฟ"
@@ -4023,11 +3845,6 @@
     ],
     "Postal 2 Remake": [
       "Pal 2 รีเม"
-    ],
-    "potential": [
-      "poentชียล",
-      "poenttiล",
-      "poนciล"
     ],
     "Potter": [
       "Poเter"
@@ -4056,10 +3873,6 @@
       "พรีเมemiม",
       "prีemium"
     ],
-    "pressure": [
-      "prชureมา",
-      "prชเชure"
-    ],
     "Pretender": [
       "พีender",
       "พนer"
@@ -4074,11 +3887,8 @@
     "Princess Principal": [
       "คุณแJฟ PP"
     ],
-    "priority": [
-      "priก"
-    ],
-    "priority / preset": [
-      "priorิ"
+    "Prismarine": [
+      "Prisma Teen"
     ],
     "Progression Save": [
       "Poชเซฟ"
@@ -4096,27 +3906,12 @@
     "Project No.9": [
       "โปรเจคน้ำนาย"
     ],
-    "projector": [
-      "โปรเจคตor"
-    ],
-    "propaganda": [
-      "propปันด้า"
-    ],
     "Property": [
       "propเปรตี้"
-    ],
-    "prototype (ต้นแบบ)": [
-      "โปรตไทPEP"
     ],
     "Proxy / Phaethon": [
       "prีis",
       "Parิ"
-    ],
-    "PUBG: DED.NET": [
-      "PUBG Deadnet"
-    ],
-    "pumpkin": [
-      "พingin"
     ],
     "Punch": [
       "punชั"
@@ -4159,9 +3954,6 @@
       "RAE เบส",
       "Rage Bส"
     ],
-    "ragebait": [
-      "เรทเบส"
-    ],
     "Ragebait (เรจบิท / ปั่นประสาท)": [
       "เragebait"
     ],
@@ -4179,9 +3971,6 @@
     ],
     "Random Wheel": [
       "random viel"
-    ],
-    "range": [
-      "เรange"
     ],
     "Ranking of Kings (Ousama Ranking)": [
       "อุาแanking"
@@ -4208,18 +3997,15 @@
     "Rayshift": [
       "Rชipi"
     ],
+    "ReShift I/O": [
+      "Rชip IO"
+    ],
     "Reaction": [
       "reีอคtion",
       "reีคtion",
       "ไreคtion",
       "reีแอคช",
       "reีช"
-    ],
-    "realistic": [
-      "realิtic"
-    ],
-    "reality": [
-      "เรity"
     ],
     "Rebel Moon": [
       "ไอ้เบลมMoมูน"
@@ -4260,15 +4046,8 @@
     "Reflexal": [
       "refleกชal"
     ],
-    "reforging": [
-      "de Forger",
-      "reforing"
-    ],
     "Refresh": [
       "refรช"
-    ],
-    "refreshing": [
-      "frisชing"
     ],
     "Register": [
       "regิตร"
@@ -4315,9 +4094,6 @@
     ],
     "Reset Data": [
       "Resetา"
-    ],
-    "ReShift I/O": [
-      "Rชip IO"
     ],
     "Resident Evil: Code: Veronica": [
       "ใบวาสีonica"
@@ -4399,9 +4175,6 @@
       "โรนova",
       "โนova"
     ],
-    "roommate": [
-      "รูมate"
-    ],
     "Rosario + Vampire": [
       "แมวไพรซาริโอ",
       "แมพพซio",
@@ -4444,6 +4217,19 @@
     "S.S. Rajamouli": [
       "SS ราชบุรี"
     ],
+    "SAG-AFTRA": [
+      "afterra"
+    ],
+    "SEGA": [
+      "SE[ก]?้า",
+      "SEG้า"
+    ],
+    "SLAPP": [
+      "ฟองสAP"
+    ],
+    "SME": [
+      "SMEPโน"
+    ],
     "Saber Artoria": [
       "Saoria"
     ],
@@ -4457,9 +4243,6 @@
     ],
     "Safflina": [
       "เฟal"
-    ],
-    "SAG-AFTRA": [
-      "afterra"
     ],
     "Saki": [
       "ซakิ"
@@ -4488,6 +4271,8 @@
       "ฉูมาเทียร"
     ],
     "Schemacraft": [
+      "Schemaftcraft",
+      "Schmancraft",
       "ชเมคล้าบ",
       "ชเมคลับ",
       "ชเมคลาม"
@@ -4512,10 +4297,6 @@
     ],
     "Seele Leaks": [
       "seele\\s*leaks?"
-    ],
-    "SEGA": [
-      "SE[ก]?้า",
-      "SEG้า"
     ],
     "Segunda Etapa": [
       "SEGAudaอต้า",
@@ -4545,9 +4326,6 @@
     ],
     "Sereniel": [
       "เซรนี"
-    ],
-    "serialize": [
-      "serีลซีรีย์"
     ],
     "Servant": [
       "เซent"
@@ -4583,9 +4361,6 @@
     "Sex toy": [
       "เซ toอย",
       "se toอย"
-    ],
-    "sexual": [
-      "seกชual"
     ],
     "Sexual Harassment": [
       "Seual harั"
@@ -4669,9 +4444,6 @@
     "Shmecraft": [
       "Smcft"
     ],
-    "shortcut": [
-      "ช็อตคut"
-    ],
     "Shotgun": [
       "ช็อตUN"
     ],
@@ -4737,20 +4509,11 @@
     "Skill": [
       "skกิล"
     ],
-    "skill issue": [
-      "skิishู"
-    ],
-    "skill support": [
-      "สกิซพort"
-    ],
     "Sky News": [
       "SkyนNewิวส"
     ],
     "Skywalk": [
       "Skywวalk"
-    ],
-    "SLAPP": [
-      "ฟองสAP"
     ],
     "Slaughtermill": [
       "slotter meal"
@@ -4762,15 +4525,9 @@
     "Slender": [
       "สendเดอร์"
     ],
-    "slow burn": [
-      "slลวเบิร์น"
-    ],
     "Slow Life": [
       "SLลowไล",
       "SLไลฟ"
-    ],
-    "SME": [
-      "SMEPโน"
     ],
     "Smithing Template": [
       "Spitting Template"
@@ -4853,10 +4610,6 @@
     "Spaghetti Carbonara": [
       "สปาเกettตี้คบonaria"
     ],
-    "speed": [
-      "speีed",
-      "speปีด"
-    ],
     "Speed Drifters": [
       "Speed Dฟter",
       "Speed Dฟต",
@@ -4885,17 +4638,15 @@
     "Splatoon": [
       "สปทol"
     ],
-    "spooky": [
-      "สooky"
-    ],
-    "spright elf": [
-      "aSpright Elfิเมชัน้อย"
-    ],
     "Spring": [
       "sprร"
     ],
     "Square Enix": [
       "Squินะ"
+    ],
+    "Squib Jigs": [
+      "Squip จัก",
+      "สิปจัก"
     ],
     "Stack Damage Up": [
       "Stack Dาเมจอั"
@@ -4911,23 +4662,11 @@
       "Stackเจอร์",
       "Stackเกอร"
     ],
-    "stagnant": [
-      "stacknantน"
-    ],
-    "stalker": [
-      "swสเกอร์"
-    ],
-    "stamina (สเตมินา)": [
-      "สamิน่า"
-    ],
     "Stand": [
       "standน"
     ],
     "Standalone": [
       "Standalน"
-    ],
-    "standby รอ": [
-      "standนบาย law"
     ],
     "Star Savior": [
       "Star Saia"
@@ -5028,12 +4767,6 @@
     "Studem Network": [
       "Studem Netเwิวิork"
     ],
-    "subconscious": [
-      "ซับคอชus"
-    ],
-    "subculture": [
-      "subจure"
-    ],
     "Subscribers": [
       "Subscriบอ"
     ],
@@ -5056,6 +4789,7 @@
     "Sunbringer": [
       "ซbingเกอร์",
       "สปริงเกอร์",
+      "Sun Winger",
       "สปริเกอร์",
       "สingเกอร์",
       "สringer"
@@ -5097,9 +4831,6 @@
     "Swedish": [
       "swีedish"
     ],
-    "sweet (หวานเจี๊ยบ)": [
-      "sweท"
-    ],
     "Swiftnet": [
       "Swiftet"
     ],
@@ -5111,6 +4842,11 @@
     ],
     "Switch Bundle": [
       "SWวิตอ่ะBuundิ"
+    ],
+    "Sword Art Online: Echoes of Aincrad": [
+      "SAO Exodus of Rebirth",
+      "SEO E of CL",
+      "SAO Exo of"
     ],
     "Sword of Convallaria": [
       "Converียia"
@@ -5125,6 +4861,12 @@
     "T-Series": [
       "Tซีรies์",
       "Tซรies์"
+    ],
+    "TV Series": [
+      "ทวีวซีรies์"
+    ],
+    "TYPE-MOON Studio BB": [
+      "ไทมon BB"
     ],
     "Takt Op. Destiny": [
       "ทั Destiny"
@@ -5143,6 +4885,9 @@
     ],
     "Tanooki Mario (ร่างทานูกิ)": [
       "ทนิบีน"
+    ],
+    "Taotie (เทาเที่ย)": [
+      "เต้าตี้"
     ],
     "Target": [
       "targetเก็ต",
@@ -5239,6 +4984,9 @@
     "The Deep": [
       "the deepฟep"
     ],
+    "The Duskbloods": [
+      "Dust Blood"
+    ],
     "The Eminence in Shadow": [
       "Shadowinent"
     ],
@@ -5290,9 +5038,6 @@
     "The Stranger": [
       "The Strangจอร"
     ],
-    "the team": [
-      "the teมอิ"
-    ],
     "The Unreturning": [
       "Unretnurning",
       "unreeturning"
@@ -5333,13 +5078,6 @@
     "Timelapse": [
       "time แลap",
       "ทำแลAP"
-    ],
-    "timeline": [
-      "time\\s*[fฟ]ร[ั]?ม",
-      "time\\s*m[รฤ]fr"
-    ],
-    "timer": [
-      "timอร"
     ],
     "Timestamp": [
       "Time Stampม",
@@ -5402,9 +5140,6 @@
     "Total War: Warhammer III": [
       "Total War Wer 3"
     ],
-    "touch grass": [
-      "ทั gr"
-    ],
     "Touchscreen": [
       "ทัสกreีน"
     ],
@@ -5431,9 +5166,6 @@
     ],
     "Training Arc": [
       "เทรนนingอาก"
-    ],
-    "trans woman": [
-      "ทาน woman tr"
     ],
     "Transcend": [
       "transบ"
@@ -5484,9 +5216,6 @@
     "Tsukihime (สึคิฮิเมะ)": [
       "สกิเมะ"
     ],
-    "TV Series": [
-      "ทวีวซีรies์"
-    ],
     "Twitch": [
       "twit tt",
       "ทวิตch",
@@ -5514,9 +5243,6 @@
     "Type Change": [
       "typ เchangeน"
     ],
-    "TYPE-MOON Studio BB": [
-      "ไทมon BB"
-    ],
     "Typhon": [
       "ไทฟon"
     ],
@@ -5529,10 +5255,6 @@
       "ออก้ามารี่",
       "อ้ามารี่"
     ],
-    "ufotable": [
-      "makeชine",
-      "Forable"
-    ],
     "UGREEN": [
       "ตัวูีen",
       "ยูกen"
@@ -5543,6 +5265,9 @@
     "Ultra": [
       "อุลตรra",
       "ultตra"
+    ],
+    "Ultra Battler": [
+      "Ultra Balltier"
     ],
     "Ultraman Arc (Omega Arm)": [
       "Omegaฮ Horn"
@@ -5575,6 +5300,9 @@
     "Universal": [
       "Universรซั"
     ],
+    "Universal Sliver": [
+      "Silverium"
+    ],
     "Unlimited Blade Works": [
       "unlimit breakวิ"
     ],
@@ -5605,6 +5333,15 @@
     ],
     "Utsumi Erice": [
       "อุสมอิเซ"
+    ],
+    "VIVANT": [
+      "วิวันโตะ"
+    ],
+    "VRZO": [
+      "VRโซ"
+    ],
+    "VTuber": [
+      "ทูer"
     ],
     "Vah Naboris": [
       "วานNavarิ"
@@ -5683,9 +5420,6 @@
     "Visual": [
       "ชual"
     ],
-    "VIVANT": [
-      "วิวันโตะ"
-    ],
     "Void Hunter": [
       "warunเตอร์"
     ],
@@ -5703,11 +5437,11 @@
       "Voจอร์",
       "voอร"
     ],
-    "VRZO": [
-      "VRโซ"
+    "WORLD ORDER": [
+      "วัวออเดอร์"
     ],
-    "VTuber": [
-      "ทูer"
+    "WWE ดูฟรีใน YouTube แมตช์อำลา John Cena": [
+      "เ W ดูฟรีใน YouTube แบบแมทอำราจซีน่า"
     ],
     "Walpurgis Night": [
       "perkish",
@@ -5725,9 +5459,6 @@
       "Wonder Butter",
       "WonderบBr"
     ],
-    "watashi wa taikoku no": [
-      "วตาชingาไทโกเนาะ"
-    ],
     "Water": [
       "Waterตอ"
     ],
@@ -5738,9 +5469,6 @@
     ],
     "Weeping Cradle": [
       "Wpping\\s+Cradle"
-    ],
-    "weirdo": [
-      "Weโด"
     ],
     "Weiss Schwarz": [
       "Watch Wars",
@@ -5767,7 +5495,8 @@
       "แว Meet",
       "แวิน me",
       "วินmeท",
-      "แวม me"
+      "แวม me",
+      "แว meat"
     ],
     "White": [
       "Whiteท"
@@ -5778,16 +5507,19 @@
     "Wikipedia (วิกิพีเดีย)": [
       "Wikipedี"
     ],
-    "wind anomaly": [
-      "vinomี่"
-    ],
     "Wind Bloom": [
       "Wiinบูom",
       "WN BLู",
       "Wiบom"
     ],
-    "wireless": [
-      "wirส"
+    "Wish Promised": [
+      "Wish Promise"
+    ],
+    "Wo Long: Fallen Dynasty": [
+      "foren dynasty",
+      "fal danasy",
+      "fon dasty",
+      "fal dasty"
     ],
     "Wolverine": [
       "Wฟine"
@@ -5801,20 +5533,8 @@
     "Wonder of U": [
       "Wer of you"
     ],
-    "wonderkid": [
-      "er kิ"
-    ],
-    "work in progress": [
-      "work in prograte"
-    ],
-    "workshop": [
-      "workวิรชop"
-    ],
     "World Ciel": [
       "World Cerกิ"
-    ],
-    "WORLD ORDER": [
-      "วัวออเดอร์"
     ],
     "World Witches Series": [
       "World withซีรies"
@@ -5825,6 +5545,9 @@
     "Wrecking Crew": [
       "Breaking Creel",
       "Wing Cre"
+    ],
+    "Wuchang": [
+      "ผู้ช้าง"
     ],
     "Wuchang / Wo Long": [
       "วู่ช้างวัโหลง"
@@ -5838,8 +5561,8 @@
       "Wening W",
       "\\bVOVA\\b"
     ],
-    "WWE ดูฟรีใน YouTube แมตช์อำลา John Cena": [
-      "เ W ดูฟรีใน YouTube แบบแมทอำราจซีน่า"
+    "Wynncraft": [
+      "WinCraft"
     ],
     "X-Burner": [
       "Xurner"
@@ -5887,14 +5610,14 @@
     "Yoshiaki Koizumi": [
       "โยชิโคซumิ"
     ],
+    "YouTuber": [
+      "ทูerออ"
+    ],
     "Youjo Senki": [
       "โยโจซenกิ"
     ],
     "Young Warrior": [
       "ยังWarriอร์"
-    ],
-    "YouTuber": [
-      "ทูerออ"
     ],
     "Yu-Gi-Oh!": [
       "ยูิโอแนardด",
@@ -5906,11 +5629,20 @@
     "Yuru Camp": [
       "ยูแคม"
     ],
-    "Zach King": [
-      "แซing"
-    ],
     "ZAYIN": [
       "Sayิน"
+    ],
+    "ZEXAL": [
+      "เ Se"
+    ],
+    "ZZZ (Zenless Zone Zero)": [
+      "ซิโร undg",
+      "สิซูซิโร",
+      "สดซิโร",
+      "แซero"
+    ],
+    "Zach King": [
+      "แซing"
     ],
     "Zelda": [
       "ไอ้Zeld้า",
@@ -5944,20 +5676,401 @@
     "Zero RPM": [
       "Zal PM"
     ],
-    "ZEXAL": [
-      "เ Se"
-    ],
     "Zhezhi": [
       "กยุซึฮะ"
     ],
     "ZooPunk": [
       "ซูพังทอง"
     ],
-    "ZZZ (Zenless Zone Zero)": [
-      "ซิโร undg",
-      "สิซูซิโร",
-      "สดซิโร",
-      "แซero"
+    "a fucking crime": [
+      "a fucking เกซin"
+    ],
+    "account": [
+      "accเคา",
+      "accา์",
+      "accา"
+    ],
+    "adapt": [
+      "ad\\s*[ดดี]apt(?!ation)",
+      "ดิบadapt",
+      "Adapีed",
+      "adดap",
+      "adดป"
+    ],
+    "adaptation": [
+      "ad\\s*[ดดี]aptation",
+      "adapt\\s*ation"
+    ],
+    "addictive": [
+      "adิctive"
+    ],
+    "address": [
+      "addดest"
+    ],
+    "anatomy": [
+      "anasตomี่"
+    ],
+    "apply": [
+      "ชapply"
+    ],
+    "artist กราฟิก": [
+      "artิสกราฟฟิก"
+    ],
+    "assume": [
+      "assูม"
+    ],
+    "attitude": [
+      "แิูแก"
+    ],
+    "benefit": [
+      "Benfit"
+    ],
+    "bisexual": [
+      "ไบซual"
+    ],
+    "bitch": [
+      "บิชacHall"
+    ],
+    "blind run": [
+      "brunัน"
+    ],
+    "boost": [
+      "บูost"
+    ],
+    "boys": [
+      "pู boys"
+    ],
+    "budget บาน": [
+      "budบ"
+    ],
+    "burnice white": [
+      "ไice burner"
+    ],
+    "community": [
+      "คอมมิunity",
+      "คมity"
+    ],
+    "complete": [
+      "compleพete"
+    ],
+    "compulsory": [
+      "compulsซารี่",
+      "compuloryี่",
+      "คซaryี่"
+    ],
+    "concentrate": [
+      "concentrรต"
+    ],
+    "conspiracy theory": [
+      "consolency theory"
+    ],
+    "contamination": [
+      "คamination"
+    ],
+    "content creator": [
+      "Content creครเตอor",
+      "คact creator"
+    ],
+    "debate": [
+      "ดีบate"
+    ],
+    "degenerate": [
+      "deerate"
+    ],
+    "double down": [
+      "douบดาว"
+    ],
+    "eSports": [
+      "คิดอปอ"
+    ],
+    "educator": [
+      "educิเคเตอร์"
+    ],
+    "emulator": [
+      "ตัวulเตอร์",
+      "Elulator",
+      "อulator",
+      "เตor"
+    ],
+    "energy": [
+      "enนerร์",
+      "Enนจี้"
+    ],
+    "engagement": [
+      "engกateจ"
+    ],
+    "family": [
+      "famี่"
+    ],
+    "footage": [
+      "ฟ[ุู]ตเท[จก]",
+      "foทage",
+      "foage"
+    ],
+    "football": [
+      "foุบอ"
+    ],
+    "form": [
+      "[fฟ]อ[ื]?ม(?=[\\s,.]|$)"
+    ],
+    "friend": [
+      "friendี่"
+    ],
+    "friendly fire": [
+      "fer ไวเลยมอ่ะ"
+    ],
+    "frustrate": [
+      "frฟustเรต"
+    ],
+    "fucking dress": [
+      "เuckingdrส"
+    ],
+    "gaslight": [
+      "แก๊สไซแลab",
+      "แก๊สไร"
+    ],
+    "generation": [
+      "genชัน"
+    ],
+    "good vibe": [
+      "good viwel"
+    ],
+    "handicraft": [
+      "handนcft"
+    ],
+    "handmade": [
+      "handมade"
+    ],
+    "heal to all": [
+      "herี to all"
+    ],
+    "hole in one": [
+      "ต้องู inone"
+    ],
+    "hyper realistic": [
+      "hyปร์ realistic"
+    ],
+    "illegal": [
+      "อิลกal"
+    ],
+    "impact": [
+      "impพact"
+    ],
+    "invite": [
+      "invวท"
+    ],
+    "i☆Ris": [
+      "ไออนยูินะครับ",
+      "ไอินะครับ",
+      "ครูi☆Ris",
+      "ไอสึ"
+    ],
+    "know-how": [
+      "nohา"
+    ],
+    "leak": [
+      "leีก",
+      "leีค"
+    ],
+    "luxury": [
+      "luชurี่"
+    ],
+    "meme": [
+      "meมem",
+      "มีmeม"
+    ],
+    "memory": [
+      "mmory"
+    ],
+    "mentality": [
+      "mนary"
+    ],
+    "milking": [
+      "หมักมาก"
+    ],
+    "minimal": [
+      "minิal"
+    ],
+    "modern Bleach": [
+      "modิ bleach"
+    ],
+    "motherfucker": [
+      "MF World"
+    ],
+    "multi-core": [
+      "mมัติคore",
+      "mัิคall",
+      "Multิคอ"
+    ],
+    "my cream": [
+      "my\\s+creีม"
+    ],
+    "non-Muslim": [
+      "non มmusุสlิ"
+    ],
+    "omegalul": [
+      "omeg้า la"
+    ],
+    "original": [
+      "\\borigal\\b",
+      "originalิน",
+      "อริจินอ"
+    ],
+    "overpower": [
+      "Powerาเกินไป",
+      "overพาเไป"
+    ],
+    "parry": [
+      "parี่"
+    ],
+    "perfection": [
+      "พีฟิชion"
+    ],
+    "plot twist": [
+      "พortทวส"
+    ],
+    "politics": [
+      "เรวpolitลิส",
+      "poิtic"
+    ],
+    "potential": [
+      "poentชียล",
+      "poenttiล",
+      "poนciล"
+    ],
+    "pressure": [
+      "prชureมา",
+      "prชเชure"
+    ],
+    "priority": [
+      "priก"
+    ],
+    "priority / preset": [
+      "priorิ"
+    ],
+    "projector": [
+      "โปรเจคตor"
+    ],
+    "propaganda": [
+      "propปันด้า"
+    ],
+    "prototype (ต้นแบบ)": [
+      "โปรตไทPEP"
+    ],
+    "pumpkin": [
+      "พingin"
+    ],
+    "ragebait": [
+      "เรทเบส"
+    ],
+    "range": [
+      "เรange"
+    ],
+    "realistic": [
+      "realิtic"
+    ],
+    "reality": [
+      "เรity"
+    ],
+    "reforging": [
+      "de Forger",
+      "reforing"
+    ],
+    "refreshing": [
+      "frisชing"
+    ],
+    "roommate": [
+      "รูมate"
+    ],
+    "serialize": [
+      "serีลซีรีย์"
+    ],
+    "sexual": [
+      "seกชual"
+    ],
+    "shortcut": [
+      "ช็อตคut"
+    ],
+    "skill issue": [
+      "skิishู"
+    ],
+    "skill support": [
+      "สกิซพort"
+    ],
+    "slow burn": [
+      "slลวเบิร์น"
+    ],
+    "speed": [
+      "speีed",
+      "speปีด"
+    ],
+    "spooky": [
+      "สooky"
+    ],
+    "spright elf": [
+      "aSpright Elfิเมชัน้อย"
+    ],
+    "stagnant": [
+      "stacknantน"
+    ],
+    "stalker": [
+      "swสเกอร์"
+    ],
+    "stamina (สเตมินา)": [
+      "สamิน่า"
+    ],
+    "standby รอ": [
+      "standนบาย law"
+    ],
+    "subconscious": [
+      "ซับคอชus"
+    ],
+    "subculture": [
+      "subจure"
+    ],
+    "sweet (หวานเจี๊ยบ)": [
+      "sweท"
+    ],
+    "the team": [
+      "the teมอิ"
+    ],
+    "timeline": [
+      "time\\s*[fฟ]ร[ั]?ม",
+      "time\\s*m[รฤ]fr"
+    ],
+    "timer": [
+      "timอร"
+    ],
+    "touch grass": [
+      "ทั gr"
+    ],
+    "trans woman": [
+      "ทาน woman tr"
+    ],
+    "ufotable": [
+      "makeชine",
+      "Forable"
+    ],
+    "watashi wa taikoku no": [
+      "วตาชingาไทโกเนาะ"
+    ],
+    "weirdo": [
+      "Weโด"
+    ],
+    "wind anomaly": [
+      "vinomี่"
+    ],
+    "wireless": [
+      "wirส"
+    ],
+    "wonderkid": [
+      "er kิ"
+    ],
+    "work in progress": [
+      "work in prograte"
+    ],
+    "workshop": [
+      "workวิรชop"
     ],
     "กงเล็บ Lizalfos": [
       "กงเล็บrั force"
@@ -5975,6 +6088,9 @@
     ],
     "กอร์ไนท์แมร์": [
       "กอไอแมว"
+    ],
+    "กัวต๋อ (Guandu)": [
+      "กลัวต่อ"
     ],
     "กาน้ำชา (Tea Pot)": [
       "การน้ำชา"
@@ -6136,6 +6252,10 @@
     "ชา Audrey": [
       "ชา allอ day"
     ],
+    "ชาดา ไทยเศรษฐ์": [
+      "ชราไทยเศษ",
+      "ชราไทยเส"
+    ],
     "ชาร์จ": [
       "ชารกate"
     ],
@@ -6293,8 +6413,14 @@
     "ตัว Client": [
       "ตัวไent"
     ],
+    "ตั๋งโต๊ะ (Dong Zhuo)": [
+      "ต่งโจ"
+    ],
     "ติ๊กต็อก": [
       "tiิTok"
+    ],
+    "ตุลาการภิวัตน์": [
+      "ตุลาการพิวัฒน์"
     ],
     "ต่อเรด": [
       "ตอเรท"
@@ -6382,12 +6508,6 @@
     ],
     "บอย": [
       "Boyอย"
-    ],
-    "บัฟมัน": [
-      "Baphometัน"
-    ],
-    "บัฟมั่ว": [
-      "Baphometั่ว"
     ],
     "บาคูเมตสึ (Bakumetsu)": [
       "บาคูเมสึ",
@@ -6598,8 +6718,14 @@
       "ยูทูปer",
       "ยูทer"
     ],
+    "รศ.ดร.ธำรงศักดิ์ เพชรเลิศอนันต์": [
+      "ศาสตราจารย์ธรงศักดิ์"
+    ],
     "รองเท้าโซนิค (Sonic Shoes)": [
       "House โซนิค"
+    ],
+    "รังสิมันต์ โรม": [
+      "รังสวรรณโรม"
     ],
     "ราชาโดเรฟาน (King Dorephan)": [
       "ดอร์ฟาน",
@@ -6652,6 +6778,9 @@
     "ละเมิดลิขสิทธิ์": [
       "Predatoreท"
     ],
+    "ลั่วหยาง": [
+      "รัวหยาง"
+    ],
     "ลิทวิทย": [
       "รweวทย"
     ],
@@ -6684,6 +6813,9 @@
     ],
     "วิทยุทรานซิสเตอร์": [
       "วิทิtransซิเตอร์"
+    ],
+    "ศ.ดร.ยศชนัน วงศ์สวัสดิ์": [
+      "คุณยศชนันท์"
     ],
     "ศิวตาณฑวะสโตตรัม": [
       "ศีวทานวะ สโตรัม",
@@ -6951,8 +7083,7 @@
     ],
     "เจ้าหญิงมิฟา (Princess Mipha)": [
       "\\bMifa\\b",
-      "มิฟาน่า",
-      "มีฟา"
+      "มิฟาน่า"
     ],
     "เจ๊ใหญ่มีเดีย (Jai Yai Media)": [
       "เจ๊ใหญ่Medเดีย"
@@ -7024,6 +7155,9 @@
     ],
     "เด็ค Magiranger": [
       "Dex Martin Rangel"
+    ],
+    "เตียวเสี้ยน (Diaochan)": [
+      "เซเซีย"
     ],
     "เทคแอ็กชัน": [
       "เทคแอtionั"
@@ -7154,6 +7288,9 @@
       "เสียวจาง",
       "เซียวจาง"
     ],
+    "เหยากวง": [
+      "เหยาจวง"
+    ],
     "เหรียญ Leonard": [
       "เหรียญเร็วหนาด"
     ],
@@ -7197,6 +7334,9 @@
     ],
     "แก๊สไลต์": [
       "แก๊สแไลท"
+    ],
+    "แก๊สไลต์ (Gaslight)": [
+      "แก๊สไลฟ์"
     ],
     "แคนอน (Canon)": [
       "canนอน"
@@ -7481,6 +7621,38 @@
     ],
     "ไฮป์ Bleach": [
       "ไฮบriิด"
+    ],
+    "Blood-C": [
+      "บัซซี่",
+      "บัลซี"
+    ],
+    "ไนตริก": [
+      "ไนตรริก"
+    ],
+    "Sea of Sorrow": [
+      "Sea of Sisyphus"
+    ],
+    "Gamorga": [
+      "กามโมกะ"
+    ],
+    "Scourer's Fort": [
+      "สโกรฟอร์ส"
+    ],
+    "Sharpshoal Reef": [
+      "ซาวเบชอร์"
+    ],
+    "Drowned Depths": [
+      "ดรออนเด็บ"
+    ],
+    "Hatchery Rock": [
+      "ฮัชเฉรี่ร็ค"
+    ],
+    "Kai Cenat": [
+      "คันเชียน",
+      "ค่าเชียนัด"
+    ],
+    "Pain Offering": [
+      "เส้นวายได้ความเจ็บปวด"
     ]
   }
 }

@@ -67,6 +67,9 @@ Minecraft, developed by Mojang Studios, operates under continuous development dr
     *   **Cisco's Fantasy Medieval RPG:** Dark fantasy overhaul featuring custom classes, Iron's Spells magic, boss scaling, and rideable Lomars.
     *   **RLCraft:** Notorious hardcore survival pack integrating thirst, body-temperature regulation, and brutal Lycanites Mobs hazards.
     *   **DawnCraft & Prominence II:** Souls-like action RPG packs incorporating custom combat animations, dodge rolls, and rich narrative questlines.
+    *   **NightfallCraft - The Casket of Reveries:** Story-driven Souls-like RPG pack built on Epic Fight (`Minecraft_Casket_of_Reveries.md`).
+*   **No-Mod MMORPG Servers (Vanilla Client):**
+    *   **Wynncraft:** Official no-mods Minecraft MMORPG server (`play.wynncraft.com`) featuring classes, Ability Points, quests (*King's Recruit*, *Enzan's Brother*, *Tunnel Trouble*), and dungeons (*Spider Master Grave*, *Decrepit Sewers*).
 *   **Technology, Machinery & Industrial Automation:**
     *   **Create (เครียต):** Aesthetic kinetic engineering mod featuring rotating shafts, cogwheels, conveyor belts, and realistic train networks.
     *   **Applied Energistics 2 (AE2) & Refined Storage:** Digital item storage networks utilizing ME drives, spatial storage, and automated molecular crafting.
