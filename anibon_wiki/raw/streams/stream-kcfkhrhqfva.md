@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: KcFKHrhQFVA
 - Title: ไปเรื่อย ไม่มีแผน Ver. อัพเดทสุดอิ่ม จาก Arknights | ANIBON
 - Upload Date: 2026-07-25
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_KcFKHrhQFVA.md`
 - YouTube: `https://www.youtube.com/watch?v=KcFKHrhQFVA`
 

@@ -26,6 +26,7 @@ __pycache__/
 # We ignore the database files themselves so they don't get uploaded to GitHub
 **/FGO and DATA/
 **/Yu-Gi-Oh DATA/
+skills/anibon-world-identity/data/*.db
 
 # Old massive JSON files for FGO
 skills/anibon-timestamper/skills/reference/FGO and DATA/FGO JP Data/

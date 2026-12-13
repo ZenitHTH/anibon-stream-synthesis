@@ -2,6 +2,8 @@
 
 This document provides a comprehensive guide to **Pokémon Radical Red**, a high-difficulty enhancement ROM hack of Pokémon FireRed. Use this reference when synthesizing or timestamping gameplay segments of this game.
 
+> **Visual Signature:** **Art:** Retro 2D GBA top-down pixel overworld & pixel battle sprites (FireRed ROM hack) | **HUD:** Classic pixel HP/EXP boxes, 4-way Fight/Bag/Pokemon/Run menu, DexNav/Stat Scanner | **Trap:** Looks like vanilla *FireRed*; confirm Gen 6–9 mons.
+
 ---
 
 ## 1. Overview

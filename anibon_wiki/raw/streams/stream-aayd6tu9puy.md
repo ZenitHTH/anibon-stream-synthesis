@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: aaYD6tu9PuY
 - Title: พอเพียง ใน Heartopia | ANIBON
 - Upload Date: 2026-01-19
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_aaYD6tu9PuY.md`
 - YouTube: `https://www.youtube.com/watch?v=aaYD6tu9PuY`
 

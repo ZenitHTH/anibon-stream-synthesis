@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: WZeAJUPt7xw
 - Title: LIVE 🔴 Reaction - ตอนที่ 7 ของ Bleach: TYBW - The Calamity รายงานอนิเมะ Summer 2026 Ver. สิ้นหวัง 👁️
 - Upload Date: 2026-09-05
-- Acquired: 2026-11-25
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/youtube_WZeAJUPt7xw_workspace/anibon_timestamps.md`
 - YouTube: `https://www.youtube.com/watch?v=WZeAJUPt7xw`
 

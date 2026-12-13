@@ -387,6 +387,40 @@ class TestAnalyze555Emoji(unittest.TestCase):
                 run_mood_validation(ws)
             self.assertIn("validate_mood.py", buf.getvalue())
 
+    def test_case_insensitive_emotes_top_emotes_and_masking_serialized(self):
+        from analyze_555 import serialize
+        with tempfile.TemporaryDirectory() as tmp:
+            lines = [
+                "[00:01:00] u1: :_cunnyboat: :_cunnyboat:",
+                "[00:01:05] u2: :_NoName: :_NoName:",
+                "[00:01:10] u3: :_Slim: พูดเรื่องนั้นอีกแล้ว",
+            ]
+            stats = parse_chat(self._chunk(lines, tmp))
+            self.assertGreaterEqual(stats.n_markers, 1)
+            self.assertEqual(stats.emote_counts.get(":_CunnyBoat:"), 2)
+            self.assertEqual(stats.emote_counts.get(":_noname:"), 2)
+            self.assertEqual(stats.emote_counts.get(":_Slim:"), 1)
+            rec = serialize(stats, classify(stats, Config()), Config())
+            self.assertEqual(rec["emote_mood"], "CUTE_CUNNY_PULSE")
+            self.assertTrue(rec["masking_required"])
+            self.assertEqual(rec["masking_emotes"], [":_Slim:"])
+            codes = [e["code"] for e in rec["top_emotes"]]
+            self.assertIn(":_CunnyBoat:", codes)
+            self.assertIn(":_noname:", codes)
+            self.assertTrue(any(e["meaning"] for e in rec["top_emotes"]))
+
+    def test_ensure_mood_555_rebuilds_stale_cache_without_top_emotes(self):
+        from process.parity_gates import ensure_mood_555
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            (ws / "chunks").mkdir()
+            (ws / "chunks" / "chunk_00.txt").write_text("(00:01:00) สวัสดี\n", encoding="utf-8")
+            mood_file = ws / "mood_555.json"
+            mood_file.write_text(json.dumps({"chunk_00": {"verdict": "QUIET"}}), encoding="utf-8")
+            ensure_mood_555(ws)
+            rebuilt = json.loads(mood_file.read_text(encoding="utf-8"))
+            self.assertIn("top_emotes", rebuilt["chunk_00"])
+
 
 if __name__ == "__main__":
     unittest.main()

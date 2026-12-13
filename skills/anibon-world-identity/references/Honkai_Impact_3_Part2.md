@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกเนื้อหา บทตัวละคร ระบบการเล่น และประวัติศาสตร์เวอร์ชันช่วง Part 2 (ยุคดาวอังคารและการเดินทางในทะเลข้อมูล อัปเดตล่าสุด ณ วันที่ 11 พ.ย. 2026 ถึงเวอร์ชัน 9.1 LIVE และพรีวิว 9.2) ของเกม **Honkai Impact 3rd** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Sleek 3D anime sci-fi action on Mars/Sea of Data (Oxia, Langqiu, Difeng) with aerial jump combat | **HUD:** Top-right 3-unit switch icons, bottom-center HP/SP, bottom-right Jump + Attack/Evade/Ult + Astral Ring wheel | **Trap:** Not HI3 Part 1 (no Jump/Astral Ring).
+
 ---
 
 ## 📖 เจาะลึกเนื้อเรื่องหลัก Part 2 (Detailed Story Arcs & Lore)

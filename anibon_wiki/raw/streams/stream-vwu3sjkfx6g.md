@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: vWu3sjkFx6g
 - Title: เล่น FGO Arcade บน PC และผจญภัยในโลก Roblox | ANIBON
 - Upload Date: 2026-09-15
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_vWu3sjkFx6g.md`
 - YouTube: `https://www.youtube.com/watch?v=vWu3sjkFx6g`
 

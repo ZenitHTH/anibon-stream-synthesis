@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: vSlYgzBnJuc
 - Title: โดดเรียนมาเม้าท์มอยการเมือง 3 ก๊ก | ANIBON
 - Upload Date: 2025-09-01
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_vSlYgzBnJuc.md`
 - YouTube: `https://www.youtube.com/watch?v=vSlYgzBnJuc`
 

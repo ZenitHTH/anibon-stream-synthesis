@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: aB1nvwdSOQ0
 - Title: Phantom Blade Zero กลายเป็นเกมหมา ของโบ๊ต - #4 | ANIBON
 - Upload Date: 2026-11-05
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_aB1nvwdSOQ0.md`
 - YouTube: `https://www.youtube.com/watch?v=aB1nvwdSOQ0`
 

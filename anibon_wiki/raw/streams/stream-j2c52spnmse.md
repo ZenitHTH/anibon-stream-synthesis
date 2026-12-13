@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: J2c52spnmsE
 - Title: Fate Stay Night Collab Part 2 (Full Story Quest) Imagenae: Holy Grail War | Honkai Star Rail 4.4
 - Upload Date: 2026-07-24
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_J2c52spnmsE.md`
 - YouTube: `https://www.youtube.com/watch?v=J2c52spnmsE`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: VvZDnpjQdoM
 - Title: 📌 ส่วนที่ 1: เริ่มสตรีม Cookie Run Classic
 - Upload Date: 2026-07-18
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_VvZDnpjQdoM.md`
 - YouTube: `https://www.youtube.com/watch?v=VvZDnpjQdoM`
 

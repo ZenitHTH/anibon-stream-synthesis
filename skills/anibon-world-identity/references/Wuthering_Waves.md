@@ -2,11 +2,24 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกเวอร์ชันแพตช์ ตัวละคร ระบบการต่อสู้ และแสลงคอมมูนิตี้ไทยของเกม **Wuthering Waves (WuWa)** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Muted painterly post-apocalyptic 3D anime open world (Solaris-3), fluid parry VFX | **HUD:** Top-left minimap, bottom-center HP + Forte Circuit gauge, right 3-Resonator stack with Concerto rings | **Trap:** Not Genshin (bright palette/4-party) or Endfield (4-unit AI squad).
+
 ---
 
 ## 🗓️ ประวัติการอัปเดตและทำเนียบ Resonators (Version & Resonator History)
 
-### 📌 เวอร์ชัน 3.x — ยุคปัจจุบัน (ข้อมูลล่าสุดปี 2026)
+### 📌 เวอร์ชัน 4.x — ยุค New Federation (ประกาศไลฟ์สตรีม 11 ธ.ค. 2026)
+*เปิดทวีป/ภูมิภาค **New Federation** พร้อมบทเนื้อเรื่องหลัก Chapter V Act I ("Rustbone's Plaint")*
+
+| เวอร์ชัน | ตัวละครใหม่ (5 ดาว) | ธาตุ / อาวุธ | บทบาทและจุดเด่นของแพตช์ |
+| :---: | :--- | :---: | :--- |
+| 4.0 (22 ธ.ค. 2026) | **Anna (แอนนา)** | Fusion / Rectifier | Phase I (22 ธ.ค. 2026) ขุนนางกอธิคธีมกุหลาบ อาวุธประจำตัว *Nightmare's Desire* รีรัน Aemeath & Mornye + รีรันอำลาคอลแลบ *Cyberpunk: Edgerunners* |
+| 4.0 (14 ม.ค. 2027) | **Lucielle (ลูซิเอล)** | Spectro / Pistols | Phase II (14 ม.ค. 2027) สาวหูแมวปืนคู่ อาวุธประจำตัว *Meow* รีรัน Qingxiao & Denia |
+| 4.x (ทีเซอร์ 7 ตัวละคร) | **Anna, Lucielle, Cairn, Gordia, I.YA, Simulsys, April** | - | 7 Resonators ที่เปิดตัวโปรไฟล์การ์ดสำหรับเนื้อหา 4.x ตลอดปี |
+
+---
+
+### 📌 เวอร์ชัน 3.x — ยุคก่อนหน้า (ปี 2025–2026)
 *การก้าวเข้าสู่เนื้อหาบททดสอบบนทวีปหรือดวงดาวใหม่และการสืบทอดกลไกธาตุระดับสูง*
 
 | เวอร์ชัน | ตัวละครใหม่ (5 ดาว) | ธาตุ / อาวุธ | บทบาทและจุดเด่นของแพตช์ |
@@ -172,7 +185,7 @@
 
 ## 💬 ชื่อเล่นและศัพท์คอมมูนิตี้ไทย (Thai Community Nicknames)
 
-*   **คลื่นเวฟ / คลื่นวิทยุกระจายเสียง:** คำเรียกประชดกวน ๆ ของเกม Wuthering Waves ในหมู่ผู้เล่นไทย
+*   **คลื่นเวฟ / คลื่นวิทยุกระจายเสียง:** คำเรียกประชดกวน ๆ ของเกม Wuthering Waves ในหมู่ผู้เล่นไทย (ASR trap: `` `Virgin Wave` ``, `` `WuWa` ``) และประเด็นดราม่าโหวต Players' Voice ใน TGA 2026
 *   **Second Coming of Solaris (Unwritten Dream):** โปรเจกต์เกมแยก (Spin-off / Meta / Web game) แนว Visual Novel ผสมจีบสาวในจักรวาล Solaris ของ Kuro Games เปิดตัว พ.ย. 2026
 *   **ลิลี่:** Lily (ตัวละครปืนคู่ Spectro 5 ดาว แพตช์ 3.8 นักปรุงน้ำหอมสาวแห่งสหพันธรัฐ สายฮีลเลอร์/เร่งดาเมจ)
 *   **ลัลลาบาย:** Lullaby (ปืนสั้น 5 ดาว อาวุธประจำตัวของ Lily)

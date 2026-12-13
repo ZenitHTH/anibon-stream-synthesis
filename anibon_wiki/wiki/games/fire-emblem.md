@@ -28,6 +28,8 @@ status: "active"
 
 # Fire Emblem (ไฟร์ เอมเบลม)
 
+> **Visual Signature:** **Art:** Switch 3D cel-shaded tactical grid maps + 2D portraits (*Three Houses* Garreg Mach academy vs *Fortune's Weave* Dagda gladiator colosseum) | **HUD:** Blue/red range tiles, Battle Forecast panel, Divine Pulse rewind (*3H*) or 4 Flame Lords route UI (*FW*) | **Trap:** Not *The Great Villainess* airship hex-nodes; confirm Nintendo 3D turn grid.
+
 ## Overview
 
 **Fire Emblem** (พัฒนาโดย Intelligent Systems / จัดจำหน่ายโดย Nintendo) เป็นซีรีส์ Tactical RPG คู่บุญเครื่อง Nintendo ที่ `ปู่โบ๊ต` ติดตามทั้งภาคใหม่อย่าง **Fire Emblem: Fortune's Weave** บน Nintendo Switch 2 และภาคยอดนิยม **Fire Emblem: Three Houses** (ซึ่งนำไปสู่เหตุการณ์โดนโกงซื้อตลับเกมมือสองจนต้องไปแจ้งความที่โรงพักตอน 4 ทุ่ม ก่อนได้รับตลับเกมมาลองเล่นจริงบนสตรีมในเดือนพฤศจิกายน 2026)

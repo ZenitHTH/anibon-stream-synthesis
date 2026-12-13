@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: PFGslyLcE_U
 - Title: 3 สัปดาห์ที่ผ่านมา ผมพลาดอะไรไป ... ?
 - Upload Date: 2025-10-02
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_PFGslyLcE_U.md`
 - YouTube: `https://www.youtube.com/watch?v=PFGslyLcE_U`
 

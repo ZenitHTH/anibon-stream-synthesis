@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: UsSzvrlzBXU
 - Title: ปู่โบ๊ต ตายอนาถ ในเกม Zelda: Breath of the Wild | ANIBON
 - Upload Date: 2026-09-11
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_UsSzvrlzBXU.md`
 - YouTube: `https://www.youtube.com/watch?v=UsSzvrlzBXU`
 

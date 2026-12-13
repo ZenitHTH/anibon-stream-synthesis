@@ -28,9 +28,19 @@ def load_state(workspace: Path) -> dict:
     return {}
 
 
+def _preserve_cached_offset(workspace: Path, state: dict) -> None:
+    """Preserve existing audio_offset_sec from disk when omitted from state."""
+    if state.get("audio_offset_sec") is not None:
+        return
+    existing = load_state(workspace)
+    if isinstance(existing, dict) and existing.get("audio_offset_sec") is not None:
+        state["audio_offset_sec"] = existing["audio_offset_sec"]
+
+
 def save_state(workspace: Path, state: dict) -> None:
     """Save session state to workspace/anibon_timestamper_state.json with timestamp."""
     state_path = workspace / "anibon_timestamper_state.json"
+    _preserve_cached_offset(workspace, state)
     state["last_updated"] = datetime.now(timezone.utc).isoformat()
     try:
         with open(state_path, "w", encoding="utf-8") as f:

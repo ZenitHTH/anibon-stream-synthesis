@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกเนื้อหา บทตัวละคร ระบบการเล่น และประวัติศาสตร์เวอร์ชันช่วง Part 1 และ Part 1.5 (ถึงบทที่ 42) ของเกม **Honkai Impact 3rd** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Classic 3D anime sci-fi arena action (St. Freya, Elysian Realm, Moon) | **HUD:** Top-right 3-Valkyrie switch icons + hit counter, bottom-center HP/SP, bottom-right 4-button Attack/Evade/Weapon/Ult (no Jump) | **Trap:** Not HI3 Part 2 (Jump + Astral Ring wheel) or ZZZ.
+
 ---
 
 ## 📖 เจาะลึกเนื้อเรื่องหลัก (Detailed Story Arcs & Lore)

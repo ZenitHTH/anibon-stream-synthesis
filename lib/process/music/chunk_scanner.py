@@ -12,7 +12,6 @@ from common.log import log_warn
 from common.time import fmt_ts
 from process.audio_separator_engine import (
     DEFAULT_AUDIOCPP_URL,
-    convert_audio_to_16k_mono,
     separate_via_audiocpp_api,
 )
 from process.music.sensor import TrackMetadata, has_music_chat_surge, recognize_shazam_slice
@@ -153,17 +152,15 @@ def _segments_to_items(segments: Sequence[dict], full_text: str, base_sec: int) 
 def _transcribe_vocals(
     vocals_wav: Path, req: SongScanRequest, cfg: SongScanConfig
 ) -> Tuple[dict, ...]:
-    """Resample vocals to 16kHz mono and transcribe via whisper.cpp."""
+    """Transcribe separated vocals WAV directly via whisper.cpp."""
     w_bin = cfg.whisper_bin or find_whisper_cli()
     w_mod = cfg.whisper_model or find_whisper_model()
     if not os.environ.get("WHISPER_ENDPOINT") and not (w_bin and w_mod):
         log_warn("song", "whisper-cli or model missing; skipping speech recovery")
         return ()
-    wav_16k = req.work_dir / f"{vocals_wav.stem}_16k.wav"
     base_sec = _chunk_bounds(req.chunk)[0]
     try:
-        convert_audio_to_16k_mono(vocals_wav, wav_16k)
-        full_text, segments = run_whisper_slice(w_bin or "", w_mod or "", str(wav_16k))
+        full_text, segments = run_whisper_slice(w_bin or "", w_mod or "", str(vocals_wav))
         return _segments_to_items(segments, full_text, base_sec)
     except Exception as exc:
         log_warn("song", f"whisper recovery failed ({exc})")

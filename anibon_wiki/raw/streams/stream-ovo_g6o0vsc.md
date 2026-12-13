@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: ovO_G6o0Vsc
 - Title: The Gaze Bearing - วันที่ 5 | ANIBON
 - Upload Date: 2026-09-25
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_ovO_G6o0Vsc.md`
 - YouTube: `https://www.youtube.com/watch?v=ovO_G6o0Vsc`
 

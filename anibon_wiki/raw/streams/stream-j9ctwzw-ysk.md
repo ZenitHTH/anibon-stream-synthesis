@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: J9cTwZW-YSk
 - Title: อู้ ... รอดู BLEACH ตอน 4 ทุ่มครึ่ง | ANIBON
 - Upload Date: 2026-10-19
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_J9cTwZW-YSk.md`
 - YouTube: `https://www.youtube.com/watch?v=J9cTwZW-YSk`
 

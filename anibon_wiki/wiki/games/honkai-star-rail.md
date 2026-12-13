@@ -1,13 +1,15 @@
 ---
 title: "Honkai: Star Rail (HSR / รางดาว)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-01"
 tags: ["game", "hoyoverse", "hsr", "gacha", "turn-based", "fate-collab"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-xe0ojsyun2a]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-biowg1rscku]]", "[[stream-f2gqb7wfvj8]]", "[[stream--0bh0i_bbuw]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-787pxcgt30y]]", "[[stream-_qk87e-2rbo]]", "[[stream-uhfbfc3ds54]]", "[[stream-2scoaderiu4]]", "[[stream-ymfjdsqwk6i]]", "[[stream-8x6hbiqqs3i]]", "[[stream-jbmn0_qfhga]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-iqt2r7wa_za]]", "[[stream-ereif-uygkw]]", "[[stream-kcmw6yc3zi8]]", "[[stream-j2c52spnmse]]", "[[stream-kcfkhrhqfva]]", "[[stream-vforj0ybxfw]]", "[[stream-ppmkimyqeye]]", "[[stream-jemtzhojn9s]]", "[[stream-cnrfi4c99ae]]", "[[stream-uzr_uziyh84]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-ccx7sw0dnmm]]", "[[stream-qmbnyszoeku]]", "[[stream-wsonitq1iqm]]", "[[stream-lwuo8q2-2i8]]", "[[stream-usszvrlzbxu]]", "[[stream-vwu3sjkfx6g]]", "[[stream-pmfdxsv7zca]]", "[[stream-hcygeyr2imk]]", "[[stream-xigpnmlnwek]]", "[[stream-vxdnlzclc24]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-ujgtmzls7vy]]", "[[stream-l00khggzmig]]", "[[stream-4wtekzrpkm4]]", "[[stream-d0bhzy-ze2o]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-tr9jozvysj8]]", "[[stream-b6dg3jk6yjg]]", "[[stream-cqll7dq35bw]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-xe0ojsyun2a]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-biowg1rscku]]", "[[stream-f2gqb7wfvj8]]", "[[stream--0bh0i_bbuw]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-z_trtd0budk]]", "[[stream-787pxcgt30y]]", "[[stream-_qk87e-2rbo]]", "[[stream-uhfbfc3ds54]]", "[[stream-2scoaderiu4]]", "[[stream-ymfjdsqwk6i]]", "[[stream-8x6hbiqqs3i]]", "[[stream-jbmn0_qfhga]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-iqt2r7wa_za]]", "[[stream-ereif-uygkw]]", "[[stream-kcmw6yc3zi8]]", "[[stream-j2c52spnmse]]", "[[stream-kcfkhrhqfva]]", "[[stream-vforj0ybxfw]]", "[[stream-ppmkimyqeye]]", "[[stream-jemtzhojn9s]]", "[[stream-cnrfi4c99ae]]", "[[stream-uzr_uziyh84]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-ccx7sw0dnmm]]", "[[stream-qmbnyszoeku]]", "[[stream-wsonitq1iqm]]", "[[stream-lwuo8q2-2i8]]", "[[stream-usszvrlzbxu]]", "[[stream-vwu3sjkfx6g]]", "[[stream-pmfdxsv7zca]]", "[[stream-hcygeyr2imk]]", "[[stream-xigpnmlnwek]]", "[[stream-vxdnlzclc24]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-ujgtmzls7vy]]", "[[stream-l00khggzmig]]", "[[stream-4wtekzrpkm4]]", "[[stream-d0bhzy-ze2o]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-tr9jozvysj8]]", "[[stream-b6dg3jk6yjg]]", "[[stream-cqll7dq35bw]]"]
 status: "active"
 ---
 
 # Honkai: Star Rail (HSR / รางดาว)
+
+> **Visual Signature:** **Art:** Crisp 3D anime sci-fi turn-based RPG (Astral Express, cosmic worlds) | **HUD:** Top-left Turn Action Order strip, bottom-left 4-party HP/Ultimate rings, bottom-right Skill Point pips (0-5) + Basic/Skill buttons | **Trap:** Not Genshin/HI3 (real-time) or ZZZ (CRT comic UI).
 
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: HoYoverse ([[hoyoverse]])
@@ -43,8 +45,11 @@ status: "active"
   - `00:50:46`, `05:24:03`–`05:59:50` (`04-28`) — ส่อง HSR 4.3 โหมดเบิกดารา หอ 3 ห้อง, ดูสถิติครบรอบ 3 ปี, วางแผนรอเปิดยาเอะ และเสียดายตัวธาตุไฟ.
 
 ### 2026-06 – 2026-07 (สกินชุดว่ายน้ำ Robin, ข่าวลืออนิเมะ MAPPA & คอลแลบ Fate UBW 4.4)
-- **2026-06-18** — [[stream-hcyqx3l3dk0]] & **2026-06-20** — [[stream-00z94nk_7ok]] & **2026-07-01** — [[stream-_qk87e-2rbo]] & **2026-07-02** — [[stream-uhfbfc3ds54]]
+- **2026-06-11** — [[stream-zk0msvusevi]] (`เคลียร์เกม นั่งคุยข่าวทั่วไป และ บ่นอยากกินไก่ทอด 🐔🧊` — *ส่วนที่ 2 & 3*)
+  - `01:03:18`, `01:43:59`–`02:16:40` — วิเคราะห์หอ 3 ห้อง, เทียบความคุ้มค่า *Blade SP* vs *Tribbie Gen 2*, เมคานิกทีมเบรคกับ *Dahlia*, จัดทีมปิติสุข (*Castorice*, *Tribbie*, *Hyacine*) ลุย *Currency Wars* ห้อง 12 สู้บอส *Flame Reaver*, และวางแผนเก็บเพชรเปิด *Yaoguang (เหยากวง)*.
+- **2026-06-18** — [[stream-hcyqx3l3dk0]] & **2026-06-20** — [[stream-00z94nk_7ok]] & **2026-06-23** — [[stream-z_trtd0budk]] & **2026-07-01** — [[stream-_qk87e-2rbo]] & **2026-07-02** — [[stream-uhfbfc3ds54]]
   - `02:34:56`–`03:39:02` (`06-18`) — เผยมีม "Genshin Could Never" เกิดจากรางดาว, ถกประเด็นข้อมูลหลุด, และวิเคราะห์งานครบรอบ 15 ปี [[mappa]] กับข่าวลืออนิเมะ Star Rail.
+  - `00:05:32`–`00:13:58`, `03:15:13`–`05:18:44` (`06-23`, *👨‍🌾 ทำ นา เพื่อ Yao Guang 🌱*) — ลง Pure Fiction, สับมินิเกม 2D ของ *Silver Wolf* เทียบ ZZZ, วิเคราะห์บทตัวร้าย *Iron Tomb* / *Asat Pramad*, บ่นไม่มีตัว 4 ดาวใหม่, และปิดจ็อบสุ่ม **Yao Guang E2S1** เพื่อรอ *Himeko • Nova*.
   - `03:39:28` (`07-02`) — คุยประเด็นดราม่าชุดว่ายน้ำของ [[robin]].
 - **2026-07-03** — [[stream-2scoaderiu4]] (`อัพเดท HSR 4.4 รวมถึง คอลแลบ Fate`)
   - `01:25:21`–`02:31:47` — รีแอคไลฟ์เปิดตัว **HSR 4.4 คอลแลบ Fate/stay night** (*Rin Tohsaka / Ishtar*, *Gilgamesh*, กฎสงครามจอกศักดิ์สิทธิ์) และวิเคราะห์แนวคิดจัดทีม Astral Express ร่วมกับ *Himeko Nova* และ [[sunday]].
@@ -77,3 +82,5 @@ status: "active"
 - **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L74-L80))
   - `01:49:28`–`02:17:30` — คอลแลบส่ง [[robin]], [[kafka]], และ *Pom-Pom* เข้าสู่ [[zenless-zone-zero]] 3.4 (แซวว่า Blade กับ Kafka แทบจะเป็นมาสคอตแทน March 7th ไปแล้ว).
   - `05:57:00`–`06:51:50` — โชว์พลัง **เทพดาราปิติสุข R5** ของ [[jing-yuan]] ในโหมดสงครามเงินตรา (Currency Wars), รีวิวความสำคัญของ [[robin]] (ร่างคีตะคิมหันต์), บ่น *Jingliu* ตกเมต้า, และติดหล่มตีบอส *Argenti* ใน *Apocalyptic Shadow* จนถึงตีหนึ่งโดยยืมตัวเพื่อนช่วยไม่ได้ จนหมดอารมณ์ไลฟ์และไม่ได้ไปเล่น *Loop Hero* ตามแผน.
+- **2026-12-11** — [[stream--bskb3ytpuq]] (`ไปเรื่อย ดูประกาศเกม Ver. งาน Game Awards 2026 , อัพเดทใหม่ WuWa 4.0 + รางดาว 4.8`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_-BSKB3ytPuQ_workspace/anibon_timestamps.md#L20-L27)):
+  - `01:25:07`–`02:15:00` — เทียบดาเมจ LC *Jingliu* และสายทำลายล้างน้ำแข็ง, ส่องตัวละครใหม่และ *Terminus* ในรางดาว, และชมเทรลเลอร์ *Innominate Negative* พร้อมสกิน *Yaoguang (เหยากวง)*.

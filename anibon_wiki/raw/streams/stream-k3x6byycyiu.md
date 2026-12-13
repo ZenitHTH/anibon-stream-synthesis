@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: K3X6bYYCYiU
 - Title: ปู่โบ๊ต กลับมา GIT GUD ในเกม Pokémon Champions | ANIBON
 - Upload Date: 2026-09-27
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_K3X6bYYCYiU.md`
 - YouTube: `https://www.youtube.com/watch?v=K3X6bYYCYiU`
 

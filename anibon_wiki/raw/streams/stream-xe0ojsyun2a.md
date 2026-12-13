@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: Xe0ojSyun2A
 - Title: เปิดกาชา 💵🔥 ก่อนเข้าสู่บทสุดท้าย ของ Fate Grand Order | ANIBON
 - Upload Date: 2025-12-13
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_Xe0ojSyun2A.md`
 - YouTube: `https://www.youtube.com/watch?v=Xe0ojSyun2A`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: McgRhdbJXlU
 - Title: ไปเรื่อย ไม่มีแผน Ver. บ่น Lanterns , ชัยชนะ ของ ประกันสังคม , วงการอนิเมะ กับ PV One Punch Man S3 | ANIBON
 - Upload Date: 2026-10-12
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_McgRhdbJXlU.md`
 - YouTube: `https://www.youtube.com/watch?v=McgRhdbJXlU`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: lEEvgSHUXek
 - Title: 📌 ส่วนที่ 1: Boat เริ่มสตรีม Palworld 1.0. คุยลิขสิทธิ์ Nintendo. ตั้งฐานแรก จับ Cattiva/Foxparks. คุยโควิด. ลุยค่ายโจรจับแรงงาน.
 - Upload Date: 2026-07-11
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_lEEvgSHUXek.md`
 - YouTube: `https://www.youtube.com/watch?v=lEEvgSHUXek`
 

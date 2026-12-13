@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: fxv2ZFvlut8
 - Title: ไปเรื่อย ไม่มีแผน Ver. หาชู้ มาเกย์ Mashu , น้ำแตกให้ Ramiel , หวนคืน Endfield และ Marvel Rivals | ANIBON
 - Upload Date: 2026-08-14
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_fxv2ZFvlut8.md`
 - YouTube: `https://www.youtube.com/watch?v=fxv2ZFvlut8`
 

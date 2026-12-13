@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: kcmw6Yc3zI8
 - Title: สงครามจอกศักดิ์สิทธิ์ แห่ง Planarcadia - วันที่ 1
 - Upload Date: 2026-07-24
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_kcmw6Yc3zI8.md`
 - YouTube: `https://www.youtube.com/watch?v=kcmw6Yc3zI8`
 

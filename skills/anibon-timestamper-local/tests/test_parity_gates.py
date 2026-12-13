@@ -22,9 +22,14 @@ class TestParityGates(unittest.TestCase):
 
     @patch("process.parity_gates._run")
     def test_ensure_mood_555_skips_when_exists(self, mock_run):
-        tmp_ws = Path("/tmp/test_parity_ws")
-        with patch.object(Path, "is_dir", return_value=True), \
-             patch.object(Path, "exists", return_value=True):
+        import json, tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_ws = Path(tmp)
+            (tmp_ws / "livechat").mkdir()
+            (tmp_ws / "mood_555.json").write_text(
+                json.dumps({"chunk_00": {"verdict": "NORMAL", "top_emotes": []}}),
+                encoding="utf-8",
+            )
             ensure_mood_555(tmp_ws)
             mock_run.assert_not_called()
 

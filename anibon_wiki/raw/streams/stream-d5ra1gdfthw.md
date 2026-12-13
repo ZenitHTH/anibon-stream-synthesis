@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: D5RA1GdfTHw
 - Title: ปู่โบ๊ต เห่อ Switch 2 จนติดเกม Pokémon Ver. โหดร้าย 😩 | ANIBON
 - Upload Date: 2026-08-13
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_D5RA1GdfTHw.md`
 - YouTube: `https://www.youtube.com/watch?v=D5RA1GdfTHw`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: rP8AHWOIXtI
 - Title: เปิดตัว Kakuseihunter Omegahorn 🦖 โทคุลำดับที่ 2 ของ PROJECT R.E.D. 🔴 + Watch Party : Zeztz #40
 - Upload Date: 2026-06-22
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_rP8AHWOIXtI.md`
 - YouTube: `https://www.youtube.com/watch?v=rP8AHWOIXtI`
 

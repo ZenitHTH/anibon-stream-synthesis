@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: EQCK2pTuHt0
 - Title: ผม 💖 แซนด์วิช ราชินี | ANIBON
 - Upload Date: 2026-11-14
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/youtube_EQCK2pTuHt0_workspace_6f_backup/anibon_timestamps.md`
 - YouTube: `https://www.youtube.com/watch?v=EQCK2pTuHt0`
 

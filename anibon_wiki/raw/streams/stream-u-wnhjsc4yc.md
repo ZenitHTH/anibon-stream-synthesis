@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: U-WNHJSc4yc
 - Title: ไปเรื่อย ไม่มีแผน Ver. อะไรก็ได้ ที่ไม่ใช่ข่าวบุ๋ม | ANIBON
 - Upload Date: 2026-11-08
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_U-WNHJSc4yc.md`
 - YouTube: `https://www.youtube.com/watch?v=U-WNHJSc4yc`
 

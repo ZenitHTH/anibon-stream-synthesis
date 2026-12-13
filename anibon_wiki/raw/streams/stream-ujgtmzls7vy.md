@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: UjgtmZLS7VY
 - Title: ไปเรื่อย ไม่มีแผน Ver. แอบดู อัพเดทใหม่ Blue Archive , เมาท์มอย PV ใหม่ WuWa , กลับมาเคลียร์เกมกาชา | ANIBON
 - Upload Date: 2026-10-25
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_UjgtmZLS7VY.md`
 - YouTube: `https://www.youtube.com/watch?v=UjgtmZLS7VY`
 

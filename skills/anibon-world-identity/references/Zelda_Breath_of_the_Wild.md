@@ -2,6 +2,8 @@
 
 Reference for Anibon Official streams featuring The Legend of Zelda: Breath of the Wild gameplay.
 
+> **Visual Signature:** **Art:** Bright painterly cel-shaded 3D Hyrule (Link in blue tunic, cyan Sheikah tech) | **HUD:** Top-left red hearts, green stamina wheel beside Link, bottom-right round minimap/temp meter | **Trap:** Not *Genshin Impact*; confirm Link & green ring.
+
 ---
 
 ## Game Identity

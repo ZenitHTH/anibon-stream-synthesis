@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: Tj0PHPF8o58
 - Title: 📌 ส่วนที่ 1: Boat วิจารณ์ Chainsaw Man Movie. ชี้ MAPPA วางแผนพลาดทำบทภาพยนตร์ไม่สมบูรณ์ (ตอนที่ 1/2)
 - Upload Date: 2025-10-08
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_Tj0PHPF8o58.md`
 - YouTube: `https://www.youtube.com/watch?v=Tj0PHPF8o58`
 

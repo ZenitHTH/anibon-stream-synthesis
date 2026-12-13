@@ -66,7 +66,7 @@ When a stream covers a version update or special program for a live-service game
 1. **Match Version to Nation/Arc**: Consult the version chronology table in `references/<Game>.md`. Verify which nation/arc the patch belongs to before assigning titles to sections, characters, or bosses.
 2. **Anti-Callback Conflation**: Streamers regularly mention older regions/patches to compare character balance or meta history (e.g. Boat referencing 6.x Nod-Krai during the 7.2 Snezhnaya stream). Do NOT mistake a historical comparison for the active patch location.
 3. **Character Affiliation Integrity**: Verify newly announced characters against the active version table. New characters belong to the active patch nation unless explicitly documented otherwise.
-4. **Top-1800-Char Live Patch Snapshot Contract (`_WI_SNIPPET_LIMIT`)**: Local chunk prompts only inject the first `1,800` characters of `references/<Game>.md`. Always place a compact `## 🔥 สถานะแพตช์ล่าสุด (Current Live Patch)` summary (active event/version, newest banner units/terms, and top phonetic ASR mappings) **at the very top before the first `---` separator**, keeping total header length `<= 1,800` characters while full oldest-to-latest tables sit below `---`. Verify character count (`<= 1800`) after every edit.
+4. **Top-1800-Char Live Patch Snapshot Contract (`_WI_SNIPPET_LIMIT`)**: Local chunk prompts only inject the first `1,800` characters of `references/<Game>.md` (and post-frontmatter body of `anibon_wiki/wiki/games/<slug>.md`). Every playable game file MUST include a single-line `> **Visual Signature:** **Art:** <artstyle/palette/camera> | **HUD:** <UI/bars/lanes/buttons> | **Trap:** <lookalike game(s) + differentiating cue>` line **before the first section `---` separator** (ending at `<= 1,800` chars post-frontmatter), alongside a compact `## 🔥 สถานะแพตช์ล่าสุด (Current Live Patch)` summary (active event/version, newest banner units/terms, top phonetic ASR mappings) while full oldest-to-latest tables sit below `---`. Run `python3 skills/anibon-world-identity/scripts/audit_visual_signatures.py` after every edit.
 
 ## DB Bootstrap
 
@@ -112,3 +112,15 @@ Execute immediately after `anibon_timestamps.md` passes all parity gates:
 - Stream covers well-known characters/games within training data cutoff
 - No game/character names detected in the chunk signal
 - User explicitly says "no need to verify"
+
+## FTS5 Knowledge Bundle CLI
+
+```bash
+# Incrementally update or rebuild local FTS5 index (data/world_identity.db, gitignored)
+python3 skills/anibon-world-identity/scripts/build_bundle.py
+python3 skills/anibon-world-identity/scripts/build_bundle.py --rebuild --validate
+
+# Query entities or auto-match a transcript chunk under a character budget
+python3 skills/anibon-world-identity/scripts/lookup_identity.py --query "Castoria Arts loop" --limit 5
+python3 skills/anibon-world-identity/scripts/lookup_identity.py --transcript chunk_01.txt --max-chars 2500
+```

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: n8jsFrXhKRU
 - Title: ทอทอ MK พาซิมส์ 1 สร้างชีวิตคนจนให้รวย | The Sims 1 Legacy Edition
 - Upload Date: 2026-07-31
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_n8jsFrXhKRU.md`
 - YouTube: `https://www.youtube.com/watch?v=n8jsFrXhKRU`
 

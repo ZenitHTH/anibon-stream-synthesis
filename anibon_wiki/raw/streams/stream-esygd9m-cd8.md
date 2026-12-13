@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: eSygd9M-cD8
 - Title: ปู่โบ๊ต เริ่ม GIT GUD ใน Minecraft แต่ว่า ... | ANIBON
 - Upload Date: 2026-10-20
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_eSygd9M-cD8.md`
 - YouTube: `https://www.youtube.com/watch?v=eSygd9M-cD8`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 9QiYVKtogos
 - Title: Anime ให้อะไรกับเรา... : Educate ฉันที ep.1 | ANIBON
 - Upload Date: 2026-07-28
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_9QiYVKtogos.md`
 - YouTube: `https://www.youtube.com/watch?v=9QiYVKtogos`
 

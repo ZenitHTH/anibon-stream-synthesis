@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: xyRvNSZ0SDU
 - Title: เปิดฉาก สงครามระหว่างไรเดอร์หนู 🐭 กับเหล่า 12 นักษัตร 😼 + Watch Party - Kamen Rider My-Th ตอนที่ 1 | ANIBON
 - Upload Date: 2026-09-07
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_xyRvNSZ0SDU.md`
 - YouTube: `https://www.youtube.com/watch?v=xyRvNSZ0SDU`
 

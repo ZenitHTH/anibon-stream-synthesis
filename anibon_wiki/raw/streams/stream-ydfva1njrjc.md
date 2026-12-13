@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: ydfVA1njrjc
 - Title: LIVE (ไม่) ลับ - รามายณะ Part I | ANIBON
 - Upload Date: 2026-11-10
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_ydfVA1njrjc.md`
 - YouTube: `https://www.youtube.com/watch?v=ydfVA1njrjc`
 

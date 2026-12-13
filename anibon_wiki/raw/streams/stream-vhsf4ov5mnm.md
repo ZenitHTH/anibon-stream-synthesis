@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: VHsF4Ov5MnM
 - Title: ไปเรื่อย มีแต่กาชา Ver. ไล่ตามข่าว เกมต่างๆ , DRIP ใหม่ของ ZZZ , ทรมานใน FGO , 7 ปี ของ Arknights | ANIBON
 - Upload Date: 2026-04-28
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_VHsF4Ov5MnM.md`
 - YouTube: `https://www.youtube.com/watch?v=VHsF4Ov5MnM`
 

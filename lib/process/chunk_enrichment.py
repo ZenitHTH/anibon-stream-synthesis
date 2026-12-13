@@ -131,9 +131,13 @@ def _extract_cue_webcam_entries(chunk: dict, cues: Tuple[AudioWebcamCue, ...], c
     """Crop webcam closeups at expanded audio/silence/deictic timestamps and return paths + sheet metadata."""
     if not cues or not cfg.video_source:
         return [], []
+    from process.runners.corner_consensus import make_segment_layout_fn
+    from process.runners.dynamic_chunk import _rank_active_corners
     secs = _expand_cue_target_secs(chunk, cues)
     box = _resolve_prep_webcam_box(chunk, list(sb_frames), cfg)
-    req = ChunkWebcamRequest(cfg.workspace, cfg.video_source, chunk, secs, cfg.webcam_corner, max_frames=max(len(secs), _cfg.PASS1_WEBCAM_FRAMES), webcam_box=box)
+    sb_tuples = [(str(f.get("ts") or ""), Path(str(f.get("path") or "")), "", "STORYBOARD SCREEN") for f in sb_frames if isinstance(f, dict) and f.get("path")]
+    layout_fn = make_segment_layout_fn(sb_tuples, _rank_active_corners, preferred_box=box) if sb_tuples else None
+    req = ChunkWebcamRequest(cfg.workspace, cfg.video_source, chunk, secs, cfg.webcam_corner, max_frames=max(len(secs), _cfg.PASS1_WEBCAM_FRAMES), webcam_box=box, layout_fn=layout_fn)
     rendered = sample_chunk_webcam_frames(req)
     paths = [str(f[1]) for f in rendered if len(f) >= 2]
     sheets = [{"ts": str(f[0]), "path": str(f[1]), "label": str(f[3]) if len(f) > 3 else "WEBCAM CLOSEUP"} for f in rendered if len(f) >= 2]
@@ -189,12 +193,36 @@ def _build_enrichment_payload(
     }
 
 
+def _find_stem_anchor_state(anchors: list, chunk: dict) -> Tuple[str, Optional["SongRecoveryResult"]]:
+    """Return ('resolved', SongRecoveryResult), ('skip', None), or ('scan', None) for overlapping stem anchors."""
+    from process.music.chunk_scanner import SongRecoveryResult, _chunk_bounds
+    lo, hi = _chunk_bounds(chunk)
+    stem_seen = False
+    for a in anchors:
+        if not isinstance(a, dict):
+            continue
+        start = float(a.get("offset_ms", a.get("start_ms", 0)) or 0) / 1000.0
+        dur = max(0.0, float(a.get("duration_sec", 0.0) or 0.0))
+        if not (start < hi and start + dur > lo if dur > 0 else lo <= start < hi):
+            continue
+        src = str(a.get("source") or "").strip()
+        title = str(a.get("title") or "").strip()
+        if src == "lyrics_search" and title:
+            return "resolved", SongRecoveryResult(title, str(a.get("artist") or "").strip(), ())
+        if src in {"stem_rms", "stem_bgm_speech", "lyrics_search"}:
+            stem_seen = True
+    return ("skip", None) if stem_seen else ("scan", None)
+
+
 def _maybe_recover_chunk_song(chunk: dict, cid: str, cfg: ChunkEnrichConfig) -> Optional["SongRecoveryResult"]:
     """Scan and recover background song + speaker speech when audio source and triggers match."""
     if not cfg.audio_source:
         return None
     from process.music.chunk_scanner import SongScanRequest, SongTriggerInput
     chat_lines, anchors = _load_chat_and_anchors(cfg.workspace, cid)
+    state, resolved = _find_stem_anchor_state(anchors, chunk)
+    if state != "scan":
+        return resolved
     scratch = cfg.workspace / "enrichment" / "scratch" / cid
     if cfg.force:
         (scratch / "vocals_16k.json").unlink(missing_ok=True)

@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลเชิงลึกระบบ เมต้า ตัวละคร และเนื้อหาประวัติศาสตรเวอร์ชันต่าง ๆ ของเกม **Honkai: Star Rail** สำหรับผู้ทำไทม์สแตมป์ไลฟ์สตรีมของช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Crisp 3D anime sci-fi turn-based RPG (Astral Express, cosmic worlds) | **HUD:** Top-left Turn Action Order strip, bottom-left 4-party HP/Ultimate rings, bottom-right Skill Point pips (0-5) + Basic/Skill buttons | **Trap:** Not Genshin/HI3 (real-time) or ZZZ (CRT comic UI).
+
 ---
 
 ## 🗓️ ทำเนียบรุ่นและประวัติเวอร์ชัน (Patch & Banner Chronology)

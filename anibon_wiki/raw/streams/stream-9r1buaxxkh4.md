@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 9r1BuaXXkH4
 - Title: ไปเรื่อย ไม่มีแผน Ver. เมาท์มอย TGS 2026, กระแสต้าน AI, Tier List ผู้ชายจีน, เปิดตัว Tarulah ใน AK | ANIBON
 - Upload Date: 2026-11-01
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_9r1BuaXXkH4.md`
 - YouTube: `https://www.youtube.com/watch?v=9r1BuaXXkH4`
 

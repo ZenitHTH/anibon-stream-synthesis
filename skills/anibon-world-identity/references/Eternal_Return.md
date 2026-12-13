@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลตัวละคร ระบบการเล่น และศัพท์คอมมูนิตี้ไทยของเกม **Eternal Return** (เดิมชื่อ *Eternal Return: Black Survival*) พัฒนาโดย Nimble Neuron สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Top-down isometric anime 3D Battle Royale MOBA on Lumia Island | **HUD:** Bottom-center Q/W/E/R/D/F bar & 6-slot craft queue, top-right zone minimap & alive count | **Trap:** Looks like *LoL* or *Deadlock*; confirm isometric craft/zone HUD.
+
 ---
 
 ## 👥 ทำเนียบตัวละคร (Test Subjects Roster)

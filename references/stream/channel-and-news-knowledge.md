@@ -18,3 +18,8 @@ Reference for recurring channel co-hosts and non-game entertainment/studio news 
 | **Robert Pattinson (โรเบิร์ต แพททินสัน)** | Actor / James Bond 007 | Amazon MGM ประกาศรับบท **James Bond 007** คนใหม่ (คนที่ 7) ต่อจาก Daniel Craig กำกับโดย Denis Villeneuve (พ.ย. 2026) |
 | **Tom Felton (ทอม เฟลตัน)** | Actor | นักแสดงบท Draco Malfoy (ลือกลับมารับบท Lucius Malfoy ในซีรีส์ *Harry Potter* ของ HBO; ASR: `ทอม ฟลิตแมน`) |
 | **พีท พีระ (พีราวัชร์ อัศววชิรวิท)** | Thai Singer (Peacemaker) | อดีตนักร้องนำวง Peacemaker เสียชีวิตในวัย 47 ปี (17 พ.ย. 2026) |
+| **Lazada (ลาซาด้า)** | E-Commerce Platform | แพลตฟอร์มชอปปิ้งออนไลน์ (Online Shopping Platform) ในเอเชียตะวันออกเฉียงใต้ |
+| **Twitch (ทวิตช์)** | Live Streaming Platform | แพลตฟอร์มไลฟ์สตรีมมิ่งเกมและคอนเทนต์ (Live Streaming Platform) |
+| **MMO (Massively Multiplayer Online)** | Gaming Genre | แนวเกมออนไลน์ที่มีผู้เล่นจำนวนมากเล่นร่วมกันในโลกเดียว (Massively Multiplayer Online) |
+| **Punishing: Gray Raven (PGR)** | Action RPG (Kuro Games) | เกมแอ็กชัน RPG ไซไฟจากค่าย Kuro Games (เกมพี่น้องของ Wuthering Waves) |
+| **Audition (ออดิชั่น)** | Rhythm Dance Game | เกมเต้นออนไลน์คลาสสิกบน PC (นิยมพูดถึงคู่กับยุคเกมออนไลน์เก่าและ The Sims) |

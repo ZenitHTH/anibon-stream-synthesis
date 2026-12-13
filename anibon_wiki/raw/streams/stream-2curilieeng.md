@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 2CURiliEeng
 - Title: 📌 ส่วนที่ 1: Genshin & ZZZ News and Gameplay
 - Upload Date: 2026-04-24
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_2CURiliEeng.md`
 - YouTube: `https://www.youtube.com/watch?v=2CURiliEeng`
 

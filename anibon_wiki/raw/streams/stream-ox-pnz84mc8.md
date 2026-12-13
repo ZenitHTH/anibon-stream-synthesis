@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: OX-PNZ84mC8
 - Title: เปิดตัวนักรบ 12 นักษัตร 🐇 และ รายละเอียดใหม่ My-Th 🐭 + Watch Party - Kamen Rider Zeztz ตอนที่ 46
 - Upload Date: 2026-08-04
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_OX-PNZ84mC8.md`
 - YouTube: `https://www.youtube.com/watch?v=OX-PNZ84mC8`
 

@@ -36,6 +36,8 @@ status: "active"
 
 # The Legend of Zelda (เซลด้า)
 
+> **Visual Signature:** **Art:** Bright painterly cel-shaded 3D Hyrule (Link in blue tunic, cyan Sheikah tech) | **HUD:** Top-left red hearts, green stamina wheel beside Link, bottom-right round minimap/temp meter | **Trap:** Not *Genshin Impact*; confirm Link & green ring.
+
 ## Overview
 
 **The Legend of Zelda** (พัฒนาและจัดจำหน่ายโดย Nintendo) เป็นซีรีส์ Action-Adventure ระดับเรือธงของปู่นินที่ `ปู่โบ๊ต` เปิดซิงเล่นจริงจังครั้งแรกบน Nintendo Switch 2 ในภาค *Breath of the Wild (BotW)* พร้อมซับไทยทางการ และติดตามข่าวคราวของ *Tears of the Kingdom (TotK)*, *Ocarina of Time Remake* (Switch 2), รวมถึงภาพยนตร์คนแสดงฉลองครบรอบ 40 ปีอย่างใกล้ชิด

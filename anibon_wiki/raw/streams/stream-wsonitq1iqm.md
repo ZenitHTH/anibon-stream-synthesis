@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: wSOniTQ1iQM
 - Title: สดหลังเกม บอลไทย vs เวียดนาม และเจาะลึกคลิปแถลงหนัง 2122 Armageddon War ทรนง ศรีเชื้อ | ANIBON
 - Upload Date: 2026-08-26
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_wSOniTQ1iQM.md`
 - YouTube: `https://www.youtube.com/watch?v=wSOniTQ1iQM`
 

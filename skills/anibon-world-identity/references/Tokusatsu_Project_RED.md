@@ -17,10 +17,11 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 | **Kamen Rider My-Th (มาสค์ไรเดอร์ ไมซ์)** | Protagonist / Sora Otosumi | ธีมหนู, ใช้ Chest Belt & Ride X-Egg, ท่าไม้ตาย **Bakumetsu (บาคูเมตสึ)** |
 | **Kamen Rider Rid (มาสค์ไรเดอร์ ริโดะ)** | Secondary Rider | ฟอร์ม **Kamen Rider Rid Tiger Form**, พลัง **Kirin Flame (คิริน เฟลม)** |
 | **Kamen Rider Valtz (มาสค์ไรเดอร์ วาลซ์)** | Rider (ม้าจีน) | อาวุธ **Valtz Lance** |
+| **Ende / Kamen Rider K / Ryuji (เอ็นเด้ / เค / ริวจิ)** | 12 นักสัตว์ (Zyunishi Doumei) | ปีวอก **Ende** (Hirofumi Suzuki), ปีระกา **Kamen Rider K** (อดีตนักแสดงเด็ก *Saber*), ปีมะโรง **Ryuji** (พากย์: Hiroshi Shirokuma) |
 | **Yuna / Vanken / Datt (ยูนะ / แวนเคน / แดตต์)** | Key Allies & Cast | **Yuna**, **Vanken**, **Datt**, **Kamuri (คามูริ)**, **Tatsumi (ทัตสึมิ)** |
 | **Kamen Rider Maou (มาโอ)** | Antagonist | ใช้ Waist Belt (Maou Driver) |
 | **Fukashigi (ฟุคาชิกิ)** | Enemy Race | สิ่งลี้ลับที่อธิบายไม่ได้ |
-| **DX X Rise Thrasher (เอกซ์ ไรส์ แทรชเชอร์)** | Weapons & Items | **GP Rider Eggs 03**, **Ride X-Egg**, Dog Gun |
+| **DX X Rise Thrasher / Egg Rack (เอกซ์ ไรส์ แทรชเชอร์)** | Weapons & Items | **GP Rider Eggs 03**, **Ride X-Egg**, **Egg Rack** (เซตเก็บไข่ต่อวงกลม 12 ฟอง; ASR: `Xack`), ตัวปั๊มตราตระกูล |
 
 ### Related Kamen Rider 2026 Events, Cards & Merchandise
 | English Name (Thai Name) | Series / Partner | Attribute / Note |
@@ -50,7 +51,8 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 | **Enkaku / Kyoukaku (เอ็นคาคุ / เคียวคาคุ)** | Kakusei Hunter Omegahorn | ราชันอสูรเขา DX **Enkaku** รวมร่าง 5 เขาศักดิ์สิทธิ์ **Cho Kakuseiyo** |
 | **Ibaru of Despair (อิบารุแห่งความสิ้นหวัง)** | Kakusei Hunter Omegahorn | ตัวร้ายหลักควบคู่กับ **Setsuaku / Zetsu-Enkaku (เซสึอาคุ)** |
 | **Setsuaku (เซสึอาคุ)** | Kakusei Hunter Omegahorn | ร่างคู่/อีกชื่อของ Zetsu-Enkaku |
-| **Heroes Cartoon Club (การ์ตูนคลับ)** | Thai Broadcast | ฉายทางช่อง 9 MCOT HD (*Super Hero Time Thailand*) และ YouTube |
+| **Heroes Cartoon Club (การ์ตูนคลับ)** | Thai Broadcast | ฉายทางช่อง 9 MCOT HD (*Super Hero Time Thailand*) และ YouTube (ชื่อไทยทางการ: **นักล่าอสูรราชันผงาด โอเมก้าฮอร์น** — *ไม่ใช่ Demon Slayer / ดาบพิฆาตอสูร*) |
+| **Eir & Al / Eval Alliance (เอียร์ & อาล)** | Kakusei Hunter Omegahorn | สองฮันเตอร์ฝาแฝดชุดนักเรียน (ASR: `อารึ`, `อาล`, `เอียร์`) และกลุ่มตัวร้าย **Eval Alliance** / **Barsa** / **Kiriko** (สายสวมเกราะ vs สายอัญเชิญอาวุธ) |
 
 ---
 
@@ -67,6 +69,9 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 | **UMC / Sompote Sands (สมโภช แสงเดือนฉาย)** | Tsuburaya / Legal News | แถลงข่าวเซินเจิ้น (*World Over Entertainment*) |
 | **Hideaki Tsuburaya / Ultra N Project** | Tsuburaya Productions | *The Next*, *Nexus*, *Noa*, **GT Trinity**, **Ultrametal** |
 | **Kaiju Decode (ไคจู ดีโค้ด / ไดราโนวะ)** | Tsuburaya x Toei Animation | อนิเมะมูฟวี่ปี 2027 ฉาย Crunchyroll ออกแบบภาพโดย Express Paradise |
+| **Menessias / Mamiya Higaki (เมนเนสเซียส / มามิยะ ฮิงากิ)** | *Ultraman Teo The Movie* | นักรบสีแดง *Menessias* และนักแสดง *Mamiya Higaki* จากตัวอย่างภาพยนตร์ (*ui9qXpEtNaA*) |
+| **The Origin of Ultraman (ดิ ออริจิน ออฟ อุลตร้าแมน)** | Ultraman / Netflix | ภาพยนตร์อุลตร้าแมนเตรียมสตรีมลง Netflix (*ui9qXpEtNaA*) |
+| **Omega Genome (โอเมก้าจีโนม)** | Kakusei Hunter Omegahorn | องค์ประกอบอาวุธชีวภาพและปริศนา *Kiriko* ใน EP 16 (*ui9qXpEtNaA*) |
 
 ---
 
@@ -109,3 +114,17 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 - **Gochizo (โกชิโซ)**: ขนมไอเทมแปลงร่างของ Kamen Rider Gavv (เกฟ / กาฟ)
 - **Kamen Rider Kuuga / Geats / Ghost (คูกะ / กีทส์ / โกสต์)**: ซีรีส์มาสค์ไรเดอร์ที่ถูกพูดถึงเทียบเคียงในการวิเคราะห์ของเล่นและบทละคร
 - **Heroes Cartoon Club (การ์ตูนคลับ)**: ผู้ถือลิขสิทธิ์และฉาย Tokusatsu ในไทย (DEX / Flixer / Cartoon Club Channel)
+- **BARABARIDE (บาราบาไรด์ / バラバライド)**: แบรนด์ของเล่นรถแข่งชนแนว *Crush Gear* ของ Bandai (เช่น `BR-01 Storm Falcon` vs `BR-02 Rush Stallion`; ASR: `บารี่บารไรโด`, `บาริบาริไลท์`, `บาริบาไรท`)
+
+---
+
+## 6. December 2026 Broadcast & Watch Party Updates (`7BmVDKJ2os0`)
+
+| English Name (Thai Name) | Series / Line | Attribute / Note |
+|---|---|---|
+| **Tekka Superchef Mesiaga-Lade (鉄火ノ超理人 メシアガレイド)** | Project R.E.D. #3 | ซีรีส์ลำดับที่ 3 ของ Project R.E.D. (เปิดตัว ธ.ค. 2026) ธีมพ่อครัว × ดาบ (ASR: `เมชียกาเละ`, `เมชียกาเล`, `เมชียกาเร`) |
+| **Egorgear / Cosmo Gavarion GC-R (เอโกร์เกียร์ / คอสโม กาวาเรียน)** | Kakusei Hunter Omegahorn | อุปกรณ์ปลุกอสูรเขา (ASR: `เครื่องปลุก`, `เครื่องปลุกอสุรเขา`) และหุ่น **Cosmo Gavarion GC-R / Omega** ในตอน 18 (ASR: `คักซันเตอร์`) |
+| **Amataka Akira (天多可昭 / อามาตากะ อากิระ)** | Kamen Rider My-Th | อาจารย์ของ Sora และ **Kamen Rider Valtz** (ม้าใน **Jūnishi Dōmei** / `นิจูโดเม`), ผู้ถือ **Seed X-Egg** (ASR: `อคังตุกะ`, `อคาตุกะ`, `อาคตุกะ`) |
+| **Eagle Frame / Mizuki Yuna / Kijin** | Kamen Rider My-Th (EP 13) | ฟอร์มนกอินทรี **Eagle Frame** (`อีเกิลเฟรม`), **Mizuki Yuna (瑞生優菜)**, และเผ่าโบราณ **Kijin (稀人)** |
+| **Deck Magiranger (เด็ค Magiranger)** | Cardfight!! Vanguard Thai | เด็คสายออร์เดอร์/เวทมนตร์จากชุดคอลแลบ Super Sentai ในแวนการ์ดไทย (ASR: `Dex Martin RAngela`, `Dex Martin Rangel`) |
+| **52TOYS Iron Frontier (52TOYS ไอรอนฟรอนเทียร์)** | 52TOYS Mecha Model | โมเดลหุ่นยนต์ค่ายจีน 52TOYS สเกล 1:12 (ASR: `Iron Ferีย`) |

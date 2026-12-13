@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: dgQzP-GI1H8
 - Title: The Gaze Bearing -  7 | ANIBON
 - Upload Date: 2026-10-01
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_dgQzP-GI1H8.md`
 - YouTube: `https://www.youtube.com/watch?v=dgQzP-GI1H8`
 

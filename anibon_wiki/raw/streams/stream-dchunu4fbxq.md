@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: DCHUnu4fbxQ
 - Title: ปู่โบ๊ต ลองเล่น Dinoblade | ANIBON
 - Upload Date: 2026-07-28
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_DCHUnu4fbxQ.md`
 - YouTube: `https://www.youtube.com/watch?v=DCHUnu4fbxQ`
 

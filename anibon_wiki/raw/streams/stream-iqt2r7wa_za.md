@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: IQT2r7Wa_ZA
 - Title: ปู่โบ๊ต กับสาวจีน (ที่คนจีนได้เล่นก่อน) ใน Chaos Zero Nightmare
 - Upload Date: 2026-07-20
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_IQT2r7Wa_ZA.md`
 - YouTube: `https://www.youtube.com/watch?v=IQT2r7Wa_ZA`
 

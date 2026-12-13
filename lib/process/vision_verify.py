@@ -68,23 +68,19 @@ def build_verify_prompt(stamp: str, context: str = "") -> str:
 
     ctx_block = f"\nContext Transcript around this moment:\n{context}\n" if context else ""
 
-    return f"""Inspect this screenshot from an Anibon livestream at timestamp {ts}.
+    return f"""Inspect this screenshot from an Anibon livestream (Pu Boat / 'ปู่โบ๊ต') at timestamp {ts}.
 Original draft timestamp line:
 {ts} - [{tag}] {desc}
 {ctx_block}
-Context:
-Common livestream subjects by Pu Boat:
-- Watching videos/articles: Limbus Company, Project Moon, Mili, VTubers, anime, steam charts.
-- Gameplay: Deadlock (Valve 6v6 hero shooter with lane rosters/souls; uses anime skin mods), Baldur's Gate 3, FGO, Wuthering Waves, Uma Musume, Arknights: Endfield.
-
 Task:
-1. Examine the MAIN display area on screen (center):
-   - If playing a game: identify the specific game and heroes/actions accurately.
-   - If watching a video or article: read the video/article title shown on the player or page.
-2. If the draft description is vague, misheard, or phonetically garbled (e.g. 'ตัวละครใหม่' -> 'Acheron ใน Honkai: Star Rail'), correct the entity name accurately in Thai.
-3. Keep the EXACT same timestamp '{ts}' and tag '[{tag}]'. Only refine the description text following '[{tag}] '.
-4. Never report hyperbolic roasts as literal depiction.
-5. Respond ONLY with a valid JSON object. No preface, no reasoning explanation, no markdown outside the JSON block.
+1. Examine the MAIN display area on screen (center) and any legible title/HUD/page header:
+   - If playing a game: identify the exact visible game, hero/character, boss, or action from screen + context.
+   - If watching a video or article: read the visible video/article title shown on the player or page.
+2. If the draft description is vague, misheard, or phonetically garbled, refine it accurately in Thai Caveman style (start with a Thai verb; NEVER start with 'ปู่โบ๊ต' or spell 'ปู่บอท'/'โบต').
+3. Never invent unverified English subtitles/names when unsure — transliterate Thai or describe plainly; write Pokémon as 'ชื่อไทย (English Name)'.
+4. Keep the EXACT same timestamp '{ts}' and tag '[{tag}]'. Only refine the description text following '[{tag}] '.
+5. Never report hyperbolic roasts as literal depiction.
+6. Respond ONLY with a valid JSON object. No preface, no reasoning explanation, no markdown outside the JSON block.
 {{
   "corrected": "{ts} - [{tag}] <accurate Thai description>",
   "confidence": <float between 0.0 and 1.0>
@@ -263,9 +259,10 @@ def apply_vision_verify(
     if video_file:
         video_path = Path(video_file)
     else:
-        video_path = workspace / "video_360p.mp4"
-        if not video_path.exists():
-            video_path = workspace / "video.mp4"
+        video_path = next(
+            (workspace / n for n in ("video_720p.mp4", "video_1080p.mp4", "video.mp4", "video_360p.mp4") if (workspace / n).exists()),
+            workspace / "video_720p.mp4",
+        )
 
     vision_model = getattr(args, "vision_model", None) or model
     endpoint = getattr(args, "endpoint", None)

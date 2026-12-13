@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 8X6Hbiqqs3I
 - Title: 📌 ส่วนที่ 1: Boat ติงศิลปิน AI ทามินทร์. ชี้ขาดเสน่ห์จิตวิญญาณเมื่อเทียบกับเพลงเวอร์ชันออริจินัล.
 - Upload Date: 2026-07-08
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_8X6Hbiqqs3I.md`
 - YouTube: `https://www.youtube.com/watch?v=8X6Hbiqqs3I`
 

@@ -20,6 +20,7 @@ from video.chunk_peak_select import (
 )
 from video.chunk_webcam import ChunkWebcamRequest, sample_chunk_webcam_frames
 from video.dynamic_balance import DynamicPlan, assess_storyboard_webcam_motion, trim_storyboard_frames
+from video.face_detector import detect_face_box_for_window
 from video.live_corner_score import is_live_webcam_stats, measure_corner_stats, score_live_corner
 from video.motion_types import FaceBox, WEBCAM_BOX_PRESETS, WindowBounds
 from video.obs_layout import _CORNER_KEYS, _probe_full_frames, detect_layout_cuts, detect_obs_layout, split_around_cuts
@@ -140,7 +141,9 @@ def _resolve_chunk_webcam_box(
         lo, hi = 0, 60
     cache_key = (str(workspace), str(source), key, lo * 100000 + hi)
     if cache_key not in _LAYOUT_CACHE:
-        box = pick_consensus_corner(source, (lo, hi), sb_frames, _rank_active_corners) if len(sb_frames) >= 2 else None
+        box = detect_face_box_for_window(source, WindowBounds(lo, hi), preferred=key)
+        if box is None and len(sb_frames) >= 2:
+            box = pick_consensus_corner(source, (lo, hi), sb_frames, _rank_active_corners)
         _LAYOUT_CACHE[cache_key] = box if box is not None else _probe_chunk_layout_box(source, lo, hi, key)
     return _LAYOUT_CACHE[cache_key]
 

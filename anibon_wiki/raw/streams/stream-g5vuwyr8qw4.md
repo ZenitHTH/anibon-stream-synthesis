@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: G5VUwyr8Qw4
 - Title: 📌 อัพเดทข่าว Toku งาน Bilibili World 2026 + Watch Party - Teo
 - Upload Date: 2026-07-13
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_G5VUwyr8Qw4.md`
 - YouTube: `https://www.youtube.com/watch?v=G5VUwyr8Qw4`
 

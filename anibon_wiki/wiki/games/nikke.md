@@ -1,13 +1,15 @@
 ---
 title: "Goddess of Victory: Nikke (นิกเกะ)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-05"
 tags: ["game", "shift-up", "nikke", "gacha", "shooter"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-y3b5i2uqbqg]]", "[[stream-7-4jzpb0nok]]", "[[stream-vhsf4ov5mnm]]", "[[stream-2scoaderiu4]]", "[[stream-uzr_uziyh84]]", "[[stream-fxv2zfvlut8]]", "[[stream-ccx7sw0dnmm]]", "[[stream-usszvrlzbxu]]", "[[stream-hcygeyr2imk]]", "[[stream-2ydpc5g-dpy]]", "[[stream-jduuyrfqwss]]", "[[stream-dhinvifhksq]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-u-wnhjsc4yc]]", "[[stream-tr9jozvysj8]]", "[[stream-0otxy2_ti5u]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-y3b5i2uqbqg]]", "[[stream-7-4jzpb0nok]]", "[[stream-vhsf4ov5mnm]]", "[[stream-2scoaderiu4]]", "[[stream-uzr_uziyh84]]", "[[stream-fxv2zfvlut8]]", "[[stream-ccx7sw0dnmm]]", "[[stream-usszvrlzbxu]]", "[[stream-hcygeyr2imk]]", "[[stream-2ydpc5g-dpy]]", "[[stream-jduuyrfqwss]]", "[[stream-dhinvifhksq]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-u-wnhjsc4yc]]", "[[stream-tr9jozvysj8]]", "[[stream-0otxy2_ti5u]]", "[[stream-xx8xcjnufyi]]"]
 status: "active"
 ---
 
 # Goddess of Victory: Nikke (นิกเกะ)
+
+> **Visual Signature:** **Art:** Tactical military sci-fi UI with Live2D over-the-shoulder cover rail-shooting & jiggle physics | **HUD:** Bottom 5 Nikke portraits (Burst I/II/III), center crosshair & right Burst gauge | **Trap:** Not Blue Archive (chibi top-down squad) or ZZZ (3D melee action).
 
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: Shift Up / Level Infinite
@@ -67,3 +69,5 @@ status: "active"
 - **2026-11-16** — [[stream-tr9jozvysj8]] (`ผม 💖 นม ยาย`) & **2026-11-18** — [[stream-0otxy2_ti5u]] (`ทำนา เพื่อ ยาย 👵🏻`)
   - `00:22:43` (`11-16`) — เปรียบเทียบดีไซน์ *Dynamite Rikyu* ([[sen-no-rikyu]]) กับตัวละครใน *Nikke*.
   - `01:59:40` (`11-18`) — ถกประเด็นเนื้อเรื่องและกราฟิกของ *Nikke* เทียบกับ [[fate-grand-order]].
+- **2026-12-01** — [[stream-yjljrzr2ffy]]: ส่องตารางรายได้กาชา ทึ่งยอด *Nikke* และ *Monster Hunter Outlanders* (`05:28:30`).
+- **2026-12-04** — [[stream-xx8xcjnufyi]]: เช็คความนิยม *Nikke* เทียบ [[limbus-company]] ในไทย (`04:21:01`) และวิพากษ์การบริหารจัดการของ **Shift Up** ที่ส่งผลเสียต่อภาพลักษณ์เกม (`04:23:55`).

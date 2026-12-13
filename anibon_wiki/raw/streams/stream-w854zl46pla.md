@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: W854zl46plA
 - Title: ไปเรื่อย ไม่มีแผน Ver. วันแห่ง Nintendo | ANIBON
 - Upload Date: 2026-09-09
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_W854zl46plA.md`
 - YouTube: `https://www.youtube.com/watch?v=W854zl46plA`
 

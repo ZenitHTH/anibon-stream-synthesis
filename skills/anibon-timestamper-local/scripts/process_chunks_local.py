@@ -141,6 +141,9 @@ def run_knowledge_discovery(
     glossary = enrich_with_sqlite_databases(glossary, signals_map)
     out_file = save_entity_glossary(glossary, workspace)
     log_info("knowledge", f"generated entity glossary -> {out_file.name} ({len(glossary)} entries)")
+    from process.unknown_entities import save_unknown_entities
+    unknown_file = save_unknown_entities(workspace, signals_map, glossary)
+    log_info("knowledge", f"pre-flight unknown entities -> {unknown_file.name}")
     return out_file
 
 
@@ -198,6 +201,10 @@ def build_argument_parser() -> argparse.ArgumentParser:
     ap.add_argument("--live-chat", action="store_true", help="Download and align live chat replay into livechat/ chunks")
     ap.add_argument("--enrich", dest="enrich", action="store_true", default=True, help="Run pre-chunk storyboard/audio/webcam/Shazam prep before timestamping (default: on)")
     ap.add_argument("--no-enrich", dest="enrich", action="store_false", help="Skip pre-chunk enrichment prep stage")
+    ap.add_argument("--no-lyrics-search", action="store_true", help="Skip LM-gated lyrics search on unresolved stem_rms anchors")
+    ap.add_argument("--knowledge-gate", action="store_true", help="Enable closed-world knowledge gate with batched Exa search and knowledge_gate_log.jsonl")
+    ap.add_argument("--strict-unknown-gate", action="store_true", help="Enable strict unknown-entity gating in recursive mode without Exa search")
+    ap.add_argument("--lock-topic", action="store_true", help="Anchor stream topic from video title during signal detection and recompute signals.json")
     ap.add_argument("--api-key", default=os.environ.get("TOKENME_API_KEY") or os.environ.get("LM_API_KEY"))
     return ap
 
@@ -283,10 +290,10 @@ def _discover_workspace_chunks(workspace: Path) -> List[Path]:
         sys.exit(1)
 
 
-def _load_or_detect_signals(workspace: Path) -> dict:
+def _load_or_detect_signals(workspace: Path, lock_topic: bool = False) -> dict:
     """Load existing workspace signals or trigger fresh detection and persist signals.json."""
     signals_file = workspace / "signals.json"
-    if signals_file.exists():
+    if not lock_topic and signals_file.exists():
         try:
             with open(signals_file, encoding="utf-8") as f:
                 data = json.load(f)
@@ -295,7 +302,7 @@ def _load_or_detect_signals(workspace: Path) -> dict:
         except Exception:
             pass
     log_info("signals", "detecting domain signals across chunks")
-    signals = detect_signals_for_chunks(workspace)
+    signals = detect_signals_for_chunks(workspace, lock_topic=lock_topic)
     if signals:
         signals_file.write_text(json.dumps(signals, ensure_ascii=False, indent=2), encoding="utf-8")
     return signals
@@ -318,25 +325,42 @@ def _load_or_discover_glossary(
         return {}
 
 
+_HUMAN_VERIFIED_SOURCES = frozenset(
+    {"human", "human-verified", "human_verified", "manual", "manual-verified", "manual_verified", "verified"}
+)
+
+
+def _is_human_verified_source(workspace: Path) -> bool:
+    """Return True only when metadata explicitly marks transcript_source as human/manual verified."""
+    for name in ("info.json", "video_info.json", "transcript_source.json"):
+        meta_path = Path(workspace) / name
+        if not meta_path.is_file():
+            continue
+        try:
+            src = str(json.loads(meta_path.read_text(encoding="utf-8")).get("transcript_source", "")).strip().lower()
+        except Exception:
+            continue
+        if src in _HUMAN_VERIFIED_SOURCES:
+            return True
+    return False
+
+
 def _prepare_transcript_mappings(workspace: Path) -> Tuple[list, list, bool]:
     """Detect transcript source and prepare phonetic mappings and garbled dictionaries."""
-    is_yt_auto = is_youtube_auto_transcript(workspace)
     src_label = detect_transcript_source(workspace)
-
-    if is_yt_auto:
-        log_info("transcript", "source=YouTube Auto-Transcript -> garbled collector enabled")
+    clean_enabled = not _is_human_verified_source(workspace)
+    if clean_enabled:
+        log_info("transcript", f"source={src_label} -> garbled collector enabled")
         garbled = load_garbled_replacements()
     else:
-        log_info("transcript", f"source={src_label.capitalize()}/clean -> garbled collector skipped")
+        log_info("transcript", "source=human/manual-verified -> garbled collector skipped")
         garbled = []
-
     mappings = load_mappings()
     if garbled:
         log_info("knowledge", f"loaded {len(garbled)} garbled replacements (garbled_replacements.json)")
     if mappings:
         log_info("knowledge", f"loaded {len(mappings)} phonetic mappings (default_mappings.json)")
-
-    return garbled + mappings, garbled, is_yt_auto
+    return garbled + mappings, garbled, clean_enabled
 
 
 def _print_run_header(args: argparse.Namespace, model: str, total_chunks: int) -> None:
@@ -351,6 +375,12 @@ def _print_run_header(args: argparse.Namespace, model: str, total_chunks: int) -
     log_kv("init", "multimodal", "enabled" if mm_on else "disabled (text-only)")
     log_kv("init", "reaction-verify", f"enabled (corner={corner}, remote={remote})" if rx_on else "disabled")
     log_kv("init", "total_chunks", total_chunks)
+
+
+def _warn_group_gate_flags(args: argparse.Namespace) -> None:
+    """Warn when recursive-only knowledge-gate flags are used with --mode group."""
+    if getattr(args, "knowledge_gate", False) or getattr(args, "strict_unknown_gate", False):
+        log_warn("gate", "--knowledge-gate / --strict-unknown-gate only run in --mode recursive; ignored in --mode group")
 
 
 def _dispatch_pipeline_mode(
@@ -373,6 +403,7 @@ def _dispatch_pipeline_mode(
             block_size=args.block_size, world_identity_dir=world_identity_dir, args=args, glossary=glossary,
         )
     else:
+        _warn_group_gate_flags(args)
         run_group_mode(
             workspace=workspace, chunk_files=chunk_files, endpoint=args.endpoint, model=model,
             lang=args.lang, max_tokens=args.max_tokens, temperature=args.temperature,
@@ -440,6 +471,19 @@ class _PipelineContext:
     world_identity_dir: Optional[Path]
 
 
+def _run_lyrics_resolution(workspace: Path, model: str, args: argparse.Namespace) -> None:
+    """Resolve unresolved stem_rms music anchors via LM + lyrics search before Stage 2 prep."""
+    if getattr(args, "no_lyrics_search", False) or not (workspace / "music_anchors.json").is_file():
+        return
+    try:
+        from process.music.lyrics_resolver import LyricsResolveConfig, resolve_workspace_lyrics
+        cfg = LyricsResolveConfig(args.endpoint, model, api_key=getattr(args, "api_key", None))
+        stats = resolve_workspace_lyrics(workspace, cfg)
+        log_info("lyrics", f"blocks={stats['blocks']} resolved={stats['resolved']} bgm_speech={stats['speech_bgm']} unresolved={stats['unresolved']}")
+    except Exception as exc:
+        log_warn("lyrics", f"auto-lyrics resolution skipped: {exc}")
+
+
 def _run_active_pipeline(ctx: _PipelineContext) -> None:
     """Execute pre-timestamp prep first, then mappings, signals, glossary, and Pass 1 runner."""
     configure_lm_think_logging(
@@ -448,13 +492,14 @@ def _run_active_pipeline(ctx: _PipelineContext) -> None:
     )
     write_worker_pid(ctx.workspace)
     try:
+        _run_lyrics_resolution(ctx.workspace, ctx.model, ctx.args)
         _run_prep_stage(ctx.workspace, ctx.args)
         if getattr(ctx.args, "enrich", True):
             _assert_prep_complete(ctx.workspace, ctx.chunk_files)
-        mappings, _, is_yt_auto = _prepare_transcript_mappings(ctx.workspace)
-        if is_yt_auto:
+        mappings, _, clean_enabled = _prepare_transcript_mappings(ctx.workspace)
+        if clean_enabled:
             clean_workspace_chunks(ctx.workspace)
-        signals_map = _load_or_detect_signals(ctx.workspace)
+        signals_map = _load_or_detect_signals(ctx.workspace, getattr(ctx.args, "lock_topic", False))
         glossary = _load_or_discover_glossary(
             ctx.workspace, signals_map, ctx.world_identity_dir, ctx.args.no_knowledge_reader
         )

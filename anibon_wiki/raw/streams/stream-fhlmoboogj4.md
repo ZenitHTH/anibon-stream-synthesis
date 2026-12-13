@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: fhlmObOoGJ4
 - Title: ทำไม ผมถึงเลิกเล่น Eternal Return ไม่ได้ ?! | ANIBON
 - Upload Date: 2026-10-15
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_fhlmObOoGJ4.md`
 - YouTube: `https://www.youtube.com/watch?v=fhlmObOoGJ4`
 

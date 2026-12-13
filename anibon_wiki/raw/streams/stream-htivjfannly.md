@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: htiVJfanNlY
 - Title: ปู่โบ๊ต ติดขี่ม้า ในเกม Zelda: Breath of the Wild | ANIBON
 - Upload Date: 2026-09-03
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_htiVJfanNlY.md`
 - YouTube: `https://www.youtube.com/watch?v=htiVJfanNlY`
 

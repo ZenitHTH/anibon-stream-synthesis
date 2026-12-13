@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 0gZBSZPmMIA
 - Title: ...  Endfield  Deadlock  ?! | ANIBON
 - Upload Date: 2026-10-06
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_0gZBSZPmMIA.md`
 - YouTube: `https://www.youtube.com/watch?v=0gZBSZPmMIA`
 

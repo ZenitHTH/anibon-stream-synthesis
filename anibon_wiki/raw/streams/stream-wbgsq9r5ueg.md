@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: wBGSQ9R5UEg
 - Title: LIVE (ไม่) ลับ - อวสาน มาเฟีย FiveM | ANIBON
 - Upload Date: 2025-01-30
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_wBGSQ9R5UEg.md`
 - YouTube: `https://www.youtube.com/watch?v=wBGSQ9R5UEg`
 

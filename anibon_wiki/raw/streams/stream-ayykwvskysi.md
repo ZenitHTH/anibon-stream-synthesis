@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: AYYKwVSkysI
 - Title: บ่น Kamen Rider Zeztz - สายลับโลกแห่งความฝัน 🌙 พร้อมสารพัดปัญหาพล็อตสายลับ 🕵🏻 + Watch Party ตอนจบ
 - Upload Date: 2026-09-01
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_AYYKwVSkysI.md`
 - YouTube: `https://www.youtube.com/watch?v=AYYKwVSkysI`
 

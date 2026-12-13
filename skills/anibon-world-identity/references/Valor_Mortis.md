@@ -1,10 +1,12 @@
 # Valor Mortis (แวเลอร์ มอร์ติส) — Knowledge Base
 
+> **Visual Signature:** **Art:** Gritty first-person Napoleonic dark fantasy—right-hand saber/flintlock & left-hand magic | **HUD:** Bottom-left HP/Ferrofluid Flasks & Nephtoglobin bar, enemy Posture gauge | **Trap:** Not *Dishonored* or *BioShock*; confirm Napoleonic gear & Posture.
+
 ## 🔥 สถานะเกมและข้อมูลสรุป (Game Snapshot)
 - **Title**: *Valor Mortis* (แวเลอร์ มอร์ติส) — First-Person Action Soulslike RPG by **One More Level** (creators of *Ghostrunner*), published by **Lyrical Games** (Released October 13, 2026; PC / PS5 / Xbox Series X|S, Day 1 on Xbox Game Pass).
 - **Setting**: Alternate 19th-century Europe during the **Napoleonic Wars** plagued by the **Crimson Plague** and **Nephtoglobin**.
 - **Protagonist**: **William Dowsett** (วิลเลียม ดาวเซ็ตต์), a resurrected soldier of Napoleon's *Grande Armée*.
-- **ASR Phonetic Traps**: `"V Mortis"` / `"verer mortis"` / `"วาเลอร์ มอร์ติส"` → **Valor Mortis**; `"แพี่"` / `"แครี่"` / `"แฮี่"` → **ปัดป้อง / แพรี่ (Parry)**; `"โพส"` / `"โพย"` → **ค่า Posture**; `"ไอฟame"` → **i-frame**; `"Flade Zero"` / `"F zero"` → **Phantom Blade Zero**; `"disorderer"` → **Dishonored**.
+- **ASR Phonetic Traps**: `"V Mortis"` / `"verer mortis"` / `"วาเลอร์ มอร์ติส"` / `"Vortิ"` / `"เ Mortis"` / `"เtis"` → **Valor Mortis**; `"แพี่"` / `"แครี่"` / `"แฮี่"` → **ปัดป้อง / แพรี่ (Parry)**; `"โพส"` / `"โพย"` → **ค่า Posture**; `"ไอฟame"` → **i-frame**; `"Flade Zero"` / `"F zero"` → **Phantom Blade Zero**; `"disorderer"` → **Dishonored**.
 
 ---
 

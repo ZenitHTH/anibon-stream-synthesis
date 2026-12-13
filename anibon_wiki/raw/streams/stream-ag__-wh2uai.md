@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: aG__-wH2uAI
 - Title: ปู่โบ๊ต ลองเล่น เกมเก่า ปู่นิน | ANIBON
 - Upload Date: 2026-08-20
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_aG__-wH2uAI.md`
 - YouTube: `https://www.youtube.com/watch?v=aG__-wH2uAI`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 9uqJEwRuadw
 - Title: LIVE 🔴 Reaction - ตอนที่ 9 ของ Bleach: TYBW - The Calamity รายงานอนิเมะ Fall 2026 Ver. ศึกสุดท้าย 🔪 | ANIBON
 - Upload Date: 2026-10-19
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_9uqJEwRuadw.md`
 - YouTube: `https://www.youtube.com/watch?v=9uqJEwRuadw`
 

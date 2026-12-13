@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 2sCOADERIu4
 - Title: ไปเรื่อย ไม่มีแผน Ver. อัพเดท HSR 4.4 รวมถึง คอลแลบ Fate และ พูดถึงเกมกาชาอื่นๆ ที่ผมพลาดข่าวไป
 - Upload Date: 2026-07-03
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_2sCOADERIu4.md`
 - YouTube: `https://www.youtube.com/watch?v=2sCOADERIu4`
 

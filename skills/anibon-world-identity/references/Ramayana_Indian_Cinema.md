@@ -38,6 +38,7 @@ Reference for Anibon Official streams discussing the Indian film industry (Bolly
 - **Release Date**: November 5, 2026 (Diwali festive release; Thailand Nov 5, 2026; IMAX 3D with Laser)
 - **Sequel**: *Ramayana: Part 2* slated for Diwali 2028
 - **Budget**: ~₹4,000 crore (~$500 million USD) across both parts (~₹2,000 crore for Part 1)
+- **Box Office (1st Month, Dec 2026)**: ~₹1,887 crore worldwide (~₹1,057–1,085 crore India net / ~₹1,262 crore India gross + ₹624+ crore overseas)
 - **Runtime**: ~195 minutes (3h 15m India cut; Thai subtitled cut ~3.5 hours; shorter international cuts trim musical sequences)
 - **Narrative Scope (Part 1)**: Covers *Bala Kanda*, *Ayodhya Kanda*, and *Aranya Kanda* — from Ravana's backstory/tapas and Rama's birth/youth to Sita's Swayamvara, the 14-year exile, Surpanakha, Jatayu's sky battle, and Sita's abduction (stopping before the Lanka war)
 

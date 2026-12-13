@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: k1QaUv35GV8
 - Title: พักมาฟาร์ม FGO เพื่อเตรียม (เจือก) ศึกใหญ่ | ANIBON
 - Upload Date: 2026-08-30
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_k1QaUv35GV8.md`
 - YouTube: `https://www.youtube.com/watch?v=k1QaUv35GV8`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: i_kqiypMtEY
 - Title: โบ๊ตไปโรงพัก ตอน 4 ทุ่ม | ANIBON
 - Upload Date: 2026-09-05
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_i_kqiypMtEY.md`
 - YouTube: `https://www.youtube.com/watch?v=i_kqiypMtEY`
 

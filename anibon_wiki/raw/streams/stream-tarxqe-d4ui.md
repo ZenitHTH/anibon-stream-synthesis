@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: TARXqe-D4uI
 - Title: Beast of Reincarnation เป็นเกมกาก | ANIBON
 - Upload Date: 2026-08-09
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_TARXqe-D4uI.md`
 - YouTube: `https://www.youtube.com/watch?v=TARXqe-D4uI`
 

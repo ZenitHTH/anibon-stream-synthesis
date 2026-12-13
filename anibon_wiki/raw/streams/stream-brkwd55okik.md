@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: bRKWD55OKIk
 - Title: สรุปสตรีมพี่โบ๊ท Anibon Official | ANIBON
 - Upload Date: 2026-01-04
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_bRKWD55OKIk.md`
 - YouTube: `https://www.youtube.com/watch?v=bRKWD55OKIk`
 

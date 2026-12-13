@@ -45,6 +45,7 @@ Whenever processing, generating, auditing, or summarizing timestamps for Anibon 
 
 5. **Deterministic Multi-Layer Verification**:
    - Always execute the 4-layer defense pipeline: (1) Metadata ingestion, (2) Pre-inference buffer scrubbing, (3) Invariant prompt directives, (4) Stage 5 deterministic auto-sanitization against `garbled_replacements.json`.
+   - **Mandatory Whisper Loop Gate (Local ASR)**: Whenever `raw_transcript.json` comes from `batch_transcribe_slices.py` or local `whisper.cpp` (not clean YouTube subs), scan the entire file for stutter/consecutive loops **before** `process_chunks_local.py`. Never rely on spot-checking `chunk_00`/last chunk alone; run `skills/whisper-corruption-recovery/scripts/fix_hallucinations.py` (`audio.cpp` + `whisper.cpp`) first whenever loops exist.
 
 6. **Macro-Thematic Cohesion & Essential Curation Invariant**:
    - **Section Splitting Invariant (Timestamp Line Count Over Byte Cap)**:

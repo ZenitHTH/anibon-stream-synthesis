@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: VFoRJ0YbxFw
 - Title: ขอโทษ Wuthering Waves ... เราเข้ากันไม่ได้จริง | ANIBON
 - Upload Date: 2026-07-26
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_VFoRJ0YbxFw.md`
 - YouTube: `https://www.youtube.com/watch?v=VFoRJ0YbxFw`
 

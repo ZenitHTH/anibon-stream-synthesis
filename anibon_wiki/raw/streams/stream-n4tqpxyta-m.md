@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: N4TqpXYTA-M
 - Title: LIVE 🔴 Reaction - ตอนที่ 8 ของ Bleach: TYBW - The Calamity รายงานอนิเมะ Summer 2026 Ver. ไอเซ็น ⚫ | ANIBON
 - Upload Date: 2026-09-12
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_N4TqpXYTA-M.md`
 - YouTube: `https://www.youtube.com/watch?v=N4TqpXYTA-M`
 

@@ -92,7 +92,7 @@ class TestConfig(unittest.TestCase):
         )
         self.assertEqual(
             inspect.signature(prompts.build_chunk_entity_context).parameters["max_tokens"].default,
-            config.ENTITY_CONTEXT_MAX_TOKENS,
+            0,
         )
         self.assertEqual(
             inspect.signature(multimodal.call_multimodal).parameters["timeout"].default,
@@ -172,18 +172,17 @@ class TestConfig(unittest.TestCase):
     def test_multimodal_batch_and_scene_config_defaults(self):
         import common.config as cfg
         cfg.load_config(override=True)
-        self.assertEqual(cfg.EVAL_BATCH_SIZE, 16384)
+        self.assertEqual(cfg.EVAL_BATCH_SIZE, 49152)
         self.assertEqual(cfg.TOKENS_PER_IMAGE, 260)
         self.assertAlmostEqual(cfg.SCENE_DELTA_THRESHOLD, 0.12)
-        self.assertEqual(cfg.MAX_CHUNK_FRAMES, 16)
+        self.assertEqual(cfg.MAX_CHUNK_FRAMES, 24)
 
     def test_multimodal_frame_budget_defaults_tuned_for_12b_attention(self):
         from common import config
-        from process import prompts
         config.load_config(config.SKILL_CONFIG_PATH, override=True)
-        self.assertEqual(config.MAX_CHUNK_FRAMES, 16)
+        self.assertEqual(config.MAX_CHUNK_FRAMES, 24)
         self.assertAlmostEqual(config.SCENE_DELTA_THRESHOLD, 0.12)
-        self.assertEqual(prompts._WI_SNIPPET_LIMIT, 1800)
+        self.assertEqual(config.WI_SNIPPET_LIMIT, 0)
 
     def test_reaction_grounding_config_defaults(self):
         from common import config
@@ -196,8 +195,8 @@ class TestConfig(unittest.TestCase):
         self.assertAlmostEqual(config.FACE_POSE_THRESHOLD, 0.075)
         self.assertEqual(config.FACE_MAX_FRAMES, 9)
         self.assertEqual(config.REACTION_STORYBOARD_FRAMES, 4)
-        self.assertEqual(config.PASS1_WEBCAM_FRAMES, 6)
-        self.assertEqual(config.COMPACT_CHUNK_MAX_LINES, 65)
+        self.assertEqual(config.PASS1_WEBCAM_FRAMES, 9)
+        self.assertEqual(config.COMPACT_CHUNK_MAX_LINES, 0)
         self.assertEqual(config.WEBCAM_CORNER, "auto")
         self.assertAlmostEqual(config.AUDIO_RMS_Z_THRESHOLD, 2.5)
         self.assertFalse(config.REACTION_VERIFY)

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: _Qk87E-2rBo
 - Title: ไปเรื่อย ไม่มีแผน Ver. โม้ย Femboy ใน FGO , ดราม่าใหญ่ Love and Deepspace , แมพ Roblox ชังชาติ
 - Upload Date: 2026-07-01
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp__Qk87E-2rBo.md`
 - YouTube: `https://www.youtube.com/watch?v=_Qk87E-2rBo`
 

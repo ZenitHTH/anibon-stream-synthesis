@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: -0Bh0i_Bbuw
 - Title: เกมชิงบัลลังก์เทพ แห่งดาวเริงรมย์ Planarcadia - วันที่ 2
 - Upload Date: 2026-03-13
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_-0Bh0i_Bbuw.md`
 - YouTube: `https://www.youtube.com/watch?v=-0Bh0i_Bbuw`
 

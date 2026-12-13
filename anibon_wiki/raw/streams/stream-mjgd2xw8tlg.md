@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: mJGd2XW8Tlg
 - Title: หมกมุ่น นั่งเล่น FGO ฉลองที่เกม รายได้อันดับ 1 🤣 | ANIBON
 - Upload Date: 2026-09-02
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_mJGd2XW8Tlg.md`
 - YouTube: `https://www.youtube.com/watch?v=mJGd2XW8Tlg`
 

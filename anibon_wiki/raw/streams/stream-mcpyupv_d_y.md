@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: mCPYuPv_D_Y
 - Title: ปู่โบ๊ต ติดเกม Phantom Blade Zero | ANIBON
 - Upload Date: 2026-11-02
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_mCPYuPv_D_Y.md`
 - YouTube: `https://www.youtube.com/watch?v=mCPYuPv_D_Y`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: sdVOysOTjNc
 - Title: ปู่โบ๊ต กลับมา GIT GUD ใน Sekiro อีกครั้ง 🥷🏻🔥
 - Upload Date: 2026-07-14
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_sdVOysOTjNc.md`
 - YouTube: `https://www.youtube.com/watch?v=sdVOysOTjNc`
 

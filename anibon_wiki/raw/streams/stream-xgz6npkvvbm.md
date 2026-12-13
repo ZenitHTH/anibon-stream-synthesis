@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: XgZ6NPKvvBM
 - Title: 📌 ส่วนที่ 1: Boat ถกดราม่าคอมมูเพื่อจัดระเบียบแชท. วิจารณ์ตัวละคร Mushoku ชี้ทางเสพผลงาน.
 - Upload Date: 2026-07-12
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_XgZ6NPKvvBM.md`
 - YouTube: `https://www.youtube.com/watch?v=XgZ6NPKvvBM`
 

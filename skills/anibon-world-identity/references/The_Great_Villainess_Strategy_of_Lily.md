@@ -1,10 +1,14 @@
 # The Great Villainess: Strategy of Lily (เผด็จการยูริ)
 
+> **Visual Signature:** **Art:** Anime cel-shaded 2D/3D tactical war-map with connected route/hex nodes, airships, and VN portraits | **HUD:** Turn/route map UI, live propaganda-stream broadcast panel, and squad command cards | **Trap:** Fire Emblem or Red Alert 2 — anime duchess Scarlett & streamer Lily capturing nodes via airship broadcasts.
+
 ## Overview
 - **Developer / Publisher**: Alliance Arts / WSS playground
 - **Genre**: Turn-based Strategy / Tactical Yuri RPG
 - **Platforms**: PC (Steam), Nintendo Switch
 - **Community Thai Moniker**: "เผด็จการยูริ" (Dictator Yuri / Yuri Villainess)
+
+---
 
 ## Lore & Core Mechanics
 - **Protagonists**:

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: UeqoIFssy2Y
 - Title: 📌 ส่วนที่ 1: เปิดไลฟ์สตรีม ทักทายผู้ชม และเริ่มวิเคราะห์ข้อมูล Kamen Rider MY-TH
 - Upload Date: 2026-07-06
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_UeqoIFssy2Y.md`
 - YouTube: `https://www.youtube.com/watch?v=UeqoIFssy2Y`
 

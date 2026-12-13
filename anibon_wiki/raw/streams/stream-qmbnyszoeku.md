@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: QmBnysZoEKU
 - Title: ปู่โบ๊ต ลองเล่น Lord of Mysteries - ราชันเร้นลับ - MMO | ANIBON
 - Upload Date: 2026-08-21
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_QmBnysZoEKU.md`
 - YouTube: `https://www.youtube.com/watch?v=QmBnysZoEKU`
 

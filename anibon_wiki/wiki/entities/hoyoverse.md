@@ -1,9 +1,9 @@
 ---
 title: "HoYoverse (miHoYo)"
 category: "entity"
-updated: "2026-11-21"
+updated: "2026-12-03"
 tags: ["entity", "studio", "hoyoverse", "mihoyo", "gacha"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-chdc68bjnno]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-rp8ahwoixti]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-xgz6npkvvbm]]", "[[stream-iqt2r7wa_za]]", "[[stream-vforj0ybxfw]]", "[[stream-rtpds5w1_xo]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-vusxnct6ur8]]", "[[stream-f5fi3an-fjm]]", "[[stream-lwuo8q2-2i8]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-swtn-x-raz4]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-pn-9jhuiq60]]", "[[stream-xeopuvprw60]]", "[[stream-cqll7dq35bw]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-chdc68bjnno]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-rp8ahwoixti]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-xgz6npkvvbm]]", "[[stream-iqt2r7wa_za]]", "[[stream-vforj0ybxfw]]", "[[stream-rtpds5w1_xo]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-vusxnct6ur8]]", "[[stream-f5fi3an-fjm]]", "[[stream-lwuo8q2-2i8]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-swtn-x-raz4]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-pn-9jhuiq60]]", "[[stream-xeopuvprw60]]", "[[stream-cqll7dq35bw]]"]
 status: "active"
 ---
 
@@ -24,6 +24,7 @@ status: "active"
 - **2026-04-28 — [[stream-vhsf4ov5mnm]] (`01:06:24`)**: เปรียบเทียบการจัดการ Leak ระหว่าง Hypergryph กับ HoYoverse.
 - **2026-06-18 — [[stream-hcyqx3l3dk0]] (`03:34:09`)**: แซวมีมตัวละครหน้าคล้าย Elysia ในจักรวาล HoYoverse.
 - **2026-06-20 — [[stream-00z94nk_7ok]] (`00:34:38`, `03:33:19`)**: เปรียบเทียบว่า [[wuthering-waves]] ใช้ Leak เลี้ยงกระแสแต่ miHoYo ไม่ทำ พร้อมยก [[zenless-zone-zero]] เป็นเกมที่ดูหรูหราที่สุดในตระกูล HoYoverse.
+- **2026-06-21 — [[stream-gpn1xljs72m]] (`02:01:53`, `02:08:52`, `03:06:55`–`03:09:09`)**: วิจารณ์ดราม่าเทียบ *Remielle (ZZZ)* กับ *Elysia* และชื่นชมกลยุทธ์บริหารระยะเวลาตู้คอลแลปส์กับโมเดลธุรกิจสื่อครบวงจรของ HoYoverse.
 - **2026-06-22 — [[stream-rp8ahwoixti]] (`04:00:20`)**: วิเคราะห์ความเชื่องช้าของ Tsuburaya ในการพัฒนาสตูดิโออนิเมะของตนเองเมื่อเทียบกับแนวทางของ HoYoverse.
 - **2026-07-03 — [[stream-2scoaderiu4]] (`03:18:20`)**: วิเคราะห์การเชื่อมโยง Lore ระหว่างจักรวาล Fate กับระบบต้นไม้จินตภาพของ miHoYo.
 - **2026-07-10 — [[stream-pchy1_k4eku]] (`02:20:24`, `02:51:02`)**: ย้อนรอยศึก [[arknights]] vs HoYoverse ผ่านประวัติ Lowlight และวิจารณ์ดราม่า miHoYo ฟ้องครีเอเตอร์จีน.
@@ -46,3 +47,4 @@ status: "active"
 - **2026-11-06 — [[stream-pn-9jhuiq60]] (`01:17:27`)**: เปรียบเทียบแนวทางการปล่อยเนื้อเรื่องของ HoYoverse กับ [[limbus-company]] และมังงะ.
 - **2026-11-08 — [[stream-xeopuvprw60]] (`01:10:00`)**: บ่นเรื่องความนิยมของ [[fate-grand-order]] ที่ลดลงเมื่อเทียบกับเกมค่าย HoYoverse.
 - **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`01:02:38`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L15)): เปรียบเทียบค่ายเกม HoYoverse กับสตูดิโอ [[mappa]] ที่ไม่จำเป็นต้องตามเสพครบทุกผลงาน ([[gacha-business-and-endgame-philosophy]]).
+- **2026-12-01 — [[stream-yjljrzr2ffy]] (`05:41:01`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_YJlJrzR2FfY_workspace/anibon_timestamps.md#L76)): ชม HoYoverse ฟ้องชนะคดีเซิร์ฟเวอร์เถื่อน [[genshin-impact]] เรียกค่าเสียหาย 10 ล้านบาท.

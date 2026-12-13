@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: b810i3ozh5g
 - Title: ปู่โบ๊ต อยากไปเที่ยว ฝรั่งเศส แต่ว่า ... | ANIBON
 - Upload Date: 2026-11-13
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_b810i3ozh5g.md`
 - YouTube: `https://www.youtube.com/watch?v=b810i3ozh5g`
 

@@ -1,5 +1,7 @@
 # 🧱 Minecraft Vanilla & Modding Community (CurseForge) - Deep Knowledge Base
 
+> **Visual Signature:** **Art:** Clean blocky 16x16 voxel 3D world in first/third-person without heavy RPG overlays | **HUD:** Bottom-center 9-slot hotbar, red pixel hearts, hunger drumsticks, green XP bar | **Trap:** Cisco's Fantasy RPG (modded) or Roblox — vanilla lacks spell wheels, mana bars, or rarity item borders.
+
 Reference knowledge base covering vanilla **Minecraft** (latest Java 26.3 & Bedrock 26.52) and the **CurseForge** modding community ecosystem, designed for content synthesis and timestamping across Anibon Official livestreams.
 
 ---
@@ -65,6 +67,9 @@ Minecraft, developed by Mojang Studios, operates under continuous development dr
     *   **Cisco's Fantasy Medieval RPG:** Dark fantasy overhaul featuring custom classes, Iron's Spells magic, boss scaling, and rideable Lomars.
     *   **RLCraft:** Notorious hardcore survival pack integrating thirst, body-temperature regulation, and brutal Lycanites Mobs hazards.
     *   **DawnCraft & Prominence II:** Souls-like action RPG packs incorporating custom combat animations, dodge rolls, and rich narrative questlines.
+    *   **NightfallCraft - The Casket of Reveries:** Story-driven Souls-like RPG pack built on Epic Fight (`Minecraft_Casket_of_Reveries.md`).
+*   **No-Mod MMORPG Servers (Vanilla Client):**
+    *   **Wynncraft:** Official no-mods Minecraft MMORPG server (`play.wynncraft.com`) featuring classes, Ability Points, quests (*King's Recruit*, *Enzan's Brother*, *Tunnel Trouble*), and dungeons (*Spider Master Grave*, *Decrepit Sewers*).
 *   **Technology, Machinery & Industrial Automation:**
     *   **Create (เครียต):** Aesthetic kinetic engineering mod featuring rotating shafts, cogwheels, conveyor belts, and realistic train networks.
     *   **Applied Energistics 2 (AE2) & Refined Storage:** Digital item storage networks utilizing ME drives, spatial storage, and automated molecular crafting.

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: cRU4Lbw3VYM
 - Title: 📌 ส่วนที่ 1: Boat เริ่ม Sekiro อีกครั้งลุยด่านแรก. สำรวจปราสาท Ashina. ปะทะปืนใหญ่ Snake Eyes Shirafuji.
 - Upload Date: 2026-07-15
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_cRU4Lbw3VYM.md`
 - YouTube: `https://www.youtube.com/watch?v=cRU4Lbw3VYM`
 

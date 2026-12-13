@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: PN-9JHUiq60
 - Title: ปู่โบ๊ต เกลียดเกม Phantom Blade Zero - #6 | ANIBON
 - Upload Date: 2026-11-06
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_PN-9JHUiq60.md`
 - YouTube: `https://www.youtube.com/watch?v=PN-9JHUiq60`
 

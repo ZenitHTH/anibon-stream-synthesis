@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: APRudy5z-ps
 - Title: ไปเรื่อย ไม่มีแผน Ver. วันแห่ง Genshin , PV บทที่ 10 Limbus , ข่าวเกม Kojima , คน เย็* ปลาคาร์ฟ | ANIBON
 - Upload Date: 2026-09-12
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_APRudy5z-ps.md`
 - YouTube: `https://www.youtube.com/watch?v=APRudy5z-ps`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: YD7iLjW8-vA
 - Title: ANIBON - LIVE (ไม่) ลับ - สารคดีรุ่นที่ 8 | พาร์ท 1: ดูสารคดีคดีสวรรคตร.8
 - Upload Date: 2026-07-19
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_YD7iLjW8-vA.md`
 - YouTube: `https://www.youtube.com/watch?v=YD7iLjW8-vA`
 

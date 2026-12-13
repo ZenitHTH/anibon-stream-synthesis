@@ -1,5 +1,7 @@
 # ⚔️ Minecraft: Cisco's Fantasy Medieval RPG - Deep Knowledge Base
 
+> **Visual Signature:** **Art:** Modded dark-fantasy Minecraft voxel 3D with spell VFX, dragons, and fantasy bosses | **HUD:** Hotbar plus Iron's Spells mana/spell slots, R spell wheel, top boss bars, rarity-colored gear | **Trap:** Vanilla Minecraft — modded Cisco's shows spell bars, gem sockets, Lomar mounts, and Mythic tooltips.
+
 Reference knowledge base for **Cisco's Fantasy Medieval RPG (Cisco's Modpack / Cisco's Dragonfyre)**, used for timestamping and content synthesis across Anibon Official livestreams.
 
 ---

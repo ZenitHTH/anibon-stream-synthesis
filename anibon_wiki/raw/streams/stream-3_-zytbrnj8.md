@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 3_-zYtbRnj8
 - Title: บ่นเรื่อง Xbox Game Pass , เมาท์มอย EA โดนซื้อ , เปิดกาชา ตู้ O7K และ สงคราม MLBB ปะทะ ROV
 - Upload Date: 2025-10-13
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_3_-zYtbRnj8.md`
 - YouTube: `https://www.youtube.com/watch?v=3_-zYtbRnj8`
 

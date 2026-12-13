@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: uIkAT-4PrlQ
 - Title: อ่าน "ข่าวอนิเมะ" และ ประเด็นอื่นๆ ที่น่าสนใจ ประจำสัปดาห์งาน Anime Expo 2026
 - Upload Date: 2026-07-06
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_uIkAT-4PrlQ.md`
 - YouTube: `https://www.youtube.com/watch?v=uIkAT-4PrlQ`
 

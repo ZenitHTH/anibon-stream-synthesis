@@ -8,6 +8,7 @@ Report-only: gates print findings and never abort the run.
 """
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -33,12 +34,26 @@ def _run(script: str, *args) -> int | None:
     return r.returncode
 
 
+def _is_valid_mood_cache(out: Path) -> bool:
+    """Return True if mood_555.json exists, parses cleanly, and matches current schema."""
+    if not out.is_file():
+        return False
+    try:
+        data = json.loads(out.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    if not isinstance(data, dict) or not data:
+        return False
+    sample = next(iter(data.values()))
+    return isinstance(sample, dict) and "verdict" in sample and "top_emotes" in sample
+
+
 def ensure_mood_555(workspace: Path) -> None:
-    """Front-tier Step 3.7: build mood_555.json from livechat and/or speaker chunks."""
+    """Pre-flight mood gate: validate/rebuild mood_555.json before timestamping."""
     livechat = workspace / "livechat"
     chunks = workspace / "chunks"
     out = workspace / "mood_555.json"
-    if out.exists() or not (livechat.is_dir() or chunks.is_dir()):
+    if _is_valid_mood_cache(out) or not (livechat.is_dir() or chunks.is_dir()):
         return
     args = ["--out", out]
     if livechat.is_dir():

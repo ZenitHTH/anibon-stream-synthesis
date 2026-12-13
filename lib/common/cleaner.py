@@ -14,15 +14,42 @@ from pathlib import Path
 from common.resources import resource_path
 
 _REGEX_META_RE = re.compile(r"\\b|\\B|\\d|\\w|\\s|[\[\]()^$?*+{|]")
+_THAI_RE = re.compile(r"[\u0E00-\u0E7F]")
+_ASCII_ALNUM_RE = re.compile(r"[A-Za-z0-9]")
+_ASCII_BOUNDARY_CHARS = r"A-Za-z0-9"
+_BOUNDARY_CHARS = r"A-Za-z0-9\u0E00-\u0E7F"
 _SPEAKER_SCRUB_RE = re.compile(r"(?:ปู่บอท|ลุงบอท|ปู่โบต)")
 _CACHE: dict[Path, list[tuple[re.Pattern, str]]] = {}
 _MAPPINGS_CACHE: dict[tuple, list[tuple[re.Pattern, str]]] = {}
 
 
+def _boundary_chars(pat: str) -> str | None:
+    """Return lookaround character class for plain literals, or None if unbounded."""
+    if not _ASCII_ALNUM_RE.search(pat):
+        return None
+    if _THAI_RE.search(pat):
+        return _BOUNDARY_CHARS
+    return _ASCII_BOUNDARY_CHARS if len(pat) <= 6 else None
+
+
 def compile_pattern(pat: str, flags: int = re.IGNORECASE) -> re.Pattern:
-    """Compile a pattern string, preserving regex metacharacters (\b, etc.) or escaping literals."""
-    expr = pat if _REGEX_META_RE.search(pat) else re.escape(pat)
+    """Compile pattern, preserving regexes or adding boundaries to short/mixed literals."""
+    if _REGEX_META_RE.search(pat):
+        return re.compile(pat, flags)
+    expr = re.escape(pat)
+    chars = _boundary_chars(pat)
+    if chars:
+        expr = f"(?<![{chars}]){expr}(?![{chars}])"
     return re.compile(expr, flags)
+
+
+def pad_ascii_replacement(text: str, start: int, end: int, rep: str) -> str:
+    """Pad ASCII replacement with spaces when adjacent to Thai characters."""
+    if not rep or not _ASCII_ALNUM_RE.search(rep):
+        return rep
+    left = " " if start > 0 and _THAI_RE.match(text[start - 1]) and rep[0].isascii() and not rep[0].isspace() else ""
+    right = " " if end < len(text) and _THAI_RE.match(text[end]) and rep[-1].isascii() and not rep[-1].isspace() else ""
+    return f"{left}{rep}{right}"
 
 
 _compile_pattern = compile_pattern
@@ -121,7 +148,13 @@ def clean_text_with_count(
     active = compiled if compiled is not None else load_replacements()
     total_changes = 0
     for pattern, replacement in active:
-        text, n = pattern.subn(replacement, text)
+        current = text
+        text, n = pattern.subn(
+            lambda m, src=current, rep=replacement: pad_ascii_replacement(
+                src, m.start(), m.end(), rep
+            ),
+            current,
+        )
         total_changes += n
     return text, total_changes
 

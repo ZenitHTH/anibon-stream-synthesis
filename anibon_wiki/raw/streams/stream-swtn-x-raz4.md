@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: SWtn-X-raZ4
 - Title: ปู่โบ๊ต ลองเล่น DragonSword : Awakening | ANIBON
 - Upload Date: 2026-10-04
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_SWtn-X-raZ4.md`
 - YouTube: `https://www.youtube.com/watch?v=SWtn-X-raZ4`
 

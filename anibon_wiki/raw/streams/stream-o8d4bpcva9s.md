@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: O8D4bpcvA9s
 - Title: อู้ ... เพราะมัวแต่เล่น LEGO Fortnite และ เกมหมา | ANIBON
 - Upload Date: 2026-10-16
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/youtube_O8D4bpcvA9s_workspace_text_backup/anibon_timestamps.md`
 - YouTube: `https://www.youtube.com/watch?v=O8D4bpcvA9s`
 

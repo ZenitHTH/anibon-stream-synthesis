@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 0oTxY2_ti5U
 - Title: ทำนา เพื่อ ยาย 👵🏻 | ANIBON
 - Upload Date: 2026-11-18
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_0oTxY2_ti5U.md`
 - YouTube: `https://www.youtube.com/watch?v=0oTxY2_ti5U`
 

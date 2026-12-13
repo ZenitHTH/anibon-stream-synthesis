@@ -15,6 +15,8 @@ status: "active"
 
 # The Sims (เดอะซิมส์)
 
+> **Visual Signature:** **Art:** Isometric/angled dollhouse life-simulation home interiors with suburban furniture and green Plumbob diamond floating over active Sim | **HUD:** Bottom control bar with Sim portrait, 8 green/red Needs bars (Hunger/Energy/Fun), Simoleons cash, Build/Buy & Live speed controls | **Trap:** Not *Heartopia* pastel 3D third-person cozy town or *Minecraft* blocky voxel sandbox.
+
 ## Overview
 
 **The Sims** (พัฒนาโดย Maxis / จัดจำหน่ายโดย Electronic Arts) เป็นแฟรนไชส์ Life Simulation ระดับตำนานที่ `ปู่โบ๊ต` ชื่นชอบในฐานะเกมจำลองชีวิต โดยได้หยิบ *The Sims 1 Legacy Edition* มาไลฟ์สตรีมสร้างชีวิตคนจนให้รวย รวมถึงใช้เป็นจุดเปรียบเทียบเวลาเล่นเกมแนวจำลองชีวิตอย่าง [[heartopia]] หรือวิเคราะห์พล็อตเรื่องใน [[limbus-company]]

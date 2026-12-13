@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: EkS7vRlwYYw
 - Title: ปู่โบ๊ต อยากตอก Pal มากกว่า ตอกคุณ 😭 ใน Palworld 1.0
 - Upload Date: 2026-07-22
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_EkS7vRlwYYw.md`
 - YouTube: `https://www.youtube.com/watch?v=EkS7vRlwYYw`
 

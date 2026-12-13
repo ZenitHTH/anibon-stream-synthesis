@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: XBtoCdurZ_Y
 - Title: ไปเรื่อย ไม่มีแผน Ver. ฉลอง 4 ปี NIKKE , กลับมา AK / Endfield , ดราม่า หนัง อาเซียน , นินทา WuWa | ANIBON
 - Upload Date: 2026-10-24
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_XBtoCdurZ_Y.md`
 - YouTube: `https://www.youtube.com/watch?v=XBtoCdurZ_Y`
 

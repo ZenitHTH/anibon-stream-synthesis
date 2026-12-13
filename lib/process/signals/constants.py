@@ -12,6 +12,9 @@ import re
 # Common Japanese/Western character given names are excluded to prevent cross-game collisions.
 
 GAME_SPECIAL_WORDS: dict[str, list[str]] = {
+    "Dawn_of_War.md": [
+        "dawn of war", "down of war", "don of war", "warhammer 40,000: dawn of war", "don at war", "donat war 4",
+    ],
     "Minecraft.md": [
         "minecraft", "มายคราฟ", "มายคราฟต์", "curseforge", "เคิร์สฟอร์จ", "modpack", "ม็อดแพ็ค",
         "java 26.3", "bedrock 26.52", "bedrock", "เบดร็อก", "neoforge", "นีโอฟอร์จ", "fabric", "แฟบริก",
@@ -32,7 +35,7 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
     ],
     "Chaos_Zero_Nightmare.md": [
         "chaos zero nightmare", "chaos zero", "czn", "คาเซน่า", "คาเซนา",
-        "เคอส", "เคออส", "เคออส ซีโร่ ไนท์แมร์", "ฝันร้าย",
+        "เคอส", "เคออส", "เคออส ซีโร่ ไนท์แมร์",
         "epiphany", "trauma code", "ทรอม่าโค้ด", "omega code", "โอเมก้าโค้ด",
         "memory fragment", "เมมโมรี่แฟรกเมนต์", "พเนอร์", "พาร์ทเนอร์", "ผู้ชี้ทาง", "navigator",
         "galactic disaster", "มหันตภัยกาแล็กซี",
@@ -40,18 +43,24 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "nebia", "เนเบีย", "เนบีย", "renoir", "เรนัวร์", "เลนัว",
     ],
     "Wuthering_Waves.md": [
-        "wuthering waves", "wuthering", "wuwa", "เวฟ", "rover", "jinhsi", "จินซี", "changli", "ฉางลี่", "yinlin", "อินหลิน",
+        "wuthering waves", "wuthering", "wuwa", "virgin wave", "rover", "jinhsi", "จินซี", "changli", "ฉางลี่", "yinlin", "อินหลิน",
         "jiyan", "จี้หยาน", "shorekeeper", "ชอร์คีปเปอร์", "camellya", "คาเมลเลีย", "xiangli yao", "เซียงลี่เหยา",
         "cantarella", "คันตาเรลล่า", "suoming", "ซั่วหมิง", "hsin", "ซิน", "qingxiao", "jingran",
-        "cartethyia", "คาร์เทเธีย", "hiyuki", "ฮิยูกิ", "aemeath", "เอมีธ",
+        "cartethyia", "คาร์เทเธีย", "hiyuki", "ฮิยูกิ", "aemeath", "เอมีธ", "chisa", "ชิสะ",
         "echo", "tacet field", "sonance sphere",
     ],
     "Zenless_Zone_Zero.md": [
         "zenless zone zero", "zenless", "zzz", "new eridu", "bangboo",
-        "hollow zero", "proxies", "proxy", "inter-knot",
-        "phoenix", "ฟีนิกซ์", "severian", "เซเวเรียน", "claret", "คลาเร็ต", "roxy", "ร็อกซี่", "sunbringer", "ซันบริงเกอร์", "springer", "สปริงเกอร์", "สปริเกอร์", "krampus", "roscaelifer", "eldreda", "lindverne", "dracaene",
+        "hollow zero", "โหมดทาคอฟ", "โหมดทาคอ", "โหมดทกอฟ", "เขาวงกตทาคอฟ", "deadly assault",
+        "polychrome", "โพลีโครม", "โรลฟรี", "โรฟี", "โลฟรี", "โลขอทาน", "กราฟก้า",
+        "proxies", "proxy", "inter-knot",
+        "phoenix", "ฟีนิกซ์", "severian", "เซเวเรียน", "claret", "คลาเร็ต", "roxy", "ร็อกซี่",
+        "sunbringer", "ซันบริงเกอร์", "ซันเกอร์", "สringer", "สingเกอร์", "สิเกอร์", "springer", "สปริงเกอร์", "สปริเกอร์",
+        "remielle", "remielle dan", "เรมิเอล", "เริเอล", "ลเมล", "เป็นลเมล", "ลเมลดิ",
+        "krampus", "roscaelifer", "eldreda", "lindverne", "dracaene",
         "dialyn", "ไดลิน", "banyue", "ป้านเยว่", "ye shunguang", "เย่ชุนกวง",
         "miyabi", "มิยาบิ", "yanagi", "ยานางิ", "caesar", "ซีซาร์", "burnice", "เบอร์นิซ", "jane doe", "เจนโด",
+        "ellen joe", "เอลเลน โจ",
     ],
     "Blue_Archive.md": [
         "blue archive", "kivotos", "schale", "sensei", "halo festival", "total assault",
@@ -66,8 +75,9 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "yao guang", "เหยาจวง", "ปิติสุข", "elation", "memory of chaos", "moc",
         "pearl", "เพิร์ล", "ไข่มุก", "nihilux", "นิฮิรัก", "aha", "อาฮา",
         "sunday", "ซันเดย์", "fugue", "ฟูจิ", "robin", "โรบิน", "boothill", "บูทฮิลล์",
-        "yunli", "หยุนหลี่", "jiaoqiu", "เจียวชิว", "lingsha", "ลิงชา", "the herta", "aglaea", "castorice", "tribbie",
-        "rappa", "แรปป้า", "planarcadia", "พลานาร์เคเดีย", "amphoreus", "แอมฟอรัส", "evernight", "cyrene", "phainon",
+        "yunli", "หยุนหลี่", "jiaoqiu", "เจียวชิว", "lingsha", "ลิงชา", "the herta", "aglaea", "castorice", "คาสโทริซ", "tribbie",
+        "rappa", "แรปป้า", "planarcadia", "พลานาร์เคเดีย", "amphoreus", "แอมฟอรัส", "evernight", "cyrene", "phainon", "ไฟน่อน",
+        "jing yuan", "จิ่งหยวน",
     ],
     "Genshin_Impact.md": [
         "genshin impact", "genshin", "teyvat", "archon", "primogem",
@@ -85,11 +95,12 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
     "references/stream/fgo-knowledge.md": [
         "fate grand order", "fgo", "chaldea", "servant", "noble phantasm", "saint quartz",
         "grand servant", "grand score", "grand substitute", "tamamo", "ทามาโมะ", "ciel",
+        "mahoutsukai no yoru", "mahoyo", "มาโฮโย", "ราตรีจอมเวท", "ราตรีของจอมเวท",
     ],
     "Deadlock.md": [
         "deadlock", "patron", "trooper", "mid boss", "flex slot", "spirit power",
         "abrams", "เอแบรห์มส์", "bebop", "บีบ็อป", "dynamo", "ไดนาโม", "grey talon", "เกรย์ ทาลอน",
-        "haze", "เฮซ", "infernus", "อินเฟอร์นัส", "ivy", "ไอวี่", "kelvin", "เคลวิน",
+        "haze", "infernus", "อินเฟอร์นัส", "ivy", "ไอวี่", "kelvin", "เคลวิน",
         "lady geist", "เลดี้ ไกส์ต", "lash", "แลช", "mcginnis", "แม็กกินนิส", "mirage", "มิราจ",
         "mo & krill", "โม แอนด์ คริลล์", "paradox", "พาราด็อกซ์", "pocket", "พ็อกเก็ต",
         "seven", "เซเว่น", "shiv", "ชิฟ", "vindicta", "วินดิกต้า", "viscous", "วิสคัส",
@@ -108,6 +119,21 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
     ],
     "../anibon-world-identity/references/Yu-Gi-Oh DATA/ygo_cards.db": [
         "yu-gi-oh", "yugioh", "master duel", "duel monsters",
+        "ยูกิโอ", "มาสเตอร์ดูเอล", "exosister", "exซอ", "aleister", "alester", "invoked",
+        "fiendsmith", "ฟีน smit", "dracotail", "evil★twin", "ev twin", "norden", "เทพมายา", "selection pack",
+    ],
+    "Yu_Gi_Oh.md": [
+        "the chaotic phantasmal sacred beasts", "sacred beasts", "aa-zeus", "sky thunder",
+        "white forest", "diabellstar", "elder entity norden", "aleister the invoker",
+        "ty-phon", "ป่าขาว", "ปาขาว", "สามเทพมายา", "นอเด้น", "ฟีนสมิท", "ซุส",
+    ],
+    "Digimon_Alysion.md": [
+        "digimon alysion", "digimon", "ดิจิมอน", "alysion", "omnimon", "ออมนิมอน",
+        "imperialdramon", "imperial drมอน", "weregarurumon", "เววูฟ", "chaosmon", "gabumon", "devimon",
+        "wargreymon", "metalgarurumon", "security attack", "memory gate", "เฮลเกส",
+    ],
+    "Heaven_Burns_Red.md": [
+        "heaven burns red", "heaven ber", "พี่เวบ", "มาเอดะ จุน", "ไมดาจุน", "maeda jun",
     ],
     "Pokemon_PvP.md": [
         "pokemon", "โปเกมอน", "pikachu", "pokedex", "pvp",
@@ -118,10 +144,10 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
     "Arknights.md": [
         "arknights", "rhodes island", "oripathy", "originium", "doctor", "amiya", "อาร์คไนท์", "โรดส์",
         "wis'adel", "วิชอาเดล", "logos", "โลโกส", "theresa", "เทเรซ่า", "shu", "ซู่", "degenbrecher", "pepe",
-        "closure", "โคลเชอร์", "esperanta", "เอสเปรันต้า",
+        "closure", "โคลเชอร์", "esperanta", "เอสเปรันต้า", "talulah", "ทาลูลาห์",
     ],
     "Arknights_Endfield.md": [
-        "endfield", "arknights endfield", "เอนด์ฟิลด์", "talos-ii", "typhoeus", "ไทฟอน",
+        "endfield", "arknights endfield", "เอนด์ฟิลด์", "talos-ii", "typhoeus",
     ],
     "Honkai_Impact_3_Part2.md": [
         "honkai impact 3rd", "honkai impact", "hi3", "สามเค", "ฮงไก", "herrscher of time", "senadina", "เซนาดิน่า",
@@ -153,10 +179,20 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "kakuzyu", "kyoukaku", "เคียวคาคุ", "setsuaku", "เซ็ตสึอาคุ",
         "pitterus", "therizirus", "degora", "เดโกร่า", "ultraseven", "อุลตร้าเซเว่น",
         "ultrametal", "animonium", "gt trinity", "kamen rider my-th",
+        "kamen rider zeztz", "zeztz", "เซสซึ", "มาสค์ไรเดอร์ เซสซึ",
+        "นักล่าอสูรราชันผงาด", "นักล่าอสูร", "เมชียกาเละ", "mesiaga-lade", "tekka superchef",
+        "ฟุคาชิกิ", "fukashigi", "อีเกิลเฟรม", "eagle frame", "อามาตากะ", "อคังตุกะ", "อคาตุกะ",
+        "นิจูโดเม", "เอโกร์เกียร์", "egorgear", "เครื่องปลุก", "zetsu-enkaku", "เซ็ตสึเอ็นคาคุ",
+        "บาร์ซ่า", "barsa", "โทคุซัตสึ", "โทคุซัทสึ", "ทุกสึ", "heroes cartoon club", "การ์ตูนคลับ",
     ],
     "Limbus_Company.md": [
         "limbus company", "limbus", "dante", "golden bough", "mephistopheles", "sinners", "canto",
         "ลิมบัส", "แดนเต้", "vergilius", "เวอร์จิล", "เมฟิสโตเฟเลส", "e.g.o", "corrosion",
+        "schemacraft", "สกีม่าคราฟ", "ชิม่าคราฟ", "ฉูมาเทียร", "heishou", "เฮโซ", "เฮซอ", "เคโซชี่",
+        "โคโรกูโม", "โคโรคูโมะ", "โคโลโกโมะ", "kurokumo", "xichun", "ชิชุน", "ชีชุน",
+        "เรียวชู", "ริ้วฉู", "เมอร์โซต์", "meursault", "อูทิส", "outis", "โรเดียน", "rodion",
+        "ซินแคลร์", "sinclair", "หงหลู่", "hong lu", "อีซัง", "yi sang", "เกรเกอร์", "gregor",
+        "walpurgis", "the head", "the city", "project moon", "โปรเจกต์มูน", "ปูมูน", "don quixote", "ดอน กิโฆเต้", "ดอน กิโฮเต้",
     ],
     "Thailand_Game_Show_2026.md": [
         "thailand game show", "tgs", "gamescom", "gamescom asia", "งานหนังสือ", "book expo",
@@ -169,6 +205,133 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "ภาคีไร้นาม", "ผู้ฝืนลิขิตสวรรค์", "ดาบชำรุดรอยสนิม", "ไป๋ชื่อเลี่ยน", "ฉือไป๋เหลียน",
         "พญางูสังเวยวิญญาณ", "chi bai lian", "จอมกระบี่คลั่ง", "เจ้าสาวขาว",
         "สำนักทวนธารา", "หุบผาธาราโศก", "ถ้ำลับอุโมงค์", "เสี้ยนเอ๋อ",
+    ],
+    "Annihilated.md": [
+        "annihilated", "death kumiai", "flashlight games", "broken heroes",
+    ],
+    "Burning_Sword_Death_Sun.md": [
+        "burning sword", "death sun", "nomadic games", "gao tianqi", "เกา เทียนฉี", "bloodhorn twinblade",
+    ],
+    "Family_Time.md": [
+        "family time", "sgthale", "devshiosaku", "wolf mama", "อัพปี้", "กังหันน้ำ",
+    ],
+    "Fate_Grand_Order.md": [
+        "fate/grand order", "fate grand order", "fgo", "เฟทแกรนด์ออเดอร์", "chaldea", "คาลเดีย",
+        "singularity", "lostbelt", "ordeal call", "sen no rikyu", "เซ็น โนะ ริคิว", "ริคิว",
+        "castoria", "แคสทอเรีย", "artoria", "อาเธอเรีย", "lilith", "ลิลิธ",
+        "aoko aozaki", "อาโอโกะ", "mahoutsukai no yoru", "mahoyo", "มาโฮโย", "ราตรีของจอมเวท",
+    ],
+    "Fire_Emblem_Fortunes_Weave.md": [
+        "fire emblem fortune's weave", "fortune's weave", "ฟอร์จูนส์ วีฟ", "smyrnos", "bonaventure", "โบนาเวนเจอร์",
+    ],
+    "Fire_Emblem_Three_Houses.md": [
+        "fire emblem three houses", "three houses", "ไฟร์ เอมเบลม", "cindered shadows", "garreg mach", "fodlan", "byleth", "edelgard",
+    ],
+    "Godzilla_Minus_Zero.md": [
+        "godzilla minus zero", "godzilla minus one", "shin godzilla", "godzilla", "ก๊อตซิลล่า", "โกจิระ", "king ghidorah", "mechagodzilla",
+    ],
+    "Golden_Joystick_Awards_2026.md": [
+        "golden joystick", "golden joystick awards", "esoteric ebb", "007 first light",
+    ],
+    "Homura_Hime.md": [
+        "homura hime", "โฮมูระ ฮิเมะ", "เจ้าหญิงโฮมูระ", "crimson dusk",
+    ],
+    "Honkai_Impact_3.md": [
+        "honkai impact 3rd", "honkai impact 3", "สามเค", "kiana kaslana", "herrscher of finality", "elysian realm",
+    ],
+    "Japan_Event_Convention.md": [
+        "japan expo", "comic market", "comiket", "คอมิเกะ", "nippon haku", "นิปปอนฮาคุ", "good smile", "animate",
+    ],
+    "Loop_Hero.md": [
+        "loop hero", "ลูปฮีโร่", "four quarters", "vampire mansion", "blood grove", "road lantern",
+    ],
+    "MAPPA_Studio.md": [
+        "mappa", "มาปป้า", "manabu otsuka", "masao maruyama", "oshi", "gate 2",
+    ],
+    "Nikke.md": [
+        "goddess of victory nikke", "nikke", "นิกเกะ", "rapture", "แรปเจอร์", "missilis", "elysion", "tetra", "pilgrim", "shift up",
+    ],
+    "One_in_8_Billion_Life_Sim.md": [
+        "one in 8 billion", "1 in 8 billion", "จันทรกรี", "ครูสิทธิชัย",
+    ],
+    "Burn_Nor_Blaze.md": [
+        "burn nor blaze", "bernal bl", "เบิร์นนส", "เnorblสึ", "ignitus",
+    ],
+    "MindsEye.md": [
+        "mindseye", "minds eye", "มายอาย", "build a rocket boy", "leslie benzies", "cyber boi",
+    ],
+    "Petit_Planet.md": [
+        "petit planet", "pettl planet", "py planet", "เปติต์ แพลนเน็ต",
+    ],
+    "PC_Store_Together.md": [
+        "pc store together", "i don't have ram", "i have ram", "sykes games", "shop lens",
+    ],
+    "Pokemon_Pokopia.md": [
+        "pokemon pokopia", "pokémon pokopia", "pokopia", "โปโกเปีย", "โปเกเปีย", "โปโคเปีย", "bubbly basin", "dazzling decorations", "galcremie",
+    ],
+    "Pokemon_Names.md": [
+        "เซเลบี", "celebi", "เชมิน", "shaymin", "เมตามอน", "ditto", "pikachu", "พิคาชู",
+    ],
+    "Ramayana_Indian_Cinema.md": [
+        "ramayana", "รามายณะ", "bollywood", "tollywood", "adipurush", "baahubali", "aranya kanda", "ayodhya kanda",
+    ],
+    "Thai_Book_Fair_Convention.md": [
+        "book expo thailand", "national book fair", "งานสัปดาห์หนังสือ", "มหกรรมหนังสือ", "dexpress", "first page pro", "luckpim", "animag",
+    ],
+    "The_Game_Awards_2026.md": [
+        "the game awards", "game awards", "players' voice", "player voice", "popular voice", "ถล่มโหวต", "ปั๊มโหวต",
+        "resident evil requiem", "pragmata", "saros", "ace combat 8",
+    ],
+    "The_Great_Villainess_Strategy_of_Lily.md": [
+        "the great villainess", "strategy of lily", "เผด็จการยูริ", "alliance arts", "wss playground",
+    ],
+    "Trees_Hate_You.md": [
+        "trees hate you", "tykenn",
+    ],
+    "Valor_Mortis.md": [
+        "valor mortis", "แวเลอร์ มอร์ติส", "vortิ", "เ mortis", "เtis", "one more level", "crimson plague", "eternal guardsman",
+    ],
+    "Weiss_Schwarz.md": [
+        "weiss schwarz", "weiß schwarz", "weiss schwarz online", "ไวซ์ ชวาร์ซ", "ไว้ชวาส", "ไวท์ชวาร์ซ", "climax", "brainstorm", "waiting room",
+    ],
+    "miHoYo_Connected_Lore.md": [
+        "imaginary tree", "bubble universe", "มิติฟองสบู่", "พลังงานจินตภาพ", "sea of quanta", "hoyoverse", "โฮโยเวิร์ส",
+    ],
+    "references/stream/channel-and-news-knowledge.md": [
+        "คุณนินุ", "ninu", "เจมส์ กันน์", "james gunn", "dc studios", "skydance", "สกายแดนซ์",
+    ],
+    "references/stream/uwufufu-knowledge.md": [
+        "uwufufu", "ideal type world cup",
+    ],
+    "../../anibon_wiki/wiki/games/gta-6.md": [
+        "gta 6", "gta vi", "grand theft auto vi", "จีทีเอ 6", "rockstar games",
+    ],
+    "../../anibon_wiki/wiki/games/cyberpunk.md": [
+        "cyberpunk 2077", "cyberpunk edgerunners", "edgerunners", "ไซเบอร์พังก์", "night city",
+    ],
+    "../../anibon_wiki/wiki/games/monster-hunter.md": [
+        "monster hunter", "monster hunter wilds", "มอนสเตอร์ฮันเตอร์", "มอนฮัน",
+    ],
+    "../../anibon_wiki/wiki/games/roblox.md": [
+        "roblox", "โรบล็อกซ์", "robux",
+    ],
+    "../../anibon_wiki/wiki/games/uma-musume.md": [
+        "uma musume", "pretty derby", "อุมะมุสึเมะ", "สาวม้า",
+    ],
+    "../../anibon_wiki/wiki/games/reverse-1999.md": [
+        "reverse 1999", "reverse: 1999", "รีเวิร์ส 1999",
+    ],
+    "../../anibon_wiki/wiki/games/chaotic-plartima.md": [
+        "chaotic plartima", "เคออติก พาร์ทิม่า", "trickcal", "ทริคคอล",
+    ],
+    "../../anibon_wiki/wiki/games/resonance-solstice.md": [
+        "resonance solstice", "เรโซแนนซ์ โซลสติซ",
+    ],
+    "../../anibon_wiki/wiki/games/the-sims.md": [
+        "the sims", "เดอะซิมส์",
+    ],
+    "../../anibon_wiki/wiki/games/re9-marathon-mewgenics.md": [
+        "resident evil requiem", "re9", "mewgenics",
     ],
 }
 
@@ -195,7 +358,8 @@ AMBIGUOUS_SINGLE_TOKENS: set[str] = {
     "blue", "thai", "japan", "dark", "super", "grand", "star", "night", "zero",
     "shadow", "shadows", "impact", "zone", "order", "return", "hunter", "wilds",
     "fair", "convention", "book", "stream", "online", "project", "chronicle",
-    "soul", "โซล", "villager", "ชาวบ้าน",
+    "soul", "โซล", "villager", "ชาวบ้าน", "เวฟ", "เฮซ", "ไทฟอน", "heaven", "phantom",
+    "family", "burning", "trees", "loop", "valor", "golden", "fire", "honkai",
 }
 
 GENERIC_GAMING_STANDING_WORDS: set[str] = {

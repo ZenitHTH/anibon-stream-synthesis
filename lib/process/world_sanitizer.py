@@ -13,6 +13,9 @@ import re
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple, Any
 
+from chunk.chunk_io import chunk_sort_key
+from common.time import parse_ts
+
 KNOWN_POKEMON_MAP = {
     "การ์โชมป์": "การ์โชมป์ (Garchomp)",
     "เป็ดต้นหอม": "คาโมเนกิ (เป็ดต้นหอม) (Farfetch'd)",
@@ -33,8 +36,12 @@ FAREWELL_PATTERNS = [
     r"ขอบคุณทุกคน",
     r"ขอบคุณผู้ชม",
     r"ราตรีสวัสดิ์",
+    r"ฝันดี",
     r"เจอกันใหม่ไลฟ์หน้า",
     r"เจอกันใหม่",
+    r"เจอกันครับ",
+    r"เจอกันนะ",
+    r"see you",
     r"บ๊ายบาย",
     r"ปิดสตรีม",
 ]
@@ -144,6 +151,58 @@ def ensure_outro_timestamp(timestamps_text: str, last_chunk_text: str) -> str:
     return f"{timestamps_text.rstrip()}\n{outro_line}"
 
 
+def _load_last_chunk_text(workspace: Path) -> str:
+    """Read text of the numerically last chunk file in workspace/chunks."""
+    chunks_dir = Path(workspace) / "chunks"
+    if not chunks_dir.is_dir():
+        return ""
+    chunk_files = sorted(chunks_dir.glob("chunk_*.txt"), key=chunk_sort_key)
+    return chunk_files[-1].read_text(encoding="utf-8", errors="ignore") if chunk_files else ""
+
+
+def _downgrade_premature_ending_line(line: str) -> str:
+    """Rewrite a mid-stream premature [Ending] tag to [Donation] or [Talk]."""
+    is_donation = any(k in line for k in ("โดเนท", "donate", "ซุปแชท", "ขอบคุณ"))
+    return line.replace("[Ending]", "[Donation]" if is_donation else "[Talk]", 1)
+
+
+def sanitize_ending_timestamps(lines: List[str], min_remaining_sec: int = 300) -> List[str]:
+    """Downgrade mid-stream premature [Ending] tags and drop trailing chatter after final [Ending]."""
+    if not lines:
+        return lines
+    parsed = [(i, parse_ts(l.strip()[:8])) for i, l in enumerate(lines) if _TS_LINE_RE.match(l.strip())]
+    if not parsed:
+        return lines
+    last_sec = max((s for _, s in parsed if s is not None), default=-1)
+    if last_sec < 0:
+        return lines
+
+    cleaned = list(lines)
+    for idx, sec in parsed[:-1]:
+        if "[Ending]" in cleaned[idx] and sec is not None and (last_sec - sec) > min_remaining_sec:
+            cleaned[idx] = _downgrade_premature_ending_line(cleaned[idx])
+
+    ending_indices = [idx for idx, _ in parsed if "[Ending]" in cleaned[idx]]
+    if not ending_indices:
+        return cleaned
+    final_end_idx = ending_indices[-1]
+    drop_indices = {
+        idx for idx, _ in parsed
+        if idx > final_end_idx and "[Ending]" not in cleaned[idx]
+    }
+    return [line for i, line in enumerate(cleaned) if i not in drop_indices]
+
+
+def ensure_workspace_outro(lines: List[str], workspace: Path) -> List[str]:
+    """Ensure raw timestamp lines sanitize premature endings and include closing [Ending]."""
+    sanitized = sanitize_ending_timestamps(lines)
+    last_chunk = _load_last_chunk_text(workspace)
+    if not sanitized or not last_chunk:
+        return sanitized
+    updated = ensure_outro_timestamp("\n".join(sanitized), last_chunk)
+    return sanitize_ending_timestamps([line for line in updated.splitlines() if line.strip()])
+
+
 def audit_and_sanitize_final_markdown(
     md_content: str,
     workspace: Path,
@@ -156,15 +215,13 @@ def audit_and_sanitize_final_markdown(
     cleaned = sanitize_pokemon_names(md_content)
     cleaned = clean_token_stutters(cleaned)
     cleaned = diversify_repetitive_stamps(cleaned)
+    cleaned = "\n".join(sanitize_ending_timestamps(cleaned.splitlines()))
+    if md_content.endswith("\n") and not cleaned.endswith("\n"):
+        cleaned += "\n"
 
-    # Check last chunk for outro
-    workspace = Path(workspace)
-    chunks_dir = workspace / "chunks"
-    if chunks_dir.is_dir():
-        chunk_files = sorted(chunks_dir.glob("chunk_*.txt"))
-        if chunk_files:
-            last_chunk = chunk_files[-1].read_text(encoding="utf-8", errors="ignore")
-            cleaned = ensure_outro_timestamp(cleaned, last_chunk)
+    last_chunk = _load_last_chunk_text(Path(workspace))
+    if last_chunk:
+        cleaned = ensure_outro_timestamp(cleaned, last_chunk)
 
     stats = {
         "macro_anchor": macro_anchor,

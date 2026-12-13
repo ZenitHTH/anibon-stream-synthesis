@@ -30,6 +30,7 @@ from process.multimodal_situations import (
     compute_regional_rgb_delta,
     select_spaced_seconds,
 )
+from video.storyboard import calculate_tile_bbox
 
 try:
     from PIL import Image
@@ -210,7 +211,7 @@ def _get_tile_downsampled_bytes(tile_path: Path) -> Optional[bytes]:
 
 
 def compute_tile_visual_delta(tile_a: Path, tile_b: Path) -> float:
-    """Compute regional + global normalized difference [0.0..1.0] between two 320x180 tiles.
+    """Compute regional + global normalized difference [0.0..1.0] between two tiles.
 
     Returns 1.0 if either tile cannot be read (treating unreadable/missing as distinct).
     """
@@ -277,6 +278,25 @@ def select_target_seconds(
     return selected_secs[:max_frames]
 
 
+def _crop_tile_from_slide(slide_file: Path, out_tile: Path, col: int, row: int) -> None:
+    """Crop one grid cell dynamically using the 3x3 slide sheet's own dimensions."""
+    if Image is not None:
+        with Image.open(slide_file) as im:
+            bbox = calculate_tile_bbox(row * 3 + col, 3, 3, im.width, im.height)
+            im.crop(bbox).save(out_tile, quality=95)
+        return
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-i", str(slide_file),
+            "-vf", f"crop=iw/3:ih/3:{col}*iw/3:{row}*ih/3",
+            "-frames:v", "1", "-q:v", "2", str(out_tile),
+        ],
+        capture_output=True,
+        check=True,
+        timeout=15,
+    )
+
+
 def sample_chunk_keyframes(
     start_sec: int,
     end_sec: int,
@@ -293,7 +313,7 @@ def sample_chunk_keyframes(
     text_tokens: Optional[int] = None,
     eval_batch_size: int = EVAL_BATCH_SIZE,
 ) -> List[Tuple[str, Path, str]]:
-    """Sample keyframes across chunk bounds and crop 320x180 tiles.
+    """Sample keyframes across chunk bounds and crop individual grid tiles.
 
     If scene_dedup is True, adaptively detects visual scene transitions, drops duplicate
     static screens down to 1-2 frames, pins strong deictic cues, and scales up to the
@@ -327,21 +347,7 @@ def sample_chunk_keyframes(
         row, col = tile_idx // 3, tile_idx % 3
 
         try:
-            if Image is not None:
-                im = Image.open(slide_file)
-                tile = im.crop((col * 320, row * 180, (col + 1) * 320, (row + 1) * 180))
-                tile.save(out_tile, quality=95)
-            else:
-                subprocess.run(
-                    [
-                        "ffmpeg", "-y", "-i", str(slide_file),
-                        "-vf", f"crop=320:180:{col * 320}:{row * 180}",
-                        "-frames:v", "1", "-q:v", "2", str(out_tile),
-                    ],
-                    capture_output=True,
-                    check=True,
-                    timeout=15,
-                )
+            _crop_tile_from_slide(slide_file, out_tile, col, row)
             return out_tile
         except Exception as e:
             log_warn("multimodal", f"tile crop error at {sec}s: {e}")
@@ -453,12 +459,16 @@ def _post_multimodal(url: str, payload: dict, headers: dict, timeout: int) -> st
     """Send multimodal JSON payload, log think telemetry, and return clean text."""
     import time
     from common.lm_think_log import record_lm_response
+    from common.lmstudio import extract_prompt_meta
 
     t0 = time.monotonic()
     req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-    res = record_lm_response(data, "multimodal", str(payload.get("model") or ""), time.monotonic() - t0)
+    res = record_lm_response(
+        data, "multimodal", str(payload.get("model") or ""), time.monotonic() - t0,
+        prompt_meta=extract_prompt_meta(payload),
+    )
     return res.clean_content or res.think_text or ""
 
 

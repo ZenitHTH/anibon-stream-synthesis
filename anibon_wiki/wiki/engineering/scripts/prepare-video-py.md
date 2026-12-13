@@ -1,7 +1,7 @@
 ---
 title: "prepare_video.py & lib/chunk/ (scripts/prepare_video.py)"
 category: "engineering-script"
-updated: "2026-11-21"
+updated: "2026-12-05"
 script_path: "scripts/prepare_video.py"
 tags: ["python", "script", "preparation", "chunking", "transcript", "livechat", "pause"]
 sources: []
@@ -57,3 +57,6 @@ Initializes a stream workspace (`~/youtube_<video_id>_workspace` by default) dur
 - **No Mixed Chunk Formats**: `discover_chunks()` ([state.py:129-140](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/chunk/state.py#L129-L140)) strictly selects either `.txt` or `.json` and raises `FileNotFoundError` if `chunks/` is missing or empty.
 - **PID Ownership Guard**: `remove_worker_pid()` ([pause.py:71-75](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/chunk/pause.py#L71-L75)) only unlinks `timestamper.pid` if the stored PID matches the caller's PID.
 - **Streamer Identity Invariant**: `scrub_speaker_identity()` deterministically enforces `ปู่โบ๊ต` on every chunk item loaded via `load_chunk_file()`.
+
+## Modification & Bug-Fix History
+- **`2026-12-04` (`dev`)**: Fixed YouTube download throttling in [lib/download/ytdlp.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/download/ytdlp.py#L76-L88) by passing `--extractor-args youtube:player_client=android` in `_download_video_720p()` and `download_video()` (preventing 1h+ stalls on 720p storyboard source fetches; 1.2 GiB completes in ~2m30s).

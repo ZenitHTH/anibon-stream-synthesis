@@ -1,5 +1,7 @@
 # Loop Hero — Knowledge Base
 
+> **Visual Signature:** **Art:** Dark retro CRT pixel art, somber black-crimson palette, top-down square loop map | **HUD:** Bottom terrain-card hand, right equipment grid, top-left Day/Boss bars | **Trap:** Vampire Survivors or Darkest Dungeon — auto-walking hero on player-placed path tiles.
+
 ## 🔥 สถานะเกมและข้อมูลสรุป (Game Snapshot)
 - **Title**: *Loop Hero* — Tactical roguelike deck-building & auto-battler RPG developed by **Four Quarters** and published by **Devolver Digital** (PC, Nintendo Switch).
 - **Core Loop**: Hero auto-walks and fights along a looping path; player places terrain, roadside, and environment cards (`Meadow`, `Rock`/`Mountain`, `Forest`/`Thicket`, `River`, `Village`, `Cemetery`, `Vampire Mansion`, `Spider Cocoon`, `Battlefield`, `Goblin Camp`, `Treasury`, `Oblivion`, `Beacon`) to shape loot, resources, and stats, then fights Chapter Bosses before retreating to build Camp upgrades.

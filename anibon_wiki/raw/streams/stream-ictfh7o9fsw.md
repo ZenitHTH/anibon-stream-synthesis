@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: ictfh7o9fSw
 - Title: ปู่โบ๊ต กับ ความฟินในซีซั่น 4 ของ Chaos Zero Nightmare | ANIBON
 - Upload Date: 2026-07-29
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_ictfh7o9fSw.md`
 - YouTube: `https://www.youtube.com/watch?v=ictfh7o9fSw`
 

@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: 2ydpC5g-dPY
 - Title: ไปเรื่อย ไม่มีแผน Ver. ครบรอบ 1 ปี ของ Chaos Zero Nightmare | ANIBON
 - Upload Date: 2026-10-10
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_2ydpC5g-dPY.md`
 - YouTube: `https://www.youtube.com/watch?v=2ydpC5g-dPY`
 

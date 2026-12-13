@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: BEWJ0zH-kTY
 - Title: VLOG - โบ๊ตและผองเพื่อน ใน งานหนังสือ , งาน TGS 2026 และอีก 2 งาน ที่จัดขึ้นที่เดียวกัน 🥵 พร้อมกัน 😱 | ANIBON
 - Upload Date: 2026-10-31
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_BEWJ0zH-kTY.md`
 - YouTube: `https://www.youtube.com/watch?v=BEWJ0zH-kTY`
 

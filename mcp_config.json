@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pipeline": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/mcp_app/server.mjs"]
+    }
+  }
+}

@@ -2,6 +2,8 @@
 
 คู่มืออ้างอิงข้อมูลตัวละคร ระบบการต่อสู้ ประวัติฤดูกาล และแสลงคอมมูนิตี้ไทยของเกม **Chaos Zero Nightmare (CZN)** พัฒนาโดย Super Creative (Smilegate) อัปเดตล่าสุด ณ วันที่ 11 พ.ย. 2026 (Season 5 Phase 2 LIVE วันนี้) สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
+> **Visual Signature:** **Art:** Dark cosmic-horror anime 2D side-view sprites, violet/crimson mist & glossy card slashes | **HUD:** Bottom shared card hand, AP orbs, 3-agent HP/Stress bars & enemy Action Counters | **Trap:** Not Limbus Company (sepia noir/coin clashes) or Reverse: 1999 (retro oil-paint).
+
 ---
 
 ## 🗓️ ประวัติฤดูกาลและแพตช์ (Seasonal Chronology & Patch History)

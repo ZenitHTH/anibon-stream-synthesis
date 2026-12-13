@@ -38,7 +38,6 @@ class TestChunkSongScanner(unittest.TestCase):
             with patch("process.music.chunk_scanner._slice_wav_range", return_value=True), \
                  patch("process.music.chunk_scanner.recognize_shazam_slice", new=AsyncMock(return_value=TrackMetadata("Bury the Light", "Casey Edwards"))), \
                  patch("process.music.chunk_scanner.separate_via_audiocpp_api", return_value=(vocals, work_dir / "inst.wav")) as mock_sep, \
-                 patch("process.music.chunk_scanner.convert_audio_to_16k_mono"), \
                  patch("process.music.chunk_scanner.find_whisper_cli", return_value="/usr/bin/whisper-cli"), \
                  patch("process.music.chunk_scanner.find_whisper_model", return_value="/models/ggml.bin"), \
                  patch("process.music.chunk_scanner.run_whisper_slice", return_value=("อันนี้เพลงโปรดเลย", segs)):
@@ -97,7 +96,6 @@ class TestChunkSongScanner(unittest.TestCase):
                  patch("process.music.chunk_scanner.separate_via_audiocpp_api", return_value=(vocals, work_dir / "inst.wav")), \
                  patch("process.music.chunk_scanner.find_whisper_cli", return_value="/bin/w"), \
                  patch("process.music.chunk_scanner.find_whisper_model", return_value="/m.bin"), \
-                 patch("process.music.chunk_scanner.convert_audio_to_16k_mono"), \
                  patch("process.music.chunk_scanner.run_whisper_slice", side_effect=RuntimeError("whisper crash")):
                 res_err = scan_and_recover_chunk_song(req, SongScanConfig())
             self.assertIsNotNone(res_err)

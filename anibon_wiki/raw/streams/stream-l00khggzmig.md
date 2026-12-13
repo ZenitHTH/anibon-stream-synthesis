@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: l00khgGzmIg
 - Title: ช่วยด้วย ปู่โบ๊ต เลิกเล่น Minecraft ไม่ได้ แต่ว่า ... | ANIBON
 - Upload Date: 2026-10-28
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_l00khgGzmIg.md`
 - YouTube: `https://www.youtube.com/watch?v=l00khgGzmIg`
 

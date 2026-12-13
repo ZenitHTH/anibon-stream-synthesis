@@ -1,13 +1,15 @@
 ---
 title: "Roblox"
 category: "game"
-updated: "2026-11-24"
+updated: "2026-12-01"
 tags: ["game", "roblox", "ugc", "roleplay", "copyright", "politics"]
-sources: ["[[stream-vwu3sjkfx6g]]", "[[stream-_qk87e-2rbo]]", "[[stream-ymfjdsqwk6i]]", "[[stream-b6dg3jk6yjg]]", "[[stream-eqck2ptuht0]]", "[[stream-7tpofoiphog]]"]
+sources: ["[[stream-vwu3sjkfx6g]]", "[[stream-_qk87e-2rbo]]", "[[stream-ymfjdsqwk6i]]", "[[stream-b6dg3jk6yjg]]", "[[stream-eqck2ptuht0]]", "[[stream-7tpofoiphog]]", "[[stream-asm-lj9ydl8]]"]
 status: "active"
 ---
 
 # Roblox
+
+> **Visual Signature:** **Art:** Blocky plastic-brick / R6–R15 modular avatars on user-generated 3D maps (Thai Parliament RP, trains, obbies, horror rooms) | **HUD:** Top-left translucent Roblox menu/chat/leaderboard icons, top-right player list, bottom hotbar or mobile touch thumbstick | **Trap:** Not *Minecraft* 16x16 textured voxel survival blocks (hearts/hunger/XP bar) or *The Sims* isometric dollhouse.
 
 - **Developer / Publisher**: Roblox Corporation
 - **Related Topics**: [[gacha-business-and-endgame-philosophy]], [[thai-politics-and-economy]], [[tokusatsu-watch-party]], [[live-mai-lap-documentary]], [[vlogs-hardware-and-personal-life]]
@@ -63,3 +65,4 @@ status: "active"
 - **`2026-11-17` [[stream-b6dg3jk6yjg]]** (`01:48:01`–`01:52:30`, `07:58:34`): ดราม่า Roblox เข้าชิงรางวัล TGA, ความปลอดภัยเด็ก, ปัญหาแมพละเมิดลิขสิทธิ์, และแมพเซียนพระ.
 - **`2026-11-20` [[stream-cqll7dq35bw]]** (`00:11:03` ใน [all_timestamps.txt](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/all_timestamps.txt#L7)): ชวนผู้ชมไปลอยกระทงใน Roblox แทนการลอยจริง.
 - **`2026-11-23` [[stream-7tpofoiphog]]** (`02:23:32`): ฮือฮาคอนเสิร์ต *Ado* คอลแลบในแมพ *Sol's RNG* บน Roblox.
+- **`2026-11-30` [[stream-asm-lj9ydl8]]** (`02:05:12`): ชำแหละต้นเหตุยุคหลุมดำใหม่ในอุตสาหกรรมเกมและสื่อ โดยชี้เป้าไปที่ Roblox.

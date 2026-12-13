@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: Y3b5I2UQbqg
 - Title: นั่งดูอัพเดท 3 ปี เกม NIKKE กับ 6.5 ปี เกม Arknights CN + เมาท์มอย การตลาด GOON 🥵 ของเกมกาชาปัจจุบัน | ANIBON
 - Upload Date: 2025-10-25
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_Y3b5I2UQbqg.md`
 - YouTube: `https://www.youtube.com/watch?v=Y3b5I2UQbqg`
 

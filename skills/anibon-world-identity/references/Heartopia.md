@@ -1,5 +1,7 @@
 # 🏠 Heartopia (ฮาร์โทเปีย / 心动小镇) - Deep Knowledge Base
 
+> **Visual Signature:** **Art:** Cozy pastel 3D chibi-anime life-sim town with soft lighting and rounded cottages | **HUD:** Minimal mobile/PC casual overlay with top-left map/profile and bottom-right tool/hobby buttons | **Trap:** Animal Crossing or The Sims — distinct tall chibi proportions, Birdland town, and mobile-style action wheel.
+
 คู่มืออ้างอิงข้อมูลเกม **Heartopia** เกมชีวิตจำลองแนวโคซี่ (Cozy Life Simulation) พัฒนาโดย XD Entertainment สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
 ---

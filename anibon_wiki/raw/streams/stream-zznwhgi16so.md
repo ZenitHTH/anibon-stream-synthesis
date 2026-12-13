@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: zZNwhGi16so
 - Title: ปู่โบ๊ต เริ่ม GIT GUD ในเกม Zelda: Breath of the Wild | ANIBON
 - Upload Date: 2026-09-10
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_zZNwhGi16so.md`
 - YouTube: `https://www.youtube.com/watch?v=zZNwhGi16so`
 

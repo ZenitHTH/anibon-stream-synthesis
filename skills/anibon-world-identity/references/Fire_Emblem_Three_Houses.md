@@ -1,14 +1,16 @@
 # Fire Emblem: Three Houses (ไฟร์ เอมเบลม: ทรี เฮาส์) — Knowledge Base
 
-## 🔥 ภาพรวมและคำศัพท์สำคัญ (Core Summary & Phonetic Mapping)
-- **Title**: **Fire Emblem: Three Houses** (`風花雪月`, Switch, Tactical RPG, 2019; DLC: **Cindered Shadows / Ashen Wolves**) — จักรวาลเดียวกับ **Fire Emblem: Fortune's Weave** (Switch 2, 2026)
-- **ตัวเอก & ศาสนจักร**: **Byleth (เบเลธ)** (อาจารย์/Crest of Flames), **Sothis (โซธิส)** (Divine Pulse), **Jeralt (เจราลท์)**, **Rhea (เรอา)**, **Seteth (เซเทธ)**, **Flayn (เฟลน)**
-- **3 บ้านหลัก ณ Garreg Mach (อารามการ์เร็ก มัค) + บ้านที่ 4**:
-  - **Golden Deer (กวางทอง / บ้านเหลือง)**: **Claude**, Hilda, Lorenz, Lysithea, Marianne, Ignatz, Raphael, Leonie
-  - **Black Eagles (อินทรีดำ / บ้านแดง)**: **Edelgard**, Hubert, Dorothea, Ferdinand, Bernadetta, Caspar, Petra, Linhardt
-  - **Blue Lions (สิงโตน้ำเงิน / บ้านฟ้า)**: **Dimitri**, Dedue, Felix, Mercedes, Annette, Sylvain, **Ashe**, Ingrid
+> **Visual Signature:** **Art:** Switch 3D cel-shaded Garreg Mach academy & tactical grids + 2D portraits | **HUD:** Blue/red range tiles, Battle Forecast box & Divine Pulse rewind | **Trap:** Not Fortune's Weave (Switch 2 Dagda arena & 4 Flame Lords).
+
+## 🔥 ภาพรวม (Summary & ASR Traps)
+- **Title**: **Fire Emblem: Three Houses** (`風花雪月`, Switch TRPG 2019; DLC: **Cindered Shadows / Ashen Wolves**) — จักรวาลเดียวกับ **Fortune's Weave** (Switch 2, 2026)
+- **ตัวเอก & ศาสนจักร**: **Byleth (เบเลธ)** (Crest of Flames), **Sothis (โซธิส)** (Divine Pulse), **Jeralt**, **Rhea**, **Seteth**, **Flayn**
+- **3 บ้าน Garreg Mach + บ้านที่ 4**:
+  - **Golden Deer (กวางทอง/เหลือง)**: **Claude**, Hilda, Lorenz, Lysithea, Marianne, Ignatz, Raphael, Leonie
+  - **Black Eagles (อินทรีดำ/แดง)**: **Edelgard**, Hubert, Dorothea, Ferdinand, Bernadetta, Caspar, Petra, Linhardt
+  - **Blue Lions (สิงโตน้ำเงิน/ฟ้า)**: **Dimitri**, Dedue, Felix, Mercedes, Annette, Sylvain, **Ashe**, Ingrid
   - **Ashen Wolves (Abyss DLC)**: **Yuri**, Balthus, Constance, Hapi
-- **S-Support เพศเดียวกัน**: Fem!Byleth = **Edelgard, Dorothea, Mercedes, Rhea, Sothis** (กวางทองไม่มี Yuri); Male!Byleth = **Linhardt, Jeritza, Yuri**
+- **Same-Sex S-Support**: Fem!Byleth = **Edelgard, Dorothea, Mercedes, Rhea, Sothis** (กวางทองไม่มี Yuri); Male!Byleth = **Linhardt, Jeritza, Yuri**
 - **ASR Traps**: `Tree House / Frame blame / ไฟเบม` → **Fire Emblem: Three Houses**; `Fortune VIP / Fortune Weep` → **Fortune's Weave**; `ซึดเร / ไอเดกการ / ไอเดลการ์ด` → **Edelgard**; `อาเชนะ / Arcaneะ` → **Ashe**; `DV3` → **Dedue**; `ซิเทีย` → **Lysithea**; `โฟตัน / โฟรันเนส` → **Fódlan**; `การักมัค` → **Garreg Mach**; `Mading / แม่นนิ่ง` → **Maddening**; `Unite of Smash` → **Combat Art: Smash**; `manual เจริซ่า` → **Manuela / Jeritza**; `Audichamber` → **Audience Chamber**
 
 ---

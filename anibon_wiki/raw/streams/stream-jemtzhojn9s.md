@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: JEmTZhojn9s
 - Title: 11 ปีแล้ว ... เมื่อไหร่ Fate Grand Order จะจบครับพรี่ ?
 - Upload Date: 2026-08-02
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_JEmTZhojn9s.md`
 - YouTube: `https://www.youtube.com/watch?v=JEmTZhojn9s`
 

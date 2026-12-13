@@ -1,9 +1,9 @@
 ---
 title: "เฟาสต์ (Faust)"
 category: "entity"
-updated: "2026-11-21"
+updated: "2026-11-27"
 tags: ["entity", "character", "project-moon", "limbus-company", "sinner"]
-sources: ["[[stream-uc2g_ceenca]]", "[[stream-k090wcizhje]]", "[[stream-hcygeyr2imk]]", "[[stream-uhmlc-sxvvg]]", "[[stream-urppsve-cd0]]", "[[stream-cqll7dq35bw]]"]
+sources: ["[[stream-uc2g_ceenca]]", "[[stream-ptxppncbru0]]", "[[stream-k090wcizhje]]", "[[stream-hcygeyr2imk]]", "[[stream-uhmlc-sxvvg]]", "[[stream-urppsve-cd0]]", "[[stream-cqll7dq35bw]]", "[[stream-alk-cfk3sbw]]"]
 status: "active"
 ---
 
@@ -19,8 +19,10 @@ status: "active"
 
 ## Chronological Appearances (`ปู่โบ๊ต`)
 - **2025-11-14 — [[stream-uc2g_ceenca]] (`01:54:15`)**: แซวประธาน [[project-moon]] ใช้โมเดล VTuber เฟาสต์ในการไลฟ์ฉลองครบรอบ 9 ปีว่าน่ารักมาก.
+- **2026-06-25 — [[stream-ptxppncbru0]] (`00:49:15`, `00:55:23`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_ptXPPnCBRu0_workspace/anibon_timestamps.md)): สนทนากับ Dante บนรถบัส Mephistopheles หลังจบ *Twining Threads* เผยว่าความทรงจำเรื่องโซระ/เรนจากบ้านแมงมุมเหลืออยู่เพียงในตัว Dante และถกปริศนาความทรงจำของเฟาสต์ก่อนประสานงานทีม LCD.
 - **2026-09-17 — [[stream-k090wcizhje]] (`00:47:33`, `01:23:24`, `02:01:17`–`02:31:21`, `04:48:12`, `05:27:21`)**: เล่นเนื้อเรื่อง *The Gaze Bearing* วันที่ 1 ช่วงโรเดียนคาดคั้นเฟาสต์ เฟาสต์เป็นทนายให้เมอร์โซต์ก่อนกลับลำขอโทษสูงสุดและเฉลยแผนประหารเพื่อส่งตัวต่อ เผยข้อตกลงร่วมกับเนลลี่/เฮอร์มานน์ และอธิบายสาเหตุที่ Sinners ถูกเนิฟใน Grand Magasin.
 - **2026-09-22 — [[stream-hcygeyr2imk]] (`05:29:46`)**: ถกเถียงขำขันเรื่องขนาดหน้าอกตัวละครสาวใน [[limbus-company]] ระหว่างโรดียาและเฟาสต์.
 - **2026-09-24 — [[stream-uhmlc-sxvvg]] (`05:09:16`)**: ช่วงท้ายของ *The Gaze Bearing* วันที่ 4 เฟาสต์ยอมรับการตัดสินใจของดันเต้เพื่อมุ่งสร้างฉากจบใหม่.
 - **2026-11-12 — [[stream-urppsve-cd0]] (`01:21:03`, `01:28:05`, `01:34:52`)**: แปลเนื้อเรื่อง *The 10th Walpurgis Night* วิเคราะห์ภารกิจของเฟาสต์ในการทำลายระบบของ Wing ทฤษฎีการคำนวณเวลาเกิด Walpurgis Night และข้อจำกัดของเครือข่าย Gesellschaft หลัง Canto ของเรียวชูและ Floor of History.
 - **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`03:19:24`–`03:21:15`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L43)): คาดการณ์บทบาทและ Identity ใหม่ของเฟาสต์ เมอร์โซต์ และอูทิส ในการจัดทีมห้างของ [[limbus-company]].
+- **2026-11-26 — [[stream-alk-cfk3sbw]] (`01:35:06`, `02:00:05`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_ALK-CfK3Sbw_workspace/anibon_timestamps.md)): ในโหมด *Schemacraft Beta* อัปเกรดเฟาสต์ขึ้นระดับ 4 (**Uptie 4**) ฝ่าด่านยากสำเร็จ (`01:35:06`) และเลือกใช้ E.G.O **Hollow** เน้นโจมตีหมู่เคลียร์มอนสเตอร์ก่อนชนบอส Schema 5 (`02:00:05`).

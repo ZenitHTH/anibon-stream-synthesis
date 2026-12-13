@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: uEq_VPKzK4c
 - Title: ได้เวลาเปิดฉาก 🅾️ ปฐมบทใหม่บักศูนย์ 🅾️ + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 18 สิงหาคม 2026 | ANIBON
 - Upload Date: 2026-08-18
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_uEq_VPKzK4c.md`
 - YouTube: `https://www.youtube.com/watch?v=uEq_VPKzK4c`
 

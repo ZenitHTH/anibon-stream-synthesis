@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: W0bmqWlx4z4
 - Title: ไปเรื่อย เปื่อยวันแม่ Ver. ฤดูร้อน FGO , เมืองน้ำแข็ง Genshin , หนังไทย 500 ล้าน , ข่าวยูทูปเบอร์ 67 | ANIBON
 - Upload Date: 2026-08-12
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/youtube_W0bmqWlx4z4_workspace_Backup/output.md`
 - YouTube: `https://www.youtube.com/watch?v=W0bmqWlx4z4`
 

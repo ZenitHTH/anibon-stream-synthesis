@@ -1,11 +1,13 @@
 # 🍗 Arknights: Endfield (เอนด์ฟิลด์) - Deep Knowledge Base
 
-คู่มืออ้างอิงข้อมูลเชิงลึกเวอร์ชันแพตช์ ตัวละคร ระบบการต่อสู้ และแสลงคอมมูนิตี้ไทยของเกม **Arknights: Endfield** สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
+คู่มือข้อมูลเชิงลึก **Arknights: Endfield** สำหรับทำไทม์สแตมป์ช่อง Anibon Official
 
-## 🔥 สถานะแพตช์ล่าสุด (Current Live Patch: 22 พ.ย. 2026)
-- **Current Live (`1.6` Phase 2 — 5–25 พ.ย. 2026):** **"Sanctuary of Ink"** (เปิดบน Steam 15 ต.ค. 2026) — **Si (ซี)** 6★ Cryo Supporter (*Jade Vessel*) & **Argent Flow (อาเจนต์โฟลว์)** 6★ Electric Guard (*Lunar Calling*, ขี่ Nuli), เนื้อเรื่อง Ch.2 Process VIII *Paint with Fresh Ink* (Si's Painting / Yuanyuan Manor), โหมด **Contingency Contract: Indigo**, ระบบ Auto-Farmer & Gear Plan
-- **Next Patch (`1.7` — เปิด 25 พ.ย. 2026):** **"Meeting You in the World o'Shrooms"** (ไลฟ์ 21 พ.ย. 2026) — **Kay (เคย์)** 6★ Limited Nature Vanguard (หอก *Sweet Deal*, ปาอาวุธ+โยน *Picnic Snacks* ฮีล/เติม SP), แจกฟรี **Mimino (มิมิโน่)** 5★ Physical Supporter (*Star of Tomorrow*), รีรัน **Gilberta** (P1) & **Rossi** (P2), แมพใหม่ **Old Dam / Wuling Dam** (เมืองเห็ดหลอน), โหมด *Exclusion Zone Rebuilding*, มินิเกมการ์ด *Witch's Darkjack* & *Band Uprising*, QoL พรีเซ็ตทีมสูงสุด **15 ทีม**
-- **Teased (`2.0` — ต้นปี 2027 / ครบรอบ 1 ปี):** **Gypsosia (Cretaceous Frontiers)** 4 แมพใหม่ + ขึ้นยาน **Rhodes Island**, ทีเซอร์ 10 ตัวละคร นำโดย **Warfarin (หมอวอฟาริน)** ผู้นำ Rhodes Island และ **M3 (Mon3tr)** ร่างใหม่
+> **Visual Signature:** **Art:** Tactical 3D industrial sci-fi anime (Talos-II) with factory conveyor grids & slate tones | **HUD:** 4-operator AI squad on field, bottom-right skill slots + shared SP gauge, top-left radar | **Trap:** Not 2D Arknights TD or WuWa (solo swap action).
+
+## 🔥 สถานะแพตช์ล่าสุด (22 พ.ย. 2026)
+- **Live (`1.6` P2, 5–25 พ.ย. 2026):** **"Sanctuary of Ink"** (Steam 15 ต.ค. 2026) — **Si (ซี)** 6★ Cryo Supporter (*Jade Vessel*) & **Argent Flow (อาเจนต์โฟลว์)** 6★ Electric Guard (*Lunar Calling*, ขี่ Nuli), Ch.2 Process VIII *Paint with Fresh Ink* (Si's Painting / Yuanyuan Manor), **Contingency Contract: Indigo**, Auto-Farmer & Gear Plan
+- **Next (`1.7`, 25 พ.ย. 2026):** **"Meeting You in the World o'Shrooms"** (ไลฟ์ 21 พ.ย. 2026) — **Kay (เคย์)** 6★ Limited Nature Vanguard (*Sweet Deal*, ปาอาวุธ+โยน *Picnic Snacks* ฮีล/SP), ฟรี **Mimino (มิมิโน่)** 5★ Physical Supporter (*Star of Tomorrow*), รีรัน **Gilberta** (P1) & **Rossi** (P2), **Old Dam / Wuling Dam** (เมืองเห็ดหลอน), *Exclusion Zone Rebuilding*, การ์ด *Witch's Darkjack* & *Band Uprising*, พรีเซ็ต 15 ทีม
+- **Teased (`2.0`, ต้นปี 2027 / 1 ปี):** **Gypsosia (Cretaceous Frontiers)** 4 แมพ + ยาน **Rhodes Island**, ทีเซอร์ 10 ตัว นำโดย **Warfarin (หมอวอฟาริน)** & **M3 (Mon3tr)** ร่างใหม่
 - **คำพ้องเสียง ASR:** `เคย์`->**Kay**; `มิมิโน่`->**Mimino**; `วอฟาริน/หมอวอฟาริน`->**Warfarin**; `เอ็มทรี`->**M3 (Mon3tr)**; `อาเจนต์โฟลว์/นูลิ`->**Argent Flow/Nuli**; `ซันเดอร์`->**Sunderization**; `เมืองเห็ด/เขื่อนเก่า`->**World o'Shrooms/Old Dam**; `ยิปโซเซีย`->**Gypsosia**
 
 ---
@@ -102,3 +104,11 @@
 *   **หมอวอฟาริน / แวมไพร์ป้า:** **Warfarin** ผู้นำ Rhodes Island บน Talos-II ที่เผยโฉมในทีเซอร์ **2.0**
 *   **เอ็มทรี (M3):** **Mon3tr** ร่างรีดีไซน์ใหม่ที่เผยโฉมในทีเซอร์ **2.0**
 *   **สัญญาความเสี่ยง / CC อินดิโก้:** โหมด **Contingency Contract: Indigo Experimental Operation**
+
+---
+
+## 🧩 เควสต์ บอส และคำพ้องเสียง ASR เพิ่มเติม (1.7+)
+*   **บอส & เอนด์เกม:** **Nefarious Revealed: Triaggelos III** (*Umbral Monument*), **Silent Horizon: Agony**, **Withered Sea: Agony**, **Echoes of War** (*Season of Scattering*, *Season of Wariness*), **Energy Alluvium**, **OMV Dijiang**, **Wuling AIC Plan**, **Originium Circuit**
+*   **Stream Log (7 ธ.ค. 2026 — `gRsoAqoPAeQ`):** เปิดกล่องวัสดุ *Tachyon Screening Lattice* อัปสกิล Rank 9 และ Artificing ให้ **Zhuang Fangyi (เจ๊จวง)** จนเต็ม ก่อนลงเคลียร์ด่าน **Withered Sea: Agony Stage 2** (`03:28:45`–`03:35:05`)
+*   **เควสต์ & ตัวละครรอง (1.7):** **Waffles to the Rescue: Adventure / Return** (เควสต์ของ **Kay** กับเมนู *Honey Waffles* — ไม่ใช่เกมแยก), บอสเห็ด **Malignant Mycelium** & **Malignant Hyphal Mass**, **Sword Vault Dale** (`เดล คลังดาบ`), **Rhodagn**
+*   **ASR Triggers:** `Enfield / Infield`->**Arknights: Endfield**; `มิมิโนะ`->**Mimino**; `Endmin / มุงมิง`->**Endministrator**; `จวง`->**Zhuang Fangyi**; `เซิเคต`->**Originium Circuit**; `Alvium`->**Energy Alluvium**; `วาลเฟิล`->**Honey Waffles**

@@ -1,19 +1,20 @@
 ---
 title: "process_chunks_local.py (skills/anibon-timestamper-local/scripts/process_chunks_local.py)"
 category: "engineering-script"
-updated: "2026-11-25"
+updated: "2026-12-05"
 script_path: "skills/anibon-timestamper-local/scripts/process_chunks_local.py"
 tags: ["python", "script", "entrypoint", "pass1", "pass2", "local", "telemetry"]
-sources: ["[[code-change-prep-first-48k]]", "[[code-change-stage5-guards-fgo-np-2026-11-25]]"]
+sources: ["[[code-change-prep-first-48k]]", "[[code-change-stage5-guards-fgo-np-2026-11-25]]", "[[code-change-visual-signatures-summary-2026-12-02]]"]
 status: "active"
 ---
 
 # `process_chunks_local.py`
 
 - **Source File**: [skills/anibon-timestamper-local/scripts/process_chunks_local.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-timestamper-local/scripts/process_chunks_local.py)
-- **Unit Tests**: [tests/test_prep_first_order.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/tests/test_prep_first_order.py), [tests/test_post_reaction_optin.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/tests/test_post_reaction_optin.py), [tests/test_stage5_pipeline_guards.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/tests/test_stage5_pipeline_guards.py)
+- **Unit Tests**: [tests/test_prep_first_order.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/tests/test_prep_first_order.py), [tests/test_post_reaction_optin.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/tests/test_post_reaction_optin.py), [tests/test_stage5_pipeline_guards.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/tests/test_stage5_pipeline_guards.py), [tests/test_recursive_runner.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/tests/test_recursive_runner.py)
 - **Pipeline**: [[prep-first-full-context-48k]]
-- **Related Scripts**: [[chunk-enrichment-py]], [[dynamic-chunk-py]], [[prompts-py]], [[domain-db-and-fgo-py]]
+- **Related Scripts**: [[chunk-enrichment-py]], [[dynamic-chunk-py]], [[prompts-py]], [[signal-detector-py]], [[domain-db-and-fgo-py]]
+- **Post-Mortems**: [[post-mortem-signal-and-chain-drift-yjlrzr2ffy]]
 
 ## Purpose & Responsibility
 Main CLI orchestrator for `anibon-timestamper-local`. Coordinates Stage 2 Prep-First Enrichment (`_run_prep_stage`), domain signal/glossary loading, Pass 1 VLM chunk timestamping, Stage 3 acoustic garbled verification (`whisper.cpp`), and Pass 2 macro-thematic pruning/assembly.
@@ -29,3 +30,6 @@ Main CLI orchestrator for `anibon-timestamper-local`. Coordinates Stage 2 Prep-F
 - **`2026-11-21` (`0428ec2`)**: Switched `--enrich` to default `True` and re-ordered `_run_active_pipeline()` so `_run_prep_stage()` executes before `_load_or_detect_signals()` and Pass 1.
 - **`2026-11-21` (`d3e997a`)**: Added `--post-reaction-verify` opt-in flag.
 - **`2026-11-25` (uncommitted `dev`)**: Added non-Thai BGM chunk short-circuit in `recursive.py`, Thai-aware `_estimate_prompt_tokens()`, and `prompt_tokens` / `total_tok_per_sec` trace telemetry ([[code-change-stage5-guards-fgo-np-2026-11-25]]).
+- **`2026-12-02` (`26206a5`, `deb1790`)**: `_resolve_next_topic_title()` ([recursive.py:233-241](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/runners/recursive.py#L233-L241)) locks `current_topic_title` on `is_continuation=True`, and `_is_non_thai_bgm_chunk()` ([recursive.py:447-460](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/runners/recursive.py#L447-L460)) preserves `< 8`-char non-song pass-through while accepting single-run unspaced Thai speech (`>= 8` run chars) ([[code-change-visual-signatures-summary-2026-12-02]]).
+- **`2026-12-03` (`dev`)**: Added `_should_reset_rolling_summary_pre()`, `_resolve_signal_reset_and_prev()`, and `_is_clear_response_pivot()` in `recursive.py` ([recursive.py:244-357](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/runners/recursive.py#L244-L357), [653-665](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/runners/recursive.py#L653-L665)) to reset stale `rolling_summary` when signal `best_file` shifts across games or pivots to non-gaming talk/outro, while preserving `is_continuation=True` title locking ([[post-mortem-signal-and-chain-drift-yjlrzr2ffy]]).
+- **`2026-12-04` (`dev`)**: Added pre-flight unknown-entity detector [lib/process/unknown_entities.py](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/lib/process/unknown_entities.py) (`find_unknown_entities`, `save_unknown_entities`, and `main()` CLI with `--top`/`--save`), fixed import in [process_chunks_local.py:144](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-timestamper-local/scripts/process_chunks_local.py#L144) (`from process.unknown_entities import save_unknown_entities`), and wired `[Stage 1c] unknown_entities.py` into [launch_local.sh:266-269](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-timestamper-local/scripts/launch_local.sh#L266-L269) + `anibon-timestamper-local/SKILL.md`.

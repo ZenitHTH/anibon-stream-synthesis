@@ -120,6 +120,7 @@ def resolve_entities_for_chunk(
     chunk_text: str,
     bridge: Optional[Dict[str, Any]] = None,
     max_entities: int = 12,
+    allowed_domains: Optional[set] = None,
 ) -> List[str]:
     """Extract and resolve grounded entities for chunk text using phonetic bridge and SQLite."""
     if not chunk_text:
@@ -133,6 +134,8 @@ def resolve_entities_for_chunk(
         en = h.get("en", "")
         th = h.get("th", "")
         domain = h.get("domain", "")
+        if allowed_domains is not None and domain and domain not in allowed_domains:
+            continue
         archetype = h.get("archetype")
 
         # Format label

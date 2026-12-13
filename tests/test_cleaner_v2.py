@@ -62,6 +62,45 @@ class TestCleanerV2(unittest.TestCase):
         res2 = compile_mapping_entries(entries)
         self.assertIs(res1, res2)
 
+    def test_short_latin_pattern_does_not_corrupt_midword_thai(self):
+        from common.cleaner import compile_mapping_entries, clean_text_with_count
+        compiled = compile_mapping_entries([
+            {"correct": "Super Chat", "patterns": ["superช"]},
+            {"correct": "Nintendo Direct", "patterns": ["N dirก"]},
+        ])
+        cleaned, _ = clean_text_with_count("เทกะsuperชฟช superช ไฮbridก", compiled)
+        self.assertNotIn("เทกะSuper Chatฟช", cleaned)
+        self.assertIn("Super Chat", cleaned)
+
+    def test_pad_ascii_replacement_spaces_adjacent_thai(self):
+        from common.cleaner import pad_ascii_replacement, compile_mapping_entries, clean_text_with_count
+        self.assertEqual(pad_ascii_replacement("เล่นNintendoอยู่", 4, 12, "Nintendo"), " Nintendo ")
+        self.assertEqual(pad_ascii_replacement("เล่น Nintendo อยู่", 5, 13, "Nintendo"), "Nintendo")
+        compiled = compile_mapping_entries([{"correct": "Nintendo", "patterns": ["Nintando"]}])
+        cleaned, count = clean_text_with_count("เล่นNintandoอยู่", compiled)
+        self.assertEqual(cleaned, "เล่น Nintendo อยู่")
+        self.assertEqual(count, 1)
+
+    def test_garbled_dictionary_excludes_unsafe_bare_substrings(self):
+        compiled = load_replacements(resource_path("garbled_replacements.json"))
+        cleaned, count = clean_text_with_count("เทกะsuperชฟช ซatก swี่ก N dirก", compiled)
+        self.assertNotIn("Super Chat", cleaned)
+        self.assertNotIn("Superchat", cleaned)
+        self.assertNotIn("Switch", cleaned)
+        self.assertNotIn("Nintendo Direct", cleaned)
+        self.assertEqual(count, 0)
+
+    def test_boundary_rules_for_thai_ascii_and_mixed_literals(self):
+        from common.cleaner import compile_mapping_entries
+
+        self.assertEqual(clean_text("ของเซนฟุ ในDiscord"), "ของเซโนลู (Xenolhu) ในDiscord")
+        ascii_short = compile_mapping_entries([{"correct": "2XKO", "patterns": ["2SKO"]}])
+        self.assertEqual(clean_text("เล่น2SKO", ascii_short), "เล่น 2XKO")
+        self.assertEqual(clean_text("12SKO99", ascii_short), "12SKO99")
+        mixed = compile_mapping_entries([{"correct": "Super Chat", "patterns": ["superช"]}])
+        self.assertEqual(clean_text("เทกะsuperชฟช", mixed), "เทกะsuperชฟช")
+        self.assertEqual(clean_text("เทกะsuperชฟช"), "เทกะsuperชฟช")
+
 
 if __name__ == "__main__":
     unittest.main()

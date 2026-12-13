@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: _I66R2bK5pA
 - Title: LIVE 🔴 Reaction - ตอนที่ 5 ของ Bleach: TYBW - The Calamity - รายงานอนิเมะ Summer 2026 Ver. ปกป้อง 🛡️ | ANIBON
 - Upload Date: 2026-08-22
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp__I66R2bK5pA.md`
 - YouTube: `https://www.youtube.com/watch?v=_I66R2bK5pA`
 

@@ -1,5 +1,7 @@
 # 🎲 1 in 8 Billion-like & Text Life Simulator Games (เกมแนวสุ่มเกิดจำลองชีวิต) - Knowledge Base
 
+> **Visual Signature:** **Art:** Minimalist 2D browser text-and-card life simulator with flat demographic/event panels | **HUD:** 5 core attribute bars (Health, Wealth, Karma, Smarts, Happiness), age tracker, yearly choice cards | **Trap:** BitLife or visual novels — pure web stat-log lottery (1in8b.life, Ayutthaya, or Himmapan).
+
 คู่มืออ้างอิงข้อมูลเกมแนว **1 in 8 Billion-like**, เกมจำลองชีวิตแบบข้อความ (Text-based Life Simulator), เกมสุ่มเกิดตามสถิติประชากร และแสลงคอมมูนิตี้ไทย สำหรับใช้ประกอบการทำไทม์สแตมป์สตรีมช่อง Anibon Official
 
 ---

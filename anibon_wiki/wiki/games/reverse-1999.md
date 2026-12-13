@@ -9,6 +9,8 @@ status: "active"
 
 # Reverse: 1999
 
+> **Visual Signature:** **Art:** Painterly 20th-century vintage British/retro-arcane 2D art, muted oil/sepia tones, Live2D portraits & stylized cutscenes | **HUD:** Bottom horizontal incantation card deck (mergeable 1–3★ skill cards), Moxie diamonds under HP bars, top-right round counter | **Trap:** Not *Limbus Company* gritty dark ink/coin-clash rows or *Fate/Grand Order* 3-servant NP/Buster-Arts-Quick deck.
+
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: Bluepoch
 - **Canonical Reference**: — *(ยังไม่มีไฟล์อ้างอิงเฉพาะใน `skills/anibon-world-identity/references/`)*

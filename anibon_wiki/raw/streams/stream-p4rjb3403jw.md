@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: p4RJb3403jw
 - Title: ปู่โบ๊ต ลองเล่น Nintendo Switch 2 | ANIBON
 - Upload Date: 2026-08-19
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_p4RJb3403jw.md`
 - YouTube: `https://www.youtube.com/watch?v=p4RJb3403jw`
 

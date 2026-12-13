@@ -7,6 +7,5 @@
 - [x] Appended ontology relations into `infranodus/full-wiki-ontology.md` and verified `0 broken wikilinks / 0 orphans / 0 unindexed` via `wiki_tool.py lint`
 
 ## Ongoing Tasks
-- [ ] Run `python3.14 anibon_wiki/scripts/acquire_streams.py` + `ingest_streams_batch.py` whenever new `~/youtube_*_workspace` streams complete
-- [ ] Upload `infranodus/full-wiki-ontology.md` via InfraNodus (`upload_wiki_ontology.py`) once `INFRANODUS_API_KEY` is configured and save gap analysis to `output/`
-- [ ] Expand entity pages for newly recurring secondary topics/figures (e.g., `tokusatsu` Ultraman/Super Sentai entries or political figures in `thai-politics-and-economy`)
+- [ ] Run `python3 -X utf8 anibon_wiki/scripts/acquire_streams.py` + `ingest_streams_batch.py`, update category pages + `build_index.py`, and run `wiki_tool.py lint` whenever new `~/youtube_*_workspace` streams complete
+- [ ] Expand entity pages for newly recurring secondary topics/figures (e.g., `tokusatsu` Ultraman/Super Sentai entries or political figures in `thai-politics-and-economy`) in pure Markdown (`[[wikilinks]]`, Obsidian-compatible; InfraNodus upload skipped in Antigravity)

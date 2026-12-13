@@ -1,13 +1,15 @@
 ---
 title: "Zenless Zone Zero (ZZZ)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-08"
 tags: ["game", "hoyoverse", "zzz", "gacha", "action"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-chdc68bjnno]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-py_cl9rniem]]", "[[stream-brkwd55okik]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-8x6hbiqqs3i]]", "[[stream-xgz6npkvvbm]]", "[[stream-s7zu1xllxb8]]", "[[stream-kcfkhrhqfva]]", "[[stream-rtpds5w1_xo]]", "[[stream-njn2zwndkeu]]", "[[stream-ox-pnz84mc8]]", "[[stream-w0bmqwlx4z4]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ag__-wh2uai]]", "[[stream-lwuo8q2-2i8]]", "[[stream-s27pvllgbww]]", "[[stream-w854zl46pla]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-pmfdxsv7zca]]", "[[stream-swtn-x-raz4]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-d0bhzy-ze2o]]", "[[stream-9r1buaxxkh4]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]"]
+sources: ["[[stream-2n1csgu82do]]", "[[stream-chdc68bjnno]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-py_cl9rniem]]", "[[stream-brkwd55okik]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-z_trtd0budk]]", "[[stream-8x6hbiqqs3i]]", "[[stream-xgz6npkvvbm]]", "[[stream-s7zu1xllxb8]]", "[[stream-kcfkhrhqfva]]", "[[stream-rtpds5w1_xo]]", "[[stream-njn2zwndkeu]]", "[[stream-ox-pnz84mc8]]", "[[stream-w0bmqwlx4z4]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ag__-wh2uai]]", "[[stream-lwuo8q2-2i8]]", "[[stream-s27pvllgbww]]", "[[stream-w854zl46pla]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-pmfdxsv7zca]]", "[[stream-swtn-x-raz4]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-d0bhzy-ze2o]]", "[[stream-9r1buaxxkh4]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]", "[[stream-grsoaqopaeq]]"]
 status: "active"
 ---
 
 # Zenless Zone Zero (ZZZ)
+
+> **Visual Signature:** **Art:** High-contrast urban retro-tech 3D anime, comic-panel cutscenes & CRT/VHS flair | **HUD:** Top-left 3-agent HP/Energy/Decibel meter (3000 max), bottom-right Attack/Dodge/EX-Special buttons & Bangboo chain | **Trap:** Not HSR (turn order bar) or WuWa (open world).
 
 ## Overview & Developer / Canonical Reference
 - **Developer / Publisher**: HoYoverse ([[hoyoverse]])
@@ -43,11 +45,19 @@ status: "active"
   - `00:18:11`–`00:19:58`, `08:26:05` — ส่อง ZZZ 3.0 ร่างใหม่ของแบงบู และวิจารณ์เนื้อเรื่องช่วงหลังที่เฉือนแนวแฮกเกอร์ดั้งเดิม.
 
 ### 2026-06 – 2026-07 (ZZZ 3.1, ฟาร์ม Hollow Zero & วิจารณ์ดีไซน์ 3D)
+- **2026-06-12** — [[stream-okuwdfrgbce]] (`⚪⚫` — *ส่วนที่ 2–5*)
+  - `00:39:46`–`03:32:33` — จัดทีมลง *Shiyu Defense* ห้องที่ 2, ทดสอบสกิลเคาน์เตอร์และหัวเสียจังหวะฟันปาดไม่โดนดาเมจ (`00:59:31`), ทำเควสไต่ปราสาท *Bangboo* (`01:38:48`–`02:48:18`), ลุยคอมโบมอเตอร์ไซค์ (`03:25:55`), และบ่นตู้รีรัน/หลุดเรท.
+- **2026-06-11** — [[stream-zk0msvusevi]] (`เคลียร์เกม นั่งคุยข่าวทั่วไป และ บ่นอยากกินไก่ทอด 🐔🧊` — *ส่วนที่ 2, 4 & 5*)
+  - `01:50:34`, `02:41:38`–`04:50:25` — ประเมิน *Ye Shunguang*, ลุย *Deadly Assault* ด้วยทีม *Soldier 0 - Anby (Sanby)* + *Trigger* + *Astra Yao* / *Evelyn* / *Manato* / *Harumasa* และ *Yanagi* + *Piper* + *Yuzuha*, วางแผนจัดทีม *Velina*, *Serino*, *Pyrois*, และวิเคราะห์ข่าว *Void Hunter 3.1* ("เอลิเซีย 3 เวอร์ชัน").
 - **2026-06-18** — [[stream-hcyqx3l3dk0]] (*ส่วนที่ 3, 6, 7*)
   - `01:52:27`–`03:29:56` — เม้าท์แพตช์เมือง *Roscaelifer*, ดราม่าดีไซน์ [[sunbringer]], เทียบดีไซน์กับ [[wuthering-waves]], ถก Ray Tracing และขบวนการแช่งเกมเจ๊งในจีน.
   - `04:42:05`–`05:51:04` — ส่องสกิน *Rina*, ทดลองเล่น *Burnice*, ลุย Shiyu Defense ด้วยทีม *Jane Doe*, และวิเคราะห์ระบบ Decibel.
 - **2026-06-20** — [[stream-00z94nk_7ok]] (`ทำนา 🧑🏻‍🌾 ฟาร์มทุกอย่าง 🌾 กับ Zenless Zone Zero` — *ส่วนที่ 1–7*)
   - `00:00:00`–`03:37:06` — ฟาร์ม ZZZ ทั้งวัน, วางแผนกด *Velina & Norma*, ทดสอบ [[sunbringer]], วิเคราะห์คิต M2 และเมต้า Anomaly, ยอดตู้ *Billy* ขายต่ำสุด, ฟาร์มปลดไพรอส M2, ขอโทษที่เคยแซะโหมดทีวีเกินไป, ยก ZZZ หรูที่สุดใน HoYo, และบ่น [[miyabi]] M0 ระหว่างสู้หอจำลอง.
+- **2026-06-21** — [[stream-gpn1xljs72m]] (*ส่วนที่ 2*)
+  - `01:56:08`–`02:35:03` — ถกดราม่าเกมสายกูน ZZZ กับกลยุทธ์ขายสกินคู่เนื้อเรื่องและปมเทียบผมชมพู *เรมิเอล (Remielle)* กับ *เอลิเซีย (Elysia)*, ก่อนลุยโหมด *Deadly Assault* ด้วยทีม [[miyabi]] + *Yanagi* + *Astra Yao* สนุกกับจังหวะแพรี่สวนบอสและจบด่าน 14,000 แต้มควบคู่แซวกระแสปั่นยอดของ *NTE*.
+- **2026-06-23** — [[stream-z_trtd0budk]] (*ส่วนที่ 4 & 6*)
+  - `03:26:25`, `05:30:41`–`06:08:27` — ชมระบบมินิเกมใน ZZZ ว่าสร้างสรรค์กว่ารางดาว, ก่อนสลับเข้าลง *Hollow Zero* เก็บ Resonium พร้อมพูดคุยชีวิตส่วนตัวและเรื่องอาหารการกิน.
 - **2026-07-08** — [[stream-8x6hbiqqs3i]], **2026-07-12** — [[stream-xgz6npkvvbm]], **2026-07-17** — [[stream-s7zu1xllxb8]], **2026-07-25** — [[stream-kcfkhrhqfva]], **2026-07-31** — [[stream-rtpds5w1_xo]]
   - `00:56:25` (`07-12`) — เทียบระบบ Combat ของ ZZZ กับ [[wuthering-waves]].
   - `00:34:00`–`02:11:00` (`07-17`) — วิเคราะห์ไลฟ์สตรีม ZZZ เวอร์ชัน 3.1 และของแจก.
@@ -85,3 +95,5 @@ status: "active"
     - **คอลแลบ [[honkai-star-rail]]** (`01:49:28`, `02:03:52`–`02:17:30`): [[robin]] แจกฟรีเฟสแรกสายซัพพอร์ตประจัญบานคู่ [[sunbringer]] พร้อมสกิน/W-Engine; [[kafka]] เข้าตู้ปีใหม่ 1 ม.ค. สาย Disorder เล่นคู่ *Vivian* และ *Yuzuha* (ชมดีไซน์และอนิเมชันดึงดูดกว่าในรางดาว); *Pom-Pom* โผล่อีเวนต์ปาร์ตี้และมินิเกมถ่ายรูป.
     - **แผนสุ่ม & โหมดใหม่** (`02:03:39`, `02:21:57`, `02:39:08`): วางแผนเปย์ *Evelyn* คู่ *Astra Yao* รวมถึงเก็บเพชรเปิด [[sunbringer]] และ [[kafka]]; วิจารณ์โหมด Extraction ใหม่สะสมความร้อนสลับเอเจนต์ว่าคล้าย Currency Wars และชื่นชมคอลแลบ *DJMAX Respect V* เพื่อการกุศล.
   - **`01:59:41`, `05:31:49`, `05:38:54`–`05:51:14` — แพลตฟอร์ม & เกมเพลย์จริง**: บ่นเล่น PC / iPhone 14 Pro Max เริ่มเหนื่อยและเฟรมตก อยากให้พอร์ตลง Switch 2; เข้าเกมสำรวจแผนฝึกพิเศษของ [[sunbringer]], บ่นจังหวะสลับตัวช้าของ *เย่ ชุนกวง (Ye Shunguang)* (`05:47:55`), และเช็กอัลบั้มศักยภาพของ *Jane Doe* / [[ellen-joe]] / *Koleda*.
+- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_gRsoAqoPAeQ_workspace/anibon_timestamps.md#L9-L41)):
+  - `00:35:53`–`03:14:23` — ลงเล่นโหมด **Hollow Zero Extraction (E.O.L. / โหมดทาคอฟ Season 04)** ยาวกว่า 2.5 ชม. ทั้งเก็บเควส *Golden Bangboo*, *ศูนย์วิจัย Dark Water*, คำนวณกำไร-All-in ไอเทมระดับ Z ใน *เจ้าแห่งการประมูล* ปลด Achievement, คราฟต์ชุดต้านการกัดกร่อน, อัปฐาน *Porcelloy*, วางแผนสุ่ม [[kafka]], และชม *Severian* ว่าน่าเล่นยาว.

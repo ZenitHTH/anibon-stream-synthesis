@@ -87,13 +87,18 @@ __all__ = [
 ]
 
 
-if __name__ == "__main__":
+def _build_cli_parser():
+    """Build CLI argument parser for standalone signal detection."""
     import argparse
     parser = argparse.ArgumentParser(description="Run signal detection on workspace chunks.")
     parser.add_argument("workspace", type=Path, help="Path to stream workspace")
     parser.add_argument("--knowledge", type=Path, default=None, help="Custom knowledge.json path")
-    args = parser.parse_args()
+    parser.add_argument("--lock-topic", action="store_true", help="Strongly anchor stream topic from video title")
+    return parser
 
-    results = detect_signals_for_chunks(args.workspace, args.knowledge)
+
+if __name__ == "__main__":
     import json
+    args = _build_cli_parser().parse_args()
+    results = detect_signals_for_chunks(args.workspace, args.knowledge, lock_topic=args.lock_topic)
     print(json.dumps(results, ensure_ascii=False, indent=2))

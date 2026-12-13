@@ -38,6 +38,19 @@
 
 ---
 
+## 🎙️ นักพากย์ตัวละครหลัก (Seiyu / Voice Cast)
+
+| ตัวละคร (Character) | นักพากย์ญี่ปุ่น (Seiyu) | นักพากย์อังกฤษ (English Dub) |
+| :--- | :--- | :--- |
+| **Kurosaki Ichigo (คุโรซากิ อิจิโกะ)** | **Masakazu Morita (มาซาคาซึ โมริตะ)** | Johnny Yong Bosch |
+| **Kuchiki Rukia (คุจิกิ ลูเคีย)** | **Fumiko Orikasa (ฟูมิโกะ โอริคาสะ)** | Michelle Ruff |
+| **Ishida Uryu (อิชิดะ อุริว)** | **Noriaki Sugiyama (โนริอากิ สุงิยามะ)** | Derek Stephen Prince |
+| **Aizen Sosuke (ไอเซ็น โซสึเกะ)** | **Show Hayami (โช ฮายามิ)** | Kyle Hebert |
+| **Yhwach (จูฮาบัช)** | **Takayuki Sugō (ทาคายูกิ สึโก)** | Richard Epcar |
+| **Kisuke Urahara (อุราฮาระ คิสึเกะ)** | **Shin-ichiro Miki (ชินอิจิโร่ มิกิ)** | Doug Erholtz |
+
+---
+
 ## 📜 ปัญหาของมังงะต้นฉบับ Bleach (Original Manga Serialization & Pacing Pitfalls)
 
 มังงะต้นฉบับของ Bleach ตีพิมพ์ในนิตยสาร *Weekly Shonen Jump* ยาวนานถึง 15 ปี (สิงหาคม 2001 – สิงหาคม 2016) รวม 74 เล่ม 686 ตอน แม้จะประสบความสำเร็จอย่างสูงในฐานะ "Big 3" ยุคทอง แต่ช่วงท้ายของภาค **Thousand-Year Blood War (TYBW)** ประสบปัญหาโครงสร้างและการเล่าเรื่องอย่างหนัก:
@@ -115,16 +128,24 @@
 * **Gremmy Thoumeaux (เกรมมี่ โธมูซ์):** Sternritter "V" The Visionary พลังเปลี่ยนจินตนาการเป็นความจริง
 * **Visored (ไวเซิร์ด / กองทัพหน้ากาก):** กลุ่มอดีตหัวหน้า-รองหัวหน้าหน่วยที่มีพลังฮอลโลว์ (ชินจิ, โรส, เคนเซย์, เลิฟ, มาชิโระ, ฮิโยริ, ลิซ่า, ฮัจจิ) มีท่าประสานยิง **Cero 7 สี**
 * **5 War Potentials (5 ตัวแปรสงคราม):** บุคคลอันตรายที่ Wandenreich จับตาเป็นพิเศษ ได้แก่ อิจิโกะ, ซาราคิ เคมปาจิ, เฮียวซึเบะ อิจิเบย์, ไอเซ็น โซสึเกะ และ อุราฮาระ คิสึเกะ
+* **Nozarashi (โนซาราชิ / ซากอสุภะ):** ดาบฟันวิญญาณของ ซาราคิ เคมปาจิ พร้อมจิตวิญญาณประจำดาบคือ **ยาจิรุ คุซาจิชิ (Yachiru Kusajishi)**
+* **Horn of Salvation (ร่างเขาเดียว):** ร่างผสานพลังฮอลโลว์และควินซี่ของอิจิโกะ ปรากฏท้ายตอนที่ 43 (*Blood for My Bone*)
+* **Quincy Cross / Core (แกนคอร์ของเจราร์ด):** จุดตายภายในร่างของ Gerard Valkyrie ซึ่ง อ.คุโบะ เฉลยใน Klub Outside ว่าหากทำลายได้จะปราบพลัง *The Miracle* (ดาบ **Hoffnung** มีพลังสะท้อนความเสียหายเมื่อบิ่น)
+* **Getsuga Jujisho (เก็ตสึงะ จูจิโช) & Sakanade (ซาคานาเดะ):** ท่าฟันกากบาทดาบคู่ของอิจิโกะ / ชิไคสลับประสาทสัมผัสของ ฮิราโกะ ชินจิ
+* **Konso Reisai (พิธีกรรมชำระล้างนรก) & Kazui Kurosaki (คาสุอิ คุโรซากิ):** พิธีส่งดวงวิญญาณหัวหน้าหน่วยระดับสูงลงสู่นรกหลังสงคราม และลูกชายของอิจิโกะผู้มีบทบาทปิดเศษเสี้ยวพลังจูฮาบัช
 
 ---
 
-## 🎬 ทีมงานผลิตและเพลงประกอบ (Staff & Music)
+## 🎬 สตูดิโอผู้ผลิต ทีมงาน และเพลงประกอบ (Studios, Staff & Music)
 
-* **Studio Pierrot / Pierrot Films (สตูดิโอ ปิเอโรต์):** สตูดิโอผู้ผลิตอนิเมะ Bleach และ TYBW
-* **Taguchi Tomohisa (ทากุจิ โทโมฮิสะ):** ผู้กำกับหลัก (Chief Director) อนิเมะ Bleach: TYBW, Digimon Adventure: Last Evolution Kizuna, Akudama Drive
-* **Hikaru Murata (มุราตะ ฮิคารุ):** ผู้กำกับ (Director) ประจำ Bleach: TYBW Cour 4 (The Calamity)
-* **Kubo Tite (คุโบะ ไทโตะ):** ผู้แต่งมังงะต้นฉบับ Bleach และ General Supervisor (総監修) ของอนิเมะ TYBW
-* **Shiro Sagisu (ชิโระ ซางิสุ):** นักแต่งเพลงระดับตำนาน ผู้ประพันธ์เพลงประกอบทั้งหมดของ Bleach รวมถึงบทเพลง Number One
+| ชื่อ (Studio / Staff / Artist) | บทบาท (Role) | รายละเอียด (Details) |
+| :--- | :--- | :--- |
+| **Studio Pierrot / Pierrot Films (สตูดิโอ ปิเอโรต์)** | Animation Studio | สตูดิโอผู้ผลิตอนิเมะ *Bleach* (2004–2012) และ *Bleach: TYBW* (2022–2026) |
+| **Taguchi Tomohisa (ทากุจิ โทโมฮิสะ)** | Chief Director | ผู้กำกับหลักอนิเมะ *Bleach: TYBW*, *Digimon Adventure: Last Evolution Kizuna*, *Akudama Drive* |
+| **Hikaru Murata (มุราตะ ฮิคารุ)** | Director (Cour 4) | ผู้กำกับประจำ *Bleach: TYBW Cour 4 (The Calamity)* |
+| **Kubo Tite (คุโบะ ไทโตะ)** | Original Creator / General Supervisor | ผู้แต่งมังงะต้นฉบับ *Bleach* และผู้ควบคุมงานสร้างอนิเมะ TYBW (総監修) |
+| **Shiro Sagisu (ชิโระ ซางิสุ)** | Music Composer | นักแต่งเพลงประกอบทั้งหมดของ *Bleach* รวมถึงธีม *Number One* |
+
 * **jo0ji (โจจิ):** ศิลปินผู้ขับร้องเพลงเปิด Cour 4 "I-BULL"
 * **9Lana (ไนน์ลาน่า):** ศิลปินผู้ขับร้องเพลงปิด Cour 4 "Rasen" (螺旋 / Spiral)
 * **SIX LOUNGE:** ศิลปินวงร็อคญี่ปุ่น เจ้าของเพลงเปิด Cour 3 "Kotoba ni Sezu Tomo" (言葉にせずとも)
@@ -180,3 +201,9 @@
 | **กริมมี่ / กิมมี่ / เกมมี่** | **เกรมมี่ (Gremmy Thoumeaux)** | ควินซี่ Sternritter V |
 | **ออสเตรเวล / ออสเวล** | **เอาส์วาเลน (Auswählen)** | พลังดูดพลังคืนของจูฮาบัช |
 | **SEGAudaอต้า** | **Segunda Etapa** | การปลดปล่อยขั้น 2 ของอารันคาร์ |
+| **เenนคริสเฮน / เซ็นเนซเซ็นเฮน** | **Sennen Kessen-hen** | ชื่อญี่ปุ่นภาคสงครามเลือดพันปี (Thousand-Year Blood War) |
+| **โนซารคิ / โนซาชิ** | **โนซาราชิ (Nozarashi)** | ดาบชิไคของ ซาราคิ เคมปาจิ |
+| **อีกซิเกสก จูจิโช / จูจิโช** | **เก็ตสึงะ จูจิโช (Getsuga Jujisho)** | ท่าฟันกากบาทดาบคู่ของอิจิโกะ |
+| **สกาเดะ** | **ซาคานาเดะ (Sakanade)** | ชิไคสลับประสาทสัมผัสของ ฮิราโกะ ชินจิ |
+| **อิสิกายยาโต / อีสึกานี้** | **ฮิตสึกายะ โทชิโร่ (Toshiro Hitsugaya)** | หัวหน้าหน่วย 10 เจ้าของเฮียวรินมารุ |
+| **ชิฟ / ชริป** | **แกนคอร์ (Quincy Cross / Core)** | แกนพลังในร่าง Gerard Valkyrie ที่ทำลายได้ใน Klub Outside Q&A |

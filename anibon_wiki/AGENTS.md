@@ -32,20 +32,17 @@ anibon_wiki/
       pipelines/                # End-to-end architecture pages (Prep-First 48K, Audio/Shazam, Webcam Grid)
       post-mortems/             # Root-cause analyses, bug fixes, scrutinize audits
     _templates/                 # Markdown templates for each page type
-  infranodus/                   # Flat knowledge-graph ontologies & manifest.json
-    manifest.json               # Scope registry mapping ontology files to saved InfraNodus graphs
-    full-wiki-ontology.md       # Append-only curated [[wikilinks]] ontology (wikilinksMode: wikilinksOnly)
-  output/                       # Synthesized answers, reports, and graph gap analyses
+  infranodus/                   # Optional legacy local ontology snapshots (skipped in Antigravity Markdown-only mode)
+  output/                       # Synthesized answers and comparison reports
   todos/                        # Prioritized research & engineering workstreams (- [ ] checkboxes)
   scripts/                      # Helper CLI tools (wiki_tool.py: search, stats, lint, ingest-stream, ingest-git)
   CLAUDE.md                     # Schema & instructions (Claude / Antigravity)
   AGENTS.md                     # Schema & instructions (Codex / Universal Agent)
 ```
 
-### Knowledge Graphs (`infranodus/`) Policy
-- `infranodus/` holds flat ontology files; `infranodus/manifest.json` maps each file to its saved InfraNodus graph (`graphName` + `url`).
-- **Curated ontologies (`curated: true`, `wikilinksMode: wikilinksOnly`) are APPEND-ONLY — NEVER regenerate them from scratch.** Read the existing file first, then append only genuinely new `[[Entity A]] [relation] [[Entity B]]` lines at the end.
-- Files with `generated: true` frontmatter are machine-generated and must never be hand-edited or appended to.
+### Markdown-Only Mode (Default in Antigravity)
+- Antigravity does not run InfraNodus MCP / `ontology-generator` graph workflows; maintain `anibon_wiki` as **pure Markdown + Obsidian `[[wikilinks]]`** (per `nvk/llm-wiki`).
+- Do NOT require updating `infranodus/full-wiki-ontology.md` or calling InfraNodus uploads during ingest, query, or lint. Existing `infranodus/*.md` files remain optional read-only Markdown snapshots.
 
 ---
 
@@ -73,18 +70,17 @@ anibon_wiki/
 
 ## 4. Ingest Workflow (Fully Autonomous Batch Mode)
 
-When new files arrive in `raw/` (or when the user runs an ingest on a stream workspace or git commit range), execute all 8 steps autonomously without pausing for per-entity confirmation:
+When new files arrive in `raw/` (or when the user runs an ingest on a stream workspace or git commit range), execute all 7 steps autonomously in **pure Markdown** without pausing for per-entity confirmation:
 
 1. **Read the raw source(s)** in `raw/streams/` or `raw/code-changes/`.
 2. **Create/Update the Source Summary Page** in `wiki/sources/<slug>.md` with key takeaways, timeline table, and outbound wikilinks.
 3. **Update or Create Category Pages Automatically**:
    - For streams: create/update touched `wiki/games/<game>.md`, `wiki/entities/<entity>.md`, and `wiki/topics/<topic>.md`. Append chronological entries noting what `ปู่โบ๊ต` said, the stream date/ID, and exact `HH:MM:SS` timestamps.
    - For Python script / pipeline changes: create/update `wiki/engineering/scripts/<script-slug>.md`, `wiki/engineering/pipelines/<pipeline-slug>.md`, and `wiki/engineering/post-mortems/<fix-slug>.md` with root cause, code path trace, commit hash, and file/line links.
-4. **Update `wiki/index.md`** so every page is cataloged under its category with a 1-line summary.
+4. **Update `wiki/index.md`** (via `anibon_wiki/scripts/build_index.py`) so every page is cataloged under its category.
 5. **Update `wiki/overview.md`** if the new source introduces a major architectural shift or new stream milestone.
 6. **Append to `wiki/log.md`** in format: `## [YYYY-MM-DD] ingest | <summary of pages created/updated>`.
-7. **Append new relations to `infranodus/full-wiki-ontology.md`** (read first, append-only).
-8. **Run Automated Lint Pass**: Verify zero broken `[[wikilinks]]`, zero orphan pages, and flag any factual contradictions across streams or script docs.
+7. **Run Automated Lint Pass**: Run `python3 anibon_wiki/scripts/wiki_tool.py lint` to verify zero broken `[[wikilinks]]`, zero orphan pages, zero unindexed pages, and flag factual contradictions across streams or script docs.
 
 ---
 

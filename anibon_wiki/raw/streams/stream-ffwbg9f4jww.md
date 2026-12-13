@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: FfWBG9F4Jww
 - Title: อยู่ดีๆ เกิดอะไรขึ้นกับ Deadlock ?! | ANIBON
 - Upload Date: 2026-10-02
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_FfWBG9F4Jww.md`
 - YouTube: `https://www.youtube.com/watch?v=FfWBG9F4Jww`
 

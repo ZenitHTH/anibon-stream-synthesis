@@ -26,6 +26,7 @@ from common.config import (
     PROBE_TIMEOUT_SEC,
     CHUNK_MAX_TOKENS,
     CHUNK_TIMEOUT_SEC,
+    DEFAULT_TEMPERATURE,
     VISION_TEMPERATURE,
     MAX_RETRIES,
 )
@@ -245,6 +246,37 @@ def encode_image_base64(image_path: Union[str, Path]) -> str:
     return f"data:{mime};base64,{b64}"
 
 
+CHUNK_GATE_JSON_SCHEMA: Dict[str, Any] = {
+    "type": "json_schema",
+    "json_schema": {
+        "name": "chunk_gate_response",
+        "strict": True,
+        "schema": {
+            "type": "object",
+            "properties": {
+                "status": {"type": "string", "enum": ["ok", "rejected_unknown"]},
+                "visual_context": {"type": "string"},
+                "unknown_words": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "word": {"type": "string"},
+                            "quote": {"type": "string"},
+                        },
+                        "required": ["word", "quote"],
+                        "additionalProperties": False,
+                    },
+                },
+                "timestamps": {"type": "array", "items": {"type": "string"}},
+            },
+            "required": ["status", "visual_context", "unknown_words", "timestamps"],
+            "additionalProperties": False,
+        },
+    },
+}
+
+
 def build_chat_payload(
     model: str,
     prompt: str,
@@ -252,19 +284,24 @@ def build_chat_payload(
     temperature: float,
     system_prompt: str = SYSTEM_PROMPT,
     disable_reasoning: bool = False,
+    response_format: Optional[Dict[str, Any]] = None,
+    messages: Optional[List[Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
     """Construct standard OpenAI-compatible text chat payload."""
+    chat_messages = messages if messages is not None else [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": prompt},
+    ]
     payload: Dict[str, Any] = {
         "model": model,
-        "messages": [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": prompt},
-        ],
+        "messages": chat_messages,
         "temperature": temperature,
         "max_tokens": max_tokens,
     }
     if disable_reasoning:
         payload["reasoning_effort"] = "none"
+    if response_format is not None:
+        payload["response_format"] = response_format
     return payload
 
 
@@ -275,9 +312,10 @@ def build_vision_payload(
     max_tokens: int = CHUNK_MAX_TOKENS,
     temperature: float = VISION_TEMPERATURE,
     system_prompt: str = SYSTEM_PROMPT,
+    response_format: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """Construct standard OpenAI multi-modal vision payload."""
-    return {
+    payload: Dict[str, Any] = {
         "model": model,
         "messages": [
             {"role": "system", "content": system_prompt},
@@ -295,6 +333,9 @@ def build_vision_payload(
         "temperature": temperature,
         "max_tokens": max_tokens,
     }
+    if response_format is not None:
+        payload["response_format"] = response_format
+    return payload
 
 
 def build_native_chat_payload(
@@ -341,6 +382,21 @@ def extract_chat_response(data: Dict[str, Any]) -> str:
     return _extract_content_or_reasoning(res.clean_content, res.think_text)
 
 
+def _build_json_request(
+    endpoint: str, payload: Dict[str, Any], api_key: Optional[str] = None
+) -> urllib.request.Request:
+    """Build a JSON POST urllib Request with standard headers and optional bearer auth."""
+    headers = {
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+    }
+    if api_key:
+        headers["Authorization"] = f"Bearer {api_key}"
+    return urllib.request.Request(
+        endpoint, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST"
+    )
+
+
 def _prepare_request(
     endpoint: str,
     model: str,
@@ -360,22 +416,42 @@ def _prepare_request(
             model, prompt, max_tokens, temperature, system_prompt,
             disable_reasoning=use_disable,
         )
+    return _build_json_request(endpoint, payload, api_key)
 
-    data_bytes = json.dumps(payload).encode("utf-8")
-    headers = {
-        "Content-Type": "application/json",
-        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
-    }
-    if api_key:
-        headers["Authorization"] = f"Bearer {api_key}"
-    return urllib.request.Request(endpoint, data=data_bytes, headers=headers, method="POST")
+
+def _message_text(content: Any) -> str:
+    if isinstance(content, str):
+        return content
+    if isinstance(content, list):
+        return "\n".join(str(p.get("text") or "") for p in content if isinstance(p, dict) and p.get("type") == "text")
+    return ""
+
+
+def extract_prompt_meta(payload: Dict[str, Any]) -> Dict[str, str]:
+    """Build truncated prompt_preview (<=400) and system_preview (<=200) from payload."""
+    sys_txt = str(payload.get("system_prompt") or "")
+    usr_txt = str(payload.get("input") or "")
+    for msg in payload.get("messages") or ():
+        if not isinstance(msg, dict):
+            continue
+        role, text = msg.get("role"), _message_text(msg.get("content"))
+        if role == "system" and not sys_txt:
+            sys_txt = text
+        elif role == "user" and not usr_txt:
+            usr_txt = text
+    return {"prompt_preview": usr_txt[:400], "system_preview": sys_txt[:200]}
+
+
+def _request_payload(req: urllib.request.Request) -> Dict[str, Any]:
+    try:
+        parsed = json.loads((req.data or b"{}").decode("utf-8"))
+        return parsed if isinstance(parsed, dict) else {}
+    except Exception:
+        return {}
 
 
 def _request_model_name(req: urllib.request.Request) -> str:
-    try:
-        return str(json.loads((req.data or b"{}").decode("utf-8")).get("model") or "")
-    except Exception:
-        return ""
+    return str(_request_payload(req).get("model") or "")
 
 
 def _execute_http_call(req: urllib.request.Request, timeout: int) -> str:
@@ -383,7 +459,11 @@ def _execute_http_call(req: urllib.request.Request, timeout: int) -> str:
     t0 = time.monotonic()
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-    res = record_lm_response(data, "text", _request_model_name(req), time.monotonic() - t0)
+    payload = _request_payload(req)
+    res = record_lm_response(
+        data, "text", str(payload.get("model") or ""), time.monotonic() - t0,
+        prompt_meta=extract_prompt_meta(payload),
+    )
     return _extract_content_or_reasoning(res.clean_content, res.think_text)
 
 
@@ -472,6 +552,26 @@ def call_local(
     raise last_err or RuntimeError("Failed to call local model endpoint")
 
 
+def call_local_messages(
+    endpoint: str, model: str, messages: List[Dict[str, Any]],
+    max_tokens: int = 8192, temperature: float = DEFAULT_TEMPERATURE,
+    response_format: Optional[Dict[str, Any]] = None,
+    timeout: int = CHUNK_TIMEOUT_SEC, api_key: Optional[str] = None,
+) -> str:
+    """Call OpenAI-compatible chat endpoint with explicit multi-turn messages."""
+    key = api_key or os.environ.get("TOKENME_API_KEY") or os.environ.get("LM_API_KEY") or os.environ.get("OPENAI_API_KEY")
+    payload = build_chat_payload(
+        model, "", max_tokens, temperature, disable_reasoning="tokenme" not in endpoint.lower(),
+        response_format=response_format, messages=messages,
+    )
+    try:
+        return _execute_http_call(_build_json_request(endpoint, payload, key), timeout=timeout)
+    except urllib.error.HTTPError as e:
+        if e.code == 400 and payload.pop("reasoning_effort", None) is not None:
+            return _execute_http_call(_build_json_request(endpoint, payload, key), timeout=timeout)
+        raise
+
+
 def call_vision(
     endpoint: str,
     model: str,
@@ -500,7 +600,9 @@ def call_vision(
         req = urllib.request.Request(endpoint, data=json.dumps(body).encode("utf-8"), headers=headers, method="POST")
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             data = json.loads(resp.read().decode("utf-8"))
-        res = record_lm_response(data, "vision", model, time.monotonic() - t0)
+        res = record_lm_response(
+            data, "vision", model, time.monotonic() - t0, prompt_meta=extract_prompt_meta(body)
+        )
         return _extract_content_or_reasoning(res.clean_content, res.think_text)
 
     try:

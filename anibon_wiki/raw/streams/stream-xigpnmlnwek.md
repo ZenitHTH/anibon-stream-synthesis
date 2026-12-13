@@ -1,7 +1,7 @@
 # Raw Stream Snapshot: XIgPnMlNWEk
 - Title: อู้ ... เตรียมข่าวไม่ทัน ขอเคลียร์กาชาสักหน่อย | ANIBON
 - Upload Date: 2026-09-28
-- Acquired: 2026-11-21
+- Acquired: 2026-11-30
 - Primary Source: `/Users/zenithth/timestamp_workspace/by_video_id/timestamp_XIgPnMlNWEk.md`
 - YouTube: `https://www.youtube.com/watch?v=XIgPnMlNWEk`
 

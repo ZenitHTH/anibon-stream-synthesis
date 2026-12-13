@@ -7,11 +7,12 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 from video.auto_tracker import box_iou, track_webcam_any_position
+from video.face_detector import detect_face_box_for_window
 from video.face_motion_metrics import compute_frame_delta
 from video.motion_types import WEBCAM_BOX_PRESETS, FaceBox, LayoutSegment, WindowBounds
 
 _CORNER_KEYS: Tuple[str, ...] = (
-    "top-right", "mid-right", "lower-right", "mid-left", "bottom-right", "bottom-left", "top-left",
+    "top-right", "mid-right", "lower-right", "lower-left", "mid-left", "bottom-right", "bottom-left", "top-left",
 )
 _CENTER_PROBE = FaceBox(0.28, 0.08, 0.44, 0.65, "center")
 
@@ -172,8 +173,12 @@ def _split_pip_relocation(
 def detect_obs_layout(
     source: Path | str, bounds: WindowBounds, preferred: str = "auto"
 ) -> LayoutSegment:
-    """Probe frames, check fixed position first, and split mid-window PIP switches."""
+    """Probe frames, check native face box first, then fixed positions and mid-window splits."""
     key = (preferred or "auto").strip().lower()
+    if key == "auto":
+        face_box = detect_face_box_for_window(source, bounds, preferred=key)
+        if face_box is not None:
+            return LayoutSegment(face_box.name, face_box, face_box.derive_tight_face())
     frames = _probe_full_frames(source, bounds)
     if len(frames) < 2:
         fb_key = key if key != "auto" and key in WEBCAM_BOX_PRESETS else "top-right"
