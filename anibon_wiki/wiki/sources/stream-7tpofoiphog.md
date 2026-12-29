@@ -73,3 +73,10 @@ status: "active"
 - `03:34:07` — [Talk] ชื่นชมการปรับตัวผ่าน Soft Power ของเจ้าหญิงมังกรฟ้าผู้สละยศเป็นไอดอลเยือน T1
 - `03:39:12` — [Talk] แก้ข่าวลือญี่ปุ่นเรื่องใช้เครื่อง AED ช่วยหญิงแล้วถูกฟ้อง
 - `03:42:22` — [Ending] กล่าวลาผู้ชม แจ้งช่องทางติดตามและลุ้นไลฟ์ช่วงสุดสัปดาห์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-7tpofoiphog.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-7tpofoiphog.json)
+- **Sampled**: `45/45` frames (`errors=0`, spans=`6`)
+- **Presence**: `at_desk`=43, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=43, `unknown`=2
+- **Emotion**: `calm_talking`=41, `joy_flex`=2, `unknown`=2

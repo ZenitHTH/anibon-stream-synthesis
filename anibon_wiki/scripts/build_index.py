@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import re
+from datetime import date
 from pathlib import Path
 from typing import Dict, List, Tuple
 
 WIKI_DIR = Path(__file__).resolve().parents[1] / "wiki"
 _FM_RE = re.compile(r"^---\s*\n(.*?)\n---", re.S)
+_ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def _read_meta(path: Path) -> Tuple[str, str, str]:
@@ -16,9 +18,10 @@ def _read_meta(path: Path) -> Tuple[str, str, str]:
     m = _FM_RE.match(txt)
     fm = m.group(1) if m else ""
     def grab(key: str, default: str = "") -> str:
-        km = re.search(rf'^{key}:\s*"?([^"\n]+)"?', fm, re.M)
+        km = re.search(rf'^{key}:\s*"?([^"\n]+?)"?\s*$', fm, re.M)
         return km.group(1).strip() if km else default
-    return grab("title", path.stem), grab("upload_date", ""), grab("updated", "2026-11-21")
+    up_date = grab("upload_date", "") or grab("date", "")
+    return grab("title", path.stem), up_date, grab("updated", "")
 
 
 def _list_folder(rel_dir: str) -> List[Tuple[str, str, str]]:
@@ -43,13 +46,17 @@ def main() -> int:
     all_sources = _list_folder("sources")
 
     code_sources = [r for r in all_sources if not r[0].startswith("stream-")]
-    stream_sources = sorted([r for r in all_sources if r[0].startswith("stream-")], key=lambda x: (x[2], x[0]), reverse=True)
+    stream_sources = sorted(
+        [r for r in all_sources if r[0].startswith("stream-")],
+        key=lambda x: (x[2] if _ISO_DATE_RE.match(x[2]) else "", x[0]),
+        reverse=True,
+    )
 
     out: List[str] = [
         "---",
         'title: "Anibon Stream & Engineering Wiki — Master Index"',
         'category: "index"',
-        'updated: "2026-11-21"',
+        f'updated: "{date.today().isoformat()}"',
         'tags: ["index", "catalog"]',
         'status: "active"',
         "---",

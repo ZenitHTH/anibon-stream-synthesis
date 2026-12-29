@@ -1,9 +1,46 @@
 ---
 title: "Blue Archive (บลูอาร์ไคฟ์)"
 category: "game"
-updated: "2026-12-03"
+updated: "2026-12-19"
 tags: ["game", "nexon", "yostar", "blue-archive", "gacha", "tactical-rpg"]
-sources: ["[[stream-y3b5i2uqbqg]]", "[[stream-7-4jzpb0nok]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-ymfjdsqwk6i]]", "[[stream-kcfkhrhqfva]]", "[[stream-vforj0ybxfw]]", "[[stream-dchunu4fbxq]]", "[[stream-ppmkimyqeye]]", "[[stream-ox-pnz84mc8]]", "[[stream-uzr_uziyh84]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-ccx7sw0dnmm]]", "[[stream-jjlklxm2mwq]]", "[[stream-wsonitq1iqm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-usszvrlzbxu]]", "[[stream-pmfdxsv7zca]]", "[[stream-fc1vgf4l-q0]]", "[[stream-2ydpc5g-dpy]]", "[[stream-o8d4bpcva9s]]", "[[stream-ujgtmzls7vy]]", "[[stream-soc6jzfd_j8]]"]
+sources:
+  - "[[stream-00z94nk_7ok]]"
+  - "[[stream-2curilieeng]]"
+  - "[[stream-2ydpc5g-dpy]]"
+  - "[[stream-7-4jzpb0nok]]"
+  - "[[stream-ccx7sw0dnmm]]"
+  - "[[stream-dchunu4fbxq]]"
+  - "[[stream-dususlkj_ws]]"
+  - "[[stream-fc1vgf4l-q0]]"
+  - "[[stream-hcyqx3l3dk0]]"
+  - "[[stream-ie1n3vdx0fg]]"
+  - "[[stream-jjlklxm2mwq]]"
+  - "[[stream-kcfkhrhqfva]]"
+  - "[[stream-mjgd2xw8tlg]]"
+  - "[[stream-nb5ddz5xfse]]"
+  - "[[stream-o8d4bpcva9s]]"
+  - "[[stream-ox-pnz84mc8]]"
+  - "[[stream-oxjvq_28098]]"
+  - "[[stream-pmfdxsv7zca]]"
+  - "[[stream-pno1mz_qd3i]]"
+  - "[[stream-ppmkimyqeye]]"
+  - "[[stream-rgkg_sjtzya]]"
+  - "[[stream-soc6jzfd_j8]]"
+  - "[[stream-tvcmexe_vw0]]"
+  - "[[stream-ujgtmzls7vy]]"
+  - "[[stream-usszvrlzbxu]]"
+  - "[[stream-uzr_uziyh84]]"
+  - "[[stream-vforj0ybxfw]]"
+  - "[[stream-vhsf4ov5mnm]]"
+  - "[[stream-vppwrhvrwxi]]"
+  - "[[stream-w0bmqwlx4z4]]"
+  - "[[stream-wsonitq1iqm]]"
+  - "[[stream-y3b5i2uqbqg]]"
+  - "[[stream-yjljrzr2ffy]]"
+  - "[[stream-ymfjdsqwk6i]]"
+  - "[[stream-z_trtd0budk]]"
+  - "[[stream-z8g-pfm8igg]]"
+  - "[[stream-zk0msvusevi]]"
 status: "active"
 ---
 
@@ -20,7 +57,7 @@ status: "active"
 ## Major Themes & Verdict by ปู่โบ๊ต
 - **ความสัมพันธ์แบบ "ไม่ได้เล่นประจำ แต่ตามข่าวและงานอาร์ตตลอด"**: `ปู่โบ๊ต` มักแซวตัวเองว่าไม่ได้เล่นจริงจัง (หรือเลิกเล่นเพราะฟาร์มหนักและรับนิสัยตัวละครฮานาโกะไม่ได้) แต่ติดตามอัปเดต PV ใหญ่ ตัวละครใหม่ และดราม่าคอมมูนิตี้อยู่เสมอ พร้อมชมว่างานโดจินและ Merch นอกเกมของ *Blue Archive* แข็งแกร่งจนหล่อเลี้ยงรายได้มากกว่าตัวกาชาในเกมเสียอีก (`2026-06-20`, [[stream-00z94nk_7ok]] `01:03:31`; `2026-09-02`, [[stream-mjgd2xw8tlg]] `00:44:20`).
 - **ดราม่าปรับระบบกาชา & จดหมายขอโทษของคิมยงฮะ (ก.ค. 2026)**: จุดเดือดสำคัญในเดือนกรกฎาคม 2026 คือการที่ *Blue Archive* ปรับระบบกาชาแบบเกมค่ายหมี (ยกเลิกแต้มสะสมการันตี 200 โรล ทำให้ค่าเฉลี่ย pity พุ่งสูงและคอมมูแตก) จน PD คิมยงฮะต้องออกจดหมายขอโทษรับหน้าแต่ไม่แก้ระบบกาชา (`2026-07-26`–`2026-07-29`, [[stream-vforj0ybxfw]] `05:15:26`–`05:24:40`, [[stream-dchunu4fbxq]] `01:26:52`–`01:30:01`, [[stream-ppmkimyqeye]] `01:21:51`).
-- **สงครามค่าย Yostar vs Nexon & โมเดลธุรกิจเทียบ Project Moon**: ในเดือนตุลาคม 2026 `ปู่โบ๊ต` วิเคราะห์ดราม่าการแยกทางระหว่าง Yostar และ Nexon ผู้ดูแล *Blue Archive*, อนาคตของเกมใต้เงา Nexon, ความพยายามแตกหน่อของอดีตทีมงาน (อย่าง *Project KV* และ *Astraea: Oratio*), และเปรียบเทียบแนวทางขยายสเกลยักษ์ของ Nexon กับวิถีอินดี้คลาสสิกของ [[project-moon]] (`2026-08-19`, [[stream-ccx7sw0dnmm]] `00:56:11`; `2026-09-23`, [[stream-fc1vgf4l-q0]] `03:14:55`; `2026-10-25`, [[stream-ujgtmzls7vy]] `02:42:39`, `03:50:08`).
+- **สงครามค่าย Yostar vs Nexon & โมเดลธุรกิจเทียบ Project Moon**: ในเดือนตุลาคม 2026 `ปู่โบ๊ต` วิเคราะห์ดราม่าการแยกทางระหว่าง Yostar และ Nexon ผู้ดูแล *Blue Archive*, อนาคตของเกมใต้เงา Nexon, ความพยายามแตกหน่อของอดีตทีมงาน (อย่าง *Project KV* และ *Astrae Oratio* ใน `2026-06-02`, [[stream-z8g-pfm8igg]] `01:57:00`, `02:15:33`, `02:19:37`), และเปรียบเทียบแนวทางขยายสเกลยักษ์ของ Nexon กับวิถีอินดี้คลาสสิกของ [[project-moon]] (`2026-08-19`, [[stream-ccx7sw0dnmm]] `00:56:11`; `2026-09-23`, [[stream-fc1vgf4l-q0]] `03:14:55`; `2026-10-25`, [[stream-ujgtmzls7vy]] `02:42:39`, `03:50:08`).
 - **คำเตือนเรื่องดราม่าโซเชียลและการตีความ**: วิจารณ์กระแสใน X ที่มักโยงผู้เล่น *Blue Archive* / [[zenless-zone-zero]] หรือสาวม้าเข้ากับประเด็นอ่อนไหวอย่างบิดเบือน พร้อมเตือนสติผู้ชมให้ดีท็อกซ์จากคอนเทนต์ปั่นดราม่า (`2026-06-20`, [[stream-00z94nk_7ok]] `01:14:55`; `2026-10-16`, [[stream-o8d4bpcva9s]] `02:56:31`).
 
 ## Chronological Stream History (2025 – Nov 2026)
@@ -36,6 +73,8 @@ status: "active"
   - `02:00:27` — อัปเดตข่าวเกม *Blue Archive*, [[zenless-zone-zero]] และข่าวการระบาดของมัลแวร์.
 - **2026-04-28** — [[stream-vhsf4ov5mnm]] (`ไปเรื่อย มีแต่กาชา Ver. ไล่ตามข่าว เกมต่างๆ`)
   - `00:40:59` — ส่อง PV7 ของ *Blue Archive* เปิดตัวหน่วย Fox และอาคิระ.
+- **2026-06-07** — [[stream-vppwrhvrwxi]] (`ไปเรื่อย ไม่มีแผน Ver. มหกรรมเล่น Demo...`)
+  - `00:24:39` — บ่นดราม่า *Blue Archive* ในต่างประเทศที่ถูกวิจารณ์ผ่าน Twitter ควบคู่ประเด็น *Stellar Blade* และ Beauty Standard.
 - **2026-06-18** — [[stream-hcyqx3l3dk0]] (`ไปเรื่อย ไม่มีแผน Ver. เปิดกาชา ด่ากาชา แซะกาชา`)
   - `00:15:22` — ตอบแชทประเด็นการเริ่มเล่น *Blue Archive* แบบชิลๆ เพื่อเสพเนื้อเรื่องและงานอาร์ต.
   - `02:31:13` — เม้าท์มอยวัฏจักรคอมมูท็อกซิก เปรียบเทียบ *Re:Zero*, *Blue Archive* และ [[wuthering-waves]].
@@ -81,8 +120,9 @@ status: "active"
   - `02:42:39`, `03:50:08` — ชำแหละดราม่าการแยกทางระหว่าง Yostar และ Nexon ผู้ดูแล *Blue Archive*, เปรียบเทียบแนวทางธุรกิจกับ [[project-moon]], และเจาะลึกอนาคต *Blue Archive* ใต้เงา Nexon.
 - **2026-11-22** — [[stream-soc6jzfd_j8]]:
   - `02:24:04`, `04:17:04` — สับดราม่าเปลี่ยนระบบกาชา *Blue Archive* กับการมาของคู่แข่ง *Astraea: Oratio (AO)* และอัปเดตตัวละครใหม่ *มานามิ (Manami)*.
-- **2026-12-01** — [[stream-yjljrzr2ffy]] (`ไปเรื่อย ไม่มีแผน Ver. Nexon เปิดศึก Dynamis One...`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_YJlJrzR2FfY_workspace/anibon_timestamps.md#L4-L14)):
+- **2026-12-01** — [[stream-yjljrzr2ffy]] (`ไปเรื่อย ไม่มีแผน Ver. Nexon เปิดศึก Dynamis One...`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-yjljrzr2ffy.md)):
   - `00:03:40`–`01:01:27` — เจาะลึกศึก Nexon vs Dynamis One หลังข่าว *GAMER OMTEEN* เปิดหลักฐานเอกสาร OneNote กล่าวหาแผนถ่วงเนื้อเรื่อง *Blue Archive* หลังบท Final เพื่อดึงคนเข้า *Project KV*; ถกจรรยาบรรณวงการ, ทิศทางงาน AGF 2026, คาดการณ์ NCSoft ตัดชื่อ Dynamis One ออกจาก *Astrae Oratio*, และชมงานอาร์ตโลกเวทมนตร์ยุคโชวะ.
   - `04:10:37` — เทียบคัลเจอร์สายเปย์เกมเมอร์เกาหลีของ *Blue Archive* กับดราม่า [[limbus-company]].
-- **2026-12-03** — [[stream-pno1mz_qd3i]] (`ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_PNo1MZ_QD3I_workspace/anibon_timestamps.md#L40-L41)):
+- **2026-12-03** — [[stream-pno1mz_qd3i]] (`ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-pno1mz_qd3i.md)):
   - `03:08:25`–`03:13:06` — ติดตามความคืบหน้าดราม่า *Project KV* ระหว่าง Nexon Games (*Blue Archive*) และการโต้กลับของ Dynamis One.
+- **2026-12-16** — [[stream-tvcmexe_vw0]] (`ไปเรื่อย ไม่มีแผน Ver. ข่าวแปลกๆ...`): ปฏิเสธพูดซ้ำดราม่า *Blue Archive* กับ *Project KV* โดยให้ Dynamis One เคลียร์กับ Nexon เอง (`02:33:43`).

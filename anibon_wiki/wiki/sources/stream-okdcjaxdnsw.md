@@ -57,3 +57,12 @@ status: "active"
 - `06:41:01` — [Death] ปู่โบ๊ตตายในไฟต์แล้วพยายามรีบเกิดกลับไปช่วยเพื่อนร่วมทีม
 - `07:12:41` — [Gameplay] แมตช์ดึกสุดตึง สู้กับ Mo & Krill ตัวแทงก์สะท้อนดาเมจ
 - `07:54:30` — [Ending] ปู่โบ๊ตขอบคุณผู้ชมและกล่าวปิดสตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-okdcjaxdnsw.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-okdcjaxdnsw.json)
+- **Sampled**: `89/89` frames (`errors=0`, spans=`10`)
+- **Presence**: `at_desk`=88, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=88, `unknown`=1
+- **Emotion**: `calm_talking`=84, `joy_flex`=2, `playful_tease`=1, `stunned_freeze`=1, `unknown`=1
+- **Notable Spans**:
+  - `05:00:00` (1f, ~5m00s) — `at_desk` / `shirt_on` / `stunned_freeze`: สวมเสื้อลายสีสันสดใส ทำท่าตกใจ

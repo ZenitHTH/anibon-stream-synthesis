@@ -81,3 +81,10 @@ status: "active"
 - `05:13:17` — [Story] เตรียมตัวจัดทัพให้นักเรียนและสรุปภารกิจปราบโจรประจำเดือน
 - `05:19:53` — [Donation] อ่านรายชื่อผู้สนับสนุนและขอบคุณ Super Chat ประจำไลฟ์หลังจบช่วง Fire Emblem
 - `05:21:37` — [Ending] ปิดไลฟ์แยกย้ายไปพักก่อนกลับมาต่อช่วงค่ำกับ Super Hero Time Thailand (Kamen Rider My-Th และ Ultraman Teo)
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-9snd3dmvshs.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-9snd3dmvshs.json)
+- **Sampled**: `65/65` frames (`errors=0`, spans=`17`)
+- **Presence**: `at_desk`=55, `no_webcam`=10
+- **Wardrobe**: `shirt_on`=55, `unknown`=10
+- **Emotion**: `calm_talking`=52, `joy_flex`=3, `unknown`=10

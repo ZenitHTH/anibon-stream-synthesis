@@ -55,3 +55,10 @@ status: "active"
 - `04:43:36` — [Talk] วิเคราะห์ความเปลี่ยนแปลงของ Fortnite และ Overwatch
 - `04:45:41` — [Talk] ชวนคุยเรื่องแนวเกม MOBA รูปแบบใหม่และการแข่งขัน LoL
 - `04:49:56` — [Talk] วิเคราะห์ความน่าสนใจของดีไซน์ตัวละคร Deadlock และความเป็นไปได้ในการทำอนิเมชัน
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-ffwbg9f4jww.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-ffwbg9f4jww.json)
+- **Sampled**: `56/56` frames (`errors=0`, spans=`5`)
+- **Presence**: `at_desk`=55, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=55, `unknown`=1
+- **Emotion**: `calm_talking`=53, `joy_flex`=2, `unknown`=1

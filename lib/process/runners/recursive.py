@@ -404,6 +404,34 @@ def _log_chunk_outcome(
         log_ok("chunk", f"{header} | SHIFT ({topic_label}, 0 stamps)")
 
 
+_DUP_TITLE_WINDOW_SEC = 1800
+
+
+def _stamp_headline_key(line: str) -> str:
+    """Normalize headline description after [Tag] for duplicate-title checks."""
+    body = line.split("]", 1)[-1] if "]" in line else line
+    return re.sub(r"\s+", " ", body).strip().lower()
+
+
+def _drop_recent_duplicate_titles(v_ts_sorted: List[str], all_timestamps: List[str]) -> List[str]:
+    """Suppress verbatim duplicate headlines repeated within the recent stream window."""
+    if not v_ts_sorted or not all_timestamps:
+        return v_ts_sorted
+    kept: List[str] = []
+    recent = all_timestamps[-20:]
+    for cand in v_ts_sorted:
+        c_key = _stamp_headline_key(cand)
+        c_sec = ts_to_sec(cand)
+        is_dup = any(
+            c_key and c_key == _stamp_headline_key(prev)
+            and abs(c_sec - ts_to_sec(prev)) <= _DUP_TITLE_WINDOW_SEC
+            for prev in recent + kept
+        )
+        if not is_dup:
+            kept.append(cand)
+    return kept
+
+
 def _update_topic_flow(
     res: dict,
     chunk: dict,
@@ -421,6 +449,7 @@ def _update_topic_flow(
     new_title = _clean_topic_candidate(res.get("new_topic_title"))
 
     v_ts_sorted = _extract_and_sort_chunk_timestamps(raw_ts, chunk, new_title, ch_sum, is_cont)
+    v_ts_sorted = _drop_recent_duplicate_titles(v_ts_sorted, all_timestamps)
     all_timestamps.extend(v_ts_sorted)
 
     chunk_label = chunk.get("_log_header") or f"chunk_{int(chunk.get('_idx', 0)):02d}"
@@ -1000,6 +1029,7 @@ def _prepare_chunk_prompt_and_frames(
     webcam_source: Optional[Path | str], args: Optional[argparse.Namespace], lang: str,
     sig: Optional[dict], lc: any, act: any, mood: any, wi_ref: any, glossary: Optional[dict],
     enrichment: Optional[dict], all_timestamps: List[str], current_topic_title: str, rolling_summary: str,
+    total_chunks: Optional[int] = None,
 ) -> Tuple[str, list]:
     """Sample chunk keyframes, build recursive prompt, and log token budget."""
     keyframes, tier, sb_cnt, wc_cnt = _gather_chunk_keyframes(
@@ -1012,11 +1042,28 @@ def _prepare_chunk_prompt_and_frames(
         lang=lang, signal=sig, livechat=lc, activity=act, mood=mood, world_identity_ref=wi_ref,
         glossary=glossary, keyframes=keyframes or None, recent_timestamps=all_timestamps[-5:],
         enrichment=enrichment, song_context=song_ctx, mood_context=load_chunk_mood_context(workspace, chunk_idx),
+        total_chunks=total_chunks,
     )
     chunk["_log_header"] = f"{prog} {chunk_idx}"
     tier_pfx = f"{tier} | " if tier != "static" else ""
     log_info("chunk", f"{chunk['_log_header']} | ~{_estimate_prompt_tokens(prompt, keyframes)} tok | {tier_pfx}storyboard={sb_cnt} webcam={wc_cnt} -> running")
     return prompt, keyframes
+
+
+_NON_GAME_SCREENS = frozenset({"watchparty", "watch party", "anime", "movie", "trailer"})
+
+
+def _is_watchparty_latch_conflict(rolling_summary: str, signal: Optional[dict]) -> bool:
+    """Return True when rolling summary latched onto WatchParty while signal confirms an active game."""
+    if not rolling_summary or not isinstance(signal, dict):
+        return False
+    best_file = _extract_signal_best_file(signal)
+    if not best_file or best_file in _NON_GAME_SIGNAL_FILES:
+        return False
+    if float(signal.get("confidence") or 0.0) < 0.6 or not (signal.get("special_keywords") or []):
+        return False
+    tail = rolling_summary.split(" -> ")[-1]
+    return _normalize_screen_name(_extract_summary_screen(tail)) in _NON_GAME_SCREENS
 
 
 def _resolve_signal_reset_and_prev(
@@ -1025,8 +1072,12 @@ def _resolve_signal_reset_and_prev(
 ) -> Tuple[bool, str, Optional[dict]]:
     """Determine pre-inference summary reset and effective previous chunk signal."""
     reset = _should_reset_rolling_summary_pre(sig, signals_map, ch_num, prev_signal=prev_signal)
-    if reset:
+    if not reset and _is_watchparty_latch_conflict(rolling_summary, sig):
+        log_info("chunk", f"{prog} {chunk_idx} | reset stale WatchParty latch against active game signal")
+        reset = True
+    elif reset:
         log_info("chunk", f"{prog} {chunk_idx} | reset stale rolling_summary on signal pivot")
+    if reset:
         rolling_summary = ""
     eff_prev = prev_signal if prev_signal is not None else (
         signals_map.get(f"chunk_{ch_num - 1:02d}") if isinstance(signals_map, dict) and ch_num > 0 else None
@@ -1061,6 +1112,7 @@ def _process_single_recursive_chunk(
     prompt, keyframes = _prepare_chunk_prompt_and_frames(
         chunk, ch_num, chunk_idx, prog, workspace, slides_dir, tiles_dir, is_multimodal, webcam_source,
         args, lang, sig, lc, act, mood, wi_ref, glossary, enrichment, all_timestamps, current_topic_title, rolling_summary,
+        total_chunks=total_chunks,
     )
     return _execute_and_persist_chunk(
         endpoint=endpoint, model=model, prompt=prompt, keyframes=keyframes, max_tokens=max_tokens,

@@ -20,6 +20,7 @@
 | Season 5 Phase 1 (21 ต.ค. 2026) | **Rossweisse (รอสไวส์)** | Striker / Justice | เปิดตัว Season 5 "A Promise Upon the Snow" (สัญญากลางหิมะ) บทที่ 1 [Resolution Beyond Fate], แผนที่ [Celestial Bulwark], ระบบ Nebula Distortion, ตู้ Rossweisse พร้อม Signature Partner Sig (ซิก) ดาเมจทะลุเพดานสูงสุดในเกม |
 | Season 5 Phase 2 (11 พ.ย. 2026 - LIVE วันนี้) | **Blazebell (เบลซเบลล์)** | Controller / Justice | แชปเตอร์ 2 [Flames Rising Over a Snowfield], ตู้ Blazebell สาวควบคุมเปลวเพลิงสีฟ้า (Blue Flame / Fluttering Embers) พร้อม Partner Vivian (วิเวียน), รีรันตู้ Tiphera, The Great Rift First Half สู้บอส Herald of Judgment, อัปเกรดเอฟเฟกต์ Flicker Blade ของ Rossweisse, ระบบคราฟต์ Memory Fragment Sub-Option |
 | Season 5 Phase 3 / Winter Update (ธ.ค. 2026 - เวอร์ชันถัดไป) | **Dahlia (ดาเลีย)** | Hunter / Justice | ดาเลียสาย Hunter ธาตุ Justice, โหมด Co-op ใหม่ Joint Operation: Core Break, กิจกรรมส่งท้ายปี 2026 ก่อนเชื่อมต่อไปสู่ Season 6 |
+| **Immortality: A Hypothesis (ธ.ค. 2026 - LIVE 23 ธ.ค. 2026)** | **Sereniel (สกินบันนี่)** / การ์ดซีซั่นใหม่ | - | หน้าจอซีซั่นใหม่ `Immortality: A Hypothesis`, ระบบการ์ดอาหารนอกเคออส (*Gather*, *Craft Dish*, *Fairy Crown*), ผังอัปเกรด *Seeded Evolution* / *Backup Protocol*, การ์ดคอมโบจั่วและยิง (*Extraction Cartridge* / *RC Mode*, *Charging Time*, *Survival Protocol*, *Quiver Reload* AoE, *Homing Arrow* คู่ *Draw & Release* Epiphany) |
 
 ---
 
@@ -129,3 +130,4 @@ CZN เป็นเกมแนว **Roguelike Deck-building RPG** ที่ผ�
 *   **ทีมหมาป่า:** คำเรียกทีมหรือกลุ่มตัวละครใน Ironrain (นำโดย Maribell)
 *   **หลุดเรทหมอกดำ:** แสลงล้อเลียนความเกลือจากการเปิดตู้กาชาของเกมนี้
 *   **ข้อควรระวัง ASR (`Bell` -> `Blazebell`):** ระบบถอดเสียงอัตโนมัติมักถอดชื่อ **Blazebell (เบลซเบลล์)** สั้นลงหรือเพี้ยนเป็น **`Bell`** / **`เบสเบล`** (ระวังสับสนกับ *Maribell*)
+*   **ข้อควรระวังข้ามเกม (`Dahlia` / `Silver Palace`):** แยก **The Dahlia (เดอะ ดาห์เลีย)** ใน *Honkai: Star Rail* ออกจาก **Dahlia (ดาเลีย)** ใน CZN โดยยึดภาพ UI เป็นหลัก และระวังคำว่า **Silver Palace** (บอสม้า) หลุดเป็น *Silver Wolf* จากการเบลอคำของ ASR

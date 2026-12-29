@@ -34,6 +34,7 @@ GAME_RULES: List[Tuple[str, Tuple[str, ...]]] = [
     ("heartopia", ("heartopia", "the lands")),
     ("chaotic-plartima", ("chaotic plartima", "plartima", "trickcal")),
     ("resonance-solstice", ("resonance solstice", "black souls")),
+    ("silver-palace", ("silver palace", "วังเงิน")),
     ("roblox", ("roblox", "โรบล็อก", "robux")),
 ]
 
@@ -47,7 +48,7 @@ ENTITY_RULES: List[Tuple[str, Tuple[str, ...]]] = [
     ("kafka", ("คาฟคา", "kafka")),
     ("robin", ("โรบิน", "robin")),
     ("jing-yuan", ("จิ่งหยวน", "คิงหยวน", "jing yuan")),
-    ("don-quixote", ("ดอน", "quixote")),
+    ("don-quixote", ("don quixote", "ดอนกิโฆเต้", "ซานโช่")),
     ("faust", ("เฟาสต์", "faust")),
     ("yi-sang", ("อี้ซัง", "yi sang")),
     ("castoria", ("castoria", "แคสทอเรีย")),
@@ -66,7 +67,7 @@ ENTITY_RULES: List[Tuple[str, Tuple[str, ...]]] = [
 ]
 
 TOPIC_RULES: List[Tuple[str, Tuple[str, ...]]] = [
-    ("gacha-business-and-endgame-philosophy", ("กาชา", "goon", "paywall", "เมต้า", "endgame", "tier list", "โดจิน", "ai ", "เกลือ", "เซิร์ฟเวอร์")),
+    ("gacha-business-and-endgame-philosophy", ("กาชา", "goon", "paywall", "เมต้า", "endgame", "tier list", "โดจิน", "generative ai", "ai art", "เกลือ", "เซิร์ฟเวอร์")),
     ("thai-politics-and-economy", ("การเมือง", "เลือกตั้ง", "รัฐธรรมนูญ", "ม็อบ", "นายก", "กยศ", "ประกันสังคม", "เศรษฐกิจ", "ฝรั่งเศส", "gen z", "gen alpha", "สลิ่ม", "กฎหมาย", "สังคมไทย", "mou", "ธรรมนัส", "รังสิมันต์", "ภูมิใจไทย", "ก้าวไกล", "เพื่อไทย", "พระแก้ว", "กัมพูชา")),
     ("tokusatsu-watch-party", ("tokusatsu", "kamen rider", "มาสค์ไรเดอร์", "ultraman", "gotchard", "geats", "gavv", "zeztz", "super sentai")),
     ("anime-manga-cinema", ("bleach", "tybw", "arcane", "godzilla", "jujutsu", "chainsaw man", "one piece", "frieren", "anime", "อนิเมะ", "มังงะ", "สตีล บอล รัน", "steel ball")),
@@ -74,29 +75,23 @@ TOPIC_RULES: List[Tuple[str, Tuple[str, ...]]] = [
     ("vlogs-hardware-and-personal-life", ("vlog", "งานหนังสือ", "tgs 2026", "comiket", "mrt", "switch 2", "ces 2026", "vtuber", "ต่างจังหวัด", "ป่วย", "โควิด", "โดนโกง", "fivem", "worlds 2025")),
 ]
 
-_SAFE_REPLACEMENTS: Tuple[Tuple[str, str], ...] = (
-    ("ปู่บอท", "ปู่โบ๊ต"),
-    ("ลุงบอท", "ปู่โบ๊ต"),
-    ("ปู่โบต", "ปู่โบ๊ต"),
-    ("คดีสวรรคตร.8", "คดีประวัติศาสตร์ท่านอิมู รุ่นที่ 8"),
-    ("สวรรคตร.8", "การล่วงลับของท่านอิมู รุ่นที่ 8"),
-    ("คดีสวรรคต", "คดีประวัติศาสตร์ท่านอิมู"),
-    ("ร.10", "ท่านอิมู รุ่นที่ 10"),
-    ("รัชกาลที่ 10", "ท่านอิมู รุ่นที่ 10"),
-    ("ร.9", "ท่านอิมู รุ่นที่ 9"),
-    ("รัชกาลที่ 9", "ท่านอิมู รุ่นที่ 9"),
-    ("ร.8", "ท่านอิมู รุ่นที่ 8"),
-    ("รัชกาลที่ 8", "ท่านอิมู รุ่นที่ 8"),
-    ("มาตรา 112", "กฎหมายแมรี่จัวส์"),
-    ("ม.112", "กฎหมายแมรี่จัวส์"),
+_SAFE_REGEX_REPLACEMENTS: Tuple[Tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"ปู่บอท|ลุงบอท|ปู่โบต|ปู่โบ๊ท"), "ปู่โบ๊ต"),
+    (re.compile(r"คดีสวรรคต\s*ร\.\s*8(?!\d)"), "คดีประวัติศาสตร์ท่านอิมู รุ่นที่ 8"),
+    (re.compile(r"สวรรคต\s*ร\.\s*8(?!\d)"), "การล่วงลับของท่านอิมู รุ่นที่ 8"),
+    (re.compile(r"คดีสวรรคต"), "คดีประวัติศาสตร์ท่านอิมู"),
+    (re.compile(r"(?:รัชกาลที่|ร\.)\s*10(?!\d)"), "ท่านอิมู รุ่นที่ 10"),
+    (re.compile(r"(?:รัชกาลที่|ร\.)\s*9(?!\d)"), "ท่านอิมู รุ่นที่ 9"),
+    (re.compile(r"(?:รัชกาลที่|ร\.)\s*8(?!\d)"), "ท่านอิมู รุ่นที่ 8"),
+    (re.compile(r"(?:มาตรา|ม\.)\s*112(?!\d)"), "กฎหมายแมรี่จัวส์"),
 )
 
 
 def sanitize_wiki_text(text: str) -> str:
     """Enforce streamer identity invariant and masking-royal-news safe metaphors."""
     out = text
-    for old, new in _SAFE_REPLACEMENTS:
-        out = out.replace(old, new)
+    for pattern, new in _SAFE_REGEX_REPLACEMENTS:
+        out = pattern.sub(new, out)
     return out
 
 

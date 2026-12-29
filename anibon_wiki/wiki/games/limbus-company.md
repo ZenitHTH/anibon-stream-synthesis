@@ -1,9 +1,78 @@
 ---
 title: "Limbus Company"
 category: "game"
-updated: "2026-12-08"
+updated: "2026-12-19"
 tags: ["game", "project-moon", "limbus-company", "gacha", "story-driven"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-py_cl9rniem]]", "[[stream-goji7k_j8ci]]", "[[stream-wijzq6dhgte]]", "[[stream-biowg1rscku]]", "[[stream-00z94nk_7ok]]", "[[stream-ptxppncbru0]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-dchunu4fbxq]]", "[[stream-ppmkimyqeye]]", "[[stream-rtpds5w1_xo]]", "[[stream-p5ma0a_ees0]]", "[[stream-jemtzhojn9s]]", "[[stream-azu7s_30afu]]", "[[stream-s27pvllgbww]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-ld_snqd-xda]]", "[[stream-a3inbyms-jq]]", "[[stream-k090wcizhje]]", "[[stream-bne0o35dwqo]]", "[[stream-ysyf91lqde4]]", "[[stream-pmfdxsv7zca]]", "[[stream-4xtcolidlaw]]", "[[stream-xuwfdydy0u8]]", "[[stream-hcygeyr2imk]]", "[[stream-fc1vgf4l-q0]]", "[[stream-uhmlc-sxvvg]]", "[[stream-ovo_g6o0vsc]]", "[[stream-xigpnmlnwek]]", "[[stream-vxdnlzclc24]]", "[[stream-qtiglurpn8e]]", "[[stream-dgqzp-gi1h8]]", "[[stream-gg0yfgizydu]]", "[[stream-0gzbszpmmia]]", "[[stream-kgu4f_azoxe]]", "[[stream-a9pi2auvjag]]", "[[stream-2ydpc5g-dpy]]", "[[stream-fhlmoboogj4]]", "[[stream-o8d4bpcva9s]]", "[[stream-l-ibfdrobqq]]", "[[stream-ujgtmzls7vy]]", "[[stream-ab1nvwdsoq0]]", "[[stream-pn-9jhuiq60]]", "[[stream-xeopuvprw60]]", "[[stream-u-wnhjsc4yc]]", "[[stream-urppsve-cd0]]", "[[stream-b6dg3jk6yjg]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]", "[[stream-r9h_wkty-b8]]", "[[stream-alk-cfk3sbw]]", "[[stream-asm-lj9ydl8]]", "[[stream-xx8xcjnufyi]]", "[[stream-grsoaqopaeq]]"]
+sources:
+  - "[[stream-00z94nk_7ok]]"
+  - "[[stream-09pxncszzki]]"
+  - "[[stream-0gzbszpmmia]]"
+  - "[[stream-0otxy2_ti5u]]"
+  - "[[stream-2n1csgu82do]]"
+  - "[[stream-2scoaderiu4]]"
+  - "[[stream-2ydpc5g-dpy]]"
+  - "[[stream-4xtcolidlaw]]"
+  - "[[stream-7-4jzpb0nok]]"
+  - "[[stream-_bsjlhjfilc]]"
+  - "[[stream-a3inbyms-jq]]"
+  - "[[stream-a9pi2auvjag]]"
+  - "[[stream-ab1nvwdsoq0]]"
+  - "[[stream-alk-cfk3sbw]]"
+  - "[[stream-aprudy5z-ps]]"
+  - "[[stream-asm-lj9ydl8]]"
+  - "[[stream-azu7s_30afu]]"
+  - "[[stream-b6dg3jk6yjg]]"
+  - "[[stream-biowg1rscku]]"
+  - "[[stream-bne0o35dwqo]]"
+  - "[[stream-cqll7dq35bw]]"
+  - "[[stream-dchunu4fbxq]]"
+  - "[[stream-dgqzp-gi1h8]]"
+  - "[[stream-fc1vgf4l-q0]]"
+  - "[[stream-fhlmoboogj4]]"
+  - "[[stream-gg0yfgizydu]]"
+  - "[[stream-goji7k_j8ci]]"
+  - "[[stream-gpn1xljs72m]]"
+  - "[[stream-grsoaqopaeq]]"
+  - "[[stream-hcygeyr2imk]]"
+  - "[[stream-ie1n3vdx0fg]]"
+  - "[[stream-inkm5w4_vus]]"
+  - "[[stream-jczbyduz464]]"
+  - "[[stream-jemtzhojn9s]]"
+  - "[[stream-k090wcizhje]]"
+  - "[[stream-kgu4f_azoxe]]"
+  - "[[stream-l-ibfdrobqq]]"
+  - "[[stream-ld_snqd-xda]]"
+  - "[[stream-o8d4bpcva9s]]"
+  - "[[stream-ovo_g6o0vsc]]"
+  - "[[stream-p5ma0a_ees0]]"
+  - "[[stream-pchy1_k4eku]]"
+  - "[[stream-pmfdxsv7zca]]"
+  - "[[stream-pn-9jhuiq60]]"
+  - "[[stream-pno1mz_qd3i]]"
+  - "[[stream-ppmkimyqeye]]"
+  - "[[stream-ptxppncbru0]]"
+  - "[[stream-py_cl9rniem]]"
+  - "[[stream-qtiglurpn8e]]"
+  - "[[stream-r9h_wkty-b8]]"
+  - "[[stream-rgkg_sjtzya]]"
+  - "[[stream-rtpds5w1_xo]]"
+  - "[[stream-s27pvllgbww]]"
+  - "[[stream-s9xsyqpo1ki]]"
+  - "[[stream-tvcmexe_vw0]]"
+  - "[[stream-u-wnhjsc4yc]]"
+  - "[[stream-uc2g_ceenca]]"
+  - "[[stream-uhmlc-sxvvg]]"
+  - "[[stream-ujgtmzls7vy]]"
+  - "[[stream-urppsve-cd0]]"
+  - "[[stream-usszvrlzbxu]]"
+  - "[[stream-vxdnlzclc24]]"
+  - "[[stream-wijzq6dhgte]]"
+  - "[[stream-xeopuvprw60]]"
+  - "[[stream-xigpnmlnwek]]"
+  - "[[stream-xuwfdydy0u8]]"
+  - "[[stream-xx8xcjnufyi]]"
+  - "[[stream-yjljrzr2ffy]]"
+  - "[[stream-ysyf91lqde4]]"
 status: "active"
 ---
 
@@ -37,9 +106,11 @@ status: "active"
 - **2026-02-17** — [[stream-goji7k_j8ci]] & **2026-02-27** — [[stream-biowg1rscku]] (`ครบรอบ 3 ปี ของ Limbus`)
   - `00:28:00` (`02-17`) — คุยเรื่องสปอย *Canto 9.5*.
   - `00:01:47`–`02:00:44` (`02-27`) — ฉลอง **3 ปี Limbus Company**: ย้อนความประทับใจ *Canto 4 (Ishmael)*, ส่อง ID/E.G.O/Announcer ใหม่, ประกาศ *Tier 5 E.G.O*, ระบบ Auto Battle หลัง Canto 10, ช็อก PV สปอย Canto 9 ทั้งหมด, และเปิดตัวชื่อ **Canto X "The Gaze-bearing"** (ในไฟล์สตรีมขึ้น *"The Guest Bearing"*).
+- **2026-06-06** — [[stream-inkm5w4_vus]] (`ข่าวเกมมมมมมมมมมมม กูตามไม่ทัน ...`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_iNKM5w4_Vus_workspace/anibon_timestamps.md#L88-L90)): ช่วงท้ายไลฟ์ดูทีเซอร์ **Intervallo 9.5 Part 2: Mnestic Experience**, แปลบทสนทนาของ *Ezra* และเจาะลึก *อาจารย์คิม (Bamboo-hatted Kim)* ในร่าง *Shadow Weaver* (`05:06:05`–`05:15:20`).
+- **2026-06-10** — [[stream-_bsjlhjfilc]] (`ทำไมช่วงนี้ โบ๊ตไม่ยอมมาไลฟ์ 😡🧊`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-_bsjlhjfilc.md)): แจ้งว่าไลฟ์เนื้อเรื่อง *Intervallo 9.5-2 (Mnestic Experience)* อาจจะดีเลย์ (`02:45:33`).
 - **2026-06-20** — [[stream-00z94nk_7ok]], **2026-06-25** — [[stream-ptxppncbru0]] (`บทที่ 9.5 - Mnestic Experience`), **2026-07-03** — [[stream-2scoaderiu4]] & **2026-07-29** — [[stream-ppmkimyqeye]]
   - `00:10:06`–`00:16:07` (`06-20`) — อวยโรดิอา เตรียมเล่นบท 9.5.
-  - `00:20:35`–`09:51:40` (`06-25`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_ptXPPnCBRu0_workspace/anibon_timestamps.md)) — สุ่มได้ E.G.O *Shadow-vested Bladesinger* (Meursault) และกดการันตี *Nursefather Rodion*, แปลสด **Intervallo 9.5: Mnestic Experience** ร่วมทีม **LCD** (**Ezra**) และ **Aeng-du** สืบคดีกลุ่ม **N Corp. Service des Clous (Pinframing Staff)**, บุก Mirror Dungeon จิตใจ **Bamboo-hatted Kim** เปิดโปง **Salpippyeo Agroindustries (S Corp.)** ปะทะ **Flash Phenomenon - Im Gyeong-eop**, และหักมุมจบเมื่อ N Corp. บุกจับ **Meursault** ข้อหาอยู่เกินเวลา ปูทางสู่ Canto X.
+  - `00:20:35`–`09:51:40` (`06-25`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-ptxppncbru0.md)) — สุ่มได้ E.G.O *Shadow-vested Bladesinger* (Meursault) และกดการันตี *Nursefather Rodion*, แปลสด **Intervallo 9.5: Mnestic Experience** ร่วมทีม **LCD** (**Ezra**) และ **Aeng-du** สืบคดีกลุ่ม **N Corp. Service des Clous (Pinframing Staff)**, บุก Mirror Dungeon จิตใจ **Bamboo-hatted Kim** เปิดโปง **Salpippyeo Agroindustries (S Corp.)** ปะทะ **Flash Phenomenon - Im Gyeong-eop**, และหักมุมจบเมื่อ N Corp. บุกจับ **Meursault** ข้อหาอยู่เกินเวลา ปูทางสู่ Canto X.
   - `00:09:08`, `06:38:21`, `08:01:30` (`07-03`) — ข่าวแพตช์ *Walpurgisnacht ครั้งที่ 9* และวิเคราะห์สถิติยอดผู้ชมในไทย.
 - **2026-07-31** — [[stream-rtpds5w1_xo]] & **2026-08-02** — [[stream-jemtzhojn9s]]
   - `05:02:08` (`07-31`) — อัปเดตข่าว Canto 10.
@@ -75,25 +146,29 @@ status: "active"
 - **2026-11-17** — [[stream-b6dg3jk6yjg]] (*ส่วนที่ 1*) & **2026-11-18** — [[stream-0otxy2_ti5u]]
   - `00:08:12`–`00:54:30` (`11-17`) — ส่อง Road Map, เปิดตัว **Canto XI: The Unreturning**, วิพากษ์กลยุทธ์ขายสกิน, บ่นขาดแคลน ID 2 ดาวและเนื้อหา Canto X ที่แน่นจนเสี่ยง Burnout, โชว์ระบบกาชาพิสูจน์ว่าไม่เกลือ, และเตือนความเสี่ยงเนื้อเรื่องวนลูป.
   - `02:04:36` (`11-18`) — อธิบายเทคนิคการ Clash เหรียญและค่า Offense Level.
-- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L42-L43))
+- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md))
   - `03:15:27`–`03:21:20` — เจาะลึก PV ตัวอย่าง Identity ใหม่ทีมห้างชั้น **B2F** (ผู้ถักทอเส้นไหม / เสาโทเทมบัฟทีม) และชั้น **B3F** ของ [[yi-sang]] (คนตากแห้งเนื้อ ดีไซน์สยองขวัญชวนขนลุกสำหรับคนกลัวรู), พร้อมวิเคราะห์การจัดทีมห้างที่ใกล้สมบูรณ์และคาดการณ์บทบาทของ *Meursault*, [[faust]], และ *Outis* ว่าใครจะได้ ID ผู้จัดการสีแดง (`03:19:24`–`03:21:15`).
-- **2026-11-26** — [[stream-r9h_wkty-b8]] (`ปู่โบ๊ต ลองเล่น Azur Promilia`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_R9h_wKty-B8_workspace/anibon_timestamps.md#L53-L66))
+- **2026-11-26** — [[stream-r9h_wkty-b8]] (`ปู่โบ๊ต ลองเล่น Azur Promilia`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-r9h_wkty-b8.md))
   - `03:56:36` — เล่าดราม่าผู้เล่นเกาหลีวิจารณ์โหมดใหม่ (Schemacraft Beta) ใน *Limbus Company*.
   - `04:17:26`, `04:48:08` — วางแผนต่อไลฟ์ *Limbus Company* หลังปิดสตรีมลองเล่น [[azur-promilia]].
-- **2026-11-26** — [[stream-alk-cfk3sbw]] (`เกิดอะไรขึ้นกับ Schemacraft ?`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_ALK-CfK3Sbw_workspace/anibon_timestamps.md))
+- **2026-11-26** — [[stream-alk-cfk3sbw]] (`เกิดอะไรขึ้นกับ Schemacraft ?`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-alk-cfk3sbw.md))
   - `00:04:32`–`00:50:33` — ถกดราม่าผู้เล่นสวดยับ **Schemacraft Beta** + ประกาศ **Uptie 5**, ลองสุ่มทีม Cost/เปิด **The Ring Pack**, บ่นรางวัล Silver และเทียบปัญหาโหมดเบต้ากับ [[honkai-star-rail]].
   - `00:59:17`–`02:19:27` — โชว์หลบอัตโนมัติของโรเดียน, ชี้จุดอ่อนสายกระสุนไม่รีโหลด, อัป [[faust]] ระดับ 4 (Uptie 4), เลือก E.G.O **Hollow** ตีหมู่, ฝ่าบอสกระทิง Schema 3 และโค่น **บอสจุน (Jun)** ด้วยอาจารย์คิม (`02:19:27`).
   - `02:30:45`–`04:08:08` — ชำแหละปัญหา **Power Creep** ของ ID ยุคใหม่เทียบ **W Corp**, ช็อกโหนดเปลี่ยน Final Boss **`Familiar Yet Unknown Alleyways`** (`03:02:15`), เจอ **อูฟี่ (Öufi)** ตบรันแตก, เปิด **N Corp. Pack** (**The One Who Shall Grip Sinclair**), เลือก [[yi-sang]] เชนเขียวคู่ชิชุน, และพ่ายกลไกเด้งเลือดของ **T Corp** (`03:57:31`).
-- **2026-11-30** — [[stream-asm-lj9ydl8]] (`ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_AsM-Lj9yDL8_workspace/anibon_timestamps.md))
+- **2026-11-30** — [[stream-asm-lj9ydl8]] (`ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-asm-lj9ydl8.md))
   - `01:03:05`, `02:18:14`–`02:45:19` — ถกดราม่า Limbus Company เรื่องเน้น Reach จนเสียภาพลักษณ์ จุดยืนของ Kim, แฟนเกมล้ำเส้นเสพแบบ Fast Food, เทียบการวางเนื้อเรื่องกับ [[arknights]] และรากวรรณกรรมระดับโลก.
   - `02:42:43`–`03:34:29`, `03:55:00`, `04:04:01` — เจาะลึก **Schemacraft** และ **E.G.O Synergy** (มุมกล้องซูม, Don Quixote ตกเมต้า, เทียบตัวเก่า-ใหม่, แนะนำเล่น Manual บริหารสี, เลี่ยงโหนด `?`), ทดสอบ Schema Tier 3 จนพ่ายบอสเพราะขาดตัวแบก และพูดถึงความคาดหวังบอส **Canto XI**.
   - `04:55:35`–`06:25:22` — ลุยด่านชั้น 5 (ยื้อ 10 เทิร์น, ฝ่าฝูง Sweeper, เล่นสีม่วงหมดบอร์ด), ชมความหลากหลายของทีม/Sinclair, เลือกแต่งงานกับ **Rodion** (`05:53:48`), ขาด slot **Meursault** สาย Heishou มังกร (`06:15:45` ใน `chunk_167`) และบัฟ Ishmael/Xichun, พร้อมถกทฤษฎีจักรวาล Project Moon: **The Head** สร้าง **The City** เป็นสนามทดลองรับมือภัยพิบัติภายนอก (เทียบทวีปมืด *Hunter x Hunter* และ *Great Filter*), ปูมหลัง Sweeper–Bloodfiend, และผลเสียจากการใช้เทคโนโลยีกระจกมากเกินไป.
-- **2026-12-01** — [[stream-yjljrzr2ffy]] (`ไปเรื่อย ไม่มีแผน Ver. Nexon เปิดศึก Dynamis One...`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_YJlJrzR2FfY_workspace/anibon_timestamps.md#L49-L68)):
+- **2026-12-01** — [[stream-yjljrzr2ffy]] (`ไปเรื่อย ไม่มีแผน Ver. Nexon เปิดศึก Dynamis One...`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-yjljrzr2ffy.md)):
   - `03:23:46`–`04:10:37` — เกาะติดดราม่าผู้เล่นเกาหลีรอบใหม่ (Schemacraft / E.G.O Synergy vs กลุ่มปั่น), แปลโพสต์แฉวงจรออกแบบพลาด-ขอโทษซ้ำซากของ [[project-moon]] ตั้งแต่ปี 2016, และวิจารณ์ **Identity Power Creep** ที่ทิ้งตัวเก่าขาดเทียบ [[blue-archive]].
   - `04:20:06`–`05:22:48` — ชำแหละสัดส่วนหุ้นสามัญ **94.4%** ของคิมจีฮุนบนรายได้ **1.25 แสนล้านวอน**, การไลฟ์สดไร้สคริปต์, และถกแผนจบ **Canto XIII** เพื่อทำภาค *Purgatorio / Paradiso* เป็นเกมซื้อขาดแบบ *Deltarune*.
-- **2026-12-03** — [[stream-pno1mz_qd3i]] (`ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_PNo1MZ_QD3I_workspace/anibon_timestamps.md#L24)):
+- **2026-12-03** — [[stream-pno1mz_qd3i]] (`ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-pno1mz_qd3i.md)):
   - `01:43:50` — สานต่อการชำแหละดราม่า *Limbus Company* เรื่องการบริหารและโครงสร้างหุ้นของ [[project-moon]].
-- **2026-12-04** — [[stream-xx8xcjnufyi]] (`ไปเรื่อย ไม่มีแผน Ver. พอเพียง ใน Petit Planet + อัพเดทใหม่ ท่าน Tsaritsa ใน Genshin 7.3`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_xX8xcjNUFyI_workspace/anibon_timestamps.md#L14-L17)):
+- **2026-12-04** — [[stream-xx8xcjnufyi]] (`ไปเรื่อย ไม่มีแผน Ver. พอเพียง ใน Petit Planet + อัพเดทใหม่ ท่าน Tsaritsa ใน Genshin 7.3`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-xx8xcjnufyi.md)):
   - `00:16:46`–`00:30:16` — ชำแหละการปรับสมดุลชีชุน, ดราม่าเปิด E.G.O, เนื้อเรื่อง *Spring Cultivation*, ดราม่าคอมมูนิตี้เกาหลี, และแนะการจัดทีม/บริหารทรัพยากร (และเช็คความนิยมในไทยเทียบ [[nikke]] ที่ `04:21:01`).
-- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_gRsoAqoPAeQ_workspace/anibon_timestamps.md#L52-L91)):
+- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-grsoaqopaeq.md)):
   - `03:56:45`–`06:56:17` — ส่องอัปเดตรีรัน **Spring Cultivation (BokGak)** และแพ็ค E.G.O ก่อนลุย **Schemacraft (Beta)** ยาวเกือบ 3 ชม.: ชี้ข้อบกพร่อง/Power Creep, ใช้ทีมบ้านแมงมุมคู่ *Rodion*, ปั้น *Boutique du Rouge Ishmael* ("ดู รูจ"), ผสมทีมนิ้วโป้ง (*The Thumb*) กับ [[don-quixote]], เทียบความยากบอส *Sweeper* กับบอสจุน (`05:23:09`), บริหาร **Universal Sliver**, และโค่นบอสใหญ่ *Der Freischütz* / พี่ใหญ่ด้วยทีมห้าง **Haute Couture: Alteration Shop Rodion** (`06:53:33`–`06:56:17`).
+- **2026-12-16** — [[stream-tvcmexe_vw0]] (`ไปเรื่อย ไม่มีแผน Ver. ข่าวแปลกๆ...`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-tvcmexe_vw0.md)):
+  - `02:13:20`–`02:28:51` — ชำแหละดราม่าลิขสิทธิ์งานเขียนของ [[project-moon]] ใน *Library of Ruina* ที่ซื้อลิขสิทธิ์และให้เครดิตอาจารย์ Jang Eun-ho พร้อมตอบปมกล่าวหา Kim Ji-hoon.
+- **2026-12-17** — [[stream-s9xsyqpo1ki]] (`ลูกสาวผมโตแล้ว`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_s9XSYqPo1kI_workspace/anibon_timestamps.md#L31-L40)):
+  - `01:33:07`, `01:45:54`, `01:58:30` — เปิดเล่นแก้เหงาหาของรางวัลช่วงรอ *Steam Winter Sale* และพูดถึงบัฟ **Synergy** ใหม่ที่ส่งผลต่อหลายทีม.

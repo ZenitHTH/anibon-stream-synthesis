@@ -1,13 +1,37 @@
 ---
 title: "Monster Hunter (มอนสเตอร์ฮันเตอร์)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-18"
 tags: ["game", "capcom", "monster-hunter", "mh-wilds", "mh-world", "mh-outlanders", "action-rpg"]
 sources:
+  - "[[stream--bskb3ytpuq]]"
+  - "[[stream-2curilieeng]]"
+  - "[[stream-4wtekzrpkm4]]"
+  - "[[stream-787pxcgt30y]]"
+  - "[[stream-d0bhzy-ze2o]]"
+  - "[[stream-fxv2zfvlut8]]"
+  - "[[stream-goji7k_j8ci]]"
+  - "[[stream-htivjfannly]]"
+  - "[[stream-inkm5w4_vus]]"
+  - "[[stream-jvmsti2xqre]]"
+  - "[[stream-kcfkhrhqfva]]"
+  - "[[stream-l00khggzmig]]"
+  - "[[stream-ld_snqd-xda]]"
+  - "[[stream-rp8ahwoixti]]"
+  - "[[stream-s27pvllgbww]]"
+  - "[[stream-swtn-x-raz4]]"
+  - "[[stream-tarxqe-d4ui]]"
+  - "[[stream-vusxnct6ur8]]"
+  - "[[stream-w854zl46pla]]"
+  - "[[stream-x16nphflihs]]"
+  - "[[stream-xuwfdydy0u8]]"
+  - "[[stream-y3b5i2uqbqg]]"
+  - "[[stream-yjljrzr2ffy]]"
   [
     "[[stream-y3b5i2uqbqg]]",
     "[[stream-goji7k_j8ci]]",
     "[[stream-2curilieeng]]",
+    "[[stream-inkm5w4_vus]]",
     "[[stream-rp8ahwoixti]]",
     "[[stream-787pxcgt30y]]",
     "[[stream-kcfkhrhqfva]]",
@@ -51,6 +75,7 @@ status: "active"
 - **2025-10-25** — [[stream-y3b5i2uqbqg]]: เฮลั่นประกาศคอลแลบ [[arknights]] x *Monster Hunter* ภาค 2 (Rise) พร้อมพูดถึงระบบกดขวดยาออโต้ (`01:29:20`, `01:46:47`).
 - **2026-02-17** — [[stream-goji7k_j8ci]]: อัปเดตข่าว *Monster Hunter Wilds* ช่วงก่อน DLC (`00:13:47`).
 - **2026-04-24** — [[stream-2curilieeng]]: ทดลองสเปก PC และเข้าเกม *Monster Hunter World* ซ้อมดาบใหญ่รื้อฟื้นจังหวะต่อสู้ (`03:45:12`, `03:54:12`).
+- **2026-06-06** — [[stream-inkm5w4_vus]]: เจาะลึกแผนงาน Capcom ปีหน้า ข่าว *Monster Hunter Wilds* และแผนซื้อ DLC (`02:10:38`, `02:41:50`).
 - **2026-06-22** — [[stream-rp8ahwoixti]]: เปรียบเทียบดีไซน์หุ่น *Omegahorn* ใน [[tokusatsu-watch-party|Project R.E.D.]] กับมอนสเตอร์สี่ขาใน *Monster Hunter* และระบบคู่หูกับ *MH Stories* (`00:36:30`, `01:40:40`, `02:07:45`).
 - **2026-06-28** — [[stream-787pxcgt30y]]: แสดงความยินดีกับแชทที่เคลียร์ *Monster Hunter World: Iceborne* (`00:13:35`).
 - **2026-07-25** — [[stream-kcfkhrhqfva]]: พูดถึง *Monster Hunter Outlanders* โดย Garena (`00:09:02`).

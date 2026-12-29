@@ -1,9 +1,21 @@
 ---
 title: "Azur Promilia (อาซูร์ โพรมีเลีย)"
 category: "game"
-updated: "2026-11-27"
+updated: "2026-12-14"
 tags: ["game", "manjuu", "azur-promilia", "yostar", "playpark", "gacha"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-y3b5i2uqbqg]]", "[[stream-xgz6npkvvbm]]", "[[stream-ccx7sw0dnmm]]", "[[stream-l-ibfdrobqq]]", "[[stream-mcpyupv_d_y]]", "[[stream-b6dg3jk6yjg]]", "[[stream-cqll7dq35bw]]", "[[stream-r9h_wkty-b8]]"]
+sources:
+  - "[[stream-2n1csgu82do]]"
+  - "[[stream-b6dg3jk6yjg]]"
+  - "[[stream-ccx7sw0dnmm]]"
+  - "[[stream-cqll7dq35bw]]"
+  - "[[stream-f_p0qclmfzi]]"
+  - "[[stream-jczbyduz464]]"
+  - "[[stream-l-ibfdrobqq]]"
+  - "[[stream-mcpyupv_d_y]]"
+  - "[[stream-oxjvq_28098]]"
+  - "[[stream-r9h_wkty-b8]]"
+  - "[[stream-xgz6npkvvbm]]"
+  - "[[stream-y3b5i2uqbqg]]"
 status: "active"
 ---
 
@@ -44,9 +56,9 @@ status: "active"
   - `00:55:50` — ตีแผ่บูธ *Azur Promilia* ในงาน TGS 2026 ที่เน้นคอสเพลย์แต่ไม่มีตัวเกมให้ลองเล่น.
 - **2026-11-17** — [[stream-b6dg3jk6yjg]] (`ไปเรื่อย ไม่มีแผน Ver. เมะ AI Malfoy คุณภาพสูง`)
   - `08:12:25` — สับดราม่าสกินใหม่ Napoli ใน *Azur Lane* ที่ใช้เก้าอี้ตรวจภายในจนโดนวิจารณ์หนัก (เป็นตัวตอกย้ำความเสี่ยงเรื่องเซ็นเซอร์ของค่าย Manjuu).
-- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L31-L41))
+- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md))
   - `00:57:07`, `02:30:14`, `02:45:09`–`03:11:30` — วิเคราะห์ตัวอย่างเกม *Azur Promilia*: ระบบคอมโบสลับตัวคล้าย [[wuthering-waves]] กับตัวเลขดาเมจคล้าย *Granblue Fantasy: Relink*, โมเดลธุรกิจหญิงล้วนเพื่อตัดดราม่าเพศตัวละคร (`02:51:18`), ระบบปาการ์ดจับมอนสเตอร์เลี่ยงสิทธิบัตร Nintendo (`02:59:31`–`03:00:47`), และตัดสินใจย้ายไปเล่นเซิร์ฟเวอร์ญี่ปุ่น (Yostar) เพื่อเลี่ยงการเซ็นเซอร์ชุด ("หมอกศีลธรรม") ในเซิร์ฟเวอร์ SEA ของ PlayPark (`02:52:09`, `03:09:01`).
-- **2026-11-26** — [[stream-r9h_wkty-b8]] (`ปู่โบ๊ต ลองเล่น Azur Promilia`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_R9h_wKty-B8_workspace/anibon_timestamps.md))
+- **2026-11-26** — [[stream-r9h_wkty-b8]] (`ปู่โบ๊ต ลองเล่น Azur Promilia`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-r9h_wkty-b8.md))
   - `00:09:31`–`01:13:36` — เปิดไลฟ์ลองเล่น *Azur Promilia* เซิร์ฟเวอร์ญี่ปุ่น (Yostar) หนีความเสี่ยงเซ็นเซอร์ Global/SEA, บ่นขนาดไฟล์เกือบ 100 GB และคุณภาพแปลไทยแบบ MTL, ทดสอบ QTE/กลิ้งหลบและชมความลื่นไหล.
   - `01:17:13`–`02:40:27` — แคปเจอร์มอนสเตอร์ด้วยการ์ด, โชว์ท่าประสานขี่มอนสเตอร์/เกจ Overdrive, ปลดพลัง **ลูเรีย** ร่างใหญ่, เทียบมุมกล้องกับ [[wuthering-waves]], ปลดล็อก **เทลล่า** & เปิดตู้การันตีรับ **ลิลี่**, เทียบความลึกกับ [[arknights|Endfield]], และเจาะระบบ **Parry (+150%)**.
   - `02:53:07`–`03:23:30` — ตะลึงโหมด **การ์ดเกม 3v3 สไตล์ TFT**, ส่อง **Star Guidance**, สุ่ม 10 โรลแรกได้ **ลูรุกะ 5★ + การ์ดประจำตัว**, โวยตัวละครหางฟูบังจอ, และชมสัตว์ขี่ Utility สะดวกเหนือ *Endfield*.

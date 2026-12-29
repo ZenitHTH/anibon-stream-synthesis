@@ -1,0 +1,624 @@
+{
+  "video_id": "iNKM5w4_Vus",
+  "source": "local_webcam_chunk",
+  "model": "google/gemma-4-26b-a4b-qat",
+  "step_sec": 300,
+  "paused": false,
+  "summary": {
+    "sampled_frames": 60,
+    "ok_frames": 60,
+    "errors": 0,
+    "presence": {
+      "at_desk": 60
+    },
+    "wardrobe": {
+      "shirt_on": 60
+    },
+    "emotion": {
+      "calm_talking": 54,
+      "joy_flex": 6
+    }
+  },
+  "events": [
+    {
+      "sec": 72,
+      "ts": "00:01:12",
+      "file": "wc_000072.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 379,
+      "ts": "00:06:19",
+      "file": "wc_000379.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 709,
+      "ts": "00:11:49",
+      "file": "wc_000709.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 1030,
+      "ts": "00:17:10",
+      "file": "wc_001030.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้าไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 1343,
+      "ts": "00:22:23",
+      "file": "wc_001343.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยกับผู้ชม",
+      "conf": 0.9
+    },
+    {
+      "sec": 1654,
+      "ts": "00:27:34",
+      "file": "wc_001654.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 1982,
+      "ts": "00:33:02",
+      "file": "wc_001982.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "กำลังยิ้มอย่างมีความสุข",
+      "conf": 0.9
+    },
+    {
+      "sec": 2310,
+      "ts": "00:38:30",
+      "file": "wc_002310.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 2678,
+      "ts": "00:44:38",
+      "file": "wc_002678.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 2994,
+      "ts": "00:49:54",
+      "file": "wc_002994.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 3303,
+      "ts": "00:55:03",
+      "file": "wc_003303.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 3628,
+      "ts": "01:00:28",
+      "file": "wc_003628.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดหน้าไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 3935,
+      "ts": "01:05:35",
+      "file": "wc_003935.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "กำลังยิ้มอย่างมีความสุข",
+      "conf": 1.0
+    },
+    {
+      "sec": 4242,
+      "ts": "01:10:42",
+      "file": "wc_004242.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 4563,
+      "ts": "01:16:03",
+      "file": "wc_004563.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "กำลังยิ้มอย่างมีความสุข",
+      "conf": 1.0
+    },
+    {
+      "sec": 4868,
+      "ts": "01:21:08",
+      "file": "wc_004868.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 5183,
+      "ts": "01:26:23",
+      "file": "wc_005183.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 5484,
+      "ts": "01:31:24",
+      "file": "wc_005484.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 5801,
+      "ts": "01:36:41",
+      "file": "wc_005801.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 6136,
+      "ts": "01:42:16",
+      "file": "wc_006136.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 6484,
+      "ts": "01:48:04",
+      "file": "wc_006484.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 6798,
+      "ts": "01:53:18",
+      "file": "wc_006798.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 7106,
+      "ts": "01:58:26",
+      "file": "wc_007106.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 7413,
+      "ts": "02:03:33",
+      "file": "wc_007413.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 1.0
+    },
+    {
+      "sec": 7719,
+      "ts": "02:08:39",
+      "file": "wc_007719.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 8062,
+      "ts": "02:14:22",
+      "file": "wc_008062.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 8506,
+      "ts": "02:21:46",
+      "file": "wc_008506.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 8809,
+      "ts": "02:26:49",
+      "file": "wc_008809.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "กำลังยิ้มแย้มอย่างมีความสุข",
+      "conf": 1.0
+    },
+    {
+      "sec": 9114,
+      "ts": "02:31:54",
+      "file": "wc_009114.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้าไมโครโฟน",
+      "conf": 1.0
+    },
+    {
+      "sec": 9424,
+      "ts": "02:37:04",
+      "file": "wc_009424.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังดื่มน้ำจากขวด",
+      "conf": 0.9
+    },
+    {
+      "sec": 9735,
+      "ts": "02:42:15",
+      "file": "wc_009735.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 10051,
+      "ts": "02:47:31",
+      "file": "wc_010051.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยด้วยรอยยิ้ม",
+      "conf": 0.9
+    },
+    {
+      "sec": 10364,
+      "ts": "02:52:44",
+      "file": "wc_010364.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 10696,
+      "ts": "02:58:16",
+      "file": "wc_010696.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 11014,
+      "ts": "03:03:34",
+      "file": "wc_011014.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 11319,
+      "ts": "03:08:39",
+      "file": "wc_011319.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 11751,
+      "ts": "03:15:51",
+      "file": "wc_011751.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "กำลังยิ้มและพูดคุยอย่างมีความสุข",
+      "conf": 0.9
+    },
+    {
+      "sec": 12072,
+      "ts": "03:21:12",
+      "file": "wc_012072.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 12373,
+      "ts": "03:26:13",
+      "file": "wc_012373.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 12692,
+      "ts": "03:31:32",
+      "file": "wc_012692.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "กำลังยิ้มอย่างมีความสุขขณะพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 12992,
+      "ts": "03:36:32",
+      "file": "wc_012992.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยด้วยสีหน้าเรียบเฉย",
+      "conf": 0.8
+    },
+    {
+      "sec": 13321,
+      "ts": "03:42:01",
+      "file": "wc_013321.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 13621,
+      "ts": "03:47:01",
+      "file": "wc_013621.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 14062,
+      "ts": "03:54:22",
+      "file": "wc_014062.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 1.0
+    },
+    {
+      "sec": 14364,
+      "ts": "03:59:24",
+      "file": "wc_014364.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 14718,
+      "ts": "04:05:18",
+      "file": "wc_014718.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 15036,
+      "ts": "04:10:36",
+      "file": "wc_015036.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 15366,
+      "ts": "04:16:06",
+      "file": "wc_015366.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 1.0
+    },
+    {
+      "sec": 15800,
+      "ts": "04:23:20",
+      "file": "wc_015800.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 1.0
+    },
+    {
+      "sec": 16151,
+      "ts": "04:29:11",
+      "file": "wc_016151.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้องด้วยสีหน้ายิ้มแย้ม",
+      "conf": 0.9
+    },
+    {
+      "sec": 16490,
+      "ts": "04:34:50",
+      "file": "wc_016490.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 1.0
+    },
+    {
+      "sec": 16794,
+      "ts": "04:39:54",
+      "file": "wc_016794.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 1.0
+    },
+    {
+      "sec": 17119,
+      "ts": "04:45:19",
+      "file": "wc_017119.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังยิ้มและพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 17477,
+      "ts": "04:51:17",
+      "file": "wc_017477.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังยิ้มและพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 17789,
+      "ts": "04:56:29",
+      "file": "wc_017789.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 18106,
+      "ts": "05:01:46",
+      "file": "wc_018106.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    },
+    {
+      "sec": 18419,
+      "ts": "05:06:59",
+      "file": "wc_018419.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 18720,
+      "ts": "05:12:00",
+      "file": "wc_018720.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยหน้ากล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 19048,
+      "ts": "05:17:28",
+      "file": "wc_019048.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านกล้อง",
+      "conf": 0.9
+    },
+    {
+      "sec": 19365,
+      "ts": "05:22:45",
+      "file": "wc_019365.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "กำลังพูดคุยผ่านไมโครโฟน",
+      "conf": 0.9
+    }
+  ]
+}

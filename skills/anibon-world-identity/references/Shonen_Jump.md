@@ -39,3 +39,17 @@
 | **Jump Festa (จัมป์เฟสต้า)** | งานมหกรรมใหญ่ประจำปีเดือน ธ.ค. ของ Shueisha เปิดตัว PV อนิเมะและข่าวใหญ่ Shōnen Jump / Jump+ |
 | **MANGA Plus** | แอป/เว็บอ่านมังงะถูกลิขสิทธิ์อย่างเป็นทางการของ Shueisha (รองรับภาษาไทย/อังกฤษพร้อมญี่ปุ่น) |
 | **Table of Contents (ToC / สารบัญจัมป์)** | ลำดับหน้าเรื่องในเล่ม WSJ รายสัปดาห์ ใช้ประเมินความนิยม (อันดับท้ายเสี่ยงถูกตัดจบ / Axe) |
+
+---
+
+## 🎪 Jump Festa '27 Day 1 Highlights (`2026-12-19`, `IE1N3vdX0fg`)
+- **Ultimate Exorcist Kiyoshi** — TV anime announced (**Madhouse**, 2028) (`03:18:06`, `03:20:15`)
+- **Kagurabachi** — New trailer (Crunchyroll license, fast-paced action) (`03:22:30`–`03:28:37`)
+- **Oblivion Battery** — Season 2 (**MAPPA**) (`03:48:52`)
+- **Naruto** — *Naruto Mobile Ninja* global & *Naruto: Shadow Rising* (`03:52:13`–`04:05:06`)
+- **Girl Meets Rock! (*Futsuu no Keion-bu*)** — TV anime July 2027 (`04:12:50`)
+- **World Trigger** — Modern reboot announcement (`04:22:49`)
+- **Jujutsu Kaisen Rumble: Survivation** — Multi-platform game 2027 (`04:25:30`)
+- **Kaiju No. 8** — New movie 2027 (`04:27:48`)
+- **Sakamoto Days** — Season 2 winter PV (`04:32:48`, `04:33:55`)
+- **Chainsaw Man: Devil Crush** — Mobile match-3 game (`05:06:00`, `05:08:16`)

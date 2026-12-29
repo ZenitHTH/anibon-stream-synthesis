@@ -1,9 +1,30 @@
 ---
 title: "Fire Emblem (ไฟร์ เอมเบลม)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-18"
 tags: ["game", "nintendo", "intelligent-systems", "fire-emblem", "tactical-rpg", "three-houses", "fortunes-weave"]
 sources:
+  - "[[stream-0gzbszpmmia]]"
+  - "[[stream-0otxy2_ti5u]]"
+  - "[[stream-9snd3dmvshs]]"
+  - "[[stream-_bsjlhjfilc]]"
+  - "[[stream-a3inbyms-jq]]"
+  - "[[stream-ag__-wh2uai]]"
+  - "[[stream-aprudy5z-ps]]"
+  - "[[stream-azu7s_30afu]]"
+  - "[[stream-dhinvifhksq]]"
+  - "[[stream-f5fi3an-fjm]]"
+  - "[[stream-hcygeyr2imk]]"
+  - "[[stream-htivjfannly]]"
+  - "[[stream-i_kqiypmtey]]"
+  - "[[stream-j2c52spnmse]]"
+  - "[[stream-jvmsti2xqre]]"
+  - "[[stream-k1qauv35gv8]]"
+  - "[[stream-nwvojkl0vas]]"
+  - "[[stream-r1zeoqqkttk]]"
+  - "[[stream-tarxqe-d4ui]]"
+  - "[[stream-uhfbfc3ds54]]"
+  - "[[stream-w0bmqwlx4z4]]"
   [
     "[[stream-uhfbfc3ds54]]",
     "[[stream-jvmsti2xqre]]",
@@ -66,3 +87,4 @@ status: "active"
 - **2026-10-06** — [[stream-0gzbszpmmia]]: เม้าท์มอยความยาวของเนื้อเรื่องและ DLC ใน *Fire Emblem: Three Houses* (`03:20:11`).
 - **2026-11-15** — [[stream-9snd3dmvshs]]: **เริ่มเล่น *Fire Emblem: Three Houses*** — สรุปบทเรียนโดนโกงและขอบคุณคุณ Expo ที่ส่งเกมมาให้ (`00:25:30`), เทียบระบบ 3 บ้านกับการเมืองโลกจริง (`00:52:26`), ตั้งความยาก Hard สแกนนักเรียน 3 บ้าน (`01:05:43`), ย้ายเซฟเข้าบ้าน Blue Lions ปั้นค่าสัมพันธ์ (`04:05:37`), และถามตอบเรื่อง *Fortune's Weave* ว่าเป็นภาคก่อนหน้าหรือไม่ (`04:24:03`).
 - **2026-11-18** — [[stream-0otxy2_ti5u]]: ข้องใจเกณฑ์รางวัลที่ *Fire Emblem: Fortune's Weave* ได้เข้าชิงน้อยกว่า *Mixtape* (`00:33:47`).
+- **2026-12-18** — [[stream-nwvojkl0vas]]: เทียบราคาเปิดตัว [[fate-extra-record|Fate/Extra Record]] กับ *Fire Emblem: Fortune's Weave* (`08:40:02`).

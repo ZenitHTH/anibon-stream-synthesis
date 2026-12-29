@@ -1,9 +1,36 @@
 ---
 title: "Roblox"
 category: "game"
-updated: "2026-12-01"
+updated: "2026-12-13"
 tags: ["game", "roblox", "ugc", "roleplay", "copyright", "politics"]
-sources: ["[[stream-vwu3sjkfx6g]]", "[[stream-_qk87e-2rbo]]", "[[stream-ymfjdsqwk6i]]", "[[stream-b6dg3jk6yjg]]", "[[stream-eqck2ptuht0]]", "[[stream-7tpofoiphog]]", "[[stream-asm-lj9ydl8]]"]
+sources:
+  - "[[stream-2n1csgu82do]]"
+  - "[[stream-4vy0xetrntk]]"
+  - "[[stream-5p4kccqxigc]]"
+  - "[[stream-7-4jzpb0nok]]"
+  - "[[stream-7tpofoiphog]]"
+  - "[[stream-9r1buaxxkh4]]"
+  - "[[stream-_qk87e-2rbo]]"
+  - "[[stream-a3inbyms-jq]]"
+  - "[[stream-ag__-wh2uai]]"
+  - "[[stream-asm-lj9ydl8]]"
+  - "[[stream-b6dg3jk6yjg]]"
+  - "[[stream-ccx7sw0dnmm]]"
+  - "[[stream-cqll7dq35bw]]"
+  - "[[stream-eqck2ptuht0]]"
+  - "[[stream-htivjfannly]]"
+  - "[[stream-ld_snqd-xda]]"
+  - "[[stream-mjgd2xw8tlg]]"
+  - "[[stream-nb5ddz5xfse]]"
+  - "[[stream-rgkg_sjtzya]]"
+  - "[[stream-uhfbfc3ds54]]"
+  - "[[stream-vwu3sjkfx6g]]"
+  - "[[stream-w0bmqwlx4z4]]"
+  - "[[stream-wbgsq9r5ueg]]"
+  - "[[stream-x3d9aulixmq]]"
+  - "[[stream-xeopuvprw60]]"
+  - "[[stream-ymfjdsqwk6i]]"
+  - "[[stream-yunseoldciw]]"
 status: "active"
 ---
 
@@ -63,6 +90,7 @@ status: "active"
 - **`2026-11-11` [[stream-yunseoldciw]]** (`09:04:32`): พูดถึงความนิยมและผลโหวต Roblox ใน Golden Joystick Awards.
 - **`2026-11-14` [[stream-eqck2ptuht0]]** (`01:56:40`, `02:36:41`): กระแส Roblox จับมือ The Game Awards และผลกระทบจากเกมเถื่อน.
 - **`2026-11-17` [[stream-b6dg3jk6yjg]]** (`01:48:01`–`01:52:30`, `07:58:34`): ดราม่า Roblox เข้าชิงรางวัล TGA, ความปลอดภัยเด็ก, ปัญหาแมพละเมิดลิขสิทธิ์, และแมพเซียนพระ.
-- **`2026-11-20` [[stream-cqll7dq35bw]]** (`00:11:03` ใน [all_timestamps.txt](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/all_timestamps.txt#L7)): ชวนผู้ชมไปลอยกระทงใน Roblox แทนการลอยจริง.
+- **`2026-11-20` [[stream-cqll7dq35bw]]** (`00:11:03` ใน [Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md)): ชวนผู้ชมไปลอยกระทงใน Roblox แทนการลอยจริง.
 - **`2026-11-23` [[stream-7tpofoiphog]]** (`02:23:32`): ฮือฮาคอนเสิร์ต *Ado* คอลแลบในแมพ *Sol's RNG* บน Roblox.
 - **`2026-11-30` [[stream-asm-lj9ydl8]]** (`02:05:12`): ชำแหละต้นเหตุยุคหลุมดำใหม่ในอุตสาหกรรมเกมและสื่อ โดยชี้เป้าไปที่ Roblox.
+- **`2026-12-13` [[stream-4vy0xetrntk]]** (`01:07:53`): เล่าข่าว Roblox เพิ่มโฆษณาก่อนเข้าเกมสำหรับผู้ที่ไม่ได้สมัคร Roblox Plus.

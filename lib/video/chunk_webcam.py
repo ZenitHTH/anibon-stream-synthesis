@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import base64
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, List, Optional, Tuple
@@ -30,6 +31,8 @@ class ChunkWebcamRequest:
     webcam_box: Optional[FaceBox] = None
     layout_fn: Optional[Callable[..., LayoutSegment]] = None
     render_fn: Optional[Callable[..., bool]] = None
+    pack_sheets: bool = True
+    render_workers: int = 1
 
 
 def _is_valid_media(source: Optional[Path | str]) -> bool:
@@ -104,6 +107,31 @@ def _filter_verified_webcam_frames(frames: list) -> list:
     return face_ok
 
 
+def _render_with_blank_reprobe(req: ChunkWebcamRequest, sec: int, vf: str) -> Optional[Tuple[str, Path, str, str]]:
+    """Render with initial vf; if dark/blank under auto mode, re-probe this timestamp once."""
+    frame = _load_or_render_wc(req, sec, vf)
+    if frame is not None or req.preferred != "auto":
+        return frame
+    layout = (req.layout_fn or detect_obs_layout)(
+        req.source, WindowBounds(max(0.0, sec - 2.0), sec + 4.0), preferred="auto"
+    )
+    new_box = layout.webcam_box if (layout and layout.layout not in ("auto-tracked", "none")) else None
+    if new_box is None:
+        return None
+    return _load_or_render_wc(req, sec, _export_vf(new_box, _WC_EXPORT_SIZE))
+
+
+def _render_frames_parallel(req: ChunkWebcamRequest, secs: List[int], vf: str) -> list:
+    """Render frames for secs concurrently (ffmpeg network seeks dominate), preserving order."""
+    workers = max(1, min(int(req.render_workers), len(secs)))
+    if workers == 1:
+        results = [_render_with_blank_reprobe(req, sec, vf) for sec in secs]
+    else:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            results = list(pool.map(lambda sec: _render_with_blank_reprobe(req, sec, vf), secs))
+    return [f for f in results if f is not None]
+
+
 def sample_chunk_webcam_frames(req: ChunkWebcamRequest) -> List[Tuple[str, Path, str, str]]:
     """Sample cropped HD webcam closeup JPEGs and pack as storyboard sheet(s) for Pass 1."""
     if not _is_valid_media(req.source) or req.max_frames <= 0:
@@ -118,10 +146,12 @@ def sample_chunk_webcam_frames(req: ChunkWebcamRequest) -> List[Tuple[str, Path,
     if box is None:
         return []
     vf = _export_vf(box, _WC_EXPORT_SIZE)
-    frames = [f for sec in secs if (f := _load_or_render_wc(req, sec, vf)) is not None]
+    frames = _render_frames_parallel(req, secs, vf)
     from video.chunk_webcam_reprobe import ReprobePlan, reprobe_switched_frames
     frames = reprobe_switched_frames(req, frames, ReprobePlan(secs, box, lambda b: _export_vf(b, _WC_EXPORT_SIZE), _load_or_render_wc))
     frames = _filter_verified_webcam_frames(frames)
+    if not req.pack_sheets:
+        return frames
     return _chunked_sheets(frames, Path(req.workspace), int(req.chunk.get("_idx", 0) or 0))
 
 

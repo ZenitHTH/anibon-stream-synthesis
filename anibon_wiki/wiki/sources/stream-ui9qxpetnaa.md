@@ -82,3 +82,10 @@ status: "active"
 - `04:09:47` — [Talk] เล่าเรื่องการไลฟ์ใน Bilibili จีนและประเด็นลิขสิทธิ์
 - `04:17:55` — [Talk] บอกลาผู้ชมและเตรียมปิดไลฟ์เนื่องจากดึกมากแล้ว
 - `04:18:51` — [Ending] กล่าวขอบคุณผู้ชมและขออภัยหากพูดผิดพลาดก่อนปิดไลฟ์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-ui9qxpetnaa.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-ui9qxpetnaa.json)
+- **Sampled**: `53/53` frames (`errors=0`, spans=`10`)
+- **Presence**: `at_desk`=51, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=51, `unknown`=2
+- **Emotion**: `calm_talking`=47, `joy_flex`=4, `unknown`=2

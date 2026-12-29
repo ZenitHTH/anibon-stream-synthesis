@@ -103,3 +103,12 @@ status: "active"
 - `10:31:00` — [Gameplay] สำรวจแมพหิมะใน Phantom Blade Zero พร้อมบ่นความเหนื่อยล้าจากการเปลี่ยนฉากบ่อย
 - `10:40:26` — [Gameplay] ระบายความรู้สึกต่อ Phantom Blade Zero และเผยวีรกรรมทุบจอยเพราะความหัวร้อน
 - `10:49:40` — [Ending] ปิดไลฟ์สตรีมพร้อมตั้งเป้าหมายเล่น Phantom Blade Zero ให้จบโปรเจกต์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-pn-9jhuiq60.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-pn-9jhuiq60.json)
+- **Sampled**: `131/131` frames (`errors=0`, spans=`16`)
+- **Presence**: `at_desk`=128, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=128, `unknown`=3
+- **Emotion**: `calm_talking`=122, `joy_flex`=4, `shock`=1, `unknown`=4
+- **Notable Spans**:
+  - `08:45:00` (1f, ~5m00s) — `at_desk` / `shirt_on` / `shock`: สวมเสื้อสีดำ ทำท่าเอามือปิดปาก

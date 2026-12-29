@@ -13,7 +13,7 @@ status: "active"
 
 - **YouTube**: `https://www.youtube.com/watch?v=cJyXhzxXukE`
 - **วันที่ไลฟ์**: `2026-06-16` · **ความยาว**: `8 ชม. 9 นาที` (`218` chunks, `74` curated timestamps)
-- **Raw Snapshot**: [[raw/streams/stream-cjyxhzxxuke]]
+- **Raw Snapshot**: [Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cjyxhzxxuke.md)
 
 ## สรุปไฮไลท์สำคัญ
 - **เม้าท์มอยกาชา & แผนการเล่น (`00:12:23`–`00:59:19`)**: ทักทายผู้ชมหลังช่วงสแตนด์บายมีมฟีบี้ (`00:05:20`), เทียบ *Wynncraft* กับ *Echoes of Aincrad*, เกมกาชา *Dot Abyss X* ใน DMM, ความไม่แน่นอนของวันจบเนื้อเรื่อง [[fate-grand-order]], ความห่างเหินจาก [[genshin-impact]] / ดราม่าคอมมูนิตี้แบ่งฝั่ง, และประเด็นลบบัญชี [[hoyoverse]].

@@ -12,7 +12,8 @@ try:
 except ImportError:
     from anibon_wiki.scripts.stream_taxonomy import sanitize_wiki_text  # type: ignore
 
-_HMS_RE = re.compile(r"(?:`(\d{2}:\d{2}:\d{2})`|\b(\d{2}:\d{2}:\d{2})\b)")
+_HMS_RE = re.compile(r"(?:`(\d{1,2}:\d{2}:\d{2})`|\b(\d{1,2}:\d{2}:\d{2})\b)")
+_ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _SYNTH_DIRS = frozenset({"games", "entities", "topics"})
 _SKIP_STEMS = frozenset({"index", "log"})
 _TIER_BOOST = {"synthesis": 50, "stream": 20, "engineering": 10, "raw": 5}
@@ -62,6 +63,8 @@ def _parse_frontmatter(text: str, path: Path) -> Dict[str, Any]:
     for field in ("title", "category", "video_id", "upload_date"):
         if val := _grab_scalar(header, field):
             meta[field] = val
+    if not meta["upload_date"]:
+        meta["upload_date"] = _grab_scalar(header, "date")
     if tm := re.search(r"^tags:\s*(\[[^\n]+\])", header, re.M):
         try:
             meta["tags"] = [str(t).lower() for t in json.loads(tm.group(1))]
@@ -110,14 +113,15 @@ def _collect_line_matches(lines: List[str], spec_ctx: Tuple[Tuple[str, ...], str
         stripped = raw.strip()
         if stripped.startswith(("## ", "### ")):
             section = stripped.lstrip("# ").strip()
+            continue
         if not any(term in stripped.lower() for term in low_terms):
             continue
         hm = _HMS_RE.search(stripped)
         hms = (hm.group(1) or hm.group(2)) if hm else ""
         secs = hms_to_seconds(hms) if hms else None
-        hit = {"line": lineno, "section": section, "timestamp": hms, "seconds": secs, "youtube_url": _build_youtube_url(vid, secs), "text": sanitize_wiki_text(stripped)}
+        hit = {"line": lineno, "section": sanitize_wiki_text(section), "timestamp": hms, "seconds": secs, "youtube_url": _build_youtube_url(vid, secs), "text": sanitize_wiki_text(stripped)}
         (timed if secs is not None else plain).append(hit)
-    return (timed + plain)[:12]
+    return timed[:6] if timed else plain[:3]
 
 
 def _score_doc(meta: Dict[str, Any], low_terms: Tuple[str, ...], text_low: str) -> int:
@@ -132,7 +136,12 @@ def _score_doc(meta: Dict[str, Any], low_terms: Tuple[str, ...], text_low: str) 
 def _wiki_coverage(wiki_dir: Path) -> Dict[str, Any]:
     pages = [p for p in wiki_dir.rglob("*.md") if "_templates" not in p.parts]
     streams = list((wiki_dir / "sources").glob("stream-*.md"))
-    dates = [dt for p in streams if re.match(r"^\d{4}-\d{2}-\d{2}$", dt := _grab_scalar(p.read_text(encoding="utf-8", errors="replace")[:500], "upload_date"))]
+    dates = []
+    for p in streams:
+        head = p.read_text(encoding="utf-8", errors="replace")[:1000]
+        dt = _grab_scalar(head, "upload_date") or _grab_scalar(head, "date")
+        if _ISO_DATE_RE.match(dt):
+            dates.append(dt)
     return {"total_pages": len(pages), "total_streams": len(streams), "date_range": f"{min(dates)}..{max(dates)}" if dates else ""}
 
 
@@ -147,12 +156,13 @@ def _evaluate_file(wiki_root: Path, tier_path: Tuple[str, Path], spec: SearchSpe
     if term_score == 0:
         return None
     hits = _collect_line_matches(text.splitlines(), (low_terms, meta["video_id"], meta["body_idx"])) if low_terms else []
-    if low_terms and not hits and not any(t in meta["title"].lower() for t in low_terms):
+    tags_blob = " ".join(meta["tags"])
+    if low_terms and not hits and not any(t in meta["title"].lower() or t in tags_blob for t in low_terms):
         return None
     return {
         "tier": tier, "score": _TIER_BOOST.get(tier, 0) + term_score + min(len(hits), 8),
         "slug": path.stem, "path": str(path.resolve()), "rel_path": str(path.relative_to(wiki_root)),
-        "title": meta["title"], "category": meta["category"] or tier,
+        "title": sanitize_wiki_text(meta["title"]), "category": meta["category"] or tier,
         "video_id": meta["video_id"], "upload_date": meta["upload_date"], "tags": meta["tags"],
         "youtube_url": _build_youtube_url(meta["video_id"], hits[0]["seconds"] if hits else None), "matches": hits,
     }
@@ -165,7 +175,7 @@ def search_wiki(wiki_root: Path, spec: SearchSpec) -> Dict[str, Any]:
         entry for tp in (_iter_candidate_files(wiki_root, spec) if has_query else ())
         if (entry := _evaluate_file(wiki_root, tp, spec)) is not None
     ]
-    results.sort(key=lambda r: (r["score"], r["upload_date"]), reverse=True)
+    results.sort(key=lambda r: (r["score"], r["upload_date"] if _ISO_DATE_RE.match(r["upload_date"]) else ""), reverse=True)
     return {"terms": list(spec.terms), "total_hits": len(results), "coverage": _wiki_coverage(wiki_root / "wiki"), "results": results[: max(1, spec.limit)]}
 
 

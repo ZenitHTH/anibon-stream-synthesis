@@ -1,9 +1,9 @@
 ---
 title: "คาฟคา (Kafka)"
 category: "entity"
-updated: "2026-11-21"
+updated: "2026-12-07"
 tags: ["entity", "character", "hsr", "zzz", "stellaron-hunter"]
-sources: ["[[stream-pmfdxsv7zca]]", "[[stream-a9pi2auvjag]]", "[[stream-cqll7dq35bw]]"]
+sources: ["[[stream-a9pi2auvjag]]", "[[stream-cqll7dq35bw]]", "[[stream-grsoaqopaeq]]", "[[stream-oxjvq_28098]]", "[[stream-pmfdxsv7zca]]"]
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 ## Chronological Appearances (`ปู่โบ๊ต`)
 - **2026-09-20 — [[stream-pmfdxsv7zca]] (`01:53:00`, `01:57:15`)**: แซวและรีแอ็กชันโมเดลตัวละครคาฟคาในสไตล์ [[zenless-zone-zero]] พร้อมวิเคราะห์ความโด่งดังของตัวละคร HSR นอกด้อม (Kafka, Blade, [[firefly]]).
 - **2026-10-09 — [[stream-a9pi2auvjag]] (`00:09:27`)**: เม้าท์มอยข่าวคอลแลบข้ามค่าย โดยคาดเดาการส่งคาฟคาสลับระหว่าง [[honkai-star-rail]] กับ [[zenless-zone-zero]].
-- **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`01:48:42`, `02:03:52`–`02:15:39`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L28)):
+- **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`01:48:42`, `02:03:52`–`02:15:39`)** ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md)):
   - ตัวละครคอลแลบจาก [[honkai-star-rail]] ที่เข้าตู้กาชาเฟส 2 ของ [[zenless-zone-zero]] เวอร์ชัน 3.4 ในวันปีใหม่ (1 มกราคม).
   - เป็นตัวละครธาตุไฟฟ้าสาย Disorder ที่จัดทีมคู่กับวิเวียน (Vivian) และยูซึฮะ (Yuzuha) หรืออลิซ (Alice).
   - `ปู่โบ๊ต` ตกใจกับดีไซน์และอนิเมชั่นของคาฟคาใน ZZZ (`02:04:08`–`02:05:35`) จนตัดสินใจโหลด ZZZ กลับมาฟาร์มเพชรรอเปิดตู้ปีใหม่ (`02:12:51`).

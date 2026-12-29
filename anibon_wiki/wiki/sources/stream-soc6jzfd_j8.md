@@ -94,3 +94,10 @@ status: "active"
 - `06:24:25` — [Talk] ปิดช่วงชาเลนจ์มาราธอนและขอบคุณผู้ชมก่อนเตรียมต่อโทกุ
 - `06:28:05` — [Talk] แจ้งตารางไลฟ์ข่าวการเมืองพรุ่งนี้เที่ยงและทริปอังคาร-พุธ
 - `06:29:40` — [Ending] ขอบคุณผู้ชมและพัก 5 นาทีเตรียมต่อไลฟ์โทกุซัตสึใน Discord
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-soc6jzfd_j8.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-soc6jzfd_j8.json)
+- **Sampled**: `79/79` frames (`errors=0`, spans=`19`)
+- **Presence**: `at_desk`=76, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=76, `unknown`=3
+- **Emotion**: `calm_talking`=67, `joy_flex`=8, `playful_tease`=1, `unknown`=3

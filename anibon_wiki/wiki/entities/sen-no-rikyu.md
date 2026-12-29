@@ -23,6 +23,6 @@ status: "active"
 - **2026-11-16 — [[stream-tr9jozvysj8]] (`00:09:30`–`02:17:41`)**: วิเคราะห์สกิลเน้นดาเมจเดี่ยวและบัฟคริติคอลของ *Dynamite Rikyu* ชำแหละดีไซน์และ Ascension Art เทียบ [[nikke]] เล่าความสัมพันธ์กับหลานสาว Komahime และลุ้นผลการสุ่มกาชา.
 - **2026-11-17 — [[stream-b6dg3jk6yjg]] (`09:41:01`)**: ชำแหละความปั่นของแฟนคลับ Sen no Rikyu และระบบแปลภาษาบน X.
 - **2026-11-18 — [[stream-0otxy2_ti5u]] (`01:33:46`, `06:08:30`–`07:15:58`)**: บ่น FGO รีรันริคิว Berserker พร้อมบัฟสกิล 3 ดักคนเปิดร่าง Foreigner โชว์คอมโบคำสาป *Dynamite Rikyu* ทำดาเมจเกือบ 2 ล้าน และทำพิธีเวียนเทียนใช้ Grand Avenger โนบุนางะอัญเชิญก่อนยอมรับชะตาอด NP5 ร่าง Foreigner ปิดไลฟ์.
-- **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`03:32:44`, `04:59:33`–`05:18:24`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L62-L65)):
+- **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`03:32:44`, `04:59:33`–`05:18:24`)** ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md)):
   - ตัวอวยหลักของ `ปู่โบ๊ต` ใน [[fate-grand-order]] ที่ก่อนหน้านี้ค้างอยู่ที่ NP4 และโดนเกลือเล่นงานอย่างหนัก (`04:59:33`).
   - ที่เวลา **`05:12:08`** สุ่มกาชาปลดล็อก **NP5 เซ็น โนะ ริคิว** สำเร็จ ("หลุดพ้นจากคำสาป") พร้อมเปิดโชว์ Noble Phantasm และยอมรับที่ `05:18:24` ว่าอาการดีใจหน้ากล้องเป็นแอคติ้งเรียกเสียงฮา.

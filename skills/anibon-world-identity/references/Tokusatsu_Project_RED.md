@@ -122,9 +122,46 @@ Reference for Anibon Official streams discussing Tokusatsu news, Kamen Rider ser
 
 | English Name (Thai Name) | Series / Line | Attribute / Note |
 |---|---|---|
-| **Tekka Superchef Mesiaga-Lade (鉄火ノ超理人 メシアガレイド)** | Project R.E.D. #3 | ซีรีส์ลำดับที่ 3 ของ Project R.E.D. (เปิดตัว ธ.ค. 2026) ธีมพ่อครัว × ดาบ (ASR: `เมชียกาเละ`, `เมชียกาเล`, `เมชียกาเร`) |
+| **Tekka Superchef Mesiaga-Lade (鉄火ノ超理人 メシアガレイド)** | Project R.E.D. #3 | ซีรีส์ลำดับที่ 3 ของ Project R.E.D. (เปิดตัว ธ.ค. 2026) ธีมพ่อครัว × ดาบ กลุ่ม 5 ยอดนักปรุง **โชริจิน** (ASR: `เมชียกาเละ`, `เมชียกาเล`, `เมชียกาเร`, `เมชียอากาเละ`, `เมชิอาการุ`) |
 | **Egorgear / Cosmo Gavarion GC-R (เอโกร์เกียร์ / คอสโม กาวาเรียน)** | Kakusei Hunter Omegahorn | อุปกรณ์ปลุกอสูรเขา (ASR: `เครื่องปลุก`, `เครื่องปลุกอสุรเขา`) และหุ่น **Cosmo Gavarion GC-R / Omega** ในตอน 18 (ASR: `คักซันเตอร์`) |
 | **Amataka Akira (天多可昭 / อามาตากะ อากิระ)** | Kamen Rider My-Th | อาจารย์ของ Sora และ **Kamen Rider Valtz** (ม้าใน **Jūnishi Dōmei** / `นิจูโดเม`), ผู้ถือ **Seed X-Egg** (ASR: `อคังตุกะ`, `อคาตุกะ`, `อาคตุกะ`) |
 | **Eagle Frame / Mizuki Yuna / Kijin** | Kamen Rider My-Th (EP 13) | ฟอร์มนกอินทรี **Eagle Frame** (`อีเกิลเฟรม`), **Mizuki Yuna (瑞生優菜)**, และเผ่าโบราณ **Kijin (稀人)** |
 | **Deck Magiranger (เด็ค Magiranger)** | Cardfight!! Vanguard Thai | เด็คสายออร์เดอร์/เวทมนตร์จากชุดคอลแลบ Super Sentai ในแวนการ์ดไทย (ASR: `Dex Martin RAngela`, `Dex Martin Rangel`) |
 | **52TOYS Iron Frontier (52TOYS ไอรอนฟรอนเทียร์)** | 52TOYS Mecha Model | โมเดลหุ่นยนต์ค่ายจีน 52TOYS สเกล 1:12 (ASR: `Iron Ferีย`) |
+
+### December 13, 2026 Watch Party Updates (`s3C5xzG4mG8`)
+| English Name (Thai Name) | Series / Line | Attribute / Note |
+|---|---|---|
+| **Ultraman Teo EP 21–22 & Shingo Tanabe (ธนาเบ ชิงโง)** | Ultraman Teo | EP 21 (*Resistance*), EP 22 (*Invader is coming*); มือเขียนบทหลัก **Shingo Tanabe** กลับมาคุมบท EP 22 หลังถูกแก้บทช่วง EP 16–21 (ASR: `ธนาเบชิงโนิ`) |
+| **Ultimate Strong Corona Zero & Luna Miracle Zero** | Ultraman Zero | ร่างของเล่น/ฟีเจอร์เสียงใหม่ในรายการรีแคปครบรอบ 60 ปี (ฉาย 23 ม.ค. 2027) |
+| **Batman × Kamen Rider Zero-One** | DC × Toei Comic | คอมิคคอลแลบเปิดตัวปกในงาน Tokyo Comic Con 2026; เทียบปืน **Grapple Gun** กับ **A.I.M.S. ShotRiser** (ASR: `GL Gun`, `M Shot Riser`, `M.S.R.`) |
+| **Nocturne Knights** | Chinese Tokusatsu (`KAIJIA`) | ซีรีส์โทคุซัทสึจีนแนวเกราะสวมคู่หู วางแผนระยะยาว 5 ภาค |
+| **Ghost Grateful Damashii (เกรทฟูล ดามาชิ)** | Kamen Rider Ghost | ร่างที่เปลี่ยนเข็มขัดใหม่ก่อนร่างสุดยอด (ASR: `เกฟ`, `เกฟู`) |
+
+### December 20, 2026 Watch Party Updates (`Pa72znd1vns`)
+| English Name (Thai Name) | Series / Line | Attribute / Note |
+|---|---|---|
+| **Ultraman Teo EP 23 & *The Wrath of Menessias*** | Ultraman Teo | Watch Party EP 23 (`01:55:36`–`02:31:33`, ปมตัวละคร **Yuna** & องค์กรตัวร้ายเทียบ *Foundation X*); ตัวอย่างมูฟวี่แถมการ์ดพิเศษ และคดีลิขสิทธิ์ *Tsuburaya* vs *UMC* ในจีน |
+| **Omegahorn EP 28 / Project R.E.D. EP 19** | Kakusei Hunter Omegahorn | ฟอร์มใหม่ของ **Ibaru of Despair**, ฉากรวมร่าง **7 เขาปาฏิหาริย์**, เจาะลึกทีมเขียนบท (*Go-Ranger*) และปมเชื่อมโยง **Aza Zorth** |
+| **Kamen Rider My-Th EP 15 & Bandai Toys** | Kamen Rider My-Th | ชุดใหม่ของ **Setsuaku**, ตัวตนในเกราะเกียบัน (**Aza Zorth**/ไอรุ), **อากาตุกะ**, เพลง *Joy to the World*, ตัวอย่างไรเดอร์คนที่ 3 ผู้สืบทอดนักษัตร, รีวิว **CSM King Rouzer**, วิจารณ์ *Maou Driver* / *Egg* |
+| **Project R.E.D. #3 (อาหาร/ดาบ)** | Tekka Superchef Mesiaga-Lade | ซีรีส์ธีมอาหารและของเล่นรองเท้ามีไฟ/ดาบ |
+
+### December 27, 2026 Act 2 & Watch Party Updates (`UNEC2O95kU8`)
+| English Name (Thai Name) | Series / Line | Attribute / Note |
+|---|---|---|
+| **Kamen Rider Galactica MY-TH (กาแลคติกา ไมซ์)** | Kamen Rider My-Th (EP 16) | ร่างอัปเกรดธีมอวกาศของ **Sora Otosumi** ใน EP 16 (*"MY-TH's Wish"*, 27 ธ.ค. 2026); ASR: `Gctica ไม`, `Galactica ไมค` |
+| **Tokihito Aizuchi / Kamen Rider Dinoza (ไดโนซา)** | Kamen Rider My-Th Act 2 | ฝ่ายที่ 3 ธีมไดโนเสาร์ (รับบทโดย *Takumi Urushiyama*), แค้น **Kamuri Minetaka** (*Maou*) จากการตายของน้องสาว **Sae Aizuchi**; ของเล่น **DX Dibone Driver** (ถ่าน 2 ก้อน, ตัดไฟ LED), **DX Bakiboki Dino Sword** (`3モードにバキボキ変形`); ตอน 17 *"Dark-Horse Dinosaur"* (10 ม.ค. 2027) |
+| **Isuzu Moko / Kamen Rider Boar (โบร์ / หมูป่า)** | Kamen Rider My-Th Act 2 | สาวสไตล์ Y2K ฝ่ายที่ 3 ผู้สืบทอดพลังหมูป่า (รับบทโดย **Hinami Mori** / Flint จาก *Zenkaiger*); ท่อนล่างย้อม *Monster Buckle* จาก *Geats*; ASR: `Camer Ball`, `Kamen Rider Bore` |
+| **Eigo Matsuzaka / Kamen Rider Auroch (ออโรช / วัว)** | Kamen Rider My-Th Act 2 | ฝ่ายที่ 3 ธีมวัวออโรช/เนื้อวัวมัตสึซากะ (รับบทโดย **Shion Yoshitaka**); ASR: `Cider Oock` |
+| **X Rise Thrasher (`クロスライズスラッシャー`)** | Kamen Rider My-Th (EP 16) | อาวุธที่เปิดตัวใน EP 16; ASR: `Cross Lure`, `คอสลัชอร` |
+| **Fire Salmon Frame (`ファイヤーサーモンフレーム`)** | Televi-kun Hyper Battle DVD | ฟอร์มพิเศษใน DVD (25 ธ.ค. 2026) ล้อเลียน *Samon Shakekistantine*; ASR: `My Fire Salmon` |
+| **Tadashi Maezawa (前澤範) / Rainbow Zokei Kikaku** | Tokusatsu Production | ผู้ก่อตั้งบริษัททำชุดและพร็อพฮีโร่ *Kamen Rider* / *Super Sentai* (レインボー造型企画) เสียชีวิต 12 ธ.ค. 2026 (อายุ 83 ปี); ASR: `Rainbow Kokiak` |
+| **Ultraman Teo Alithis / Teo Kenos** | Ultraman Teo | **Alithis** (`アリシス`) = ร่างสุดยอดจากหนัง/Blu-ray BOX; **Kenos** + **Yapool Phantom** = ร่างมืดจาก Stage Show |
+| **Ultraman Teo EP 24** | Ultraman Teo | ตอน 24 (*"The Reason of Awakening"*, ปลาย ธ.ค. 2026); กำหนดจบซีรีส์ 2 ม.ค. 2027 |
+| **Kakusei Hunter Omegahorn EP 20 (TH) / EP 22 (JP)** | Kakusei Hunter Omegahorn | ฉายไทยบน *Heroes Cartoon Club* ล้าหลังญี่ปุ่น 2 ตอน (27 ธ.ค. 2026 ไทยฉาย **EP 20** + ตัวอย่าง **EP 21**; ญี่ปุ่นฉาย EP 22 *"Gather! The Town of Freedom and Ego!"*) |
+| **Super Sentai Channel 5 (ททบ.5)** | Thai Broadcast | ผังฉายทีวีไทยปี 2027 ย้ายไป **ช่อง 5 (ททบ.5)** เสาร์–อาทิตย์ 09:00 น. |
+| **Premium DX Shinobi Driver** | Kamen Rider Shinobi | เข็มขัดเกรด Premium DX ล็อกเล่นเฉพาะ Shinobi (รับตอนอวสานบน TTFC) |
+| **Musical Kamen Rider Gavv: Stomach Sweet Home** | Kamen Rider Gavv | ละครเวที (`ストマック スイートホーム`); ASR: `Sweet Home` |
+| **Kamen Rider Den-O 20th × Beyblade X** | Collaboration | โปรเจกต์ฉลองครบรอบ 20 ปี *Den-O* คอลแลบ *Beyblade X* |
+| **Ganba Legends** | Arcade Card Game | เกมตู้อาร์เคด Patch 6 เตรียมเปลี่ยนชื่อไลน์อัป (*ระวังสับสนกับ Kamen Rider Legend*) |
+| **Cross-Franchise & Guests (`UNEC2O95kU8`)** | Misc. | **Gundam RG XARX-ZERO (`Alex Zero`)** / *Gundam Peacemaker*, **Metal Cardbot**, **Mahjong Fight Girl** (Comiket 109), **Bloody Roar** (PS1), **Mackenyu** (*Japan Expo Thailand*), แขกรับเชิญประจำ **I.N.U.-SAN Ch.** |

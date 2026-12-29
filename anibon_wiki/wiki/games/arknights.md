@@ -1,9 +1,60 @@
 ---
 title: "Arknights & Arknights: Endfield"
 category: "game"
-updated: "2026-12-08"
+updated: "2026-12-19"
 tags: ["game", "hypergryph", "yostar", "arknights", "endfield", "gacha", "tower-defense"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-y3b5i2uqbqg]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-cgf29jergnu]]", "[[stream-aayd6tu9puy]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-g5vuwyr8qw4]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-p5ma0a_ees0]]", "[[stream-nb5ddz5xfse]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ccx7sw0dnmm]]", "[[stream-f5fi3an-fjm]]", "[[stream-mjgd2xw8tlg]]", "[[stream-a3inbyms-jq]]", "[[stream-0gzbszpmmia]]", "[[stream-2ydpc5g-dpy]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-ab1nvwdsoq0]]", "[[stream-yunseoldciw]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]", "[[stream-asm-lj9ydl8]]", "[[stream-xx8xcjnufyi]]", "[[stream-uygk08wrczc]]", "[[stream-grsoaqopaeq]]"]
+sources:
+  - "[[stream--bskb3ytpuq]]"
+  - "[[stream-00z94nk_7ok]]"
+  - "[[stream-0gzbszpmmia]]"
+  - "[[stream-2curilieeng]]"
+  - "[[stream-2n1csgu82do]]"
+  - "[[stream-2scoaderiu4]]"
+  - "[[stream-2ydpc5g-dpy]]"
+  - "[[stream-5p4kccqxigc]]"
+  - "[[stream-9r1buaxxkh4]]"
+  - "[[stream-_bsjlhjfilc]]"
+  - "[[stream-_qk87e-2rbo]]"
+  - "[[stream-a3inbyms-jq]]"
+  - "[[stream-aayd6tu9puy]]"
+  - "[[stream-ab1nvwdsoq0]]"
+  - "[[stream-asm-lj9ydl8]]"
+  - "[[stream-bewj0zh-kty]]"
+  - "[[stream-ccx7sw0dnmm]]"
+  - "[[stream-cgf29jergnu]]"
+  - "[[stream-cqll7dq35bw]]"
+  - "[[stream-eks7vrlwyyw]]"
+  - "[[stream-f5fi3an-fjm]]"
+  - "[[stream-f_p0qclmfzi]]"
+  - "[[stream-fxv2zfvlut8]]"
+  - "[[stream-g5vuwyr8qw4]]"
+  - "[[stream-gpn1xljs72m]]"
+  - "[[stream-grsoaqopaeq]]"
+  - "[[stream-hcyqx3l3dk0]]"
+  - "[[stream-ie1n3vdx0fg]]"
+  - "[[stream-jczbyduz464]]"
+  - "[[stream-kcfkhrhqfva]]"
+  - "[[stream-l-ibfdrobqq]]"
+  - "[[stream-mjgd2xw8tlg]]"
+  - "[[stream-nb5ddz5xfse]]"
+  - "[[stream-o_h8stlw-g0]]"
+  - "[[stream-okuwdfrgbce]]"
+  - "[[stream-p5ma0a_ees0]]"
+  - "[[stream-pchy1_k4eku]]"
+  - "[[stream-r9h_wkty-b8]]"
+  - "[[stream-soc6jzfd_j8]]"
+  - "[[stream-t9ffmkufmwk]]"
+  - "[[stream-tj0phpf8o58]]"
+  - "[[stream-uc2g_ceenca]]"
+  - "[[stream-ujgtmzls7vy]]"
+  - "[[stream-uygk08wrczc]]"
+  - "[[stream-vhsf4ov5mnm]]"
+  - "[[stream-xbtocdurz_y]]"
+  - "[[stream-xe0ojsyun2a]]"
+  - "[[stream-xx8xcjnufyi]]"
+  - "[[stream-y3b5i2uqbqg]]"
+  - "[[stream-yunseoldciw]]"
+  - "[[stream-zk0msvusevi]]"
 status: "active"
 ---
 
@@ -93,7 +144,7 @@ status: "active"
 - **2026-11-05** — [[stream-ab1nvwdsoq0]] & **2026-11-11** — [[stream-yunseoldciw]] (*ส่วนที่ 8*)
   - `00:06:23` (`11-05`) — ชี้แจงแนวทางเล่น *Endfield* แบบไม่รีบ.
   - `10:34:41` (`11-11`) — ปิดท้ายสตรีมด้วยความสำเร็จ: **ฉลองสุ่มได้ [[talulah]] ใน Arknights สำเร็จ**.
-- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L87))
+- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md))
   - `07:09:45`–`07:12:15` — ตกใจและชำแหละระบบ **กล่องสุ่มสกินเสื้อผ้าใน Arknights** ราคาไม่เกิน 18 OP ที่ใช้เพชรในเกมสุ่มได้ (ไม่รวมสกินพรีเมียม) และสุ่มได้สกิน *Gravel*, เชื่อมโยงสู่วิเคราะห์โมเดลธุรกิจขายคอสเมติกของเกมกาชา ([[gacha-business-and-endgame-philosophy]]).
 - **2026-11-21** — [[stream-f_p0qclmfzi]] (`ไปเรื่อย ไม่มีแผน Ver. อะไรก็ได้ ที่ไม่ใช่ GTA VI - วันที่ 3` — *ส่วนที่ 1–3*)
   - `00:45:38`–`01:19:15` — ชำแหละระบบโรงงานใน *Endfield* ที่มีจุดอิ่มตัว, เจาะสกิล *Kay* & *มิมิโน่ (Mimino)* ใน *Endfield 1.7*, เม้าท์มีม [[talulah]] ท้องในคอมมูนิตี้จีน, และชี้ว่าโหมดคล้าย TFT ใน *Arknights* ภาคหลักดึงคนจาก *Endfield*.
@@ -108,5 +159,5 @@ status: "active"
 - **2026-12-06** — [[stream-uygk08wrczc]] (`ทำนา 🧑🏻‍🌾 เพื่อแมวรัสเซีย 🐈‍⬛💥`)
   - `00:21:13`–`00:44:00` — ลุยบอส *Silent Horizon: Agony* และ *Triaggelos III* ใน *Umbral Monument* พร้อมบ่น/ชมระบบโรงงาน *Endfield* และวิจารณ์ระบบกาชา (`02:10:30`).
   - `02:27:45`–`02:56:33` — ลุยเควส *Waffles to the Rescue* ของ Kay และบอสเห็ด *Malignant Mycelium* / *Malignant Hyphal Mass* ก่อนสำรวจ *Yinglung Pass* และเปิดกาชาตั๋วฟรี (`04:42:18`, `05:01:30`).
-- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_gRsoAqoPAeQ_workspace/anibon_timestamps.md#L47-L48)):
+- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-grsoaqopaeq.md)):
   - `03:28:45`–`03:35:05` — เปิดกล่องวัสดุ *Tachyon Screening Lattice* อัปสกิล Rank 9 และ Artificing ให้ **Zhuang Fangyi (เจ๊จวง)** เต็ม ก่อนลงเคลียร์ด่าน **Withered Sea: Agony Stage 2**.

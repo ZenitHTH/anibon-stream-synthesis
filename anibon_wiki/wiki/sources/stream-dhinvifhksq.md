@@ -120,3 +120,10 @@ status: "active"
 - `10:15:01` — [Death] ปู่โบ๊ตตายอีกครั้งจาก Fire Dragon
 - `10:23:57` — [Gameplay] วิเคราะห์ระบบการเล่นและค่าหลบหลีกใน Minecraft Modpack
 - `10:24:20` — [Ending] ปู่โบ๊ตขอบคุณผู้ชมและกล่าวปิดสตรีมหลังจากสตรีมมาราธอนกว่า 10 ชั่วโมง
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-dhinvifhksq.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-dhinvifhksq.json)
+- **Sampled**: `126/126` frames (`errors=0`, spans=`23`)
+- **Presence**: `at_desk`=117, `no_webcam`=9
+- **Wardrobe**: `shirt_on`=117, `unknown`=9
+- **Emotion**: `calm_talking`=112, `joy_flex`=5, `unknown`=9

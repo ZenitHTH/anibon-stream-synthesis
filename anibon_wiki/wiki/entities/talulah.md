@@ -3,7 +3,7 @@ title: "ทาลูลาห์ (Talulah)"
 category: "entity"
 updated: "2026-11-24"
 tags: ["entity", "character", "arknights", "reunion"]
-sources: ["[[stream-9r1buaxxkh4]]", "[[stream-yunseoldciw]]", "[[stream-f_p0qclmfzi]]"]
+sources: ["[[stream-9r1buaxxkh4]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-yunseoldciw]]"]
 status: "active"
 ---
 

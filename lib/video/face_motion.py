@@ -87,6 +87,10 @@ def extract_dual_motion_series(
     return (f_samples, w_samples, cut_secs)
 
 
+_RENDER_TIMEOUT_SEC = 60
+_RENDER_RETRIES = 3
+
+
 def _export_vf(box: Optional[FaceBox], out_size: int) -> str:
     """Build ffmpeg scale+pad filter string (no drawtext)."""
     parts = [box.to_ffmpeg_crop()] if (box is not None and box.to_ffmpeg_crop()) else []
@@ -100,8 +104,14 @@ def _render_single_jpeg(src_vf: Tuple[str, str], out_jpg: Path, abs_sec: float) 
     src, vf = src_vf
     cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{max(0.0, abs_sec):.3f}", "-i", src,
            "-vf", vf, "-frames:v", "1", "-q:v", "2", str(out_jpg)]
-    res = subprocess.run(cmd, capture_output=True, timeout=30)
-    return res.returncode == 0 and out_jpg.is_file()
+    for attempt in range(_RENDER_RETRIES):
+        try:
+            res = subprocess.run(cmd, capture_output=True, timeout=_RENDER_TIMEOUT_SEC)
+            return res.returncode == 0 and out_jpg.is_file()
+        except subprocess.TimeoutExpired:
+            if attempt == _RENDER_RETRIES - 1:
+                raise
+    return False
 
 
 def _hstack_strip(frame_paths: List[Path], out_dir: Path, prefix: str) -> Optional[Path]:

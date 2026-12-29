@@ -1,9 +1,32 @@
 ---
 title: "Chaos Zero Nightmare (CZN / คาเซน่า)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-24"
 tags: ["game", "super-creative", "smilegate", "chaos-zero-nightmare", "czn", "gacha", "roguelike"]
-sources: ["[[stream-chdc68bjnno]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-2scoaderiu4]]", "[[stream-iqt2r7wa_za]]", "[[stream-ictfh7o9fsw]]", "[[stream-ccx7sw0dnmm]]", "[[stream-bv5ywlad1nc]]", "[[stream-wsonitq1iqm]]", "[[stream-f5fi3an-fjm]]", "[[stream-hcygeyr2imk]]", "[[stream-fc1vgf4l-q0]]", "[[stream-okdcjaxdnsw]]", "[[stream-2ydpc5g-dpy]]", "[[stream-esygd9m-cd8]]", "[[stream-jduuyrfqwss]]", "[[stream-dhinvifhksq]]", "[[stream-yunseoldciw]]"]
+sources:
+  - "[[stream-2scoaderiu4]]"
+  - "[[stream-2ydpc5g-dpy]]"
+  - "[[stream-3jh5iyfq5lq]]"
+  - "[[stream-7-4jzpb0nok]]"
+  - "[[stream-_bsjlhjfilc]]"
+  - "[[stream-bv5ywlad1nc]]"
+  - "[[stream-ccx7sw0dnmm]]"
+  - "[[stream-chdc68bjnno]]"
+  - "[[stream-dhinvifhksq]]"
+  - "[[stream-esygd9m-cd8]]"
+  - "[[stream-f5fi3an-fjm]]"
+  - "[[stream-fc1vgf4l-q0]]"
+  - "[[stream-hcygeyr2imk]]"
+  - "[[stream-ictfh7o9fsw]]"
+  - "[[stream-ie1n3vdx0fg]]"
+  - "[[stream-iqt2r7wa_za]]"
+  - "[[stream-jduuyrfqwss]]"
+  - "[[stream-okdcjaxdnsw]]"
+  - "[[stream-oxjvq_28098]]"
+  - "[[stream-uc2g_ceenca]]"
+  - "[[stream-wsonitq1iqm]]"
+  - "[[stream-xe0ojsyun2a]]"
+  - "[[stream-yunseoldciw]]"
 status: "active"
 ---
 
@@ -64,3 +87,5 @@ status: "active"
   - `08:23:52` — เปิดเพลงจาก *Chaos Zero Nightmare* ฟังระหว่างดูสตรีม Minecraft.
 - **2026-11-11** — [[stream-yunseoldciw]] (`ว่ายน้ำฤดูหนาว FGO, แอบแวะ CZN, เปิดซิงเจ้ AHA`) — *ส่วนที่ 4*
   - `03:54:45`–`05:52:55` — ทดสอบเล่น CZN (อัปเดต Season 5), วิจารณ์ระบบแลกของและสเตตัสย่อย (`04:08:18`), เทียบระบบสร้างการ์ดกับความรู้สึกในการเล่น [[fate-grand-order]] (`05:40:32`), และคุยเรื่องเนื้อเรื่องกับระบบหอแก้บน.
+- **2026-12-23** — [[stream-3jh5iyfq5lq]] (`ไปเรื่อย ไม่มีแผน Ver. มอบความรักให้ รางดาว , แอบแวะ CZN`):
+  - `04:03:55`–`07:24:29` — สลับเกมเข้า `@CZN_Official_EN` และลุยซีซั่น `Immortality: A Hypothesis`, สำรวจระบบการ์ดอาหารนอกเคออส (*Gather*, *Craft Dish*, *Fairy Crown*), ผังอัปเกรด *Seeded Evolution* / *Backup Protocol*, ปั้นเด็ค *Mika* และสายธนู *Hilde* ด้วยคอมโบ *Extraction Cartridge* / *RC Mode*, *Charging Time*, *Survival Protocol*, *Quiver Reload* (AoE), *Homing Arrow* คู่ *Draw & Release* Epiphany, และแวะสุ่มสกินบันนี่ *Sereniel* ก่อนปิดไลฟ์.

@@ -1,9 +1,34 @@
 ---
 title: "Minecraft (มายคราฟต์)"
 category: "game"
-updated: "2026-11-24"
+updated: "2026-12-02"
 tags: ["game", "mojang", "minecraft", "sandbox", "modpack", "cisco-rpg", "pc"]
 sources:
+  - "[[stream-5aiamv3nfgw]]"
+  - "[[stream-7-4jzpb0nok]]"
+  - "[[stream-7tpofoiphog]]"
+  - "[[stream-a9pi2auvjag]]"
+  - "[[stream-cjyxhzxxuke]]"
+  - "[[stream-df0-ahbz-_a]]"
+  - "[[stream-dhinvifhksq]]"
+  - "[[stream-dsljwepe2pa]]"
+  - "[[stream-esygd9m-cd8]]"
+  - "[[stream-f2gqb7wfvj8]]"
+  - "[[stream-ffwbg9f4jww]]"
+  - "[[stream-fhlmoboogj4]]"
+  - "[[stream-hcpy_jptzdo]]"
+  - "[[stream-k3x6byycyiu]]"
+  - "[[stream-l00khggzmig]]"
+  - "[[stream-lp_30fw8yhw]]"
+  - "[[stream-nb5ddz5xfse]]"
+  - "[[stream-oxjvq_28098]]"
+  - "[[stream-swtn-x-raz4]]"
+  - "[[stream-u-wnhjsc4yc]]"
+  - "[[stream-vusxnct6ur8]]"
+  - "[[stream-x16nphflihs]]"
+  - "[[stream-xbtocdurz_y]]"
+  - "[[stream-xeopuvprw60]]"
+  - "[[stream-zhn9yxzt3iy]]"
   [
     "[[stream-hcpy_jptzdo]]",
     "[[stream-7-4jzpb0nok]]",

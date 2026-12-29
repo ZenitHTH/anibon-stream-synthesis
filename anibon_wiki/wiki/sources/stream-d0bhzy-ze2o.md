@@ -118,3 +118,10 @@ status: "active"
 - `09:20:56` — [Talk] พูดคุยกับผู้ชมเรื่องความยากของเกมและการสำรวจพื้นที่ลึกลับ
 - `09:27:00` — [Gameplay] สรุปการเล่น Phantom Blade Zero และเตรียมตัวไปงานหนังสือ
 - `09:31:19` — [Ending] กล่าวขอบคุณผู้ชมและปิดสตรีมเพื่อไปพักผ่อน
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-d0bhzy-ze2o.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-d0bhzy-ze2o.json)
+- **Sampled**: `115/115` frames (`errors=0`, spans=`16`)
+- **Presence**: `at_desk`=111, `no_webcam`=4
+- **Wardrobe**: `shirt_on`=111, `unknown`=4
+- **Emotion**: `calm_talking`=106, `joy_flex`=5, `unknown`=4

@@ -98,5 +98,29 @@ python3 scripts/analyze_lm_think.py probe --prompt prompt_a.txt --compare prompt
 ## 6. No-Auto-Captions Fallback & Whisper Loop Gate
 
 When `prepare_video.py` exits `1` (`no automatic captions`, common on brand-new VODs):
-1. Prefer `python3 scripts/prepare_video.py "<URL>" --whisper-fallback` (uses remote `whisper.cpp` at `100.115.25.30:8082` when `post_live` lacks captions; note storyboard will be empty/`text-only` if video is still `post_live`). If manual audio slicing is needed, download `video_360p.mp4` (`yt-dlp --extractor-args "youtube:player_client=android" -f 18 ...`) and run `scripts/batch_transcribe_slices.py` (`--endpoint http://100.115.25.30:8082/inference -j 1`) → writes `raw_transcript.json`.
+1. Prefer `python3 scripts/prepare_video.py "<URL>" --whisper-fallback` (uses remote `whisper.cpp` at `100.115.25.30:8082` when `post_live` lacks captions; note storyboard will be empty/`text-only` if video is still `post_live`). If manual audio slicing is needed, download **`720p` recommended or `480p` minimum** (e.g. `244+140` on `post_live`, avoid `360p`/`-f 18` unless blocked) and run `scripts/batch_transcribe_slices.py` (`--endpoint http://100.115.25.30:8082/inference -j 1`) → writes `raw_transcript.json`.
 2. **Mandatory Loop Recovery**: Never spot-check only `chunk_00`/final chunk. Run `skills/whisper-corruption-recovery/scripts/fix_hallucinations.py` (`--endpoint http://100.115.25.30:8082/inference --audiocpp-url http://100.115.25.30:8080/v1/tasks/run -w 2`) before `prepare_video.py` chunks the transcript.
+3. **YouTube `429` / Bot-Check / SABR / PO-Token Recovery (`mweb` Fallback)**: When default `yt-dlp` and `android` fail (`HTTP 429`, bot-check, SABR skipping HTTPS formats) and `mweb` subtitles require a PO Token, `mweb` still serves `info.json`, `-f 18` (360p MP4), and `-f sb0` (`storyboard.mhtml`):
+   ```bash
+   mkdir -p ~/youtube_<VIDEO_ID>_workspace/frames
+   yt-dlp --extractor-args "youtube:player_client=mweb" --dump-json "https://www.youtube.com/watch?v=<VIDEO_ID>" > ~/youtube_<VIDEO_ID>_workspace/info.json
+   yt-dlp --extractor-args "youtube:player_client=mweb" -f 18 -o ~/youtube_<VIDEO_ID>_workspace/video_720p.mp4 "https://www.youtube.com/watch?v=<VIDEO_ID>"
+   yt-dlp --extractor-args "youtube:player_client=mweb" -f sb0 -o ~/youtube_<VIDEO_ID>_workspace/frames/storyboard.mhtml "https://www.youtube.com/watch?v=<VIDEO_ID>"
+   ffmpeg -y -i ~/youtube_<VIDEO_ID>_workspace/video_720p.mp4 -vn -ac 2 -ar 48000 ~/youtube_<VIDEO_ID>_workspace/audio.wav -loglevel error
+   python3 -X utf8 scripts/batch_transcribe_slices.py ~/youtube_<VIDEO_ID>_workspace/audio.wav --workspace ~/youtube_<VIDEO_ID>_workspace --endpoint http://100.115.25.30:8082/inference -j 1
+   python3 -X utf8 skills/whisper-corruption-recovery/scripts/fix_hallucinations.py ~/youtube_<VIDEO_ID>_workspace/raw_transcript.json ~/youtube_<VIDEO_ID>_workspace/audio.wav --endpoint http://100.115.25.30:8082/inference --audiocpp-url http://100.115.25.30:8080/v1/tasks/run -w 2
+   PYTHONPATH=.:lib python3 -X utf8 -c "from pathlib import Path; from process.multimodal import prepare_storyboard_slides; from scripts.prepare_video import chunk_transcript; ws=Path('~/youtube_<VIDEO_ID>_workspace').expanduser(); (ws/'.video_url').write_text('https://www.youtube.com/watch?v=<VIDEO_ID>',encoding='utf-8'); prepare_storyboard_slides(ws); chunk_transcript(ws,150,15,'txt')"
+   ```
+4. **48kHz Stereo Rule & `post_live` Manifestless DASH (`http_dash_segments`)**:
+   - **Always keep Whisper slices at `48kHz` stereo (`-ar 48000 -ac 2`)** — never downsample to `16kHz` mono. If `600s` slices exceed the `300s` curl timeout, lower `--slice-sec` (e.g. `180`–`300`) instead of lowering sample rate.
+   - **VRAM hygiene**: Unload the LM Studio model (`POST /api/v1/models/unload`) before long remote `whisper-server` (`8082`) runs, then reload `gemma-4-12b-it-qat@q4_k_xl` (`ctx: 49152, parallel: 1`) before Stage 3.
+   - **`post_live` downloads**: Use `-N 8 --retries 3 --fragment-retries 3 --retry-sleep fragment:1 --abort-on-unavailable-fragment` (avoid default 1-thread crawl and `-N 16`, which triggers transient `HTTP 401`). **Never** pass `--skip-unavailable-fragments` on `401` (risks timestamp desync). Remux downloaded `.webm` + `.m4a` into `.mkv` (`ffmpeg -c copy`) for fast seeking.
+   - **Mid-stream DASH drops**: If a slice repeatedly fails with `HTTP 400 Invalid request` and `ffprobe` / `ffmpeg` report `duration=N/A`, treat it as a real YouTube `post_live` drop — save an empty placeholder JSON for stitching and never invent timestamps inside that window.
+   - **Thin `mlx_whisper` slices**: When mixing local `mlx_whisper` (`large-v3-turbo`) with remote `8082`, audit slices with `<10` segments and re-transcribe them on `8082` (`48kHz` stereo).
+   - **Parallel storyboard synthesis (`has_sb == 0`)**: For `8h+` VODs, build `3×3` `960×540` slides (`sec_per_slide=88.94`) with parallel `-ss` seek workers (`6` workers built `356` slides in `~1m44s`).
+
+## 7. HTTPS AV1 Throttling Fallback & CLI Path Notes
+
+- **HTTPS AV1 (`f398`) Throttling → HLS `612+140`**: If default `yt-dlp` picks HTTPS AV1 (`f398`) and crawls at `110–230 KiB/s` (1–2h ETA), cancel, remove `*.part*`, and switch to HLS **`612+140`** (720p VP9 m3u8, fallback `231+140`) with `-c -N 8 --http-chunk-size 10M --retries 20 --fragment-retries 20` (verified `~4.0 MiB/s`, `1.4 GiB` actual merged size for 4h17m VOD, clean resume after transient network drops).
+- **`enrich_chunks.py` Offline `:8080` Guard**: `scripts/enrich_chunks.py` defaults to `DEFAULT_AUDIOCPP_URL` (`100.115.25.30:8080`) even when `USE_AUDIOCPP` is unset — pass `--audiocpp-url ""` when `:8080` is offline, and re-probe `:8080` / `:8082` right before Stage 3.
+- **Unit Test Path**: `test_knowledge_reader.py` lives at `skills/anibon-timestamper-local/tests/test_knowledge_reader.py` (run with `python3 -X utf8 -m unittest skills/anibon-timestamper-local/tests/test_knowledge_reader.py`).

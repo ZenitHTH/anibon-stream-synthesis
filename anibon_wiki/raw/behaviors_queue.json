@@ -1,0 +1,2504 @@
+{
+  "generated_at": "2026-12-22T21:59:34+07:00",
+  "batch_size": 4,
+  "summary": {
+    "total_wiki_sources": 268,
+    "done_cropped_clean": 60,
+    "done_local_webcam_chunk": 29,
+    "done_hls_webcam_480p": 31,
+    "phase1_legacy_storyboard": 19,
+    "phase2_local_unscanned_in_wiki": 0,
+    "phase3_unscanned_undated": 4,
+    "phase3_unscanned_dated": 185,
+    "total_events_logged": 5710
+  },
+  "phase1_legacy_batches": [
+    {
+      "batch": "L-01",
+      "count": 4,
+      "only_ids": "U-WNHJSc4yc,1M3UoHD8EuM,D0bHZY-zE2o,4wTekZrPkM4",
+      "items": [
+        {
+          "video_id": "U-WNHJSc4yc",
+          "upload_date": "2026-11-08",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. อะไรก็ได้ ที่ไม่ใช่ข่าวบุ๋ม | ANIBON",
+          "url": "https://www.youtube.com/watch?v=U-WNHJSc4yc",
+          "source_md": "stream-u-wnhjsc4yc.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 68
+        },
+        {
+          "video_id": "1M3UoHD8EuM",
+          "upload_date": "2026-10-31",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เฟล",
+          "url": "https://www.youtube.com/watch?v=1M3UoHD8EuM",
+          "source_md": "stream-1m3uohd8eum.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 5
+        },
+        {
+          "video_id": "D0bHZY-zE2o",
+          "upload_date": "2026-10-30",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. นั่งดู (ด่า) รางดาว 4.7 , ลองเล่น Mirrors High , ดำดิ่ง Phantom Blade Zero | ANIBON",
+          "url": "https://www.youtube.com/watch?v=D0bHZY-zE2o",
+          "source_md": "stream-d0bhzy-ze2o.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 96
+        },
+        {
+          "video_id": "4wTekZrPkM4",
+          "upload_date": "2026-10-29",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ผมลองกลายเป็น 'นายก' (แบบไทยๆ) ในเกม The Lands | ANIBON",
+          "url": "https://www.youtube.com/watch?v=4wTekZrPkM4",
+          "source_md": "stream-4wtekzrpkm4.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 73
+        }
+      ]
+    },
+    {
+      "batch": "L-02",
+      "count": 4,
+      "only_ids": "1-hkcjk6-2Y,L-IbFdrOBQQ,DhiNViFhKsQ,J9cTwZW-YSk",
+      "items": [
+        {
+          "video_id": "1-hkcjk6-2Y",
+          "upload_date": "2026-10-26",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE 🔴 Reaction - ตอนสุดท้าย ของ Bleach: TYBW - The Calamity รายงานอนิเมะ Fall 2026 Ver. 💀 และ 🍓 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=1-hkcjk6-2Y",
+          "source_md": "stream-1-hkcjk6-2y.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 24
+        },
+        {
+          "video_id": "L-IbFdrOBQQ",
+          "upload_date": "2026-10-23",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. ปั่นเด็ก 14 ให้เป็น Grand ในเกม FGO , ไลฟ์อัพเดท Genshin 7.2 , แอบเล่น รางดาว | ANIBON",
+          "url": "https://www.youtube.com/watch?v=L-IbFdrOBQQ",
+          "source_md": "stream-l-ibfdrobqq.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 98
+        },
+        {
+          "video_id": "DhiNViFhKsQ",
+          "upload_date": "2026-10-22",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลงนรก ที่นรกจริงๆ ใน Minecraft แต่ว่า ... | ANIBON",
+          "url": "https://www.youtube.com/watch?v=DhiNViFhKsQ",
+          "source_md": "stream-dhinvifhksq.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 105
+        },
+        {
+          "video_id": "J9cTwZW-YSk",
+          "upload_date": "2026-10-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อู้ ... รอดู BLEACH ตอน 4 ทุ่มครึ่ง | ANIBON",
+          "url": "https://www.youtube.com/watch?v=J9cTwZW-YSk",
+          "source_md": "stream-j9ctwzw-ysk.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 50
+        }
+      ]
+    },
+    {
+      "batch": "L-03",
+      "count": 4,
+      "only_ids": "9uqJEwRuadw,DsLJwEPE2PA,5Aiamv3nfGw,O8D4bpcvA9s",
+      "items": [
+        {
+          "video_id": "9uqJEwRuadw",
+          "upload_date": "2026-10-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE 🔴 Reaction - ตอนที่ 9 ของ Bleach: TYBW - The Calamity รายงานอนิเมะ Fall 2026 Ver. ศึกสุดท้าย 🔪 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=9uqJEwRuadw",
+          "source_md": "stream-9uqjewruadw.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 17
+        },
+        {
+          "video_id": "DsLJwEPE2PA",
+          "upload_date": "2026-10-18",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ติดเกม Minecraft แต่ว่า ... | ANIBON",
+          "url": "https://www.youtube.com/watch?v=DsLJwEPE2PA",
+          "source_md": "stream-dsljwepe2pa.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 50
+        },
+        {
+          "video_id": "5Aiamv3nfGw",
+          "upload_date": "2026-10-17",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. ท้าทาย Verity , พูดคุยหนังใหม่ Narnia , เปิดโลก Cisco's Dragonfyre | ANIBON",
+          "url": "https://www.youtube.com/watch?v=5Aiamv3nfGw",
+          "source_md": "stream-5aiamv3nfgw.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 70
+        },
+        {
+          "video_id": "O8D4bpcvA9s",
+          "upload_date": "2026-10-16",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อู้ ... เพราะมัวแต่เล่น LEGO Fortnite และ เกมหมา | ANIBON",
+          "url": "https://www.youtube.com/watch?v=O8D4bpcvA9s",
+          "source_md": "stream-o8d4bpcva9s.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 66
+        }
+      ]
+    },
+    {
+      "batch": "L-04",
+      "count": 4,
+      "only_ids": "McgRhdbJXlU,2ydpC5g-dPY,KGu4F_aZoXE,0gZBSZPmMIA",
+      "items": [
+        {
+          "video_id": "McgRhdbJXlU",
+          "upload_date": "2026-10-12",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. บ่น Lanterns , ชัยชนะ ของ ประกันสังคม , วงการอนิเมะ กับ PV One Punch Man S3 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=McgRhdbJXlU",
+          "source_md": "stream-mcgrhdbjxlu.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 78
+        },
+        {
+          "video_id": "2ydpC5g-dPY",
+          "upload_date": "2026-10-10",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. ครบรอบ 1 ปี ของ Chaos Zero Nightmare | ANIBON",
+          "url": "https://www.youtube.com/watch?v=2ydpC5g-dPY",
+          "source_md": "stream-2ydpc5g-dpy.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 65
+        },
+        {
+          "video_id": "KGu4F_aZoXE",
+          "upload_date": "2026-10-08",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต เลิกเล่น เกมกาชา 😇 แต่ดันกลับมาติด Zelda: Breath of the Wild แทน 😭 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=KGu4F_aZoXE",
+          "source_md": "stream-kgu4f_azoxe.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 51
+        },
+        {
+          "video_id": "0gZBSZPmMIA",
+          "upload_date": "2026-10-06",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "...  Endfield  Deadlock  ?! | ANIBON",
+          "url": "https://www.youtube.com/watch?v=0gZBSZPmMIA",
+          "source_md": "stream-0gzbszpmmia.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 48
+        }
+      ]
+    },
+    {
+      "batch": "L-05",
+      "count": 3,
+      "only_ids": "HXOwYwZiJgU,FfWBG9F4Jww,K3X6bYYCYiU",
+      "items": [
+        {
+          "video_id": "HXOwYwZiJgU",
+          "upload_date": "2026-10-05",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "สัปดาห์แห่งการหวนคืน 🔴 และเปิดตัวอสรพิษ 🐍 + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 4 ตุลาคม 2026 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=HXOwYwZiJgU",
+          "source_md": "stream-hxowywzijgu.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 44
+        },
+        {
+          "video_id": "FfWBG9F4Jww",
+          "upload_date": "2026-10-02",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อยู่ดีๆ เกิดอะไรขึ้นกับ Deadlock ?! | ANIBON",
+          "url": "https://www.youtube.com/watch?v=FfWBG9F4Jww",
+          "source_md": "stream-ffwbg9f4jww.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 47
+        },
+        {
+          "video_id": "K3X6bYYCYiU",
+          "upload_date": "2026-09-27",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต กลับมา GIT GUD ในเกม Pokémon Champions | ANIBON",
+          "url": "https://www.youtube.com/watch?v=K3X6bYYCYiU",
+          "source_md": "stream-k3x6byycyiu.md",
+          "local_workspace": null,
+          "behavior_source": "storyboard_tiles",
+          "events": 36
+        }
+      ]
+    }
+  ],
+  "phase2_local_unscanned": [],
+  "phase3_unscanned_undated": [
+    {
+      "video_id": "-BSKB3ytPuQ",
+      "upload_date": "unknown",
+      "duration_sec": 0.0,
+      "duration": "-",
+      "title": "ไปเรื่อย ดูประกาศเกม Ver. งาน Game Awards 2026 , อัพเดทใหม่ WuWa 4.0 + รางดาว 4.8",
+      "url": "https://www.youtube.com/watch?v=-BSKB3ytPuQ",
+      "source_md": "stream--bskb3ytpuq.md",
+      "local_workspace": null
+    },
+    {
+      "video_id": "HVCutcQ_aS0",
+      "upload_date": "unknown",
+      "duration_sec": 0.0,
+      "duration": "-",
+      "title": "",
+      "url": "https://www.youtube.com/watch?v=HVCutcQ_aS0",
+      "source_md": "stream-hvcutcq_as0.md",
+      "local_workspace": null
+    },
+    {
+      "video_id": "e0E6VqsZUoI",
+      "upload_date": "unknown",
+      "duration_sec": 0.0,
+      "duration": "-",
+      "title": "ผม เกลียด Wo Long ... แต่เพราะ สามก๊ก เลยเล่นต่อ ...",
+      "url": "https://www.youtube.com/watch?v=e0E6VqsZUoI",
+      "source_md": "stream-e0e6vqszuoi.md",
+      "local_workspace": null
+    },
+    {
+      "video_id": "x16nPHFLiHs",
+      "upload_date": "unknown",
+      "duration_sec": 0.0,
+      "duration": "-",
+      "title": "ปู่โบ๊ต กลับมาทรมาน ใน Hollow Knight: Silksong - Sea of Sorrow",
+      "url": "https://www.youtube.com/watch?v=x16nPHFLiHs",
+      "source_md": "stream-x16nphflihs.md",
+      "local_workspace": null
+    }
+  ],
+  "phase3_unscanned_dated_batches": [
+    {
+      "batch": "U-01",
+      "count": 4,
+      "only_ids": "s-gq6duU0vs,PN-9JHUiq60,aB1nvwdSOQ0,l8ZEsf2u_EQ",
+      "items": [
+        {
+          "video_id": "s-gq6duU0vs",
+          "upload_date": "2026-11-07",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต เริ่ม GIT GUD ใน Phantom Blade Zero - #5 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=s-gq6duU0vs",
+          "source_md": "stream-s-gq6duu0vs.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "PN-9JHUiq60",
+          "upload_date": "2026-11-06",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต เกลียดเกม Phantom Blade Zero - #6 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=PN-9JHUiq60",
+          "source_md": "stream-pn-9jhuiq60.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "aB1nvwdSOQ0",
+          "upload_date": "2026-11-05",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Phantom Blade Zero กลายเป็นเกมหมา ของโบ๊ต - #4 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=aB1nvwdSOQ0",
+          "source_md": "stream-ab1nvwdsoq0.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "l8ZEsf2u_EQ",
+          "upload_date": "2026-11-03",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ทำไม ผมถึงเลิกเล่น Phantom Blade Zero ? | ANIBON",
+          "url": "https://www.youtube.com/watch?v=l8ZEsf2u_EQ",
+          "source_md": "stream-l8zesf2u_eq.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-02",
+      "count": 4,
+      "only_ids": "mCPYuPv_D_Y,l00khgGzmIg,lP_30Fw8yHw,jccaQZ_iNr0",
+      "items": [
+        {
+          "video_id": "mCPYuPv_D_Y",
+          "upload_date": "2026-11-02",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ติดเกม Phantom Blade Zero | ANIBON",
+          "url": "https://www.youtube.com/watch?v=mCPYuPv_D_Y",
+          "source_md": "stream-mcpyupv_d_y.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "l00khgGzmIg",
+          "upload_date": "2026-10-28",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ช่วยด้วย ปู่โบ๊ต เลิกเล่น Minecraft ไม่ได้ แต่ว่า ... | ANIBON",
+          "url": "https://www.youtube.com/watch?v=l00khgGzmIg",
+          "source_md": "stream-l00khggzmig.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "lP_30Fw8yHw",
+          "upload_date": "2026-10-27",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต เสพติดหนัก กับ Minecraft แต่ว่า ... | ANIBON",
+          "url": "https://www.youtube.com/watch?v=lP_30Fw8yHw",
+          "source_md": "stream-lp_30fw8yhw.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "jccaQZ_iNr0",
+          "upload_date": "2026-10-26",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อู้ ... รอดู BLEACH ตอนจบ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=jccaQZ_iNr0",
+          "source_md": "stream-jccaqz_inr0.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-03",
+      "count": 4,
+      "only_ids": "n_cef5ui7Nk,UjgtmZLS7VY,XBtoCdurZ_Y,jduUyRfQwss",
+      "items": [
+        {
+          "video_id": "n_cef5ui7Nk",
+          "upload_date": "2026-10-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "หนูไฟ 🐭🔥 หรือจะสู้ Teo งดสัปดาห์นี้ ... + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 25 ตุลาคม 2026 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=n_cef5ui7Nk",
+          "source_md": "stream-n_cef5ui7nk.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "UjgtmZLS7VY",
+          "upload_date": "2026-10-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. แอบดู อัพเดทใหม่ Blue Archive , เมาท์มอย PV ใหม่ WuWa , กลับมาเคลียร์เกมกาชา | ANIBON",
+          "url": "https://www.youtube.com/watch?v=UjgtmZLS7VY",
+          "source_md": "stream-ujgtmzls7vy.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "XBtoCdurZ_Y",
+          "upload_date": "2026-10-24",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. ฉลอง 4 ปี NIKKE , กลับมา AK / Endfield , ดราม่า หนัง อาเซียน , นินทา WuWa | ANIBON",
+          "url": "https://www.youtube.com/watch?v=XBtoCdurZ_Y",
+          "source_md": "stream-xbtocdurz_y.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "jduUyRfQwss",
+          "upload_date": "2026-10-21",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "1 ปีแล้ว ของ ฝันร้าย 🌙 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=jduUyRfQwss",
+          "source_md": "stream-jduuyrfqwss.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-04",
+      "count": 4,
+      "only_ids": "eSygd9M-cD8,int6vHwFWTI,fhlmObOoGJ4,aUkf6RLYT04",
+      "items": [
+        {
+          "video_id": "eSygd9M-cD8",
+          "upload_date": "2026-10-20",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต เริ่ม GIT GUD ใน Minecraft แต่ว่า ... | ANIBON",
+          "url": "https://www.youtube.com/watch?v=eSygd9M-cD8",
+          "source_md": "stream-esygd9m-cd8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "int6vHwFWTI",
+          "upload_date": "2026-10-18",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ได้เวลาจริงจังกันบ้างแล้ว ... หนูน้อย 🐭 + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 18 ตุลาคม 2026 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=int6vHwFWTI",
+          "source_md": "stream-int6vhwfwti.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "fhlmObOoGJ4",
+          "upload_date": "2026-10-15",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ทำไม ผมถึงเลิกเล่น Eternal Return ไม่ได้ ?! | ANIBON",
+          "url": "https://www.youtube.com/watch?v=fhlmObOoGJ4",
+          "source_md": "stream-fhlmoboogj4.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "aUkf6RLYT04",
+          "upload_date": "2026-10-14",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ติดเกม Eternal Return | ANIBON",
+          "url": "https://www.youtube.com/watch?v=aUkf6RLYT04",
+          "source_md": "stream-aukf6rlyt04.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-05",
+      "count": 4,
+      "only_ids": "uJgxPryOMxE,x9fj-5Td6a0,UXCOrugvKBE,a9pi2Auvjag",
+      "items": [
+        {
+          "video_id": "uJgxPryOMxE",
+          "upload_date": "2026-10-13",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. AI Art เต็มไปหมด , มังงะใหม่ Naruto , เพลงยุคเก่า , ลองเล่น Eternal Return | ANIBON",
+          "url": "https://www.youtube.com/watch?v=uJgxPryOMxE",
+          "source_md": "stream-ujgxpryomxe.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "x9fj-5Td6a0",
+          "upload_date": "2026-10-11",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต สู่ศึกสุดท้าย ใน Zelda: Breath of the Wild | ANIBON",
+          "url": "https://www.youtube.com/watch?v=x9fj-5Td6a0",
+          "source_md": "stream-x9fj-5td6a0.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "UXCOrugvKBE",
+          "upload_date": "2026-10-11",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "สัปดาห์นี้ พักผ่อนชิวๆ จริงๆ ใช่ม่ะ ... ? + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 11 ตุลาคม 2026 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=UXCOrugvKBE",
+          "source_md": "stream-uxcorugvkbe.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "a9pi2Auvjag",
+          "upload_date": "2026-10-09",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต กับภารกิจ (โดน) ตอกกานอน ในเกม Zelda: Breath of the Wild | ANIBON",
+          "url": "https://www.youtube.com/watch?v=a9pi2Auvjag",
+          "source_md": "stream-a9pi2auvjag.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-06",
+      "count": 4,
+      "only_ids": "SWtn-X-raZ4,qoeh-XYxlQg,gg0yfGizYDU,dgQzP-GI1H8",
+      "items": [
+        {
+          "video_id": "SWtn-X-raZ4",
+          "upload_date": "2026-10-04",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลองเล่น DragonSword : Awakening | ANIBON",
+          "url": "https://www.youtube.com/watch?v=SWtn-X-raZ4",
+          "source_md": "stream-swtn-x-raz4.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "qoeh-XYxlQg",
+          "upload_date": "2026-10-03",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "โบ๊ต ... ไหนเมื่อวาน บอกว่า จะไม่เล่น Deadlock ไง ?! | ANIBON",
+          "url": "https://www.youtube.com/watch?v=qoeh-XYxlQg",
+          "source_md": "stream-qoeh-xyxlqg.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "gg0yfGizYDU",
+          "upload_date": "2026-10-02",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "The Gaze Bearing - | ANIBON",
+          "url": "https://www.youtube.com/watch?v=gg0yfGizYDU",
+          "source_md": "stream-gg0yfgizydu.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "dgQzP-GI1H8",
+          "upload_date": "2026-10-01",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "The Gaze Bearing -  7 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=dgQzP-GI1H8",
+          "source_md": "stream-dgqzp-gi1h8.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-07",
+      "count": 4,
+      "only_ids": "qtiGluRpN8E,vxdnLzClC24,XIgPnMlNWEk,Rb_lUmzEm2M",
+      "items": [
+        {
+          "video_id": "qtiGluRpN8E",
+          "upload_date": "2026-09-30",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "น้ำลด หนูโผล่ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=qtiGluRpN8E",
+          "source_md": "stream-qtiglurpn8e.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "vxdnLzClC24",
+          "upload_date": "2026-09-29",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "The Gaze Bearing - วันที่ 6 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=vxdnLzClC24",
+          "source_md": "stream-vxdnlzclc24.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "XIgPnMlNWEk",
+          "upload_date": "2026-09-28",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อู้ ... เตรียมข่าวไม่ทัน ขอเคลียร์กาชาสักหน่อย | ANIBON",
+          "url": "https://www.youtube.com/watch?v=XIgPnMlNWEk",
+          "source_md": "stream-xigpnmlnwek.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "Rb_lUmzEm2M",
+          "upload_date": "2026-09-27",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ได้เวลาเฉลยปม และการออกโรงเต็มของพรี่ 🅾️ + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 27 กันยายน 2026 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=Rb_lUmzEm2M",
+          "source_md": "stream-rb_lumzem2m.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-08",
+      "count": 4,
+      "only_ids": "x3d9auLixmQ,ovO_G6o0Vsc,uHMLc-SxVVg,fC1vGF4l-Q0",
+      "items": [
+        {
+          "video_id": "x3d9auLixmQ",
+          "upload_date": "2026-09-26",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Do You Believe in '  ? | ANIBON",
+          "url": "https://www.youtube.com/watch?v=x3d9auLixmQ",
+          "source_md": "stream-x3d9aulixmq.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "ovO_G6o0Vsc",
+          "upload_date": "2026-09-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "The Gaze Bearing - วันที่ 5 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=ovO_G6o0Vsc",
+          "source_md": "stream-ovo_g6o0vsc.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "uHMLc-SxVVg",
+          "upload_date": "2026-09-24",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "The Gaze Bearing - วันที่ 4 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=uHMLc-SxVVg",
+          "source_md": "stream-uhmlc-sxvvg.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "fC1vGF4l-Q0",
+          "upload_date": "2026-09-23",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อู้ ... นั่งเฉยๆ อยู่ดีๆ ก็ 3 ทุ่มแล้ว | ANIBON",
+          "url": "https://www.youtube.com/watch?v=fC1vGF4l-Q0",
+          "source_md": "stream-fc1vgf4l-q0.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-09",
+      "count": 4,
+      "only_ids": "hcyGeyR2Imk,XuWFdydY0u8,PmfDXsv7ZCA,4XtcolidLaw",
+      "items": [
+        {
+          "video_id": "hcyGeyR2Imk",
+          "upload_date": "2026-09-22",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อู้ ... เพราะมัวแต่นั่งฟาร์ม เกมกาชา | ANIBON",
+          "url": "https://www.youtube.com/watch?v=hcyGeyR2Imk",
+          "source_md": "stream-hcygeyr2imk.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "XuWFdydY0u8",
+          "upload_date": "2026-09-21",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อู้ ... เพราะมัวแต่นั่งดู โหนกระแส | ANIBON",
+          "url": "https://www.youtube.com/watch?v=XuWFdydY0u8",
+          "source_md": "stream-xuwfdydy0u8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "PmfDXsv7ZCA",
+          "upload_date": "2026-09-20",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ANIBON | อัปเดตข่าวเกมกาชาและพูดคุยทั่วไป",
+          "url": "https://www.youtube.com/watch?v=PmfDXsv7ZCA",
+          "source_md": "stream-pmfdxsv7zca.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "4XtcolidLaw",
+          "upload_date": "2026-09-20",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ตัวละครลับ โผล่มากันเต็มไปหมดเลยนะ ?! 😱 + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 20 กันยายน 2026 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=4XtcolidLaw",
+          "source_md": "stream-4xtcolidlaw.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-10",
+      "count": 4,
+      "only_ids": "YSyF91LQdE4,bNe0o35DWQo,k090wCizHJE,yIcMPT1sXXk",
+      "items": [
+        {
+          "video_id": "YSyF91LQdE4",
+          "upload_date": "2026-09-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "The Gaze Bearing - วันที่ 3 (จบ) | ANIBON",
+          "url": "https://www.youtube.com/watch?v=YSyF91LQdE4",
+          "source_md": "stream-ysyf91lqde4.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "bNe0o35DWQo",
+          "upload_date": "2026-09-18",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "The Gaze Bearing - วันที่ 2 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=bNe0o35DWQo",
+          "source_md": "stream-bne0o35dwqo.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "k090wCizHJE",
+          "upload_date": "2026-09-17",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "The Gaze Bearing -  1 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=k090wCizHJE",
+          "source_md": "stream-k090wcizhje.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "yIcMPT1sXXk",
+          "upload_date": "2026-09-16",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "... Elizabeth Halloween | ANIBON",
+          "url": "https://www.youtube.com/watch?v=yIcMPT1sXXk",
+          "source_md": "stream-yicmpt1sxxk.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-11",
+      "count": 4,
+      "only_ids": "A3INbymS-JQ,vWu3sjkFx6g,nF7pCwCZCaE,ZhN9YXzT3iY",
+      "items": [
+        {
+          "video_id": "A3INbymS-JQ",
+          "upload_date": "2026-09-16",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เกมก๊อป Palworld .... ?",
+          "url": "https://www.youtube.com/watch?v=A3INbymS-JQ",
+          "source_md": "stream-a3inbyms-jq.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "vWu3sjkFx6g",
+          "upload_date": "2026-09-15",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เล่น FGO Arcade บน PC และผจญภัยในโลก Roblox | ANIBON",
+          "url": "https://www.youtube.com/watch?v=vWu3sjkFx6g",
+          "source_md": "stream-vwu3sjkfx6g.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "nF7pCwCZCaE",
+          "upload_date": "2026-09-14",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "🐭 รอด | ANIBON",
+          "url": "https://www.youtube.com/watch?v=nF7pCwCZCaE",
+          "source_md": "stream-nf7pcwczcae.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "ZhN9YXzT3iY",
+          "upload_date": "2026-09-14",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ระหว่าง กระต่าย 🐰 กับ เต่า 🐢 ใครจะ (วิ่ง) เสร็จก่อนกัน ! + Watch Party - Kamen Rider My-Th ตอนที่ 2 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=ZhN9YXzT3iY",
+          "source_md": "stream-zhn9yxzt3iy.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-12",
+      "count": 4,
+      "only_ids": "LD_sNqD-XDA,N4TqpXYTA-M,APRudy5z-ps,UsSzvrlzBXU",
+      "items": [
+        {
+          "video_id": "LD_sNqD-XDA",
+          "upload_date": "2026-09-13",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LD_sNqD-XDA - อู้ ... แต่จริงๆ แอบเล่นเก | ANIBON",
+          "url": "https://www.youtube.com/watch?v=LD_sNqD-XDA",
+          "source_md": "stream-ld_snqd-xda.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "N4TqpXYTA-M",
+          "upload_date": "2026-09-12",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE 🔴 Reaction - ตอนที่ 8 ของ Bleach: TYBW - The Calamity รายงานอนิเมะ Summer 2026 Ver. ไอเซ็น ⚫ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=N4TqpXYTA-M",
+          "source_md": "stream-n4tqpxyta-m.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "APRudy5z-ps",
+          "upload_date": "2026-09-12",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. วันแห่ง Genshin , PV บทที่ 10 Limbus , ข่าวเกม Kojima , คน เย็* ปลาคาร์ฟ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=APRudy5z-ps",
+          "source_md": "stream-aprudy5z-ps.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "UsSzvrlzBXU",
+          "upload_date": "2026-09-11",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ตายอนาถ ในเกม Zelda: Breath of the Wild | ANIBON",
+          "url": "https://www.youtube.com/watch?v=UsSzvrlzBXU",
+          "source_md": "stream-usszvrlzbxu.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-13",
+      "count": 4,
+      "only_ids": "zZNwhGi16so,W854zl46plA,S27PVLlgBww,xyRvNSZ0SDU",
+      "items": [
+        {
+          "video_id": "zZNwhGi16so",
+          "upload_date": "2026-09-10",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต เริ่ม GIT GUD ในเกม Zelda: Breath of the Wild | ANIBON",
+          "url": "https://www.youtube.com/watch?v=zZNwhGi16so",
+          "source_md": "stream-zznwhgi16so.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "W854zl46plA",
+          "upload_date": "2026-09-09",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. วันแห่ง Nintendo | ANIBON",
+          "url": "https://www.youtube.com/watch?v=W854zl46plA",
+          "source_md": "stream-w854zl46pla.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "S27PVLlgBww",
+          "upload_date": "2026-09-08",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. วันแห่ง Zelda | ANIBON",
+          "url": "https://www.youtube.com/watch?v=S27PVLlgBww",
+          "source_md": "stream-s27pvllgbww.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "xyRvNSZ0SDU",
+          "upload_date": "2026-09-07",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เปิดฉาก สงครามระหว่างไรเดอร์หนู 🐭 กับเหล่า 12 นักษัตร 😼 + Watch Party - Kamen Rider My-Th ตอนที่ 1 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=xyRvNSZ0SDU",
+          "source_md": "stream-xyrvnsz0sdu.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-14",
+      "count": 4,
+      "only_ids": "i_kqiypMtEY,WZeAJUPt7xw,AZu7s_30afU,-9tZWGn1g8g",
+      "items": [
+        {
+          "video_id": "i_kqiypMtEY",
+          "upload_date": "2026-09-05",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "โบ๊ตไปโรงพัก ตอน 4 ทุ่ม | ANIBON",
+          "url": "https://www.youtube.com/watch?v=i_kqiypMtEY",
+          "source_md": "stream-i_kqiypmtey.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "WZeAJUPt7xw",
+          "upload_date": "2026-09-05",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE 🔴 Reaction - ตอนที่ 7 ของ Bleach: TYBW - The Calamity รายงานอนิเมะ Summer 2026 Ver. สิ้นหวัง 👁️ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=WZeAJUPt7xw",
+          "source_md": "stream-wzeajupt7xw.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "AZu7s_30afU",
+          "upload_date": "2026-09-05",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. เสาร์ 5 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=AZu7s_30afU",
+          "source_md": "stream-azu7s_30afu.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "-9tZWGn1g8g",
+          "upload_date": "2026-09-05",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "โบ๊ตโดนโกง | ANIBON",
+          "url": "https://www.youtube.com/watch?v=-9tZWGn1g8g",
+          "source_md": "stream--9tzwgn1g8g.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-15",
+      "count": 4,
+      "only_ids": "htiVJfanNlY,mJGd2XW8Tlg,AYYKwVSkysI,fV9XQZm2HP8",
+      "items": [
+        {
+          "video_id": "htiVJfanNlY",
+          "upload_date": "2026-09-03",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ติดขี่ม้า ในเกม Zelda: Breath of the Wild | ANIBON",
+          "url": "https://www.youtube.com/watch?v=htiVJfanNlY",
+          "source_md": "stream-htivjfannly.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "mJGd2XW8Tlg",
+          "upload_date": "2026-09-02",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "หมกมุ่น นั่งเล่น FGO ฉลองที่เกม รายได้อันดับ 1 🤣 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=mJGd2XW8Tlg",
+          "source_md": "stream-mjgd2xw8tlg.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "AYYKwVSkysI",
+          "upload_date": "2026-09-01",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "บ่น Kamen Rider Zeztz - สายลับโลกแห่งความฝัน 🌙 พร้อมสารพัดปัญหาพล็อตสายลับ 🕵🏻 + Watch Party ตอนจบ",
+          "url": "https://www.youtube.com/watch?v=AYYKwVSkysI",
+          "source_md": "stream-ayykwvskysi.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "fV9XQZm2HP8",
+          "upload_date": "2026-08-31",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE (ไม่) ลับ - เพื่อนรัก บิดอย่างโหด | ANIBON",
+          "url": "https://www.youtube.com/watch?v=fV9XQZm2HP8",
+          "source_md": "stream-fv9xqzm2hp8.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-16",
+      "count": 4,
+      "only_ids": "k1QaUv35GV8,zbAu5JP6Km4,paWm7YVXjUg,lwuO8Q2-2I8",
+      "items": [
+        {
+          "video_id": "k1QaUv35GV8",
+          "upload_date": "2026-08-30",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "พักมาฟาร์ม FGO เพื่อเตรียม (เจือก) ศึกใหญ่ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=k1QaUv35GV8",
+          "source_md": "stream-k1qauv35gv8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "zbAu5JP6Km4",
+          "upload_date": "2026-08-29",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE 🔴 Reaction - ตอนที่ 6 ของ Bleach: TYBW - The Calamity - รายงานอนิเมะ Summer 2026 Ver. จุดจบ ⚫ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=zbAu5JP6Km4",
+          "source_md": "stream-zbau5jp6km4.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "paWm7YVXjUg",
+          "upload_date": "2026-08-29",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "VLOG - พา Weeb ปู่โบ๊ต มาเปิดโลกของความเป็น ญี่ปุ่น ในงาน NIPPON HAKU BANGKOK 2026",
+          "url": "https://www.youtube.com/watch?v=paWm7YVXjUg",
+          "source_md": "stream-pawm7yvxjug.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "lwuO8Q2-2I8",
+          "upload_date": "2026-08-28",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ติดเกม Zelda: Breath of the Wild | ANIBON",
+          "url": "https://www.youtube.com/watch?v=lwuO8Q2-2I8",
+          "source_md": "stream-lwuo8q2-2i8.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-17",
+      "count": 4,
+      "only_ids": "f5FI3An-fJM,wSOniTQ1iQM,vuSXNcT6uR8,B5fP0s6PQpk",
+      "items": [
+        {
+          "video_id": "f5FI3An-fJM",
+          "upload_date": "2026-08-27",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อย่ากินเกี้ยวในตู้เย็น ค้างไว้ 3 วัน ไม่งั้น ... | ANIBON",
+          "url": "https://www.youtube.com/watch?v=f5FI3An-fJM",
+          "source_md": "stream-f5fi3an-fjm.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "wSOniTQ1iQM",
+          "upload_date": "2026-08-26",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "สดหลังเกม บอลไทย vs เวียดนาม และเจาะลึกคลิปแถลงหนัง 2122 Armageddon War ทรนง ศรีเชื้อ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=wSOniTQ1iQM",
+          "source_md": "stream-wsonitq1iqm.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "vuSXNcT6uR8",
+          "upload_date": "2026-08-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Gamescom 2024 Recap | ANIBON",
+          "url": "https://www.youtube.com/watch?v=vuSXNcT6uR8",
+          "source_md": "stream-vusxnct6ur8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "B5fP0s6PQpk",
+          "upload_date": "2026-08-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "รีแอคโหนกระแส ดราม่า ต้า-ยัต ChaiSolo ปมฟ้องร้อง 20 ล้าน และปิดฉากมิตรภาพ Fedfe | ANIBON",
+          "url": "https://www.youtube.com/watch?v=B5fP0s6PQpk",
+          "source_md": "stream-b5fp0s6pqpk.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-18",
+      "count": 4,
+      "only_ids": "gKUt2ek_4GY,JjLkLxM2mWQ,_I66R2bK5pA,BV5YWLAD1nc",
+      "items": [
+        {
+          "video_id": "gKUt2ek_4GY",
+          "upload_date": "2026-08-24",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "สุดท้าย จะดี หรือ จะดิ่ง กับไรเดอร์แห่งความฝัน กันนะ ?! + Watch Party - Zeztz #49 และ Omegahorn #3",
+          "url": "https://www.youtube.com/watch?v=gKUt2ek_4GY",
+          "source_md": "stream-gkut2ek_4gy.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "JjLkLxM2mWQ",
+          "upload_date": "2026-08-23",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "พักผ่อน เล่นเกม ดราม่า อ่านข่าว | ANIBON",
+          "url": "https://www.youtube.com/watch?v=JjLkLxM2mWQ",
+          "source_md": "stream-jjlklxm2mwq.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "_I66R2bK5pA",
+          "upload_date": "2026-08-22",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE 🔴 Reaction - ตอนที่ 5 ของ Bleach: TYBW - The Calamity - รายงานอนิเมะ Summer 2026 Ver. ปกป้อง 🛡️ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=_I66R2bK5pA",
+          "source_md": "stream-_i66r2bk5pa.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "BV5YWLAD1nc",
+          "upload_date": "2026-08-22",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลองเล่น Zelda: Breath of the Wild | ANIBON",
+          "url": "https://www.youtube.com/watch?v=BV5YWLAD1nc",
+          "source_md": "stream-bv5ywlad1nc.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-19",
+      "count": 4,
+      "only_ids": "QmBnysZoEKU,aG__-wH2uAI,p4RJb3403jw,ccx7Sw0dnmM",
+      "items": [
+        {
+          "video_id": "QmBnysZoEKU",
+          "upload_date": "2026-08-21",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลองเล่น Lord of Mysteries - ราชันเร้นลับ - MMO | ANIBON",
+          "url": "https://www.youtube.com/watch?v=QmBnysZoEKU",
+          "source_md": "stream-qmbnyszoeku.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "aG__-wH2uAI",
+          "upload_date": "2026-08-20",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลองเล่น เกมเก่า ปู่นิน | ANIBON",
+          "url": "https://www.youtube.com/watch?v=aG__-wH2uAI",
+          "source_md": "stream-ag__-wh2uai.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "p4RJb3403jw",
+          "upload_date": "2026-08-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลองเล่น Nintendo Switch 2 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=p4RJb3403jw",
+          "source_md": "stream-p4rjb3403jw.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "ccx7Sw0dnmM",
+          "upload_date": "2026-08-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต เมานม ในเกม Chaos Zero Nightmare | ANIBON",
+          "url": "https://www.youtube.com/watch?v=ccx7Sw0dnmM",
+          "source_md": "stream-ccx7sw0dnmm.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-20",
+      "count": 4,
+      "only_ids": "uEq_VPKzK4c,rmToYaJ2zbI,pi_SkCeq2rc,5P4kccQXigc",
+      "items": [
+        {
+          "video_id": "uEq_VPKzK4c",
+          "upload_date": "2026-08-18",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ได้เวลาเปิดฉาก 🅾️ ปฐมบทใหม่บักศูนย์ 🅾️ + Watch Party - Tokusatsu - ประจำสัปดาห์ที่ 18 สิงหาคม 2026 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=uEq_VPKzK4c",
+          "source_md": "stream-ueq_vpkzk4c.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "rmToYaJ2zbI",
+          "upload_date": "2026-08-16",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "นอนเร็ว = Challenge Impossible | ANIBON",
+          "url": "https://www.youtube.com/watch?v=rmToYaJ2zbI",
+          "source_md": "stream-rmtoyaj2zbi.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "pi_SkCeq2rc",
+          "upload_date": "2026-08-16",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE 🔴 Reaction - ตอนที่ 4 ของ Bleach: TYBW - The Calamity - รายงานอนิเมะ Summer 2026 Ver. ยักษ์ 👹 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=pi_SkCeq2rc",
+          "source_md": "stream-pi_skceq2rc.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "5P4kccQXigc",
+          "upload_date": "2026-08-15",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เปื่อย Low Energy | ANIBON",
+          "url": "https://www.youtube.com/watch?v=5P4kccQXigc",
+          "source_md": "stream-5p4kccqxigc.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-21",
+      "count": 4,
+      "only_ids": "fxv2ZFvlut8,D5RA1GdfTHw,W0bmqWlx4z4,nb5dDz5xFsE",
+      "items": [
+        {
+          "video_id": "fxv2ZFvlut8",
+          "upload_date": "2026-08-14",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. หาชู้ มาเกย์ Mashu , น้ำแตกให้ Ramiel , หวนคืน Endfield และ Marvel Rivals | ANIBON",
+          "url": "https://www.youtube.com/watch?v=fxv2ZFvlut8",
+          "source_md": "stream-fxv2zfvlut8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "D5RA1GdfTHw",
+          "upload_date": "2026-08-13",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต เห่อ Switch 2 จนติดเกม Pokémon Ver. โหดร้าย 😩 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=D5RA1GdfTHw",
+          "source_md": "stream-d5ra1gdfthw.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "W0bmqWlx4z4",
+          "upload_date": "2026-08-12",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย เปื่อยวันแม่ Ver. ฤดูร้อน FGO , เมืองน้ำแข็ง Genshin , หนังไทย 500 ล้าน , ข่าวยูทูปเบอร์ 67 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=W0bmqWlx4z4",
+          "source_md": "stream-w0bmqwlx4z4.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "nb5dDz5xFsE",
+          "upload_date": "2026-08-11",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ใช้งาน ออก้า 😩 ฟาร์มเนื้อเรื่อง FGO ก่อนอีเว้นท์ว่ายน้ำ 🧑🏻‍🌾 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=nb5dDz5xFsE",
+          "source_md": "stream-nb5ddz5xfse.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-22",
+      "count": 4,
+      "only_ids": "UZr_UZIyh84,TARXqe-D4uI,LCw3zGMRCHU,CNRFI4c99AE",
+      "items": [
+        {
+          "video_id": "UZr_UZIyh84",
+          "upload_date": "2026-08-10",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "🐀 เปิดตัว โปรเจค Super Hero Time Thailand ! 📢 + Watch Party - Teo #6 - Omegahorn #1 และ Zeztz #47 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=UZr_UZIyh84",
+          "source_md": "stream-uzr_uziyh84.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "TARXqe-D4uI",
+          "upload_date": "2026-08-09",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Beast of Reincarnation เป็นเกมกาก | ANIBON",
+          "url": "https://www.youtube.com/watch?v=TARXqe-D4uI",
+          "source_md": "stream-tarxqe-d4ui.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "LCw3zGMRCHU",
+          "upload_date": "2026-08-09",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE 🔴 Reaction - ตอนที่ 3 ของ Bleach: TYBW - The Calamity - รายงานอนิเมะ Summer 2026 Ver. หนาว 🥶",
+          "url": "https://www.youtube.com/watch?v=LCw3zGMRCHU",
+          "source_md": "stream-lcw3zgmrchu.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "CNRFI4c99AE",
+          "upload_date": "2026-08-08",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เกมหมาของโบ๊ต | ANIBON",
+          "url": "https://www.youtube.com/watch?v=CNRFI4c99AE",
+          "source_md": "stream-cnrfi4c99ae.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-23",
+      "count": 4,
+      "only_ids": "5ZIrXojsj8I,r1ZeoqQktTk,dF0-AhBz-_A,JVMsti2XQrE",
+      "items": [
+        {
+          "video_id": "5ZIrXojsj8I",
+          "upload_date": "2026-08-08",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เกมที่ผม (แอบ) เกลียดที่สุดในปี 2026 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=5ZIrXojsj8I",
+          "source_md": "stream-5zirxojsj8i.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "r1ZeoqQktTk",
+          "upload_date": "2026-08-07",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ANIBON - Beast of Reincarnation Live",
+          "url": "https://www.youtube.com/watch?v=r1ZeoqQktTk",
+          "source_md": "stream-r1zeoqqkttk.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "dF0-AhBz-_A",
+          "upload_date": "2026-08-07",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "โดดเข้าเรียน (Special) - ถอดบทเรียน อีกกี่ครั้ง",
+          "url": "https://www.youtube.com/watch?v=dF0-AhBz-_A",
+          "source_md": "stream-df0-ahbz-_a.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "JVMsti2XQrE",
+          "upload_date": "2026-08-06",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Beast of Reincarnation Live Stream Timestamps | ANIBON",
+          "url": "https://www.youtube.com/watch?v=JVMsti2XQrE",
+          "source_md": "stream-jvmsti2xqre.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-24",
+      "count": 4,
+      "only_ids": "ojxqOTxpJ-g,OX-PNZ84mC8,_vTjEK70qm8,NJn2zwnDkeU",
+      "items": [
+        {
+          "video_id": "ojxqOTxpJ-g",
+          "upload_date": "2026-08-05",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "พูดคุย รีวิว บ่น บทที่ 1 ของ Project R.E.D. 🔴 + Watch Party - Gavan Infinity #23 และ Ultraman Teo #5",
+          "url": "https://www.youtube.com/watch?v=ojxqOTxpJ-g",
+          "source_md": "stream-ojxqotxpj-g.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "OX-PNZ84mC8",
+          "upload_date": "2026-08-04",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เปิดตัวนักรบ 12 นักษัตร 🐇 และ รายละเอียดใหม่ My-Th 🐭 + Watch Party - Kamen Rider Zeztz ตอนที่ 46",
+          "url": "https://www.youtube.com/watch?v=OX-PNZ84mC8",
+          "source_md": "stream-ox-pnz84mc8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "_vTjEK70qm8",
+          "upload_date": "2026-08-03",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Pokémon Radical Red / Rogue | ANIBON",
+          "url": "https://www.youtube.com/watch?v=_vTjEK70qm8",
+          "source_md": "stream-_vtjek70qm8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "NJn2zwnDkeU",
+          "upload_date": "2026-08-03",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Pu Boat Live Chat Stream | ANIBON",
+          "url": "https://www.youtube.com/watch?v=NJn2zwnDkeU",
+          "source_md": "stream-njn2zwndkeu.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-25",
+      "count": 4,
+      "only_ids": "JEmTZhojn9s,P5ma0A_EeS0,5KRg43LXj20,n8jsFrXhKRU",
+      "items": [
+        {
+          "video_id": "JEmTZhojn9s",
+          "upload_date": "2026-08-02",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "11 ปีแล้ว ... เมื่อไหร่ Fate Grand Order จะจบครับพรี่ ?",
+          "url": "https://www.youtube.com/watch?v=JEmTZhojn9s",
+          "source_md": "stream-jemtzhojn9s.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "P5ma0A_EeS0",
+          "upload_date": "2026-08-01",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "สตรีมยามบ่าย FGO x Arknights IS | ANIBON",
+          "url": "https://www.youtube.com/watch?v=P5ma0A_EeS0",
+          "source_md": "stream-p5ma0a_ees0.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "5KRg43LXj20",
+          "upload_date": "2026-08-01",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE Reaction - Bleach: TYBW - The Calamity | ANIBON",
+          "url": "https://www.youtube.com/watch?v=5KRg43LXj20",
+          "source_md": "stream-5krg43lxj20.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "n8jsFrXhKRU",
+          "upload_date": "2026-07-31",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ทอทอ MK พาซิมส์ 1 สร้างชีวิตคนจนให้รวย | The Sims 1 Legacy Edition",
+          "url": "https://www.youtube.com/watch?v=n8jsFrXhKRU",
+          "source_md": "stream-n8jsfrxhkru.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-26",
+      "count": 4,
+      "only_ids": "Rtpds5W1_Xo,6MM49gDPB1A,ppMKiMyQEyE,ictfh7o9fSw",
+      "items": [
+        {
+          "video_id": "Rtpds5W1_Xo",
+          "upload_date": "2026-07-31",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "คุยข่าวเกม & การเมือง | ANIBON",
+          "url": "https://www.youtube.com/watch?v=Rtpds5W1_Xo",
+          "source_md": "stream-rtpds5w1_xo.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "6MM49gDPB1A",
+          "upload_date": "2026-07-30",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Zeztz + Watch Party - Teo #4 - Gavan Infinity #22 Zeztz #45 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=6MM49gDPB1A",
+          "source_md": "stream-6mm49gdpb1a.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "ppMKiMyQEyE",
+          "upload_date": "2026-07-29",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ผม (ไม่) 💖 Blue Archive | ANIBON",
+          "url": "https://www.youtube.com/watch?v=ppMKiMyQEyE",
+          "source_md": "stream-ppmkimyqeye.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "ictfh7o9fSw",
+          "upload_date": "2026-07-29",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต กับ ความฟินในซีซั่น 4 ของ Chaos Zero Nightmare | ANIBON",
+          "url": "https://www.youtube.com/watch?v=ictfh7o9fSw",
+          "source_md": "stream-ictfh7o9fsw.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-27",
+      "count": 4,
+      "only_ids": "DCHUnu4fbxQ,9QiYVKtogos,Ldzb2OcsKuw,VFoRJ0YbxFw",
+      "items": [
+        {
+          "video_id": "DCHUnu4fbxQ",
+          "upload_date": "2026-07-28",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลองเล่น Dinoblade | ANIBON",
+          "url": "https://www.youtube.com/watch?v=DCHUnu4fbxQ",
+          "source_md": "stream-dchunu4fbxq.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "9QiYVKtogos",
+          "upload_date": "2026-07-28",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Anime ให้อะไรกับเรา... : Educate ฉันที ep.1 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=9QiYVKtogos",
+          "source_md": "stream-9qiyvktogos.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "Ldzb2OcsKuw",
+          "upload_date": "2026-07-27",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "มากินไอติมพี่โต๊ะ 🥺🍦 อัลตร้าสมูทททททท ที่ ICONSIAM | ANIBON",
+          "url": "https://www.youtube.com/watch?v=Ldzb2OcsKuw",
+          "source_md": "stream-ldzb2ocskuw.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "VFoRJ0YbxFw",
+          "upload_date": "2026-07-26",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ขอโทษ Wuthering Waves ... เราเข้ากันไม่ได้จริง | ANIBON",
+          "url": "https://www.youtube.com/watch?v=VFoRJ0YbxFw",
+          "source_md": "stream-vforj0ybxfw.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-28",
+      "count": 4,
+      "only_ids": "KcFKHrhQFVA,D3XGEr7AdEA,kcmw6Yc3zI8,J2c52spnmsE",
+      "items": [
+        {
+          "video_id": "KcFKHrhQFVA",
+          "upload_date": "2026-07-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. อัพเดทสุดอิ่ม จาก Arknights | ANIBON",
+          "url": "https://www.youtube.com/watch?v=KcFKHrhQFVA",
+          "source_md": "stream-kcfkhrhqfva.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "D3XGEr7AdEA",
+          "upload_date": "2026-07-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1 — รีแอค Bleach TYBW The Calamity วิเคราะห์ Hell Arc Pierrot โปรดักชัน",
+          "url": "https://www.youtube.com/watch?v=D3XGEr7AdEA",
+          "source_md": "stream-d3xger7adea.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "kcmw6Yc3zI8",
+          "upload_date": "2026-07-24",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "สงครามจอกศักดิ์สิทธิ์ แห่ง Planarcadia - วันที่ 1",
+          "url": "https://www.youtube.com/watch?v=kcmw6Yc3zI8",
+          "source_md": "stream-kcmw6yc3zi8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "J2c52spnmsE",
+          "upload_date": "2026-07-24",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "Fate Stay Night Collab Part 2 (Full Story Quest) Imagenae: Holy Grail War | Honkai Star Rail 4.4",
+          "url": "https://www.youtube.com/watch?v=J2c52spnmsE",
+          "source_md": "stream-j2c52spnmse.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-29",
+      "count": 4,
+      "only_ids": "EkS7vRlwYYw,eREIF-uyGKw,PU_UnVhYGDc,IQT2r7Wa_ZA",
+      "items": [
+        {
+          "video_id": "EkS7vRlwYYw",
+          "upload_date": "2026-07-22",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต อยากตอก Pal มากกว่า ตอกคุณ 😭 ใน Palworld 1.0",
+          "url": "https://www.youtube.com/watch?v=EkS7vRlwYYw",
+          "source_md": "stream-eks7vrlwyyw.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "eREIF-uyGKw",
+          "upload_date": "2026-07-21",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ตามจับ Pal ในทำเป็นทาส S*g ... ใน Palworld 1.0",
+          "url": "https://www.youtube.com/watch?v=eREIF-uyGKw",
+          "source_md": "stream-ereif-uygkw.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "PU_UnVhYGDc",
+          "upload_date": "2026-07-20",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "PV ใหม่ My-Th และ เตรียมพร้อม Omegahorn 🦖 + Watch Party - Teo #3 - Gavan Infinity #21 และ Zeztz #44",
+          "url": "https://www.youtube.com/watch?v=PU_UnVhYGDc",
+          "source_md": "stream-pu_unvhygdc.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "IQT2r7Wa_ZA",
+          "upload_date": "2026-07-20",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต กับสาวจีน (ที่คนจีนได้เล่นก่อน) ใน Chaos Zero Nightmare",
+          "url": "https://www.youtube.com/watch?v=IQT2r7Wa_ZA",
+          "source_md": "stream-iqt2r7wa_za.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-30",
+      "count": 4,
+      "only_ids": "YD7iLjW8-vA,7SDUkdNLwJ0,VvZDnpjQdoM,s7zu1XllXB8",
+      "items": [
+        {
+          "video_id": "YD7iLjW8-vA",
+          "upload_date": "2026-07-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ANIBON - LIVE (ไม่) ลับ - สารคดีรุ่นที่ 8 | พาร์ท 1: ดูสารคดีคดีประวัติศาสตร์ท่านอิมู รุ่นที่ 8",
+          "url": "https://www.youtube.com/watch?v=YD7iLjW8-vA",
+          "source_md": "stream-yd7iljw8-va.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "7SDUkdNLwJ0",
+          "upload_date": "2026-07-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลองเล่น CookieRun: OvenSmash",
+          "url": "https://www.youtube.com/watch?v=7SDUkdNLwJ0",
+          "source_md": "stream-7sdukdnlwj0.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "VvZDnpjQdoM",
+          "upload_date": "2026-07-18",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: เริ่มสตรีม Cookie Run Classic",
+          "url": "https://www.youtube.com/watch?v=VvZDnpjQdoM",
+          "source_md": "stream-vvzdnpjqdom.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "s7zu1XllXB8",
+          "upload_date": "2026-07-17",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: ช่วงเริ่มต้นและพูดคุยทั่วไป",
+          "url": "https://www.youtube.com/watch?v=s7zu1XllXB8",
+          "source_md": "stream-s7zu1xllxb8.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-31",
+      "count": 4,
+      "only_ids": "BggS-8G-k2U,cRU4Lbw3VYM,sdVOysOTjNc,vULruVWwaow",
+      "items": [
+        {
+          "video_id": "BggS-8G-k2U",
+          "upload_date": "2026-07-16",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: พาร์ท 1: ปราบยักษ์แดง และสู้กับยอดนินจาฟุคุโร่และนักรบสงฆ์",
+          "url": "https://www.youtube.com/watch?v=BggS-8G-k2U",
+          "source_md": "stream-bggs-8g-k2u.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "cRU4Lbw3VYM",
+          "upload_date": "2026-07-15",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: Boat เริ่ม Sekiro อีกครั้งลุยด่านแรก. สำรวจปราสาท Ashina. ปะทะปืนใหญ่ Snake Eyes Shirafuji.",
+          "url": "https://www.youtube.com/watch?v=cRU4Lbw3VYM",
+          "source_md": "stream-cru4lbw3vym.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "sdVOysOTjNc",
+          "upload_date": "2026-07-14",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต กลับมา GIT GUD ใน Sekiro อีกครั้ง 🥷🏻🔥",
+          "url": "https://www.youtube.com/watch?v=sdVOysOTjNc",
+          "source_md": "stream-sdvoysotjnc.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "vULruVWwaow",
+          "upload_date": "2026-07-13",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "โดดเข้าเรียน (Special) - #ไฟไหม้โรงเบียร์ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=vULruVWwaow",
+          "source_md": "stream-vulruvwwaow.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-32",
+      "count": 4,
+      "only_ids": "G5VUwyr8Qw4,XgZ6NPKvvBM,lEEvgSHUXek,pChy1_K4EKU",
+      "items": [
+        {
+          "video_id": "G5VUwyr8Qw4",
+          "upload_date": "2026-07-13",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 อัพเดทข่าว Toku งาน Bilibili World 2026 + Watch Party - Teo",
+          "url": "https://www.youtube.com/watch?v=G5VUwyr8Qw4",
+          "source_md": "stream-g5vuwyr8qw4.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "XgZ6NPKvvBM",
+          "upload_date": "2026-07-12",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: Boat ถกดราม่าคอมมูเพื่อจัดระเบียบแชท. วิจารณ์ตัวละคร Mushoku ชี้ทางเสพผลงาน.",
+          "url": "https://www.youtube.com/watch?v=XgZ6NPKvvBM",
+          "source_md": "stream-xgz6npkvvbm.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "lEEvgSHUXek",
+          "upload_date": "2026-07-11",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: Boat เริ่มสตรีม Palworld 1.0. คุยลิขสิทธิ์ Nintendo. ตั้งฐานแรก จับ Cattiva/Foxparks. คุยโควิด. ลุยค่ายโจรจับแรงงาน.",
+          "url": "https://www.youtube.com/watch?v=lEEvgSHUXek",
+          "source_md": "stream-leevgshuxek.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "pChy1_K4EKU",
+          "upload_date": "2026-07-10",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: Boat ถกอัปเดต Arknights: Endfield. ติงระบบฐานไม่เข้ากันหลัก. (ตอนที่ 1)",
+          "url": "https://www.youtube.com/watch?v=pChy1_K4EKU",
+          "source_md": "stream-pchy1_k4eku.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-33",
+      "count": 4,
+      "only_ids": "o_H8stLw-g0,jbmn0_QFHgA,aUNdcM3QZqo,8X6Hbiqqs3I",
+      "items": [
+        {
+          "video_id": "o_H8stLw-g0",
+          "upload_date": "2026-07-10",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลองเล่น Echoes of Aincrad",
+          "url": "https://www.youtube.com/watch?v=o_H8stLw-g0",
+          "source_md": "stream-o_h8stlw-g0.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "jbmn0_QFHgA",
+          "upload_date": "2026-07-10",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: ช่วงเริ่มต้นและแนะนำเกม",
+          "url": "https://www.youtube.com/watch?v=jbmn0_QFHgA",
+          "source_md": "stream-jbmn0_qfhga.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "aUNdcM3QZqo",
+          "upload_date": "2026-07-09",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: Boat ถกราคา Endless Ragnarok. ส่องเมนูไทย. ลอง Rogue-lite Rosetta. ซ้อม Maglielle อัปทักษะอาวุธ.",
+          "url": "https://www.youtube.com/watch?v=aUNdcM3QZqo",
+          "source_md": "stream-aundcm3qzqo.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "8X6Hbiqqs3I",
+          "upload_date": "2026-07-08",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: Boat ติงศิลปิน AI ทามินทร์. ชี้ขาดเสน่ห์จิตวิญญาณเมื่อเทียบกับเพลงเวอร์ชันออริจินัล.",
+          "url": "https://www.youtube.com/watch?v=8X6Hbiqqs3I",
+          "source_md": "stream-8x6hbiqqs3i.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-34",
+      "count": 4,
+      "only_ids": "YMFjDsQwk6I,uIkAT-4PrlQ,UeqoIFssy2Y,H8Yw6zSzEmE",
+      "items": [
+        {
+          "video_id": "YMFjDsQwk6I",
+          "upload_date": "2026-07-07",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: โบ๊ทกล่าวทักทายผู้ชม พูดคุยอัปเดตข่าวสารเกมประจำสัปดาห์ และถกกฎเหล็กแนวทางลิขสิทธิ์ของ Tsuburaya Productions บน Roblox",
+          "url": "https://www.youtube.com/watch?v=YMFjDsQwk6I",
+          "source_md": "stream-ymfjdsqwk6i.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "uIkAT-4PrlQ",
+          "upload_date": "2026-07-06",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "อ่าน 'ข่าวอนิเมะ' และ ประเด็นอื่นๆ ที่น่าสนใจ ประจำสัปดาห์งาน Anime Expo 2026",
+          "url": "https://www.youtube.com/watch?v=uIkAT-4PrlQ",
+          "source_md": "stream-uikat-4prlq.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "UeqoIFssy2Y",
+          "upload_date": "2026-07-06",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: เปิดไลฟ์สตรีม ทักทายผู้ชม และเริ่มวิเคราะห์ข้อมูล Kamen Rider MY-TH",
+          "url": "https://www.youtube.com/watch?v=UeqoIFssy2Y",
+          "source_md": "stream-ueqoifssy2y.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "H8Yw6zSzEmE",
+          "upload_date": "2026-07-05",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต เสพติด Pokémon Ver. เล่นแก้เครียด 💐 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=H8Yw6zSzEmE",
+          "source_md": "stream-h8yw6zszeme.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-35",
+      "count": 4,
+      "only_ids": "h5FMoVaerGw,2sCOADERIu4,UhfBFc3dS54,_Qk87E-2rBo",
+      "items": [
+        {
+          "video_id": "h5FMoVaerGw",
+          "upload_date": "2026-07-04",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ทรมานใน Pokémon แต่เป็น Ver. GIT GUD ⚡",
+          "url": "https://www.youtube.com/watch?v=h5FMoVaerGw",
+          "source_md": "stream-h5fmovaergw.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "2sCOADERIu4",
+          "upload_date": "2026-07-03",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. อัพเดท HSR 4.4 รวมถึง คอลแลบ Fate และ พูดถึงเกมกาชาอื่นๆ ที่ผมพลาดข่าวไป",
+          "url": "https://www.youtube.com/watch?v=2sCOADERIu4",
+          "source_md": "stream-2scoaderiu4.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "UhfBFc3dS54",
+          "upload_date": "2026-07-02",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: Sony-Xbox จ่อเลิกผลิตแผ่นเพื่อบีบผู้เล่นซบระบบดิจิทัลลดต้นทุน. แฟนเกมถกคุณค่าแผ่นสะสมและประเด็นอนุรักษ์ประวัติศาสตร์เกมเก่า.",
+          "url": "https://www.youtube.com/watch?v=UhfBFc3dS54",
+          "source_md": "stream-uhfbfc3ds54.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "_Qk87E-2rBo",
+          "upload_date": "2026-07-01",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. โม้ย Femboy ใน FGO , ดราม่าใหญ่ Love and Deepspace , แมพ Roblox ชังชาติ",
+          "url": "https://www.youtube.com/watch?v=_Qk87E-2rBo",
+          "source_md": "stream-_qk87e-2rbo.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-36",
+      "count": 4,
+      "only_ids": "dgqcYOBwwII,HmkHNwGJoz4,B-Cy_JPZWMU,787PXCGt30Y",
+      "items": [
+        {
+          "video_id": "dgqcYOBwwII",
+          "upload_date": "2026-06-30",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: โบ๊ทเริ่มสตรีมโปเกมอนพาร์ท 2 สำรวจเมืองนิบิ และท้าดวลสัญจรข้างทาง (ตอนที่ 1/2)",
+          "url": "https://www.youtube.com/watch?v=dgqcYOBwwII",
+          "source_md": "stream-dgqcyobwwii.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "HmkHNwGJoz4",
+          "upload_date": "2026-06-29",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: เริ่มต้นการเดินทาง",
+          "url": "https://www.youtube.com/watch?v=HmkHNwGJoz4",
+          "source_md": "stream-hmkhnwgjoz4.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "B-Cy_JPZWMU",
+          "upload_date": "2026-06-29",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: ช่วงพูดคุยเริ่มต้นและอัปเดตข่าวสารของเล่นโทคุซัทสึ (Tokusatsu Toys News - Part 1)",
+          "url": "https://www.youtube.com/watch?v=B-Cy_JPZWMU",
+          "source_md": "stream-b-cy_jpzwmu.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "787PXCGt30Y",
+          "upload_date": "2026-06-28",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 โดดเข้าเรียน: เริ่มสตรีม, สภาพอากาศ, โค้งสุดท้ายและการจัดการเลือกตั้งของ กกต. - Part 1",
+          "url": "https://www.youtube.com/watch?v=787PXCGt30Y",
+          "source_md": "stream-787pxcgt30y.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-37",
+      "count": 4,
+      "only_ids": "7s_RUZ81Rls,Y2yRZZ33QNk,ptXPPnCBRu0,z_trtD0BUDk",
+      "items": [
+        {
+          "video_id": "7s_RUZ81Rls",
+          "upload_date": "2026-06-27",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "พรุ่งนี้ #เลือกตั้งผู้ว่ากทม69 ... แต่เรื่องวุ่นวาย เพียบเลย ...",
+          "url": "https://www.youtube.com/watch?v=7s_RUZ81Rls",
+          "source_md": "stream-7s_ruz81rls.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "Y2yRZZ33QNk",
+          "upload_date": "2026-06-26",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ตื่นมาคายส้ม 🤮🍊 เพื่อมาตาม #เลือกตั้งผู้ว่ากทม69",
+          "url": "https://www.youtube.com/watch?v=Y2yRZZ33QNk",
+          "source_md": "stream-y2yrzz33qnk.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "ptXPPnCBRu0",
+          "upload_date": "2026-06-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ดำดิ่งค้นหาความทรงจำ ปรมาจารย์ แห่ง Blade Lineage ใน Limbus Company บทที่ 9.5 - Mnestic Experience -",
+          "url": "https://www.youtube.com/watch?v=ptXPPnCBRu0",
+          "source_md": "stream-ptxppncbru0.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "z_trtD0BUDk",
+          "upload_date": "2026-06-23",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "👨‍🌾 ทำ นา เพื่อ Yao Guang 🌱",
+          "url": "https://www.youtube.com/watch?v=z_trtD0BUDk",
+          "source_md": "stream-z_trtd0budk.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-38",
+      "count": 4,
+      "only_ids": "rP8AHWOIXtI,GPN1Xljs72M,00z94nk_7Ok,Yo0JhFJQvNA",
+      "items": [
+        {
+          "video_id": "rP8AHWOIXtI",
+          "upload_date": "2026-06-22",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เปิดตัว Kakuseihunter Omegahorn 🦖 โทคุลำดับที่ 2 ของ PROJECT R.E.D. 🔴 + Watch Party : Zeztz #40",
+          "url": "https://www.youtube.com/watch?v=rP8AHWOIXtI",
+          "source_md": "stream-rp8ahwoixti.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "GPN1Xljs72M",
+          "upload_date": "2026-06-21",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. ข่าวลือ BLEACH , ลองเล่น CC Endfield , ทรมานใน ZZZ , เอาพรี่ Smart ไต่แรงค์",
+          "url": "https://www.youtube.com/watch?v=GPN1Xljs72M",
+          "source_md": "stream-gpn1xljs72m.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "00z94nk_7Ok",
+          "upload_date": "2026-06-20",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ทำนา 🧑🏻‍🌾 ฟาร์มทุกอย่าง 🌾 กับ Zenless Zone Zero | ANIBON",
+          "url": "https://www.youtube.com/watch?v=00z94nk_7Ok",
+          "source_md": "stream-00z94nk_7ok.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "Yo0JhFJQvNA",
+          "upload_date": "2026-06-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ติดเกม Pokémon Champions",
+          "url": "https://www.youtube.com/watch?v=Yo0JhFJQvNA",
+          "source_md": "stream-yo0jhfjqvna.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-39",
+      "count": 4,
+      "only_ids": "PnCHj_cBzOo,HCyQX3L3DK0,VryPQgcdRjE,cJyXhzxXukE",
+      "items": [
+        {
+          "video_id": "PnCHj_cBzOo",
+          "upload_date": "2026-06-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ครบรอบ 15 ปี 🟢 สตูดิโอ MAPPA 🟢 - งานประกาศ , สถานการณ์ปัจจุบัน , โปรเจคอนาคต และ ข่าวอนิเมะใหม่ -",
+          "url": "https://www.youtube.com/watch?v=PnCHj_cBzOo",
+          "source_md": "stream-pnchj_cbzoo.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "HCyQX3L3DK0",
+          "upload_date": "2026-06-18",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. เปิดกาชา ด่ากาชา แซะกาชา ตามอัพเดทกาชา และ น้ำเดินเพื่อ Sandrone จัง ~ 😘💖 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=HCyQX3L3DK0",
+          "source_md": "stream-hcyqx3l3dk0.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "VryPQgcdRjE",
+          "upload_date": "2026-06-17",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ปู่โบ๊ต ลองเล่น Pokémon Champions",
+          "url": "https://www.youtube.com/watch?v=VryPQgcdRjE",
+          "source_md": "stream-vrypqgcdrje.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "cJyXhzxXukE",
+          "upload_date": "2026-06-16",
+          "duration_sec": 29399.0,
+          "duration": "8h09m",
+          "title": "ปู่โบ๊ต ลองเปิดโลก Souls-Like RPG เกม Minecraft",
+          "url": "https://www.youtube.com/watch?v=cJyXhzxXukE",
+          "source_md": "stream-cjyxhzxxuke.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-40",
+      "count": 4,
+      "only_ids": "zk0MSVUSevI,i7oPp2RmfSg,VHsF4Ov5MnM,2CURiliEeng",
+      "items": [
+        {
+          "video_id": "zk0MSVUSevI",
+          "upload_date": "2026-06-11",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เคลียร์เกม นั่งคุยข่าวทั่วไป และ บ่นอยากกินไก่ทอด 🐔🧊",
+          "url": "https://www.youtube.com/watch?v=zk0MSVUSevI",
+          "source_md": "stream-zk0msvusevi.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "i7oPp2RmfSg",
+          "upload_date": "2026-05-23",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "รางวัลอนิเมะ ' ถูกลืม ' มากที่สุดแห่งปี 2025",
+          "url": "https://www.youtube.com/watch?v=i7oPp2RmfSg",
+          "source_md": "stream-i7opp2rmfsg.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "VHsF4Ov5MnM",
+          "upload_date": "2026-04-28",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย มีแต่กาชา Ver. ไล่ตามข่าว เกมต่างๆ , DRIP ใหม่ของ ZZZ , ทรมานใน FGO , 7 ปี ของ Arknights | ANIBON",
+          "url": "https://www.youtube.com/watch?v=VHsF4Ov5MnM",
+          "source_md": "stream-vhsf4ov5mnm.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "2CURiliEeng",
+          "upload_date": "2026-04-24",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: Genshin & ZZZ News and Gameplay",
+          "url": "https://www.youtube.com/watch?v=2CURiliEeng",
+          "source_md": "stream-2curilieeng.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-41",
+      "count": 4,
+      "only_ids": "w8VUFEulgqI,-0Bh0i_Bbuw,f2Gqb7wfVj8,BiowG1RscKU",
+      "items": [
+        {
+          "video_id": "w8VUFEulgqI",
+          "upload_date": "2026-04-23",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ผมได้ข่าวมาว่า ร่างสุดยอด ของ Zeztz ประกาศแล้วเหรอ ?! 😱  + Watch Party : Kamen Rider Zeztz ตอนที่ 31",
+          "url": "https://www.youtube.com/watch?v=w8VUFEulgqI",
+          "source_md": "stream-w8vufeulgqi.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "-0Bh0i_Bbuw",
+          "upload_date": "2026-03-13",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เกมชิงบัลลังก์เทพ แห่งดาวเริงรมย์ Planarcadia - วันที่ 2",
+          "url": "https://www.youtube.com/watch?v=-0Bh0i_Bbuw",
+          "source_md": "stream--0bh0i_bbuw.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "f2Gqb7wfVj8",
+          "upload_date": "2026-03-11",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เกมชิงบัลลังก์เทพ แห่งดาวเริงรมย์ Planarcadia - วันที่ 1",
+          "url": "https://www.youtube.com/watch?v=f2Gqb7wfVj8",
+          "source_md": "stream-f2gqb7wfvj8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "BiowG1RscKU",
+          "upload_date": "2026-02-27",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย มีแต่ข่าวเกม Ver. ครบรอบ 3 ปี ของ Limbus, 30 ปี ของ Pokemon, ลองเล่น Marathon, วัน RE9 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=BiowG1RscKU",
+          "source_md": "stream-biowg1rscku.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-42",
+      "count": 4,
+      "only_ids": "WIJZq6DHGTE,gojI7K_j8cI,aaYD6tu9PuY,cGF29JeRgNU",
+      "items": [
+        {
+          "video_id": "WIJZq6DHGTE",
+          "upload_date": "2026-02-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปหมด หายทั้งไดรฟ์ Ver. Tales Runner , แค่นี้ใช้ AI ทำตัวอย่างเมะ Genshin เถอะ , โมเดล VTuber ใช้ฟรี",
+          "url": "https://www.youtube.com/watch?v=WIJZq6DHGTE",
+          "source_md": "stream-wijzq6dhgte.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "gojI7K_j8cI",
+          "upload_date": "2026-02-17",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย เปื่อยในวันเที่ยว Ver. ส่องงาน CES 2026, ปิดฉาก Umigari, สร้างกองทัพแมว ใน Mewgenics",
+          "url": "https://www.youtube.com/watch?v=gojI7K_j8cI",
+          "source_md": "stream-goji7k_j8ci.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "aaYD6tu9PuY",
+          "upload_date": "2026-01-19",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "พอเพียง ใน Heartopia | ANIBON",
+          "url": "https://www.youtube.com/watch?v=aaYD6tu9PuY",
+          "source_md": "stream-aayd6tu9puy.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "cGF29JeRgNU",
+          "upload_date": "2026-01-12",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. เลิกติดป่า แล้วอัพเดทข่าว",
+          "url": "https://www.youtube.com/watch?v=cGF29JeRgNU",
+          "source_md": "stream-cgf29jergnu.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-43",
+      "count": 4,
+      "only_ids": "bRKWD55OKIk,pY_CL9RNIEM,Xe0ojSyun2A,uc2G_CEENcA",
+      "items": [
+        {
+          "video_id": "bRKWD55OKIk",
+          "upload_date": "2026-01-04",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "สรุปสตรีมพี่โบ๊ท Anibon Official | ANIBON",
+          "url": "https://www.youtube.com/watch?v=bRKWD55OKIk",
+          "source_md": "stream-brkwd55okik.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "pY_CL9RNIEM",
+          "upload_date": "2025-12-30",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. ดราม่า โดม ปกรณ์ ลัม , งาน Comiket 107 , ฉลองปีใหม่ กับ Zenless Zone Zero 2.5 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=pY_CL9RNIEM",
+          "source_md": "stream-py_cl9rniem.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "Xe0ojSyun2A",
+          "upload_date": "2025-12-13",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "เปิดกาชา 💵🔥 ก่อนเข้าสู่บทสุดท้าย ของ Fate Grand Order | ANIBON",
+          "url": "https://www.youtube.com/watch?v=Xe0ojSyun2A",
+          "source_md": "stream-xe0ojsyun2a.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "uc2G_CEENcA",
+          "upload_date": "2025-11-14",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย มีอัพเดทใหญ่ Ver. สงคราม Grand Archer, ครบรอบ 9 ปี Project Moon, น้อง Chisa และ Zenless 2.4 | ANIBON",
+          "url": "https://www.youtube.com/watch?v=uc2G_CEENcA",
+          "source_md": "stream-uc2g_ceenca.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-44",
+      "count": 4,
+      "only_ids": "7-4jZPB0NOk,hCpy_JPTzdo,Y3b5I2UQbqg,Chdc68BJnNo",
+      "items": [
+        {
+          "video_id": "7-4jZPB0NOk",
+          "upload_date": "2025-11-13",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. ไม่ได้เตรียมหัวข้อ",
+          "url": "https://www.youtube.com/watch?v=7-4jZPB0NOk",
+          "source_md": "stream-7-4jzpb0nok.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "hCpy_JPTzdo",
+          "upload_date": "2025-11-09",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ไปเรื่อย ไม่มีแผน Ver. Worlds 2025",
+          "url": "https://www.youtube.com/watch?v=hCpy_JPTzdo",
+          "source_md": "stream-hcpy_jptzdo.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "Y3b5I2UQbqg",
+          "upload_date": "2025-10-25",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "นั่งดูอัพเดท 3 ปี เกม NIKKE กับ 6.5 ปี เกม Arknights CN + เมาท์มอย การตลาด GOON 🥵 ของเกมกาชาปัจจุบัน | ANIBON",
+          "url": "https://www.youtube.com/watch?v=Y3b5I2UQbqg",
+          "source_md": "stream-y3b5i2uqbqg.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "Chdc68BJnNo",
+          "upload_date": "2025-10-20",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ยสตน.",
+          "url": "https://www.youtube.com/watch?v=Chdc68BJnNo",
+          "source_md": "stream-chdc68bjnno.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-45",
+      "count": 4,
+      "only_ids": "3_-zYtbRnj8,Tj0PHPF8o58,edLNq-LHwiA,PFGslyLcE_U",
+      "items": [
+        {
+          "video_id": "3_-zYtbRnj8",
+          "upload_date": "2025-10-13",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "บ่นเรื่อง Xbox Game Pass , เมาท์มอย EA โดนซื้อ , เปิดกาชา ตู้ O7K และ สงคราม MLBB ปะทะ ROV",
+          "url": "https://www.youtube.com/watch?v=3_-zYtbRnj8",
+          "source_md": "stream-3_-zytbrnj8.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "Tj0PHPF8o58",
+          "upload_date": "2025-10-08",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "📌 ส่วนที่ 1: Boat วิจารณ์ Chainsaw Man Movie. ชี้ MAPPA วางแผนพลาดทำบทภาพยนตร์ไม่สมบูรณ์ (ตอนที่ 1/2)",
+          "url": "https://www.youtube.com/watch?v=Tj0PHPF8o58",
+          "source_md": "stream-tj0phpf8o58.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "edLNq-LHwiA",
+          "upload_date": "2025-10-07",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "ว่าด้วยเรื่อง ของ MOU 43, 44 📜 และ รังสิมันต์ โรม VS ธรรมนัส + ผองเพื่อน 🫂",
+          "url": "https://www.youtube.com/watch?v=edLNq-LHwiA",
+          "source_md": "stream-edlnq-lhwia.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "PFGslyLcE_U",
+          "upload_date": "2025-10-02",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "3 สัปดาห์ที่ผ่านมา ผมพลาดอะไรไป ... ?",
+          "url": "https://www.youtube.com/watch?v=PFGslyLcE_U",
+          "source_md": "stream-pfgslylce_u.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-46",
+      "count": 4,
+      "only_ids": "FGgSrmSN1-k,2N1CSgu82Do,vSlYgzBnJuc,IyUfNYbNJzE",
+      "items": [
+        {
+          "video_id": "FGgSrmSN1-k",
+          "upload_date": "2025-10-01",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "สตรีม FGO กูดะกูดะ วิเคราะห์ตัวละคร & ลุ้นเปิดกาชา เกนไซ | ANIBON",
+          "url": "https://www.youtube.com/watch?v=FGgSrmSN1-k",
+          "source_md": "stream-fggsrmsn1-k.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "2N1CSgu82Do",
+          "upload_date": "2025-09-02",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "[ไลฟ์สด] เม้าท์มอยข่าวเกม & ลองเดโม Lost Soul Aside | ANIBON",
+          "url": "https://www.youtube.com/watch?v=2N1CSgu82Do",
+          "source_md": "stream-2n1csgu82do.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "vSlYgzBnJuc",
+          "upload_date": "2025-09-01",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "โดดเรียนมาเม้าท์มอยการเมือง 3 ก๊ก | ANIBON",
+          "url": "https://www.youtube.com/watch?v=vSlYgzBnJuc",
+          "source_md": "stream-vslygzbnjuc.md",
+          "local_workspace": null
+        },
+        {
+          "video_id": "IyUfNYbNJzE",
+          "upload_date": "2025-08-12",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE ()  -",
+          "url": "https://www.youtube.com/watch?v=IyUfNYbNJzE",
+          "source_md": "stream-iyufnybnjze.md",
+          "local_workspace": null
+        }
+      ]
+    },
+    {
+      "batch": "U-47",
+      "count": 1,
+      "only_ids": "wBGSQ9R5UEg",
+      "items": [
+        {
+          "video_id": "wBGSQ9R5UEg",
+          "upload_date": "2025-01-30",
+          "duration_sec": 0.0,
+          "duration": "-",
+          "title": "LIVE (ไม่) ลับ - อวสาน มาเฟีย FiveM | ANIBON",
+          "url": "https://www.youtube.com/watch?v=wBGSQ9R5UEg",
+          "source_md": "stream-wbgsq9r5ueg.md",
+          "local_workspace": null
+        }
+      ]
+    }
+  ]
+}

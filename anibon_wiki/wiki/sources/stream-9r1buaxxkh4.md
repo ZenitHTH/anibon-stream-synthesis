@@ -115,3 +115,10 @@ status: "active"
 - `08:46:33` — [Talk] กระแสเห่อ AI ของคนรุ่นใหม่ที่อาจหลงลืม Story และฝีมือ
 - `08:54:13` — [Talk] เตือนภัยเกมไทยพึ่ง AI มากไป เสี่ยงทำลายอัตลักษณ์และศิลปิน
 - `09:00:02` — [Ending] ขอบคุณผู้ชม สรุปแผนเล่น Phantom Blade Zero และปิดไลฟ์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-9r1buaxxkh4.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-9r1buaxxkh4.json)
+- **Sampled**: `110/110` frames (`errors=0`, spans=`12`)
+- **Presence**: `at_desk`=106, `no_webcam`=4
+- **Wardrobe**: `shirt_on`=106, `unknown`=4
+- **Emotion**: `calm_talking`=103, `joy_flex`=3, `unknown`=4

@@ -33,3 +33,10 @@ status: "active"
 - ส่วนที่ 4: ลุย Arknights: Endfield อัปเจ๊จวง วิจารณ์สามก๊ก ก่อนเปิด Limbus Company โหมด Schemacraft (`03:28:45`)
 - ส่วนที่ 5: ลุย Schemacraft แกะทีมบ้านแมงมุม ปะทะบอส Sweeper ตอบแชท Digimon Alysion และสุ่ม Du Rouge (`04:38:31`)
 - ส่วนที่ 6: จัดทีมนิ้วโป้งผสมดอน ปะทะบอส Der Freischütz ปิดเกมด้วยทีมห้าง และขอบคุณผู้สนับสนุน (`06:12:01`)
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-grsoaqopaeq.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-grsoaqopaeq.json)
+- **Sampled**: `79/79` frames (`errors=0`, spans=`5`)
+- **Presence**: `at_desk`=79
+- **Wardrobe**: `shirt_on`=79
+- **Emotion**: `calm_talking`=77, `joy_flex`=2

@@ -204,6 +204,19 @@ def _is_close_latin_corrupt(garbled: str, target_clean: str) -> bool:
     return SequenceMatcher(None, g_ascii, t_ascii).ratio() >= 0.80
 
 
+def _has_plausible_ascii_overlap(garbled: str, target_clean: str, whisper_segment: str) -> bool:
+    """Reject canonical bleed when garbled has >=4 ASCII chars unrelated to target and whisper."""
+    if not garbled or target_clean in (whisper_segment or "").lower():
+        return True
+    g_ascii = re.sub(r"[^a-z0-9]", "", garbled.lower())
+    t_ascii = re.sub(r"[^a-z0-9]", "", target_clean)
+    if len(g_ascii) < 4 or len(t_ascii) < 4:
+        return True
+    if SequenceMatcher(None, g_ascii, t_ascii).ratio() >= 0.65:
+        return True
+    return any(len(tok) >= 4 and tok in t_ascii for tok in re.findall(r"[a-z0-9]+", garbled.lower()))
+
+
 def is_grounded_target(
     target: str,
     whisper_segment: str,
@@ -230,6 +243,8 @@ def is_grounded_target(
         else context.stream_glossary_terms
     )
     if target_clean in term_pool:
+        if has_ascii and not _has_plausible_ascii_overlap(garbled, target_clean, whisper_segment):
+            return False
         return True
     if context.stream_title and target_clean in context.stream_title.lower():
         return True

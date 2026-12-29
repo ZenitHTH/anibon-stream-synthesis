@@ -93,3 +93,10 @@ status: "active"
 - `10:29:35` — [Boss] พิชิตหุ่นเชิดปี้เถาเถาสำเร็จพร้อมรับกระบี่อ่อนอสรพิษ
 - `10:30:00` — [Gameplay] ชำแหละกลไกเดิมพันสิ้นชีพของกระบี่อ่อนอสรพิษ
 - `10:32:00` — [Ending] สรุปการทดลองดาบอ่อนอสรพิษและกล่าวปิดไลฟ์แยกย้ายไปพักผ่อน
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-s-gq6duu0vs.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-s-gq6duu0vs.json)
+- **Sampled**: `128/128` frames (`errors=0`, spans=`14`)
+- **Presence**: `at_desk`=122, `no_webcam`=6
+- **Wardrobe**: `shirt_on`=122, `unknown`=6
+- **Emotion**: `calm_talking`=118, `joy_flex`=4, `unknown`=6

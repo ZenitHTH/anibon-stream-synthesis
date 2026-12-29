@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "Keyword → knowledge file mapping. Add new entries freely. detect_signals.py auto-discovers unknown words.",
   "entries": {
     "007 first light": {
@@ -739,6 +739,10 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Deadlock.md"
     },
+    "deadl็อก": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Deadlock.md"
+    },
     "deadly assault": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
@@ -1093,7 +1097,7 @@
     },
     "extra record": {
       "kind": "game",
-      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+      "file": "../anibon-world-identity/references/Fate_Extra_Record.md"
     },
     "exusiai the new covenant": {
       "kind": "game",
@@ -1117,7 +1121,7 @@
     },
     "fate/extra record": {
       "kind": "game",
-      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+      "file": "../anibon-world-identity/references/Fate_Extra_Record.md"
     },
     "faust": {
       "kind": "game",
@@ -1454,10 +1458,6 @@
     "gt trinity": {
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
-    },
-    "gta": {
-      "kind": "game",
-      "file": "../../anibon_wiki/wiki/games/gta-6.md"
     },
     "gta 6": {
       "kind": "game",
@@ -2713,7 +2713,7 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Phantom_Blade_Zero.md"
     },
-    "phoenix": {
+    "phoenix reffaella": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
     },
@@ -3040,10 +3040,6 @@
     "rubsarb": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Slap_Them_Up.md"
-    },
-    "saber": {
-      "kind": "tokusatsu",
-      "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
     },
     "sacred beasts": {
       "kind": "game",
@@ -5030,10 +5026,6 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Fire_Emblem_Fortunes_Weave.md"
     },
-    "ฟีนิกซ์": {
-      "kind": "game",
-      "file": "../anibon-world-identity/references/Zenless_Zone_Zero.md"
-    },
     "ฟุคาชิกิ": {
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
@@ -5266,10 +5258,6 @@
       "kind": "boss",
       "file": "../anibon-world-identity/references/Wo_Long_Fallen_Dynasty.md"
     },
-    "ลีโน่": {
-      "kind": "game",
-      "file": "../anibon-world-identity/references/Arknights_Endfield.md"
-    },
     "ลุงมู": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights.md"
@@ -5285,10 +5273,6 @@
     "ลูฟี่": {
       "kind": "anime",
       "file": "../anibon-world-identity/references/One_Piece.md"
-    },
-    "ลูเซีย": {
-      "kind": "game",
-      "file": "../anibon-world-identity/references/Eternal_Return.md"
     },
     "ลเมล": {
       "kind": "game",
@@ -6114,10 +6098,6 @@
       "kind": "mechanic",
       "file": "../anibon-world-identity/references/Phantom_Blade_Zero.md"
     },
-    "แปลงร่าง": {
-      "kind": "tokusatsu",
-      "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
-    },
     "แพทริก ดอกู": {
       "kind": "event",
       "file": "../anibon-world-identity/references/Manchester_United_Crisis.md"
@@ -6350,13 +6330,53 @@
       "kind": "game",
       "file": "../anibon-world-identity/references/Arknights.md"
     },
-    "ไรเดอร์": {
-      "kind": "tokusatsu",
-      "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
-    },
     "ไรเดอร์ไมซ์": {
       "kind": "tokusatsu",
       "file": "../anibon-world-identity/references/Tokusatsu_Project_RED.md"
+    },
+    "อามากุสะ": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "อมุสะ": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "อมกุศา": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "อากูสะ": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "โจน ซานต้า": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "โจน อาร์ค": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "โจรซานต้า": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "เล่นโพล": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "เข้าโพ": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "เล่นโพ": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "ไม่เล่นโพล": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
     },
     "ไวซ์ ชวาร์ซ": {
       "kind": "game",
@@ -6879,6 +6899,98 @@
     "currency exchange": {
       "kind": "game",
       "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "บททดสอบแห่งเซเคมา": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "บาลบาลา": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "balbala": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "มีดพระม่วง": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "เขี้ยวหิวโหย": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "น้ำพุวารีศักดิ์สิทธิ์": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "จอมเวทอสูร": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Path_of_Exile_2.md"
+    },
+    "atalante alter": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "อตาลันต้า อัลเตอร์": {
+      "kind": "game",
+      "file": "../anibon-world-identity/references/Fate_Grand_Order.md"
+    },
+    "harry potter": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "แฮร์รี่ พอตเตอร์": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "severus snape": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "paapa essiedu": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "สเนป": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "hogwarts": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "ฮอกวอตส์": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "dumbledore": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "ดัมเบิลดอร์": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "peeves": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "พีฟส์": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "draco malfoy": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "hbo harry potter": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
+    },
+    "watch party harry potter": {
+      "kind": "event",
+      "file": "../anibon-world-identity/references/Harry_Potter_HBO.md"
     }
   },
   "_discovered": {

@@ -1,17 +1,17 @@
 ---
-title: "Stream oKuWDFRGBcE — ANIBON Stream oKuWDFRGBcE"
+title: "Stream oKuWDFRGBcE — ⚪⚫"
 category: "source"
-updated: "2026-11-21"
+updated: "2026-12-20"
 video_id: "oKuWDFRGBcE"
-upload_date: "unknown"
+upload_date: "2026-06-12"
 tags: ["anibon", "anime-manga-cinema", "arknights", "fate-grand-order", "gacha-business-and-endgame-philosophy", "honkai-star-rail", "live-mai-lap-documentary", "stream", "thai-politics-and-economy", "vlogs-hardware-and-personal-life", "zenless-zone-zero"]
 sources: []
 status: "active"
 ---
 
-# Stream `oKuWDFRGBcE` — ANIBON Stream oKuWDFRGBcE
+# Stream `oKuWDFRGBcE` — ⚪⚫
 
-- **Upload Date**: `unknown`
+- **Upload Date**: `2026-06-12`
 - **YouTube URL**: `https://www.youtube.com/watch?v=oKuWDFRGBcE`
 - **Files**: [Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-okuwdfrgbce.md)
 
@@ -96,3 +96,10 @@ status: "active"
 - `05:09:17` — [Gameplay] โชว์คอมโบสกิล Zhuang Fangyi ปิดมอนอย่างไวจนสตามิน่าหมด
 - `05:15:02` — [Talk] สั่งหยุดผลิตแร่แดงใน Endfield เพื่อเร่งปั๊มแบตเตอรี่กู้โรงงาน
 - `05:21:47` — [Ending] ขอบคุณผู้ชม อ่านรายชื่อสมาชิก และแจ้งแผนรีวิว Breaking Bad
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-okuwdfrgbce.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-okuwdfrgbce.json)
+- **Sampled**: `60/60` frames (`errors=0`, spans=`20`)
+- **Presence**: `at_desk`=58, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=58, `unknown`=2
+- **Emotion**: `calm_talking`=50, `joy_flex`=7, `playful_tease`=1, `unknown`=2

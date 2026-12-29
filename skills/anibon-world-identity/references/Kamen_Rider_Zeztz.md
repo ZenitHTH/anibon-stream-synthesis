@@ -22,11 +22,17 @@ Reference for Anibon Official streams covering *Kamen Rider Zeztz* (2025–2026 
 
 - **Episode 38 (*Case 38: Reform*)**: Baku บุกฐานองค์กร **CODE** ด้วย *Dualmare Capsem* เพื่อชิง **Exdream Driver** และ **Exdreamrise Capsem** กลับคืนมา; **Kamen Rider Nox** เผชิญบททดสอบในจิตใต้สำนึกและปลดล็อกร่าง **Midnight Shadow** สู้กับ Phantom
 - **Episode 39 (*Case 39: Judge*)**: หลังการล่มสลายของ CODE, Baku สืบหา **Code: Somnia** Capsem ที่เชื่อมโยงกับ **Black Cases** ในโลกจริง และปะทะกับ **Sieg** ที่ปลุก **Punish Capsem**; ปมความสัมพันธ์ระหว่าง Nemu, The Lady, และ Phantom เข้มข้นขึ้น
-- **Key Terms**: **Capsem (แคปเซม)**, **Exdream / Ex-Dream**, **Dualmare**, **Midnight Shadow**, **Code: Somnia**, **Punish**, **CODE**, **Black Cases**
+- **Key Terms**: **Capsem (แคปเซม)**, **Impact Capsem** (ASR: `Impact Pro Max`, `impact ตีบวก`), **Exdream / Ex-Dream**, **Dualmare**, **Midnight Shadow**, **Code: Somnia** (ASR: `โคซุม`), **Punish**, **CODE**, **Black Cases**, **Gore (กลอ)** (ASR: `กอ`)
 
 ---
 
-## 3. Tokusatsu Toys & Model Kits Discussed
+## 3. Stream Chronology & Watch History
+
+- **2026-06-01 — [[stream-noqqludhi64]] (`nOQqLuDHi64`)**: Watch Party **Episode 37** พร้อมถกปม **NOX**, ภาพปกสปอยล์มูฟวี่, เปรียบเทียบดีไซน์เข็มขัด *Phantom* vs *Storm* และตัวร้ายสไตล์ *Dan Masamune* ในงานเขียนของยูยะ ทากาฮาชิ, ระดับ **กลอ (Gore)**, และข่าว Tokusatsu (*Kabuto 20th Inheritor of Heaven*, *Gavan Infinity*, *Beat Runner*, *AFA Thailand 2026*, *Gozyuger* / *Kamen Rider Agito*).
+
+---
+
+## 4. Tokusatsu Toys & Model Kits Discussed
 
 | Brand / Line (Thai Name) | Type | Notes & ASR Aliases |
 |---|---|---|

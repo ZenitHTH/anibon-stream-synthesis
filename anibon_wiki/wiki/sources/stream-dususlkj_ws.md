@@ -118,3 +118,10 @@ status: "active"
 - `08:39:51` — [Talk] อำลาพี่โต๊ะ (โตะ MK) หลังจบการวิเคราะห์ฟุตบอลและโปเกมอน
 - `08:48:48` — [Talk] ขอบคุณผู้ชมและผู้สนับสนุนพร้อมเปรยไลฟ์ Digimon Alysion และ Brown Dust 2
 - `08:50:09` — [Ending] แซวมุกคนใต้ก่อนกล่าวราตรีสวัสดิ์และปิดสตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-dususlkj_ws.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-dususlkj_ws.json)
+- **Sampled**: `107/107` frames (`errors=0`, spans=`14`)
+- **Presence**: `at_desk`=105, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=105, `unknown`=2
+- **Emotion**: `calm_talking`=99, `joy_flex`=6, `unknown`=2

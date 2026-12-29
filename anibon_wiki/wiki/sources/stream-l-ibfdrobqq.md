@@ -74,3 +74,10 @@ status: "active"
 - `09:36:15` — [Talk] ปู่โบ๊ตพูดถึงความผูกพันกับเกม Nikke และ Arknights ที่เปิดตัวมานานหลายปี
 - `09:38:02` — [Donation] ปู่โบ๊ตกล่าวขอบคุณผู้สนับสนุนและอ่านชื่อผู้ชมที่โดเนทและสมัครสมาชิก
 - `09:42:06` — [Ending] ปู่โบ๊ตกล่าวขอบคุณผู้ชมและกล่าวปิดสตรีม แจ้งเรื่องไลฟ์วันถัดไปและคลิปไฮไลท์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-l-ibfdrobqq.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-l-ibfdrobqq.json)
+- **Sampled**: `117/117` frames (`errors=0`, spans=`29`)
+- **Presence**: `at_desk`=108, `no_webcam`=9
+- **Wardrobe**: `shirt_on`=108, `unknown`=9
+- **Emotion**: `calm_talking`=101, `joy_flex`=7, `unknown`=9

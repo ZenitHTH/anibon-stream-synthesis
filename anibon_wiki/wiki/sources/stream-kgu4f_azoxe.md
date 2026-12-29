@@ -118,3 +118,10 @@ status: "active"
 - `07:16:31` — [Talk] วิเคราะห์ประเด็นดราม่าการปรับเนิฟบอสใน Limbus Company
 - `07:22:31` — [Talk] เม้าท์มอยเปรียบเทียบความยากของบอส ORT ใน Lostbelt 7 ของเกม FGO
 - `07:23:17` — [Ending] ปู่โบ๊ตขอบคุณผู้ชมและกล่าวราตรีสวัสดิ์ปิดสตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-kgu4f_azoxe.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-kgu4f_azoxe.json)
+- **Sampled**: `84/84` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=83, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=83, `unknown`=1
+- **Emotion**: `calm_talking`=80, `joy_flex`=3, `unknown`=1

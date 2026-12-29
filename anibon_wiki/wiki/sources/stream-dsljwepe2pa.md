@@ -80,3 +80,10 @@ status: "active"
 - `05:04:50` — [Victory] ผ่านด่านและเข้าสู่หน้าเมนูหลักของเกม
 - `05:09:18` — [Donation] ปู่โบ๊ตขอบคุณผู้ชม ผู้สนับสนุนโดเนท และอวยพรวันเกิดสมาชิก
 - `05:10:37` — [Ending] ปู่โบ๊ตกล่าวปิดสตรีม แจ้งพักเบรคเตรียมไลฟ์โทคุซัตสึ (Tokusatsu) เวลา 22:00 น.
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-dsljwepe2pa.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-dsljwepe2pa.json)
+- **Sampled**: `60/60` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=60
+- **Wardrobe**: `shirt_on`=60
+- **Emotion**: `calm_talking`=56, `joy_flex`=4

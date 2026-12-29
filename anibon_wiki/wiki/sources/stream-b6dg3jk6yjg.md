@@ -131,3 +131,10 @@ status: "active"
 - `10:01:31` — [Talk] สรุปภาพรวมไลฟ์และขอบคุณผู้ชมที่ร่วมพูดคุยตลอด 10 ชั่วโมง
 - `10:04:14` — [Donation] อ่านรายชื่อผู้สนับสนุน สมาชิก และ SuperChat ขอบคุณส่งท้าย
 - `10:06:03` — [Ending] กล่าวปิดสตรีม นัดหมายเล่น Burning Sword: Death Sun และสตรีมรอบถัดไป
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-b6dg3jk6yjg.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-b6dg3jk6yjg.json)
+- **Sampled**: `122/122` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=120, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=120, `unknown`=2
+- **Emotion**: `calm_talking`=117, `joy_flex`=3, `unknown`=2

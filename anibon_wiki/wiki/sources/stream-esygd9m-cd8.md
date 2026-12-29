@@ -96,3 +96,10 @@ status: "active"
 - `07:15:49` — [Talk] วิเคราะห์คุณภาพของไอเทมที่หาได้จากหอคอย
 - `07:24:16` — [Gameplay] ปู่โบ๊ตเตรียมแก้ตัวด้วยการสร้างพิลิมิตใหม่ใน Minecraft
 - `07:31:40` — [Talk] ปู่โบ๊ตกล่าวขอบคุณผู้ชมและสมาชิกที่สนับสนุนการสตรีมในวันนี้
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-esygd9m-cd8.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-esygd9m-cd8.json)
+- **Sampled**: `91/91` frames (`errors=0`)
+- **Presence**: `at_desk`=84, `no_webcam`=7
+- **Wardrobe**: `shirt_on`=84, `unknown`=7
+- **Emotion**: `calm_talking`=82, `joy_flex`=2, `unknown`=7

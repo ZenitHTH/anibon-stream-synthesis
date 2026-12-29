@@ -56,3 +56,4 @@ Reference for Anibon Official streams featuring *Wo Long: Fallen Dynasty* or Thr
 
 - **Story vs Gameplay**: Dislikes repetitive level/flag hunting and enemy/boss reuse compared to *Nioh*, but pushed through to completion because of **Three Kingdoms (สามก๊ก)** lore.
 - **DLC Value**: Criticizes *Battle of Zhongyuan* (~400 THB) for enemy copy-pasting compared to *Nioh* DLCs, though acknowledges **Dian Wei** as a genuine skill-check boss.
+- **Sequel Hopes (`Wo Long 2: Wings of Ember`)**: In `2026-06-07` (`VPPwRHVrwXI`, `06:50:12`–`07:07:16`), reacted with surprise to Koei Tecmo *Wo Long 2: Wings of Ember* (Red Cliff / ศึกผาแดง theme) showcase/rumors while recalling how punishing *Wo Long* 1 felt.

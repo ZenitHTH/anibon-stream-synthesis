@@ -205,6 +205,10 @@ def build_argument_parser() -> argparse.ArgumentParser:
     ap.add_argument("--knowledge-gate", action="store_true", help="Enable closed-world knowledge gate with batched Exa search and knowledge_gate_log.jsonl")
     ap.add_argument("--strict-unknown-gate", action="store_true", help="Enable strict unknown-entity gating in recursive mode without Exa search")
     ap.add_argument("--lock-topic", action="store_true", help="Anchor stream topic from video title during signal detection and recompute signals.json")
+    ap.add_argument("--scan-behaviors", dest="scan_behaviors", action="store_true", default=cfg_bool("scan_behaviors", False), help="Run post-assembly webcam behavior scan using cropped wc_*.jpg frames")
+    ap.add_argument("--no-scan-behaviors", dest="scan_behaviors", action="store_false", help="Skip post-assembly webcam behavior scan")
+    ap.add_argument("--behavior-step-sec", type=int, default=300, help="Spacing in seconds for webcam behavior sampling (default: 300)")
+    ap.add_argument("--behavior-write-wiki", dest="behavior_write_wiki", action="store_true", default=cfg_bool("behavior_write_wiki", True), help="Update anibon_wiki source page and boat-behaviors.md after behavior scan")
     ap.add_argument("--api-key", default=os.environ.get("TOKENME_API_KEY") or os.environ.get("LM_API_KEY"))
     return ap
 
@@ -246,6 +250,8 @@ def _run_summarize_only(workspace: Path, model: str, args: argparse.Namespace) -
         args=args, glossary=glossary,
     )
     log_ok("done", f"assembly complete -> {out_md}")
+    from process.behavior_hook import run_post_timestamp_behavior_scan
+    run_post_timestamp_behavior_scan(workspace, (args.endpoint, model), args)
 
 
 def _apply_early_config_override() -> None:
@@ -507,6 +513,8 @@ def _run_active_pipeline(ctx: _PipelineContext) -> None:
             ctx.args, ctx.workspace, ctx.model, ctx.chunk_files,
             signals_map, mappings, ctx.world_identity_dir, glossary,
         )
+        from process.behavior_hook import run_post_timestamp_behavior_scan
+        run_post_timestamp_behavior_scan(ctx.workspace, (ctx.args.endpoint, ctx.model), ctx.args)
     finally:
         stats = summarize_lm_trace(ctx.workspace / "lm_think_trace.jsonl")
         if stats.get("calls"):

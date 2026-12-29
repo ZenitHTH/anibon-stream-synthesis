@@ -106,3 +106,12 @@ status: "active"
 - `07:08:15` — [Reaction] ตกใจขอบทองคิดว่าล้างคำสาป NP4 สำเร็จแต่ได้ไซกะ มาโกอิจิแทน
 - `07:12:00` — [Donation] ขอบคุณผู้สนับสนุนและยอดโดเนทหลังจบภารกิจฟาร์มกาชา
 - `07:15:58` — [Ending] ยอมรับชะตาอด NP5 ริคิว กล่าวขอบคุณและราตรีสวัสดิ์ปิดสตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-0otxy2_ti5u.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-0otxy2_ti5u.json)
+- **Sampled**: `88/88` frames (`errors=0`, spans=`12`)
+- **Presence**: `at_desk`=83, `empty_chair_afk`=1, `no_webcam`=4
+- **Wardrobe**: `shirt_on`=83, `unknown`=5
+- **Emotion**: `calm_talking`=81, `joy_flex`=2, `unknown`=5
+- **Notable Spans**:
+  - `01:00:00` (1f, ~5m00s) — `empty_chair_afk` / `unknown` / `unknown`: ลุกออกจากเก้าอี้ เหลือไมค์สติกเกอร์ชมพู เก้าอี้ว่าง และตุ๊กตาฟูโมะบนฉากหลังเตียง

@@ -59,3 +59,10 @@ status: "active"
 - `03:26:18` — [Talk] เล่าเบื้องหลังการแคสติ้งนักแสดงโปรเจกต์ซีรีส์ใหม่ที่มีความ Bad Boy
 - `03:32:30` — [Talk] เล่าแผนการทำบ้านและคาดการณ์วันอัปเดตตอนใหม่ของเกียร์บัน
 - `03:37:37` — [Ending] กล่าวขอบคุณทุกคนและปิดไลฟ์สตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-aiir6utpgu4.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-aiir6utpgu4.json)
+- **Sampled**: `40/40` frames (`errors=0`, spans=`5`)
+- **Presence**: `at_desk`=37, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=37, `unknown`=3
+- **Emotion**: `calm_talking`=36, `joy_flex`=1, `unknown`=3

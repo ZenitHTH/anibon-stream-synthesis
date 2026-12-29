@@ -34,6 +34,15 @@ class TestWorldSanitizer(unittest.TestCase):
         updated = ensure_outro_timestamp(existing, last_chunk)
         self.assertEqual(updated.count("[Ending]"), 1)
 
+    def test_ensure_outro_upgrades_eof_talk_farewell_without_duplicate(self):
+        existing = "03:56:16 - [Talk] กล่าวลาผู้ชมก่อนจบสตรีม\n"
+        last_chunk = "(03:56:16) เจอกันครับโชคดีฮะ"
+
+        updated = ensure_outro_timestamp(existing, last_chunk)
+        non_empty = [l for l in updated.splitlines() if l.strip()]
+        self.assertEqual(len(non_empty), 1)
+        self.assertEqual(non_empty[0], "03:56:16 - [Ending] กล่าวลาผู้ชมก่อนจบสตรีม")
+
     def test_diversify_repetitive_stamps(self):
         raw = (
             "00:10:00 - [Talk] วิเคราะห์เนื้อเรื่องตอนที่ 1 ใน Bleach\n"
@@ -89,6 +98,19 @@ class TestWorldSanitizer(unittest.TestCase):
         self.assertIn("07:04:42 - [Donation]", out[0])
         self.assertIn("07:08:12 - [Talk]", out[1])
         self.assertTrue(out[-1].startswith("07:50:06 - [Ending]"))
+
+    def test_diversify_phut_thueng_uses_neutral_synonyms_only(self):
+        raw = (
+            "00:10:00 - [Talk] พูดถึงหนังเรื่อง A\n"
+            "00:20:00 - [Talk] พูดถึงหนังเรื่อง B\n"
+            "00:30:00 - [Talk] พูดถึงหนังเรื่อง C\n"
+            "00:40:00 - [Talk] พูดถึงหนังเรื่อง D\n"
+            "00:50:00 - [Talk] พูดถึงหนังเรื่อง E\n"
+        )
+        cleaned = diversify_repetitive_stamps(raw)
+        for forbidden in ("เล่าเบื้องหลัง", "อัปเดต", "รำลึก"):
+            self.assertNotIn(forbidden, cleaned)
+        self.assertNotIn("00:20:00 - [Talk] พูดถึง", cleaned)
 
 
 if __name__ == "__main__":

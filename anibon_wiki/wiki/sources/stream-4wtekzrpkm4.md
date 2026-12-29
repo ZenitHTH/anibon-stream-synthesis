@@ -111,3 +111,10 @@ status: "active"
 - `07:01:00` — [Review] สรุปข้อดีข้อเสียและความประทับใจต่อเกมจำลองการเมือง The Lands
 - `07:08:13` — [Talk] พักสายตาจากอาการระคายเคืองหน้าจอและแจ้งคิวงานหนังสือวันพรุ่งนี้
 - `07:13:41` — [Ending] กล่าวขอบคุณผู้ชมและประกาศกำหนดการไลฟ์รอบถัดไป
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-4wtekzrpkm4.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-4wtekzrpkm4.json)
+- **Sampled**: `87/87` frames (`errors=0`, spans=`20`)
+- **Presence**: `at_desk`=79, `no_webcam`=8
+- **Wardrobe**: `shirt_on`=79, `unknown`=8
+- **Emotion**: `calm_talking`=75, `joy_flex`=4, `unknown`=8

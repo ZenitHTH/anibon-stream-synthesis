@@ -168,6 +168,31 @@ def normalize_transcript(text: str, mappings: list[dict]) -> str:
     return normalized
 
 
+_THAI_TRAILING_MARKS = "\u0E30\u0E31\u0E32\u0E33\u0E34\u0E35\u0E36\u0E37\u0E38\u0E39\u0E47\u0E48\u0E49\u0E4A\u0E4B\u0E4C\u0E4D\u0E4E"
+_STANDING_RE_CACHE: dict[str, re.Pattern[str]] = {}
+
+
+def _standing_word_pattern(gw: str) -> re.Pattern[str]:
+    """Build boundary-guarded regex for generic gaming standing words."""
+    cached = _STANDING_RE_CACHE.get(gw)
+    if cached is not None:
+        return cached
+    if re.search(r"^[a-zA-Z0-9]+$", gw):
+        pat = re.compile(rf"\b{re.escape(gw)}\b", re.IGNORECASE)
+    elif len(gw) <= 4 and any("\u0E00" <= ch <= "\u0E7F" for ch in gw):
+        lead = r"(?<![\u0E31\u0E3A\u0E40-\u0E44])"
+        trail = (
+            r"(?![\u0E01-\u0E2E\u0E30-\u0E3A\u0E47-\u0E4E])"
+            if len(gw) <= 3 and gw[-1] in "\u0E34\u0E36\u0E38"
+            else (r"(?![\u0E30-\u0E3A\u0E47-\u0E4E])" if gw[-1] not in _THAI_TRAILING_MARKS else "")
+        )
+        pat = re.compile(rf"{lead}{re.escape(gw)}{trail}", re.IGNORECASE)
+    else:
+        pat = re.compile(rf"{re.escape(gw)}", re.IGNORECASE)
+    _STANDING_RE_CACHE[gw] = pat
+    return pat
+
+
 def filter_standing_gaming_words(text: str) -> tuple[str, list[str]]:
     """Extract and strip generic gaming standing words and dupe/eidolon tier codes from text.
 
@@ -181,11 +206,7 @@ def filter_standing_gaming_words(text: str) -> tuple[str, list[str]]:
 
     # 2. Generic gaming vocabulary
     for gw in sorted(GENERIC_GAMING_STANDING_WORDS, key=len, reverse=True):
-        pattern = (
-            re.compile(rf"\b{re.escape(gw)}\b", re.IGNORECASE)
-            if re.search(r"^[a-zA-Z0-9]+$", gw)
-            else re.compile(rf"{re.escape(gw)}", re.IGNORECASE)
-        )
+        pattern = _standing_word_pattern(gw)
         if pattern.search(cleaned):
             found_standing.append(gw.lower())
             cleaned = pattern.sub(" ", cleaned)
@@ -288,8 +309,42 @@ def is_rule_doc(path: Path) -> bool:
     return False
 
 
-def extract_metadata_signals(workspace: Path) -> dict[str, float]:
-    """Extract game and topic keywords from YouTube stream metadata (info.json / video_info.json)."""
+def _normalize_meta_phrase(text: str) -> str:
+    """Fold punctuation separators so slash/colon titles match spaced entry keys."""
+    return re.sub(r"[\s/:._-]+", " ", (text or "").lower()).strip()
+
+
+def _match_metadata_phrases(raw_text: str, entries: dict) -> dict[str, float]:
+    """Match multi-word game/franchise phrases from entries against raw metadata text."""
+    norm_text = _normalize_meta_phrase(raw_text)
+    if not norm_text:
+        return {}
+    hits: dict[str, float] = {}
+    for kw in entries:
+        kw_l = kw.lower().strip()
+        if len(kw_l) < 5 or (" " not in kw_l and "/" not in kw_l and ":" not in kw_l):
+            continue
+        norm_kw = _normalize_meta_phrase(kw_l)
+        if not norm_kw or " " not in norm_kw:
+            continue
+        pat = rf"(?<![a-z0-9]){re.escape(norm_kw)}(?![a-z0-9])" if norm_kw.isascii() else re.escape(norm_kw)
+        if re.search(pat, norm_text):
+            hits[kw_l] = 1.0
+    return hits
+
+
+def _tokenize_metadata_text(text: str) -> dict[str, float]:
+    """Tokenize metadata text into lowercase keyword frequency counts."""
+    signals: dict[str, float] = {}
+    for token in re.findall(r"[a-zA-Z0-9\u0E00-\u0E7F]+", text.lower()):
+        t_l = token.lower()
+        if len(t_l) >= 3 or t_l in ("fgo", "czn", "ygo", "lol"):
+            signals[t_l] = signals.get(t_l, 0.0) + 1.0
+    return signals
+
+
+def _read_info_json(workspace: Path) -> dict:
+    """Load YouTube metadata JSON from workspace if present."""
     candidates = [
         workspace / "info.json",
         workspace / "video_info.json",
@@ -301,26 +356,26 @@ def extract_metadata_signals(workspace: Path) -> dict[str, float]:
             break
     if not p or not p.is_file():
         return {}
-
     try:
-        data = json.loads(p.read_text(encoding="utf-8"))
+        return json.loads(p.read_text(encoding="utf-8"))
     except Exception:
         return {}
+
+
+def extract_metadata_signals(workspace: Path, *, title_only: bool = False) -> dict[str, float]:
+    """Extract game and topic keywords from YouTube stream metadata (info.json / video_info.json)."""
+    data = _read_info_json(workspace)
+    if not data:
+        return {}
+    if title_only:
+        return _tokenize_metadata_text(data.get("title", ""))
 
     text_parts = [
         data.get("title", ""),
         data.get("description", ""),
         " ".join(data.get("tags", [])) if isinstance(data.get("tags"), list) else "",
     ]
-    combined = " ".join(text_parts).lower()
-
-    signals = {}
-    for token in re.findall(r"[a-zA-Z0-9\u0E00-\u0E7F]+", combined):
-        t_l = token.lower()
-        if len(t_l) >= 3 or t_l in ("fgo", "czn", "ygo", "lol"):
-            signals[t_l] = signals.get(t_l, 0.0) + 1.0
-
-    return signals
+    return _tokenize_metadata_text(" ".join(text_parts))
 
 
 # ── Signal Detection Pipeline Helpers ─────────────────────────────────────
@@ -378,7 +433,6 @@ def discover_workspace_chunks(chunks_dir: Path) -> list[dict]:
 
 _ASCII_KW_RE_CACHE: dict[str, re.Pattern[str]] = {}
 _THAI_KW_RE_CACHE: dict[str, re.Pattern[str]] = {}
-_THAI_TRAILING_MARKS = "\u0E30\u0E31\u0E32\u0E33\u0E34\u0E35\u0E36\u0E37\u0E38\u0E39\u0E47\u0E48\u0E49\u0E4A\u0E4B\u0E4C\u0E4D\u0E4E"
 
 
 def _thai_short_pattern(kw_l: str) -> Optional[re.Pattern[str]]:
@@ -536,13 +590,18 @@ _STRONG_STANDING_WORDS: set[str] = {
 }
 
 
-def _has_gaming_continuity_signal(matched_kws: dict[str, dict], standing_kws: list[str]) -> bool:
-    """Return True when a no-direct-game chunk still shows gaming or combat continuity cues."""
-    if any(info.get("file") == "references/stream/gaming-stream.md" for info in matched_kws.values()):
+def _has_gaming_continuity_signal(
+    matched_kws: dict[str, dict],
+    standing_kws: list[str],
+    direct_streak: int = 0,
+    lull_streak: int = 0,
+) -> bool:
+    """Return True for strong combat/gacha cues, or one generic lull after >=2 direct-game chunks."""
+    if len(standing_kws) >= 2 or any(kw in _STRONG_STANDING_WORDS for kw in standing_kws):
         return True
-    if len(standing_kws) >= 2:
-        return True
-    return any(kw in _STRONG_STANDING_WORDS for kw in standing_kws)
+    if direct_streak >= 2 and lull_streak == 0:
+        return any(info.get("file") == "references/stream/gaming-stream.md" for info in matched_kws.values())
+    return False
 
 
 def _effective_decay(chain_decay: float, has_direct_game: bool, curr: float, has_continuity: bool) -> float:
@@ -554,12 +613,28 @@ def _effective_decay(chain_decay: float, has_direct_game: bool, curr: float, has
     return chain_decay * 0.35
 
 
+def _has_strong_direct_game(
+    raw_scores: dict[str, float],
+    matched_kws: dict[str, dict],
+    chained_weights: dict[str, float],
+) -> bool:
+    """Return True unless only a single-keyword non-leader challenger matched against a strong active topic."""
+    if not raw_scores:
+        return False
+    leader = max(chained_weights, key=chained_weights.get) if chained_weights else None
+    if not leader or chained_weights.get(leader, 0.0) < 10.0 or leader in raw_scores:
+        return True
+    file_kws = _collect_file_keywords(matched_kws)
+    return any(len(file_kws.get(f, ())) >= 2 for f in raw_scores)
+
+
 def _update_chained_weights(
     chained_weights: dict[str, float], raw_scores: dict[str, float],
     chain_decay: float, has_continuity: bool, meta_anchors: Optional[dict[str, float]],
+    matched_kws: Optional[dict[str, dict]] = None,
 ) -> None:
     """Update temporal chaining weights in place with faster decay on non-game gaps."""
-    has_direct_game = bool(raw_scores)
+    has_direct_game = _has_strong_direct_game(raw_scores, matched_kws or {}, chained_weights)
     for f in set(chained_weights) | set(raw_scores):
         prev = min(chained_weights.get(f, 0.0), _MAX_CARRYOVER_WEIGHT)
         curr = raw_scores.get(f, 0.0)
@@ -588,23 +663,52 @@ def _build_weighted_files(matched_kws: dict[str, dict]) -> list[dict]:
     )
 
 
+def _update_continuity_streaks(streaks: dict[str, int], raw_scores: dict[str, float], has_cont: bool) -> None:
+    """Track consecutive direct-game chunks and generic-only lull depth."""
+    if raw_scores:
+        streaks["direct"] = streaks.get("direct", 0) + 1
+        streaks["lull"] = 0
+        return
+    streaks["direct"] = 0
+    streaks["lull"] = streaks.get("lull", 0) + 1 if has_cont else 0
+
+
 def _evaluate_single_chunk_signal(
     chunk: dict, entries: dict, df_counts: dict[str, int], idf_weights: dict[str, float],
-    chained_weights: dict[str, float], chain_decay: float, meta_anchors: Optional[dict[str, float]] = None,
+    chained_weights: dict[str, float], chain_decay: float,
+    meta_anchors: Optional[dict[str, float]] = None, streaks: Optional[dict[str, int]] = None,
 ) -> dict:
     """Evaluate signals for a single chunk, updating chained weights in place."""
-    raw_scores, matched_kws, special_kws = _score_chunk_keywords(
-        chunk["filtered_text"], entries, df_counts, idf_weights
+    raw_scores, matched_kws, special_kws = _score_chunk_keywords(chunk["filtered_text"], entries, df_counts, idf_weights)
+    active = streaks if streaks is not None else {}
+    has_cont = bool(raw_scores) or _has_gaming_continuity_signal(
+        matched_kws, chunk["standing_kws"], active.get("direct", 0), active.get("lull", 0)
     )
-    has_cont = bool(raw_scores) or bool(meta_anchors) or _has_gaming_continuity_signal(matched_kws, chunk["standing_kws"])
-    _update_chained_weights(chained_weights, raw_scores, chain_decay, has_cont, meta_anchors)
-    cands, best_file, conf, topic = _rank_chained_candidates(chained_weights if has_cont else {}, matched_kws)
+    _update_chained_weights(chained_weights, raw_scores, chain_decay, has_cont, meta_anchors, matched_kws)
+    _update_continuity_streaks(active, raw_scores, has_cont)
+    rank_weights = chained_weights if (has_cont or meta_anchors) else {}
+    cands, best_file, conf, topic = _rank_chained_candidates(rank_weights, matched_kws)
     return {
         "start_sec": chunk["start_sec"], "primary_topic": topic, "best_file": best_file,
         "confidence": conf, "candidates": cands, "special_keywords": special_kws,
         "standing_keywords": chunk["standing_kws"], "matched_keywords": matched_kws,
         "weighted_files": _build_weighted_files(matched_kws),
     }
+
+
+def _score_chunk_sequence(
+    loaded_chunks: list[dict], entries: dict, df_counts: dict[str, int], idf_weights: dict[str, float],
+    chained_weights: dict[str, float], chain_decay: float,
+    meta_anchors: dict[str, float], late_anchors: dict[str, float],
+) -> dict:
+    """Score all chunks sequentially while tracking game and lull streaks."""
+    signals, streaks = {}, {"direct": 0, "lull": 0}
+    for idx, chunk in enumerate(loaded_chunks):
+        active_anchors = meta_anchors if idx < 5 else (late_anchors or None)
+        signals[chunk["id"]] = _evaluate_single_chunk_signal(
+            chunk, entries, df_counts, idf_weights, chained_weights, chain_decay, active_anchors, streaks
+        )
+    return signals
 
 
 def detect_signals_for_chunks(
@@ -617,16 +721,22 @@ def detect_signals_for_chunks(
     if not loaded_chunks:
         return {}
     df_counts, idf_weights = compute_chunk_idf_weights(loaded_chunks, entries)
-    chained_weights = seed_metadata_chained_weights(extract_metadata_signals(workspace), entries)
+    info_data = _read_info_json(workspace)
+    title_text = info_data.get("title", "") if isinstance(info_data, dict) else ""
+    meta_raw = " ".join([
+        title_text,
+        info_data.get("description", "") if isinstance(info_data, dict) else "",
+        " ".join(info_data.get("tags", [])) if isinstance(info_data.get("tags"), list) else "",
+    ])
+    meta_signals = {**extract_metadata_signals(workspace), **_match_metadata_phrases(meta_raw, entries)}
+    title_signals = {**extract_metadata_signals(workspace, title_only=True), **_match_metadata_phrases(title_text, entries)}
+    chained_weights = seed_metadata_chained_weights(meta_signals, entries)
+    title_weights = seed_metadata_chained_weights(title_signals, entries)
     meta_anchors = {f: w * 0.4 for f, w in chained_weights.items()}
-    late_anchors = {f: w * (0.4 if lock_topic else 0.25) for f, w in chained_weights.items()}
-    signals = {}
-    for idx, chunk in enumerate(loaded_chunks):
-        active_anchors = meta_anchors if idx < 5 else (late_anchors or None)
-        signals[chunk["id"]] = _evaluate_single_chunk_signal(
-            chunk, entries, df_counts, idf_weights, chained_weights, chain_decay, active_anchors
-        )
-    return signals
+    late_anchors = {f: w * (0.4 if lock_topic else 0.25) for f, w in title_weights.items()}
+    return _score_chunk_sequence(
+        loaded_chunks, entries, df_counts, idf_weights, chained_weights, chain_decay, meta_anchors, late_anchors
+    )
 
 
 # ── Domain Guidance Detectors ──────────────────────────────────────────────

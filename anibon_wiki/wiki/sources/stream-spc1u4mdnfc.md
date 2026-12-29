@@ -92,3 +92,10 @@ status: "active"
 - `07:07:31` — [Talk] ขอบคุณผู้ชมช่วงหลักหลังสตรีมยาว 7 ชั่วโมงพร้อมปิดท้ายร่วมกับคุณนินุและ Discord
 - `07:12:01` — [Talk] เกาะติดประมูลคลังสะสมสมโภชกับดราม่าภาพวาด Ultraseven กว่า 2 ล้านบาทและพี่โอม Cocktail
 - `07:17:12` — [Ending] กล่าวราตรีสวัสดิ์ปิดไลฟ์สลับย้ำ Cartoon Club งดโอเมก้าฮอร์นกับข่าวลือ Project #3
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-spc1u4mdnfc.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-spc1u4mdnfc.json)
+- **Sampled**: `89/89` frames (`errors=0`, spans=`19`)
+- **Presence**: `at_desk`=80, `no_webcam`=9
+- **Wardrobe**: `shirt_on`=80, `unknown`=9
+- **Emotion**: `calm_talking`=76, `joy_flex`=3, `playful_tease`=1, `unknown`=9

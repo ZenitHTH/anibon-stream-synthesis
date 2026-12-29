@@ -1,9 +1,18 @@
 ---
 title: "Reverse: 1999"
 category: "game"
-updated: "2026-11-24"
+updated: "2026-12-14"
 tags: ["game", "bluepoch", "reverse-1999", "gacha", "turn-based"]
-sources: ["[[stream-3_-zytbrnj8]]", "[[stream-cgf29jergnu]]", "[[stream-g5vuwyr8qw4]]", "[[stream-kcfkhrhqfva]]", "[[stream-vforj0ybxfw]]", "[[stream-njn2zwndkeu]]", "[[stream-k1qauv35gv8]]", "[[stream-soc6jzfd_j8]]"]
+sources:
+  - "[[stream-3_-zytbrnj8]]"
+  - "[[stream-cgf29jergnu]]"
+  - "[[stream-g5vuwyr8qw4]]"
+  - "[[stream-jczbyduz464]]"
+  - "[[stream-k1qauv35gv8]]"
+  - "[[stream-kcfkhrhqfva]]"
+  - "[[stream-njn2zwndkeu]]"
+  - "[[stream-soc6jzfd_j8]]"
+  - "[[stream-vforj0ybxfw]]"
 status: "active"
 ---
 

@@ -4,6 +4,8 @@ Storyboard extraction and frame cropping utilities.
 
 from __future__ import annotations
 
+import email
+from email import policy
 import os
 from pathlib import Path
 from typing import List, Tuple
@@ -33,13 +35,41 @@ def _extract_jpeg_part(part: bytes) -> bytes | None:
     return part[idx:]
 
 
+def _write_image_part(payload: bytes, ctype: str, idx: int, output_dir: str) -> str:
+    """Save an image MIME part as clean RGB JPEG when Pillow is available, else native ext."""
+    if Image is not None:
+        from io import BytesIO
+        out_path = os.path.join(output_dir, f"slide_{idx:04d}.jpg")
+        with Image.open(BytesIO(payload)) as img:
+            img.convert("RGB").save(out_path, "JPEG", quality=90)
+        return out_path
+    ext = "webp" if "webp" in ctype else ("png" if "png" in ctype else "jpg")
+    out_path = os.path.join(output_dir, f"slide_{idx:04d}.{ext}")
+    with open(out_path, "wb") as f:
+        f.write(payload)
+    return out_path
+
+
 def extract_slides_from_mhtml_bytes(data: bytes, output_dir: str) -> List[str]:
-    """Extract individual JPEG slides from MHTML multipart data or raw JPEG."""
+    """Extract individual image slides from MHTML multipart data or raw JPEG."""
     os.makedirs(output_dir, exist_ok=True)
     if data.startswith(b"\xff\xd8"):
         return _extract_single_jpeg(data, output_dir)
 
+    msg = email.message_from_bytes(data, policy=policy.default)
     slide_paths: List[str] = []
+    for part in msg.walk():
+        if part.get_content_maintype() != "image":
+            continue
+        payload = part.get_payload(decode=True)
+        if not payload:
+            continue
+        idx = len(slide_paths) + 1
+        slide_paths.append(_write_image_part(payload, part.get_content_type(), idx, output_dir))
+    if slide_paths:
+        return slide_paths
+
+    # Fallback for non-standard raw JPEG dumps without MIME headers
     for part in data.split(b"--"):
         if b"image/jpeg" not in part and b"\xff\xd8" not in part:
             continue

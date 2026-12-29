@@ -33,3 +33,10 @@ status: "active"
 - ส่วนที่ 6: รับมือ Garchomp และ Ranked Battle ที่ต้องเจอกับสถานะหลับและคุณสมบัติ Levitate (`05:18:45`)
 - ส่วนที่ 7: วิเคราะห์ความลึกของเกม Pokémon พร้อมฉลองชัยชนะจากการไต่แรงค์จนคว้าอันดับ 1 และ Master Rank (`06:12:35`)
 - ส่วนที่ 8: ขอบคุณผู้ชมที่ช่วยสอน สรุปเป้าหมายการเล่น Radical Red และปิดท้ายด้วยความเหนื่อยล้าจากการไต่แรงค์ (`07:10:38`)
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-gktr_gli-mg.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-gktr_gli-mg.json)
+- **Sampled**: `86/86` frames (`errors=0`, spans=`21`)
+- **Presence**: `at_desk`=85, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=85, `unknown`=1
+- **Emotion**: `calm_talking`=76, `joy_flex`=9, `unknown`=1

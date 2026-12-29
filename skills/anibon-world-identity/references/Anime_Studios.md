@@ -39,3 +39,7 @@
 | **Eiken** | สตูดิโออนิเมะทีวีเก่าแก่ (อดีต TCJ) | *Sazae-san* (1969–ปัจจุบัน) |
 | **White Fox / Studio 3Hz / ARMS** | สตูดิโอสายต่างโลก/ไลท์โนเวล | *Hataraku Maou-sama!* (S1 White Fox, S2 Studio 3Hz), *Maoyuu Maou Yuusha* (ARMS) |
 | **AIC Plus+ / Production IMS / Geek Toys** | สตูดิโอผู้ผลิตภาคก่อนหน้าของ *Date A Live* | *Date A Live* (S1 AIC Plus+, S2 Production IMS, S4–S5 Geek Toys) |
+| **Studio Ghibli** | สตูดิโอภาพยนตร์อนิเมะระดับตำนาน (Hayao Miyazaki & Goro Miyazaki) | *Earwig and the Witch* (*อายะมาโจ*, ASR: `Eich and the Witch`, `อายะมาโจ`) |
+| **Yaoyorozu** | สตูดิโอขนาดเล็กที่สร้างชื่อจากอนิเมะทุนน้อย | *Kemono Friends* (ASR: `เหยาโยรสึ`, `เหยายรุสึ`) |
+| **KaKa Creation / AI-Assisted** | โปรเจกต์อนิเมะทดลองที่ใช้ AI ช่วยผลิตแต่ยังคงใช้เซยู/นักพากย์จริง | *Twins Hinahima* (ASR: `สวินฮิาฮิมะ`, `เสวิฮินะ`, `สวินสึฮินฮิมะ`, `สวินฮิฮหิมะ`) |
+| **Thai Animation (Exformat / Igloo)** | ภาพยนตร์แอนิเมชันไทย 3D ฟอร์มยักษ์ | *9 ศาสตรา* (ASR: `9 สาตรา`), *นักรบมนตรา* (*Mantra Warrior*) |

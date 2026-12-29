@@ -37,3 +37,10 @@ status: "active"
 - `00:26:03` — [Talk] เตรียมลงไลฟ์ย้ายมุมเงียบ วางแผนเทสเน็ต True กับ AIS ก่อนเข้างาน
 - `00:27:14` — [Talk] ตอบแชทเรื่องฮอลล์ใหญ่รองรับคนกว่า 2 แสนจาก 4 งานจัดติดกัน
 - `00:27:35` — [Ending] อำลาลงไลฟ์เตรียมเข้างาน ย้ำหากไม่สะดวกให้ถ่ายบอกดีๆ ได้แต่อย่าด่า
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-1m3uohd8eum.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-1m3uohd8eum.json)
+- **Sampled**: `6/6` frames (`errors=0`, spans=`3`)
+- **Presence**: `at_desk`=6
+- **Wardrobe**: `shirt_on`=6
+- **Emotion**: `calm_talking`=5, `joy_flex`=1

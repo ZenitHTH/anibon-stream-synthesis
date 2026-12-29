@@ -1,5 +1,35 @@
 # Anibon Stream & Engineering Wiki — Operation Log
 
+## [2026-12-24] acquire & ingest | Stream `3jh5Iyfq5LQ` (`2026-12-23` — ไปเรื่อย ไม่มีแผน Ver. มอบความรักให้ รางดาว , แอบแวะ CZN)
+- Acquired `~/youtube_3jh5Iyfq5LQ_workspace` (`95` curated timestamps, `07:24:33`, Stage 5 visually audited) → `raw/streams/stream-3jh5iyfq5lq.md`.
+- Created source page [[stream-3jh5iyfq5lq]].
+- Updated [[honkai-star-rail]] (`55 -> 56`), [[chaos-zero-nightmare]] (`19 -> 20`), [[robin]], [[ellen-joe]], and [[overview]] (`270 -> 271` streams).
+- Updated [Honkai_Star_Rail.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Honkai_Star_Rail.md) (*The Dahlia* ASR/cross-game guard) and [Chaos_Zero_Nightmare.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Chaos_Zero_Nightmare.md) (`Immortality: A Hypothesis`, food cards, *Seeded Evolution*, *Hilde* combo cards, *Sereniel* bunny skin), then rebuilt `anibon-world-identity` bundle (`entities_total: 2030`, `0` warnings).
+
+## [2026-12-20] acquire & ingest | Stream `z8G-pfm8IGg` (`2026-06-02` — อู้ ... อีกแล้วหรอโบ๊ต ?!)
+- Acquired `~/youtube_z8G-pfm8IGg_workspace` (`46` timestamps, `03:56:21`, Stage 5 audited) → `raw/streams/stream-z8g-pfm8igg.md`.
+- Created source page [[stream-z8g-pfm8igg]].
+- Updated [[blue-archive]] (`Astrae Oratio` & `Project KV`) and [[overview]] (`263 -> 264` streams).
+- Created [Astrae_Oratio.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Astrae_Oratio.md) and registered in `INDEX.md`.
+
+## [2026-12-20] acquire & ingest | Stream `IE1N3vdX0fg` (`2026-12-19` — ดราม่าเปิดตัว วังเงิน, Jump Festa '27 วันแรก, แปลนิยายเว็บ Re:Zero)
+- Acquired `~/youtube_IE1N3vdX0fg_workspace` (`156` timestamps, `08:15:26`, Stage 5 audited) → `raw/streams/stream-ie1n3vdx0fg.md`.
+- Created source page [[stream-ie1n3vdx0fg]].
+- Updated [[silver-palace]], [[anime-manga-cinema]], and [[overview]] (`262 -> 263` streams, `2026-12-19`).
+- Updated [Silver_Palace.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Silver_Palace.md) (`2026-12-19` launch-week drama) and [Shonen_Jump.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Shonen_Jump.md) (`Jump Festa '27 Day 1` highlights), then rebuilt `anibon-world-identity` bundle.
+
+## [2026-12-20] acquire & ingest | Stream `nWvOjkL0Vas` (`2026-12-18` — ปู่โบ๊ต ลองเล่น Fate/Extra Record)
+- Acquired `~/youtube_nWvOjkL0Vas_workspace` (`98` timestamps, `08:43:25`, Stage 5 audited) → `raw/streams/stream-nwvojkl0vas.md`.
+- Created source page [[stream-nwvojkl0vas]] and game page [[fate-extra-record]].
+- Updated [[fate-grand-order]], [[fire-emblem]], [[zelda]], [[anime-manga-cinema]], and [[overview]] (`261 -> 262` streams).
+- Updated [Fate_Extra_Record.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Fate_Extra_Record.md) with extra NPCs (`Taiga`, `Issei`, `Leo`, `Touma`, `Jinako`), `Enhance Command` / `Injection` / `Extra Attack` / `Land of the Thorn Blossom`, and stream chronicle, then rebuilt `anibon-world-identity` bundle (`entities_total: 2025`, `0` warnings).
+
+## [2026-12-18] acquire & ingest | Stream `iNKM5w4_Vus` (`2026-06-06` — Summer Game Fest 2026, ZZZ 3.0 & State of Play)
+- Acquired `~/youtube_iNKM5w4_Vus_workspace` (`70` timestamps, `05:24:32`) → `raw/streams/stream-inkm5w4_vus.md`.
+- Created source page [[stream-inkm5w4_vus]].
+- Updated [[zenless-zone-zero]] (`42` streams), [[limbus-company]] (`60` streams), [[phantom-blade-zero]] (`17` streams), [[monster-hunter]] (`21` streams), [[re9-marathon-mewgenics]] (`14` streams), and [[overview]] (`261` streams).
+- Fixed root causes in `detector.py` (`title_only` for `late_anchors`), `constants.py`, `knowledge.json`, `garbled_replacements.json`, `thai_phonetic_bridge.json`, `Fate_Grand_Order.md`, `Golden_Joystick_Awards_2026.md`, and `prompts.py`, and rebuilt `anibon-world-identity` bundle (`146` files, `2021` entities, `0` warnings).
+
 ## [2026-11-21] init | Wiki created
 - Initialized Heavy-Tier LLM Wiki at `anibon_wiki/` with dual-domain architecture (Stream/Lore + Python Script/Pipeline Engineering).
 - Created `CLAUDE.md`, `AGENTS.md`, `wiki/index.md`, `wiki/overview.md`, `infranodus/manifest.json`, and `scripts/wiki_tool.py`.
@@ -233,3 +263,92 @@
 - Updated knowledge base: created `skills/anibon-world-identity/references/Hollow_Knight_Silksong.md`, linked in `INDEX.md`, registered `+34` Silksong/*Sea of Sorrow*/PoE2 terms in `resources/knowledge.json` (`1654` entries), and added ASR drifts (`Sea of Sorrow`, `Gamorga`, `Scourer's Fort`, `Sharpshoal Reef`, `Drowned Depths`, `Hatchery Rock`, `Kai Cenat`, `Pain Offering`) to `resources/garbled_replacements.json` (`2194` words).
 - Ran `acquire_streams.py` + `ingest_streams_batch.py` -> acquired `raw/streams/stream-x16nphflihs.md` (`250` raw streams) and created [[stream-x16nphflihs]].
 - Updated [[variety-and-indie-games]] and [[overview]] (`250` streams, `2026-12-12`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-14] ingest | Added `stream-4vy0xetrntk` (`2026-12-13` FGO Atalante Alter & PoE 2 Trial of the Sekhemas / Infernalist)
+- Updated knowledge base: added Trial of the Sekhemas Thai localization terms, `Balbala`, `มีดพระม่วง`, `เขี้ยวหิวโหย`, and `จอมเวทอสูร / เมกัส` to `skills/anibon-world-identity/references/Path_of_Exile_2.md`, registered `+9` terms in `resources/knowledge.json` (`1720` entries), rebuilt `build_bundle.py` (`143` files, `2007` entities, `0` warnings), and added ASR drifts (`Balbala`, `Trial of the Sekhemas`, `มีดพระม่วง`, `Atalante Alter`) to `resources/garbled_replacements.json` (`2197` words).
+- Ran `wiki_tool.py acquire-stream ~/youtube_4vy0XetRNtk_workspace` -> acquired `raw/streams/stream-4vy0xetrntk.md` (`251` raw streams) and created [[stream-4vy0xetrntk]].
+- Updated [[fate-grand-order]], [[variety-and-indie-games]], [[roblox]], and [[overview]] (`251` streams, `2026-12-13`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-15] ingest | Added `stream-s3c5xzg4mg8` (`2026-12-13` Tokusatsu Watch Party) & `stream-jczbyduz464` (`2026-12-14` Silver Palace Launch)
+- Updated knowledge base: enriched `skills/anibon-world-identity/references/Silver_Palace.md` with launch v1.0 roster (20 characters), factions, redeem codes, verified NPCs (`Ashley`, `Boris`, `Sidney`), and `jCZbyDUZ464` chronology; rebuilt `resources/knowledge.json` (`143` files, `2012` entities, `0` warnings); added ASR drifts (`Silver Race`, `Silver Parce`, `Line OP`, `เฟอร์โต`, `สารวัตรใหญ่โริน`) to `resources/garbled_replacements.json` (`2200` words, `3278` patterns).
+- Ran `acquire_streams.py` + `ingest_streams_batch.py` -> acquired `253` raw streams and created [[stream-s3c5xzg4mg8]] & [[stream-jczbyduz464]].
+- Created [[silver-palace]], updated [[tokusatsu-watch-party]], [[gacha-business-and-endgame-philosophy]], and [[overview]] (`253` streams, `2026-12-14`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-16] ingest | Added `stream-xr-q2he1re4` (`2026-12-15` Path of Exile 2 Minion Army & Silver Palace Drama)
+- Updated knowledge base: added `## Stream Chronology & Play History` for `xr-q2hE1Re4` and ASR terms (`เคตซูลี (Ketzuli)`, `เทพซิน (Sin)`, `Act 5 / Act 6`) to `skills/anibon-world-identity/references/Path_of_Exile_2.md`, rebuilt `resources/knowledge.json` (`2012` entities, `0` warnings), and added ASR drifts (`เทพซิน (Sin)`, `เคตซูลี (Ketzuli)`) to `resources/garbled_replacements.json` (`2203` words, `3285` patterns).
+- Ran `wiki_tool.py acquire-stream ~/youtube_xr-q2hE1Re4_workspace` + `ingest_streams_batch.py` -> acquired `raw/streams/stream-xr-q2he1re4.md` (`254` raw streams) and created [[stream-xr-q2he1re4]].
+- Updated [[variety-and-indie-games]], [[silver-palace]], and [[overview]] (`254` streams, `2026-12-15`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-17] ingest | Backfilled `stream-noqqludhi64` (`2026-06-01` Watch Party : Kamen Rider Zeztz ตอนที่ 37)
+- Updated knowledge base: added `## Stream Chronology & Watch History` for `nOQqLuDHi64` and ASR aliases (`Code: Somnia` <- `โคซุม`, `Impact Capsem` <- `Impact Pro Max`, `Gore (กลอ)`) to `skills/anibon-world-identity/references/Kamen_Rider_Zeztz.md`, rebuilt `resources/knowledge.json` (`2012` entities, `0` warnings), and added `Code: Somnia` <- `โคซุม` to `resources/garbled_replacements.json` (`2205` words, `3291` patterns).
+- Ran `wiki_tool.py acquire-stream ~/youtube_nOQqLuDHi64_workspace` + `ingest_streams_batch.py` -> acquired `raw/streams/stream-noqqludhi64.md` (`255` raw streams) and created [[stream-noqqludhi64]].
+- Updated [[kamen-rider-zeztz]], [[tokusatsu-watch-party]], [[overview]] (`255` streams, end date `2026-12-15` preserved), and [[index]], and verified `wiki_tool.py lint`.
+
+## [2026-12-17] ingest | Added `stream-tvcmexe_vw0` (`2026-12-16`) and backfilled `stream-_bsjlhjfilc` (`2026-06-10`)
+- Ran `wiki_tool.py acquire-stream` for `~/youtube_tVcmeXE_VW0_workspace` (`tVcmeXE_VW0`, `2026-12-16`) and `~/youtube__bSjLhJFIlc_workspace` (`_bSjLhJFIlc`, `2026-06-10`) -> created [[stream-tvcmexe_vw0]] and [[stream-_bsjlhjfilc]] (`257` raw streams).
+- Updated [[vlogs-hardware-and-personal-life]], [[gacha-business-and-endgame-philosophy]], [[anime-manga-cinema]], [[live-mai-lap-documentary]], [[thai-politics-and-economy]], [[limbus-company]], [[wuthering-waves]], [[variety-and-indie-games]], [[fate-grand-order]], [[blue-archive]], [[project-moon]], and [[overview]] (`257` streams, `2026-12-16`).
+- Synced `resources/garbled_replacements.json` (`2200` words, `3284` patterns), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-17] ingest | Backfilled `stream-vppwrhvrwxi` (`2026-06-07` Demo Marathon, Xbox/SEA/PC Showcases, Mortal Shell 2 & Onimusha) & Knowledge Updates
+- Updated knowledge base: scaffolded `Mortal_Shell_2.md`, `SAND_Raiders_of_Sophie.md`, `Onimusha_Way_of_the_Sword.md` + updated `Wo_Long_Fallen_Dynasty.md` and `INDEX.md`, rebuilt `resources/knowledge.json` via `build_bundle.py` (`+4` files, `2012` entities, `0` warnings), and added `Bethesda` / `SAND: Raiders of Sophie` / `Lost and Found Office` / `Forlorn Village` / `Disciple's Grotto` / `Grave Seasons` to `resources/garbled_replacements.json` (`2210` words, `3309` patterns).
+- Ran `acquire_streams.py` -> acquired `raw/streams/stream-vppwrhvrwxi.md` and created [[stream-vppwrhvrwxi]].
+- Chronologically inserted `[[stream-vppwrhvrwxi]]` (`2026-06-07`) into [[variety-and-indie-games]], [[blue-archive]], [[pokemon]], [[wo-long]], [[re9-marathon-mewgenics]], [[gacha-business-and-endgame-philosophy]], [[vlogs-hardware-and-personal-life]], and [[overview]] (`258` streams, preserving `2026-12-16` end date), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-18] ingest | Added `stream-lkkskh9qbv0` (`2026-12-17` รีวิว Doomsday Ver. ชอบ Ramayana มากกว่า)
+- Updated knowledge base: enriched `skills/anibon-world-identity/references/Avengers_Doomsday.md` (`Last Verified: 2026-12-18`, added Namor, Scarlet Witch, Tobey Maguire, Deadpool, Wolverine, Red Guardian, US Agent, Ghost, Stark Solution / Superior Iron Man, and `LkkSkH9QBv0` review history); rebuilt `resources/knowledge.json`; added ASR drifts (`สตีฟ โรเจอร์ส`, `Spider-Man: Beyond the Spider-Verse`) to `resources/garbled_replacements.json` (`2215` words, `3317` patterns).
+- Ran `wiki_tool.py acquire-stream ~/youtube_LkkSkH9QBv0_workspace` -> acquired `raw/streams/stream-lkkskh9qbv0.md` (`259` raw streams) and created [[stream-lkkskh9qbv0]].
+- Updated [[anime-manga-cinema]] and [[overview]] (`259` streams, `2026-12-17`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-18] ingest | Added `stream-s9xsyqpo1ki` (`2026-12-17` ลูกสาวผมโตแล้ว) & Knowledge Fixes
+- Updated knowledge base (via `anibon-local-prompt-fixer`): cleaned bare `"ไรเดอร์"` and `"gta"` poisoning in `resources/knowledge.json`; enriched `Fate_Grand_Order.md`, `Deadlock.md`, `Path_of_Exile_2.md`, `thai_phonetic_bridge.json`, and `resources/garbled_replacements.json` (`Deadl็อก`, `โจรซานต้า` -> `โจน ซานต้า`, `อมุสะ`/`อากูสะ` -> `อามากุสะ`, `สปอนบอบ` -> `SpongeBob`); rebuilt `resources/knowledge.json` (`146` files, `2021` entities, `0` warnings).
+- Ran `wiki_tool.py acquire-stream ~/youtube_s9XSYqPo1kI_workspace` -> acquired `raw/streams/stream-s9xsyqpo1ki.md` (`260` raw streams) and created [[stream-s9xsyqpo1ki]].
+- Updated [[fate-grand-order]], [[limbus-company]], [[anime-manga-cinema]], and [[overview]] (`260` streams, `2026-12-17`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-22] ingest | Added `stream-uxxx1x07eow` (`2026-12-21` ปู่โบ๊ต ไปกระทืบ Shinji ใน Fate/Extra Record - #2) & Knowledge Updates
+- Updated knowledge base: enriched `skills/anibon-world-identity/references/Fate_Extra_Record.md` with `#2` entities/mechanics (`Gawain`, `Maximillian Butler (Max)`, `Trinity Judgment`, `Dust to Dust`/`Ether Drink`, `Mini-Shinjis`/`Firewall`, `Tiger Quest Vol.1`/`ดาบเคนโด้`, `Golden Hind`, Shinji 8-year-old reveal, 19GB demo vs 31GB full datamine), stream chronicle, and confirmed ASR garbles (`อาจารย์เซโร`, `ดาบเคนโดล`, `ลีสปอน`, `แคสเซอร์`, `มูกก้าคิราแวง`, `มาจองไฟเกิร์ว`, `Golden High`, `ACCC`, `EXTRACORD`, `อิมยา`). Rebuilt `resources/knowledge.json` via `build_bundle.py`.
+- Cleaned 6 poisoned entries and added 4 confirmed drifts in `resources/garbled_replacements.json` during Stage 5 audit.
+- Ran `acquire_streams.py` -> acquired `raw/streams/stream-uxxx1x07eow.md` (`269` unique streams) and created [[stream-uxxx1x07eow]].
+- Updated [[fate-extra-record]] and [[overview]] (`269` streams, `2026-12-21`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-24] ingest | Added `stream-i5lenggfrw4` (`2026-12-23` ไปเรื่อย ไม่มีแผน Ver. ผู้ใหญ่ตัวเหม็น 🤮) & Knowledge Updates
+- Updated knowledge base: enriched `skills/anibon-world-identity/references/Silver_Palace.md` with `i5LENGGfRW4` entities/notes (parent company leaker lawsuit, skin-design debate, roguelike unlock desire, gift/companion system, AMD GPU & lighting bugs, controller swap bug, horse drifting/racing, safe code `7132`, detective stealth/footstep scan, 6-parry skill / `E` parry timing, giant robot boss `Clank-Clank`, UID `3601009760`, ASR drift notes); rebuilt `resources/knowledge.json` via `build_bundle.py`.
+- Ran `wiki_tool.py acquire-stream ~/youtube_i5LENGGfRW4_workspace` -> acquired `raw/streams/stream-i5lenggfrw4.md` (`270` unique streams) and created [[stream-i5lenggfrw4]].
+- Updated [[silver-palace]] and [[overview]] (`270` streams, `2025-01` to `2026-12-23`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-25] ingest | Added `stream-v43rot4mila` (`2026-06-03` 1 วิ หลังเวลา - วันที่ 1) & Knowledge Updates
+- Updated knowledge base: enriched `skills/anibon-world-identity/references/Fate_Grand_Order.md` with `v43RoT4mIlA` entities/ASR notes (`Tokiko`, `Xu Fu` chainsaw design at FGO Fes. 2026, `Build Divide -BRIGHT-` / `Beauty White`, `กอร์ดอล์ฟ`, `ดา วินชี`, `Rayshift`, `Noble Phantasm`, `Verdandi`, `Sphinx`); rebuilt `resources/knowledge.json` via `build_bundle.py`.
+- Ran `wiki_tool.py acquire-stream ~/youtube_v43RoT4mIlA_workspace --video-id v43RoT4mIlA` -> acquired `raw/streams/stream-v43rot4mila.md` and created [[stream-v43rot4mila]] (`94` stamps, `10` parts).
+- Updated [[fate-grand-order]] (`92 -> 93` streams) and [[overview]] (`271 -> 272` streams), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-26] ingest | Added `stream-lioraevn4ak` (`2026-12-25` Watch Party Harry Potter HBO Ep.1 & 2) & Knowledge Updates
+- Added & enriched knowledge base: created `skills/anibon-world-identity/references/Harry_Potter_HBO.md` (indexed in `references/INDEX.md` & `resources/knowledge.json`), added `Warwick Davis` (Flitwick), Ep. 1–2 Watch Party notes, and confirmed ASR drifts; cleaned 6 poisoned auto-imports in `resources/garbled_replacements.json` (`Arabella Stanton`, `Dominic McLaughlin`, `Skydance`, removed `reporter`→`Potter`, `plทูเนีย`→`Phantasm`, `Harry Waterต`→`Warner Bros.`).
+- Ran `wiki_tool.py acquire-stream ~/youtube_lioraevN4ak_workspace --video-id lioraevN4ak` -> acquired `raw/streams/stream-lioraevn4ak.md` and created [[stream-lioraevn4ak]] (`69` stamps, `6` parts).
+- Updated [[anime-manga-cinema]] (`150 -> 151` streams) and [[overview]] (`272 -> 273` streams, `2025-01` to `2026-12-25`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-26] ingest | Added `stream-d9wcofxy35q` (`2026-12-25` โบ๊ต เมื่อไหร่จะเป็นโปร เกม Deadlock จ้ะ ?) & Knowledge Updates
+- Updated knowledge base: enriched `skills/anibon-world-identity/references/Deadlock.md` with `d9WcOfxy35Q` 4-match play history (3W/1L), *The Broker (Ghost of Christmas Present)*, *Nurse Harrow* Build `958121`, confirmed ASR drifts, and resolved `ซิลเวอร์` vs `Shiv` conflict (distinguishing hero *Silver*); removed poisoned `'Did Bill make nurse horority'` and `'Silver Har'` (`Silver Palace`) rules in `resources/garbled_replacements.json`.
+- Ran `wiki_tool.py acquire-stream ~/youtube_d9WcOfxy35Q_workspace --video-id d9WcOfxy35Q` -> acquired `raw/streams/stream-d9wcofxy35q.md` and created [[stream-d9wcofxy35q]] (`45` stamps, `5` parts).
+- Updated [[deadlock]] (`19 -> 20` streams) and [[overview]] (`273 -> 274` streams, `2025-01` to `2026-12-25`), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-27] ingest | Added `stream-ngrvt9tzuzi` (`2026-12-26` โบ๊ตล็อค) & Knowledge Updates
+- Updated knowledge base: enriched `skills/anibon-world-identity/references/Deadlock.md` with `NGRVT9TZUzI` 12-match play history (8W/4L), **Deadlock Mod Manager** skins (`Alf`, `Dream Journey`, `Silver Wolf`, `Agnes Tachyon`, `Pikachu`, `Nakayama Festa`), *EasyDonate* cyberattack emergency plan, *Ranked Beta Season 2*, *Gifts from Santa 2026*, *Piggy's Support Harrow*, `C9 Saiah`, *Secret Chinese Build*, and confirmed ASR drifts; cleaned 4 poisoned rules in `resources/garbled_replacements.json` (`Secretly build` → `Secret Chinese build`, `การ์ด Canon` → `Glass Cannon`, removed `deลอ` and `โate`).
+- Acquired `raw/streams/stream-ngrvt9tzuzi.md` and created [[stream-ngrvt9tzuzi]] (`109` stamps, `7` parts).
+- Updated [[deadlock]] (`20 -> 21` streams) and [[overview]] (`274 -> 275` streams, `2025-01` to `2026-12-26`), rebuilt `wiki/index.md` + `world_identity.db`, and verified `wiki_tool.py lint`.
+
+## [2026-12-28] ingest | Added `stream-unec2o95ku8` (`2026-12-27` เปิดฉากองค์ 2 ศึกสามก๊ก ของ GALACTICA MY-TH + Watch Party Tokusatsu) & Knowledge Updates
+- Updated knowledge base: enriched `skills/anibon-world-identity/references/Tokusatsu_Project_RED.md` with `UNEC2O95kU8` Act 2 & Stage 5 verified entities (**Kamen Rider Galactica MY-TH**, **Tokihito Aizuchi / Dinoza**, **Isuzu Moko / Boar**, **Eigo Matsuzaka / Auroch**, **X Rise Thrasher**, **Fire Salmon Frame**, **Tadashi Maezawa / Rainbow Zokei Kikaku**, **Ultraman Teo Alithis / Kenos**, **Omegahorn EP 20 TH vs EP 22 JP**, **Super Sentai Channel 5 2027**, **Premium DX Shinobi Driver**, **Musical Kamen Rider Gavv: Stomach Sweet Home**, **Den-O 20th × Beyblade X**, **Ganba Legends**, **Gundam RG XARX-ZERO**, **Metal Cardbot**, **Mahjong Fight Girl**, **I.N.U.-SAN Ch.**); cleaned 4 poisoned rules in `resources/garbled_replacements.json` (including cross-domain `"Last Resort": ["อซา ซอร์ธ"]`).
+- Acquired `raw/streams/stream-unec2o95ku8.md` and created [[stream-unec2o95ku8]] (`64` curated stamps / `6` parts, `163` raw).
+- Updated [[tokusatsu-watch-party]] (`44 -> 45` streams) and [[overview]] (`275 -> 276` streams, `2025-01` to `2026-12-27`), rebuilt `wiki/index.md` + `world_identity.db`, and verified `wiki_tool.py lint`.
+
+## [2026-12-28] ingest | Added `stream-yf-yvgfk0ww` (`2026-12-28` โบ๊ต เริ่ม GIT GUD (นิดเดียว) ในเกม Deadlock) & Knowledge Updates
+- Updated knowledge base: enriched `skills/anibon-world-identity/references/Deadlock.md` with `Yf-yVgfk0ww` 6–0 undefeated chronicle (`Paradox` ×4, `Abrams` *LeBron James #6* ×1, `Nurse Harrow` *Maomao* ×1), *Solomon* skills (*Setup Bishop*, *Rook Battery*), *Saiah Harrow* build, *Warp Stone*, *Phantom Strike*, *Pochi* raid (`200+` viewers), dual-track *Man Utd*, and 4 phonetic drift rows; cleaned 3 poisoned rules in `resources/garbled_replacements.json` (`deadl็อเรา`/`theล็อ` → `Deadlock`, `Radม` → `Lash`).
+- Acquired `raw/streams/stream-yf-yvgfk0ww.md` and created [[stream-yf-yvgfk0ww]] (`56` stamps / `5` parts).
+- Updated [[deadlock]] (`21 -> 22` streams) and [[overview]] (`276 -> 277` streams, `2025-01` to `2026-12-28`), rebuilt `wiki/index.md` + `world_identity.db`, and verified `wiki_tool.py lint`.
+
+## [2026-12-29] ingest & behaviors | Completed `JjPDem5wd4w`, `n2lBaZ3hgzw` Wiki Pages & 10 Webcam Behavior Scans (`85 -> 95`)
+- Acquired `raw/streams/stream-jjpdem5wd4w.md` and created [[stream-jjpdem5wd4w]] (`2026-12-24`, `8` parts) and [[stream-n2lbaz3hgzw]] (`2026-06-05`, `8` parts), bringing `raw/streams` and `wiki/sources` to `278/278` parity.
+- Ran Stage 5.1 `scan_behaviors.py --write-wiki` (`google/gemma-4-26b-a4b-qat` `131K`) with `errors=0` across **10 streams** (`752` frames total):
+  - Local MP4 (`7`): `lioraevN4ak` (`62/62`), `d9WcOfxy35Q` (`42/42`), `NGRVT9TZUzI` (`98/98`), `UNEC2O95kU8` (`48/48`), `Yf-yVgfk0ww` (`55/55`), `JjPDem5wd4w` (`91/91`), `v43RoT4mIlA` (`85/85`).
+  - HLS 480p (`3`): `x16nPHFLiHs` (`119/119`), `zk0MSVUSevI` (`61/61`), `eSygd9M-cD8` (`91/91`).
+  - Note: `n2lBaZ3hgzw` is marked **Private video** on YouTube (unavailable for HLS scan without cookies).
+- Rebuilt [[boat-behaviors]] via `build_behaviors_index.py` (`95` behavior logs), updated [[overview]] (`277 -> 278` streams), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.

@@ -4,6 +4,18 @@ category: "game"
 updated: "2026-11-21"
 tags: ["game", "fromsoftware", "sekiro", "action", "soulslike", "parry", "pc"]
 sources:
+  - "[[stream-2scoaderiu4]]"
+  - "[[stream-b6dg3jk6yjg]]"
+  - "[[stream-bggs-8g-k2u]]"
+  - "[[stream-cru4lbw3vym]]"
+  - "[[stream-d0bhzy-ze2o]]"
+  - "[[stream-dchunu4fbxq]]"
+  - "[[stream-htivjfannly]]"
+  - "[[stream-pi_skceq2rc]]"
+  - "[[stream-pn-9jhuiq60]]"
+  - "[[stream-s7zu1xllxb8]]"
+  - "[[stream-sdvoysotjnc]]"
+  - "[[stream-xigpnmlnwek]]"
   [
     "[[stream-2scoaderiu4]]",
     "[[stream-sdvoysotjnc]]",

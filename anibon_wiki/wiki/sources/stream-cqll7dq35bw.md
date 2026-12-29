@@ -1,12 +1,13 @@
 ---
 title: "Stream cQlL7DQ35bw — การเมือง ม็อบ Gen Z, GTA 6, ZZZ 3.4 x HSR Collab, Azur Promilia, Limbus, FGO อาโอโกะ & NP5 ริคิว"
 category: "source"
-updated: "2026-11-21"
+updated: "2026-12-20"
 video_id: "cQlL7DQ35bw"
 duration: "08:11:50"
 tags: ["stream", "anibon", "zzz", "fgo", "hsr", "azur-promilia", "limbus-company", "gta-6", "politics"]
 sources: []
 status: "active"
+upload_date: "2026-11-20"
 ---
 
 # Stream `cQlL7DQ35bw` — สรุปไลฟ์สตรีมปู่โบ๊ต (08:11:50)
@@ -42,3 +43,10 @@ status: "active"
 | ส่วนที่ 4 | `04:26:53`–`05:31:49` | 11L | แลก Jack the Ripper, แซวชื่อไทยราตรีของจอมเวท, สุ่มกาชาปลดล็อก NP5 [[sen-no-rikyu]], เคลียร์ [[zenless-zone-zero]] |
 | ส่วนที่ 5 | `05:38:54`–`06:49:02` | 9L | แผนฝึกพิเศษ [[sunbringer]] ใน ZZZ, ลุยด่านยาก Apocalyptic Shadow ใน [[honkai-star-rail]] ด้วย [[jing-yuan]] |
 | ส่วนที่ 6 | `06:58:31`–`08:11:47` | 12L | กล่องสุ่มสกิน [[arknights]], วิเคราะห์เมต้าหอกาชา & ปรัชญา Metal Gear Solid 3, คำถามกาวอาโอโกะร่างซูเปอร์ไซย่าก่อนปิดไลฟ์ |
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-cqll7dq35bw.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-cqll7dq35bw.json)
+- **Sampled**: `99/99` frames (`errors=0`, spans=`24`)
+- **Presence**: `at_desk`=87, `no_webcam`=12
+- **Wardrobe**: `shirt_on`=87, `unknown`=12
+- **Emotion**: `calm_talking`=85, `joy_flex`=2, `unknown`=12

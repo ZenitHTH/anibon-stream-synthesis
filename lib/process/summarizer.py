@@ -30,6 +30,7 @@ from process.byte_cap import (
     generate_part_summary,
 )
 from process.caveman import clean_caveman_text
+from process.entity_canonicalizer import canonicalize_cross_part_entities
 from process.prune import fill_pruned_gaps, prune_essential as _prune_essential
 from process.summarizer_prompt import build_summarizer_prompt, parse_summarizer_matches
 
@@ -104,6 +105,7 @@ def assemble_parts(
     )
     if not stamps:
         return ""
+    stamps = canonicalize_cross_part_entities(stamps, stream_title=_load_stream_title(workspace))
 
     target_parts = _compute_target_parts(len(stamps))
     blocks = _partition_blocks(stamps, target_parts)
@@ -196,8 +198,10 @@ def run_local_summarizer_pass(
     stamps = deduplicate_consecutive_timestamps(all_stamps, ensure_no_gaps=True)
     if not stamps:
         return None
+    stream_title = _load_stream_title(workspace)
+    stamps = canonicalize_cross_part_entities(stamps, stream_title=stream_title)
 
-    prompt = build_summarizer_prompt(stamps, stream_title=_load_stream_title(workspace))
+    prompt = build_summarizer_prompt(stamps, stream_title=stream_title)
     log_info("summarize", f"grouping {len(stamps)} timestamps into thematic parts")
     try:
         content = call_local(endpoint, model, prompt, max_tokens, temperature, timeout=SUMMARIZER_TIMEOUT_SEC)

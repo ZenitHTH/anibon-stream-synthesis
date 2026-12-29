@@ -191,6 +191,71 @@ def _select_runs_to_check(
     return sorted(ranked[:_MAX_RUN_REPROBES], key=lambda r: r[0])
 
 
+def _add_known_box(known_boxes: List[FaceBox], box: Optional[FaceBox], initial_box: FaceBox) -> None:
+    """Append a discovered alternate webcam box when distinct from initial and seen boxes."""
+    if box is None or _same_box(box, initial_box):
+        return
+    if any(_same_box(box, prev) for prev in known_boxes):
+        return
+    known_boxes.append(box)
+
+
+def _try_known_boxes(
+    req: Any,
+    updated: List[Tuple[str, Path, str, str]],
+    idx: int,
+    frame_secs: Sequence[int],
+    plan_and_bufs: Tuple[ReprobePlan, Sequence[bytes]],
+    known_boxes: Sequence[FaceBox],
+) -> bool:
+    """Try previously discovered alternate boxes on one unverified frame."""
+    plan, bufs = plan_and_bufs
+    for cand in known_boxes:
+        _rerender_segment(req, updated, _RerenderTarget(frame_secs, (idx, idx + 1), plan.vf_fn(cand)), (plan, bufs))
+        if is_verified_webcam_frame(Path(updated[idx][1])):
+            return True
+    return False
+
+
+def _probe_box_for_window(
+    layout_fn: Callable[..., Any], source: Any, sec: float, half_pad: float
+) -> Optional[FaceBox]:
+    """Run auto layout detection over [sec - half_pad, sec + max(4.0, half_pad)]."""
+    lo = max(0.0, sec - half_pad)
+    hi = sec + max(4.0, half_pad)
+    layout = layout_fn(source, WindowBounds(lo, hi), preferred="auto")
+    return layout.webcam_box if (layout and layout.layout not in ("auto-tracked", "none")) else None
+
+
+def _reprobe_still_bad_frames(
+    req: Any,
+    updated: List[Tuple[str, Path, str, str]],
+    frame_secs: Sequence[int],
+    plan_and_bufs: Tuple[ReprobePlan, Sequence[bytes]],
+    probed_secs: set[float],
+    known_boxes: Optional[List[FaceBox]] = None,
+) -> None:
+    """Retry known boxes, tight window, then wider +-15s window for unverified frames."""
+    plan, bufs = plan_and_bufs
+    layout_fn = getattr(req, "layout_fn", None) or detect_obs_layout
+    seen_boxes = known_boxes if known_boxes is not None else []
+    for i, frame in enumerate(updated):
+        if is_verified_webcam_frame(Path(frame[1])):
+            continue
+        if _try_known_boxes(req, updated, i, frame_secs, (plan, bufs), seen_boxes):
+            continue
+        sec = float(frame_secs[i])
+        windows = (15.0,) if sec in probed_secs else (2.0, 15.0)
+        for pad in windows:
+            new_box = _probe_box_for_window(layout_fn, req.source, sec, pad)
+            if new_box is None or _same_box(new_box, plan.initial_box):
+                continue
+            _add_known_box(seen_boxes, new_box, plan.initial_box)
+            _rerender_segment(req, updated, _RerenderTarget(frame_secs, (i, i + 1), plan.vf_fn(new_box)), (plan, bufs))
+            if is_verified_webcam_frame(Path(updated[i][1])):
+                break
+
+
 def _apply_segment_reprobes(
     req: Any,
     updated: List[Tuple[str, Path, str, str]],
@@ -201,12 +266,16 @@ def _apply_segment_reprobes(
     plan, bufs = plan_and_bufs
     frame_secs = [_frame_sec(f, plan.secs[min(i, len(plan.secs) - 1)]) for i, f in enumerate(updated)]
     layout_fn = getattr(req, "layout_fn", None) or detect_obs_layout
+    probed_secs: set[float] = set()
+    known_boxes: List[FaceBox] = []
     for lo, hi in to_check:
         mid_sec = float(frame_secs[(lo + hi) // 2])
-        layout = layout_fn(req.source, WindowBounds(max(0.0, mid_sec - 2.0), mid_sec + 4.0), preferred="auto")
-        new_box = layout.webcam_box if (layout and layout.layout not in ("auto-tracked", "none")) else None
+        new_box = _probe_box_for_window(layout_fn, req.source, mid_sec, 2.0)
         if new_box is not None and not _same_box(new_box, plan.initial_box):
+            probed_secs.add(mid_sec)
+            _add_known_box(known_boxes, new_box, plan.initial_box)
             _rerender_segment(req, updated, _RerenderTarget(frame_secs, (lo, hi), plan.vf_fn(new_box)), (plan, bufs))
+    _reprobe_still_bad_frames(req, updated, frame_secs, (plan, bufs), probed_secs, known_boxes)
     return updated
 
 
@@ -216,11 +285,16 @@ def reprobe_switched_frames(
     plan: ReprobePlan,
 ) -> List[Tuple[str, Path, str, str]]:
     """Detect mid-chunk camera moves or dead crops and re-render switched runs."""
-    if getattr(req, "preferred", "auto") != "auto" or len(frames) < 2:
+    if getattr(req, "preferred", "auto") != "auto" or not frames:
         return frames
     bufs = _decode_rendered_buffers(frames)
     if not bufs:
         return frames
+    if len(frames) == 1:
+        updated = list(frames)
+        frame_secs = [_frame_sec(updated[0], plan.secs[0])]
+        _reprobe_still_bad_frames(req, updated, frame_secs, (plan, bufs), set())
+        return updated
     deltas = _compute_consecutive_deltas(bufs)
     to_check = _select_runs_to_check(_partition_runs(deltas, bufs, frames), deltas, bufs, frames)
     if not to_check:

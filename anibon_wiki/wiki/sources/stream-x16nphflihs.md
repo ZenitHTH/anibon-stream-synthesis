@@ -1,7 +1,7 @@
 ---
-title: "Stream x16nPHFLiHs — ANIBON Stream x16nPHFLiHs"
+title: "Stream x16nPHFLiHs — ปู่โบ๊ต กลับมาทรมาน ใน Hollow Knight: Silksong - Sea of Sorrow"
 category: "source"
-updated: "2026-11-21"
+updated: "2026-12-20"
 video_id: "x16nPHFLiHs"
 upload_date: "unknown"
 tags: ["anibon", "gacha-business-and-endgame-philosophy", "minecraft", "monster-hunter", "stream"]
@@ -9,7 +9,7 @@ sources: []
 status: "active"
 ---
 
-# Stream `x16nPHFLiHs` — ANIBON Stream x16nPHFLiHs
+# Stream `x16nPHFLiHs` — ปู่โบ๊ต กลับมาทรมาน ใน Hollow Knight: Silksong - Sea of Sorrow
 
 - **Upload Date**: `unknown`
 - **YouTube URL**: `https://www.youtube.com/watch?v=x16nPHFLiHs`
@@ -125,3 +125,10 @@ status: "active"
 - `09:34:45` — [Talk] เจาะลึกการหาอุปกรณ์เพื่อลดค่าพลังวิญญาณและวางแผนขายไอเทม
 - `09:43:32` — [Gameplay] ชำแหละสกิลสังเวยด้วยความเจ็บปวด (Pain Offering) และค่าสถานะของมีเนี่ยน
 - `09:50:44` — [Ending] แจ้งจบไลฟ์และขอบคุณผู้ชมที่ติดตามรับชมมาอย่างยาวนาน
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-x16nphflihs.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-x16nphflihs.json)
+- **Sampled**: `119/119` frames (`errors=0`)
+- **Presence**: `at_desk`=114, `no_webcam`=5
+- **Wardrobe**: `shirt_on`=114, `unknown`=5
+- **Emotion**: `calm_talking`=111, `joy_flex`=3, `unknown`=5

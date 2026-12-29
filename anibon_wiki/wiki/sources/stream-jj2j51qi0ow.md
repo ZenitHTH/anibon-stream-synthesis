@@ -75,3 +75,10 @@ status: "active"
 - `03:19:06` — [Talk] แนะนำช่องคุณนินุ (I.N.U.-SAN) และเปิดประเด็นสับหนังโรง Precure ภาคใหม่
 - `03:22:30` — [Talk] บ่นความผิดหวังต่อหนังโรง Precure ที่เนื้อหาเบาบางและจบแบบชวนงง
 - `03:23:24` — [Ending] อำลาผู้ชมพร้อมขอบคุณคุณนินุ คุณซีคอร์ และปิดไลฟ์ราตรีสวัสดิ์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-jj2j51qi0ow.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-jj2j51qi0ow.json)
+- **Sampled**: `41/41` frames (`errors=0`, spans=`6`)
+- **Presence**: `at_desk`=40, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=40, `unknown`=1
+- **Emotion**: `calm_talking`=38, `joy_flex`=2, `unknown`=1

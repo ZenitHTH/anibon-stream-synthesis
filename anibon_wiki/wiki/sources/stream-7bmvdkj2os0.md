@@ -35,3 +35,10 @@ status: "active"
 - ส่วนที่ 4: วิเคราะห์การเนิฟเด็ค Magiranger แวนการ์ดไทย ข่าวแคสภาคไทย Kabuto และทิศทางธุรกิจ Bandai (`02:13:45`)
 - ส่วนที่ 5: ถกประเด็น Hideo Kojima กับอุลตร้าแมน วิเคราะห์ลิขสิทธิ์สินค้า และปัญหาโมจีนใน Shopee (`02:51:06`)
 - ส่วนที่ 6: Reaction ดีไซน์นิวกันดัมโมจีน หุ่นเกาหลี God Brave Studio และกล่าวลาปิดไลฟ์ (`03:31:27`)
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-7bmvdkj2os0.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-7bmvdkj2os0.json)
+- **Sampled**: `43/43` frames (`errors=0`, spans=`9`)
+- **Presence**: `at_desk`=42, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=42, `unknown`=1
+- **Emotion**: `calm_talking`=37, `joy_flex`=4, `playful_tease`=1, `unknown`=1

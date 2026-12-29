@@ -1,9 +1,84 @@
 ---
 title: "Wuthering Waves (WuWa)"
 category: "game"
-updated: "2026-12-08"
+updated: "2026-12-19"
 tags: ["game", "kuro-games", "wuthering-waves", "wuwa", "gacha", "open-world"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-tj0phpf8o58]]", "[[stream-chdc68bjnno]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-py_cl9rniem]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-2curilieeng]]", "[[stream-i7opp2rmfsg]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-z_trtd0budk]]", "[[stream-787pxcgt30y]]", "[[stream-_qk87e-2rbo]]", "[[stream-2scoaderiu4]]", "[[stream-h8yw6zszeme]]", "[[stream-8x6hbiqqs3i]]", "[[stream-pchy1_k4eku]]", "[[stream-o_h8stlw-g0]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-vvzdnpjqdom]]", "[[stream-vforj0ybxfw]]", "[[stream-rtpds5w1_xo]]", "[[stream-p5ma0a_ees0]]", "[[stream-r1zeoqqkttk]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-qmbnyszoeku]]", "[[stream-bv5ywlad1nc]]", "[[stream-wsonitq1iqm]]", "[[stream-k1qauv35gv8]]", "[[stream-mjgd2xw8tlg]]", "[[stream-htivjfannly]]", "[[stream-s27pvllgbww]]", "[[stream-w854zl46pla]]", "[[stream-ld_snqd-xda]]", "[[stream-hcygeyr2imk]]", "[[stream-k3x6byycyiu]]", "[[stream-dgqzp-gi1h8]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-2ydpc5g-dpy]]", "[[stream-ujgxpryomxe]]", "[[stream-xbtocdurz_y]]", "[[stream-ujgtmzls7vy]]", "[[stream-d0bhzy-ze2o]]", "[[stream-bewj0zh-kty]]", "[[stream-9r1buaxxkh4]]", "[[stream-mcpyupv_d_y]]", "[[stream-b6dg3jk6yjg]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]", "[[stream-f_p0qclmfzi]]", "[[stream-soc6jzfd_j8]]", "[[stream-r9h_wkty-b8]]", "[[stream-grsoaqopaeq]]"]
+sources:
+  - "[[stream--bskb3ytpuq]]"
+  - "[[stream-00z94nk_7ok]]"
+  - "[[stream-0gzbszpmmia]]"
+  - "[[stream-0otxy2_ti5u]]"
+  - "[[stream-2curilieeng]]"
+  - "[[stream-2n1csgu82do]]"
+  - "[[stream-2scoaderiu4]]"
+  - "[[stream-2ydpc5g-dpy]]"
+  - "[[stream-7-4jzpb0nok]]"
+  - "[[stream-787pxcgt30y]]"
+  - "[[stream-8x6hbiqqs3i]]"
+  - "[[stream-9r1buaxxkh4]]"
+  - "[[stream-_bsjlhjfilc]]"
+  - "[[stream-_qk87e-2rbo]]"
+  - "[[stream-a9pi2auvjag]]"
+  - "[[stream-b6dg3jk6yjg]]"
+  - "[[stream-bewj0zh-kty]]"
+  - "[[stream-brkwd55okik]]"
+  - "[[stream-bv5ywlad1nc]]"
+  - "[[stream-cgf29jergnu]]"
+  - "[[stream-chdc68bjnno]]"
+  - "[[stream-cqll7dq35bw]]"
+  - "[[stream-cru4lbw3vym]]"
+  - "[[stream-d0bhzy-ze2o]]"
+  - "[[stream-dgqzp-gi1h8]]"
+  - "[[stream-dususlkj_ws]]"
+  - "[[stream-f_p0qclmfzi]]"
+  - "[[stream-g5vuwyr8qw4]]"
+  - "[[stream-gkut2ek_4gy]]"
+  - "[[stream-gpn1xljs72m]]"
+  - "[[stream-grsoaqopaeq]]"
+  - "[[stream-h8yw6zszeme]]"
+  - "[[stream-hcygeyr2imk]]"
+  - "[[stream-hcyqx3l3dk0]]"
+  - "[[stream-htivjfannly]]"
+  - "[[stream-i7opp2rmfsg]]"
+  - "[[stream-ie1n3vdx0fg]]"
+  - "[[stream-inkm5w4_vus]]"
+  - "[[stream-jczbyduz464]]"
+  - "[[stream-k1qauv35gv8]]"
+  - "[[stream-k3x6byycyiu]]"
+  - "[[stream-ld_snqd-xda]]"
+  - "[[stream-mcpyupv_d_y]]"
+  - "[[stream-mjgd2xw8tlg]]"
+  - "[[stream-nb5ddz5xfse]]"
+  - "[[stream-o_h8stlw-g0]]"
+  - "[[stream-oxjvq_28098]]"
+  - "[[stream-p5ma0a_ees0]]"
+  - "[[stream-pchy1_k4eku]]"
+  - "[[stream-pno1mz_qd3i]]"
+  - "[[stream-py_cl9rniem]]"
+  - "[[stream-qmbnyszoeku]]"
+  - "[[stream-r1zeoqqkttk]]"
+  - "[[stream-r9h_wkty-b8]]"
+  - "[[stream-rgkg_sjtzya]]"
+  - "[[stream-rtpds5w1_xo]]"
+  - "[[stream-s27pvllgbww]]"
+  - "[[stream-sdvoysotjnc]]"
+  - "[[stream-soc6jzfd_j8]]"
+  - "[[stream-t9ffmkufmwk]]"
+  - "[[stream-tj0phpf8o58]]"
+  - "[[stream-uc2g_ceenca]]"
+  - "[[stream-ujgtmzls7vy]]"
+  - "[[stream-ujgxpryomxe]]"
+  - "[[stream-uygk08wrczc]]"
+  - "[[stream-vforj0ybxfw]]"
+  - "[[stream-vvzdnpjqdom]]"
+  - "[[stream-w0bmqwlx4z4]]"
+  - "[[stream-w854zl46pla]]"
+  - "[[stream-wsonitq1iqm]]"
+  - "[[stream-xbtocdurz_y]]"
+  - "[[stream-xe0ojsyun2a]]"
+  - "[[stream-xgz6npkvvbm]]"
+  - "[[stream-xx8xcjnufyi]]"
+  - "[[stream-z_trtd0budk]]"
 status: "active"
 ---
 
@@ -42,6 +117,8 @@ status: "active"
   - `01:12:00`, `03:00:00`, `06:22:30` (`01-04`) — บ่นโหมดหอคอย WuWa ที่ใช้เวลาเล่นเยอะเทียบ ZZZ.
   - `01:28:47`–`03:33:51` (`04-24`) — วิเคราะห์ความสะดวกสบายในการเล่นและเทียบสเปกพอร์ตกับ [[genshin-impact]].
   - `03:49:07` (`05-23`) — ชื่นชมคอนเสิร์ตออร์เคสตรา *Wuthering Waves*.
+- **2026-06-10** — [[stream-_bsjlhjfilc]] (`ทำไมช่วงนี้ โบ๊ตไม่ยอมมาไลฟ์ 😡🧊`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-_bsjlhjfilc.md)):
+  - `00:57:48`–`01:14:28` — สรุปประเด็นดราม่าความสัมพันธ์ตัวละครคอลแลปว่าไม่ใช่ Official Canon, วิพากษ์การเปรียบเทียบกระแสกับ *Arknights: Endfield*, และเตือนสติเรื่อง Parasocial Relationship.
 - **2026-06-18** — [[stream-hcyqx3l3dk0]] (*ส่วนที่ 3 & 4*) & **2026-06-20** — [[stream-00z94nk_7ok]]
   - `01:59:34`–`03:25:26` (`06-18`) — เทียบดีไซน์ [[zenless-zone-zero]] vs WuWa, ชี้มีม "Genshin Could Never" เกิดจาก [[honkai-star-rail]] ไม่ใช่ WuWa, ถกดราม่าลีเกอร์, Drip Marketing, และปัญหาเอนจิน UE4.
   - `00:34:38`, `04:52:43` (`06-20`) — วิเคราะห์การใช้ลีกเลี้ยงกระแส และลุ้นทำ No Damage สู้บอส *Inferno Rider* จนโดนเตะมอเตอร์ไซค์ป่นปี้.
@@ -90,7 +167,7 @@ status: "active"
 - **2026-11-17** — [[stream-b6dg3jk6yjg]] & **2026-11-18** — [[stream-0otxy2_ti5u]] (*ส่วนที่ 2*)
   - `08:03:25` (`11-17`) — ชมการอัปเดตของ WuWa ที่ทำออกมาได้ดี.
   - `00:14:47`, `01:14:41` (`11-18`) — ตีแผ่ปัญหาการโหลด Launcher แยกของ WuWa ที่ทำให้ไฟล์เกมบวม.
-- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L12))
+- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md))
   - `00:47:21`–`01:00:46` — วิเคราะห์ดราม่าสัดส่วนตัวละครชาย-หญิงในเมืองใหม่ของ WuWa ที่มีตัวละครหญิงเกือบทั้งหมดและตัวชายเพียงตัวเดียว ([[gacha-business-and-endgame-philosophy]]) พร้อมชำแหละดีไซน์ที่ได้อิทธิพลจาก *Punishing: Gray Raven (PGR)* และการหายไปของตัวละคร 4 ดาว (`01:00:03`–`01:00:46`).
 - **2026-11-21** — [[stream-f_p0qclmfzi]] (*ส่วนที่ 3*):
   - `02:24:33`–`02:54:16` — ส่องหุ่นบินและระบบดำน้ำเมืองใหม่ *New Federation* ใน *Wuthering Waves 4.0*, ชำแหละมีม *"One year in Thailand"* และการเดินเรื่องรายปี, เทียบความเร็วเนื้อเรื่องกับ *Endfield*, และวิจารณ์การยัดเนื้อเรื่องตัวละครลงเควสต์หลักแทนเควสต์ม่วง (เทียบ [[genshin-impact]] 7.2).
@@ -98,12 +175,12 @@ status: "active"
   - `00:09:45` — เทียบดราม่าดีไซน์ตัวละครระหว่าง *Wuthering Waves* กับ *Arknights: Endfield* ([[arknights]]).
 - **2026-11-26** — [[stream-r9h_wkty-b8]]:
   - `01:39:39` — เทียบมุมกล้องส่องโมเดลตัวละครระหว่าง *Wuthering Waves* กับ [[azur-promilia]].
-- **2026-12-03** — [[stream-pno1mz_qd3i]] (`ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_PNo1MZ_QD3I_workspace/anibon_timestamps.md#L19-L32)):
+- **2026-12-03** — [[stream-pno1mz_qd3i]] (`ไปเรื่อย ไม่มีแผน Ver. แอบดูก่อน คิดหัวข้อทีหลัง`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-pno1mz_qd3i.md)):
   - `01:09:46`, `01:59:30` — ถกดราม่าตัวละครชายและ Art Direction ของ *Wuthering Waves*.
   - `02:08:15`–`02:25:42`, `02:43:40` — เจาะลึกเกมใหม่ค่าย Kuro Games (*Burn Nor Blaze* ที่ต้องใช้ RAM 32GB และ *Project: NAMI*).
-- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_gRsoAqoPAeQ_workspace/anibon_timestamps.md#L8)):
+- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-grsoaqopaeq.md)):
   - `00:27:31` — วิเคราะห์ประสิทธิภาพและการปรับปรุงของ *Wuthering Waves (WuWa)* จากค่าย Kuro Games.
 - **2026-12-09** — [[stream-t9ffmkufmwk]] (`ไปเรื่อย ไม่มีแผน Ver. มั่วไปก่อน แล้วเมาต่อ`) ([timestamp_t9FFmKUfmWk.md](file:///Users/zenithth/timestamp_workspace/by_video_id/timestamp_t9FFmKUfmWk.md#L1)):
   - `01:28:59`–`02:03:46`, `03:10:08`–`04:17:09` — ส่อง Launcher ใหม่, สับ Performance เทียบ *Arknights: Endfield*, เหตุผลที่ถอยจากด้อม, ชำแหละ UI ใหม่ + คอสตูมโรเวอร์, และเจาะลึกการล้างทรัพยากรลดพื้นที่ 40 GB.
-- **2026-12-11** — [[stream--bskb3ytpuq]] (`ไปเรื่อย ดูประกาศเกม Ver. งาน Game Awards 2026 , อัพเดทใหม่ WuWa 4.0 + รางดาว 4.8`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_-BSKB3ytPuQ_workspace/anibon_timestamps.md#L10-L26)):
+- **2026-12-11** — [[stream--bskb3ytpuq]] (`ไปเรื่อย ดูประกาศเกม Ver. งาน Game Awards 2026 , อัพเดทใหม่ WuWa 4.0 + รางดาว 4.8`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream--bskb3ytpuq.md)):
   - `00:41:09`, `00:56:15`, `02:06:42` — ส่องอัปเดต *Wuthering Waves 4.0*, วิเคราะห์ปัญหา Performance วันแรกและระบบโหลดโซนแยกเทียบ *Fontaine*, และเล่าเนื้อเรื่องเมือง *New Federation* แนวเผด็จการความเท่าเทียม.

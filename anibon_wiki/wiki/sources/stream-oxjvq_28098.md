@@ -116,3 +116,10 @@ status: "active"
 - `07:40:35` — [Reaction] โวยลั่นโดนกับดัก Sacred Beast เนเกตและ Banish เป็น Quick Effect
 - `07:43:41` — [Reaction] โวยลั่นเจอ D/D/D Wave High King Caesar พร้อมบ่นเด็ค Slop
 - `07:50:06` — [Ending] กล่าวขอบคุณผู้ชมและบอกฝันดีก่อนปิดไลฟ์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-oxjvq_28098.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-oxjvq_28098.json)
+- **Sampled**: `93/93` frames (`errors=0`, spans=`10`)
+- **Presence**: `at_desk`=91, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=91, `unknown`=2
+- **Emotion**: `calm_talking`=88, `joy_flex`=3, `unknown`=2

@@ -48,3 +48,10 @@ status: "active"
 ## Audit Notes
 - ชื่อเกมที่ ASR ถอดผิดเป็น `Alicion`/`Alysion` ถูกแก้เป็น **Digimon Alysion** ตามชื่อสตรีม; ชื่อการ์ด `Magna Unon`→`MagnaAngemon`, `Ancient Grumon GC`→`AncientGreymon`, `Imperial Dragoon/Dramon`→`Imperialdramon`, `Metal Garumon`→`MetalGarurumon`.
 - ไม่ได้ทำ ffmpeg single-frame sweep ครบทุก stamp; ชื่อการ์ดนอกจุดที่ตรวจกับแชทอาจยังมี ASR drift.
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-sxlnd2ovv0k.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-sxlnd2ovv0k.json)
+- **Sampled**: `66/66` frames (`errors=0`, spans=`6`)
+- **Presence**: `at_desk`=62, `no_webcam`=4
+- **Wardrobe**: `shirt_on`=62, `unknown`=4
+- **Emotion**: `calm_talking`=60, `joy_flex`=2, `unknown`=4

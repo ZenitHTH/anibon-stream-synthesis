@@ -1,36 +1,40 @@
 ---
 title: "LIVE (ไม่) ลับ & สารคดี: ประวัติศาสตร์ อาชญากรรม ดราม่าสังคม และมหากาพย์รามายณะ"
 category: "topic"
-updated: "2026-11-21"
+updated: "2026-12-16"
 tags: ["topic", "documentary", "live-mai-lap", "history", "ramayana", "siam-cambodia", "true-crime", "masking"]
 sources:
-  - "[[stream-wbgsq9r5ueg]]"
-  - "[[stream-iyufnybnjze]]"
-  - "[[stream-pfgslylce_u]]"
-  - "[[stream-edlnq-lhwia]]"
-  - "[[stream-chdc68bjnno]]"
-  - "[[stream-787pxcgt30y]]"
-  - "[[stream-_qk87e-2rbo]]"
-  - "[[stream-yd7iljw8-va]]"
-  - "[[stream-rtpds5w1_xo]]"
-  - "[[stream-njn2zwndkeu]]"
-  - "[[stream-fxv2zfvlut8]]"
   - "[[stream-5p4kccqxigc]]"
-  - "[[stream-ccx7sw0dnmm]]"
-  - "[[stream-f5fi3an-fjm]]"
-  - "[[stream-k1qauv35gv8]]"
-  - "[[stream-fv9xqzm2hp8]]"
+  - "[[stream-787pxcgt30y]]"
+  - "[[stream-7tpofoiphog]]"
+  - "[[stream-_bsjlhjfilc]]"
+  - "[[stream-_qk87e-2rbo]]"
   - "[[stream-azu7s_30afu]]"
-  - "[[stream-w854zl46pla]]"
-  - "[[stream-ujgtmzls7vy]]"
+  - "[[stream-ccx7sw0dnmm]]"
+  - "[[stream-chdc68bjnno]]"
+  - "[[stream-edlnq-lhwia]]"
+  - "[[stream-f5fi3an-fjm]]"
+  - "[[stream-fv9xqzm2hp8]]"
+  - "[[stream-fxv2zfvlut8]]"
+  - "[[stream-iyufnybnjze]]"
+  - "[[stream-j7wp7eexlv4]]"
+  - "[[stream-k1qauv35gv8]]"
   - "[[stream-l00khggzmig]]"
+  - "[[stream-njn2zwndkeu]]"
+  - "[[stream-okuwdfrgbce]]"
+  - "[[stream-pfgslylce_u]]"
   - "[[stream-pn-9jhuiq60]]"
-  - "[[stream-xeopuvprw60]]"
+  - "[[stream-rtpds5w1_xo]]"
+  - "[[stream-tvcmexe_vw0]]"
   - "[[stream-u-wnhjsc4yc]]"
+  - "[[stream-ujgtmzls7vy]]"
+  - "[[stream-urppsve-cd0]]"
+  - "[[stream-w854zl46pla]]"
+  - "[[stream-wbgsq9r5ueg]]"
+  - "[[stream-xeopuvprw60]]"
+  - "[[stream-yd7iljw8-va]]"
   - "[[stream-ydfva1njrjc]]"
   - "[[stream-yunseoldciw]]"
-  - "[[stream-urppsve-cd0]]"
-  - "[[stream-j7wp7eexlv4]]"
 status: "active"
 ---
 
@@ -93,3 +97,8 @@ status: "active"
    - ร่วมจัดรายการกับแขกรับเชิญ **คุณอาจิไซ** (`04:51:07`, `05:15:17`) ปูพื้นวรรณคดี *รามายณะ* ฉบับวาลมิกิและความต่างตามภูมิภาคในอินเดีย (`00:12:24`) พร้อมแนะนำฉบับแปลของ **รเมศ เมนอน (Ramesh Menon)** (`04:51:07`)
    - แกะปมความเข้าใจผิดระหว่าง *รามายณะ* ต้นฉบับกับ *รามเกียรติ์* ไทย (`00:16:11`), วิเคราะห์มิติความเป็นมนุษย์ของพระลักษณ์และนางสีดา (`01:21:01`, `02:08:31`), และกางเดิมพัน 2 พาร์ทของ T-Series ต่อเนื่องถึงปี 2028 (`00:25:01`, `05:10:49`)
 3. **บทสะท้อนต่อเนื่อง (`2026-11-11`–`11-19`)**: เปรียบเทียบทุนสร้างและรายได้ภาพยนตร์ (`[[stream-yunseoldciw]]` `06:13:31`), รีวิวสมดุลพลังตัวละคร (`[[stream-urppsve-cd0]]` `07:13:42`), และแซวต้นไม้ในเกม *Trees Hate You* เทียบรามายณะ (`[[stream-j7wp7eexlv4]]` `05:01:24`)
+4. **คดีอาชญากรรมออนไลน์ & โอตะตัวปลอม (`2026-06-10` [[stream-_bsjlhjfilc]] `02:51:49`–`05:15:37`)**: เจาะลึกคดีโอตะตัวปลอมวัย 39 ปีตั้งแต่ยุค *ผ่าตูดสตูดิโอ*, พฤติกรรมแกล้งตาย, หลอกเงินยูทูบเบอร์เด็ก, Grooming เด็กพิเศษ, สู้คดีถึงชั้นศาลฎีกา, คลิปแฉช่องปรีโรส (`04:48:12`), และการไปออกรายการ *ข่าวปด* (`04:55:20`).
+5. **ลัทธิแปลก อาหารวัดญี่ปุ่น & ร้านไก่ทอดไวรัล MFC ปากีสถาน (`2026-12-16` [[stream-tvcmexe_vw0]])**:
+   - `02:45:49`–`03:01:26` — เจาะลึกแนวคิดโมนาร์เคียนิซึม ลัทธิแปลกในไทย-ญี่ปุ่น และประวัติศาสตร์ศาสนา.
+   - `04:12:36`–`04:48:16` — วิเคราะห์ดราม่านักกีฬาพาเดลสาวสเปน (Lucia Perez Parra) กับอาหารเจวัดญี่ปุ่น *Shojin Ryori*.
+   - `05:51:01`–`07:19:05` — สืบค้นร้านไก่ทอดไวรัล **Mehar Fast Food (MFC)** หมู่บ้าน Rawan Wala เมือง Chichawatni ปากีสถาน บน Google Maps, เมนู Dragon Burger / ชวาร์มา, และความสู้ชีวิตของเจ้าของร้านที่ทำงานคนเดียวเทียบค่าครองชีพไทย.

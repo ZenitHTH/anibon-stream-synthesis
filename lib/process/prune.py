@@ -146,7 +146,7 @@ def _extract_kept_stamps(content: str, source_stamps: Iterable[str]) -> List[str
     return kept_lines or idx_hits
 
 
-_MILESTONE_TAGS = ("[Intro]", "[Ending]", "[Boss]", "[Victory]", "[Music]")
+_MILESTONE_TAGS = ("[Intro]", "[Greeting]", "[Ending]", "[Boss]", "[Victory]", "[Music]")
 
 
 def _ensure_bookend_stamps(kept_lines: List[str], stamps: List[str]) -> List[str]:

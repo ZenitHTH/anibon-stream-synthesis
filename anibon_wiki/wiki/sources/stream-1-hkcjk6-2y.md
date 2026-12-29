@@ -65,3 +65,10 @@ status: "active"
 - `02:08:09` — [Talk] ชำแหละจุดตาย The Almighty กับแผนซ้อนแผนของ ฮัชวาลต์ (Haschwalth)
 - `02:12:31` — [Talk] สรุปความประทับใจตลอดการติดตาม 4 Cour และเผยแพลนคอนเทนต์ถัดไป
 - `02:15:57` — [Ending] กล่าวขอบคุณทุกคนและปิดไลฟ์สตรีมอย่างเป็นทางการ
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-1-hkcjk6-2y.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-1-hkcjk6-2y.json)
+- **Sampled**: `28/28` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=27, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=27, `unknown`=1
+- **Emotion**: `calm_talking`=24, `joy_flex`=3, `unknown`=1

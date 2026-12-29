@@ -1,49 +1,56 @@
 ---
 title: "Tokusatsu Watch Party: Kamen Rider, Ultraman, Project R.E.D. และตลาดของเล่น Bandai"
 category: "topic"
-updated: "2026-12-10"
+updated: "2026-12-28"
 tags: ["topic", "tokusatsu", "watch-party", "kamen-rider", "ultraman", "project-red", "super-hero-time", "bandai"]
 sources:
-  - "[[stream-cqll7dq35bw]]"
-  - "[[stream-tj0phpf8o58]]"
-  - "[[stream-goji7k_j8ci]]"
-  - "[[stream-w8vufeulgqi]]"
-  - "[[stream-hcyqx3l3dk0]]"
-  - "[[stream-aiir6utpgu4]]"
-  - "[[stream-rp8ahwoixti]]"
-  - "[[stream-b-cy_jpzwmu]]"
-  - "[[stream-ueqoifssy2y]]"
-  - "[[stream-ymfjdsqwk6i]]"
-  - "[[stream-xgz6npkvvbm]]"
-  - "[[stream-g5vuwyr8qw4]]"
-  - "[[stream-vvzdnpjqdom]]"
-  - "[[stream-pu_unvhygdc]]"
-  - "[[stream-6mm49gdpb1a]]"
-  - "[[stream-njn2zwndkeu]]"
-  - "[[stream-ox-pnz84mc8]]"
-  - "[[stream-ojxqotxpj-g]]"
-  - "[[stream-uzr_uziyh84]]"
-  - "[[stream-ueq_vpkzk4c]]"
-  - "[[stream-gkut2ek_4gy]]"
-  - "[[stream-ayykwvskysi]]"
-  - "[[stream-xyrvnsz0sdu]]"
-  - "[[stream-zhn9yxzt3iy]]"
-  - "[[stream-nf7pcwczcae]]"
+  - "[[stream-4vy0xetrntk]]"
   - "[[stream-4xtcolidlaw]]"
-  - "[[stream-rb_lumzem2m]]"
-  - "[[stream-hxowywzijgu]]"
-  - "[[stream-uxcorugvkbe]]"
-  - "[[stream-int6vhwfwti]]"
-  - "[[stream-dsljwepe2pa]]"
-  - "[[stream-n_cef5ui7nk]]"
-  - "[[stream-mcpyupv_d_y]]"
-  - "[[stream-spc1u4mdnfc]]"
-  - "[[stream-9snd3dmvshs]]"
-  - "[[stream-jj2j51qi0ow]]"
-  - "[[stream-b6dg3jk6yjg]]"
-  - "[[stream-uql-sexvuve]]"
-  - "[[stream-ui9qxpetnaa]]"
+  - "[[stream-6mm49gdpb1a]]"
   - "[[stream-7bmvdkj2os0]]"
+  - "[[stream-7qhl9vk5wve]]"
+  - "[[stream-9snd3dmvshs]]"
+  - "[[stream-aiir6utpgu4]]"
+  - "[[stream-ayykwvskysi]]"
+  - "[[stream-b-cy_jpzwmu]]"
+  - "[[stream-b6dg3jk6yjg]]"
+  - "[[stream-cqll7dq35bw]]"
+  - "[[stream-dsljwepe2pa]]"
+  - "[[stream-g5vuwyr8qw4]]"
+  - "[[stream-gkut2ek_4gy]]"
+  - "[[stream-goji7k_j8ci]]"
+  - "[[stream-hcyqx3l3dk0]]"
+  - "[[stream-hxowywzijgu]]"
+  - "[[stream-int6vhwfwti]]"
+  - "[[stream-jj2j51qi0ow]]"
+  - "[[stream-mcpyupv_d_y]]"
+  - "[[stream-n_cef5ui7nk]]"
+  - "[[stream-nf7pcwczcae]]"
+  - "[[stream-njn2zwndkeu]]"
+  - "[[stream-noqqludhi64]]"
+  - "[[stream-ojxqotxpj-g]]"
+  - "[[stream-ox-pnz84mc8]]"
+  - "[[stream-pa72znd1vns]]"
+  - "[[stream-pu_unvhygdc]]"
+  - "[[stream-rb_lumzem2m]]"
+  - "[[stream-rp8ahwoixti]]"
+  - "[[stream-s3c5xzg4mg8]]"
+  - "[[stream-spc1u4mdnfc]]"
+  - "[[stream-tj0phpf8o58]]"
+  - "[[stream-ueq_vpkzk4c]]"
+  - "[[stream-ueqoifssy2y]]"
+  - "[[stream-ui9qxpetnaa]]"
+  - "[[stream-unec2o95ku8]]"
+  - "[[stream-uql-sexvuve]]"
+  - "[[stream-uxcorugvkbe]]"
+  - "[[stream-uzr_uziyh84]]"
+  - "[[stream-vvzdnpjqdom]]"
+  - "[[stream-w8vufeulgqi]]"
+  - "[[stream-xgz6npkvvbm]]"
+  - "[[stream-xyrvnsz0sdu]]"
+  - "[[stream-ymfjdsqwk6i]]"
+  - "[[stream-z_trtd0budk]]"
+  - "[[stream-zhn9yxzt3iy]]"
 status: "active"
 ---
 
@@ -67,6 +74,7 @@ status: "active"
 ตลอดกลางปี 2026 `ปู่โบ๊ต` เกาะติด [[kamen-rider-zeztz]] ตั้งแต่ช่วงกลางเรื่อง (EP 31) จนถึงตอนจบ:
 
 - **ช่วงกลาง-ท้ายเรื่อง (EP 31–48)**:
+  - Watch Party EP 37 (`2026-06-01` [[stream-noqqludhi64]] `00:43:46`–`01:41:50`): รับชมตอนที่ 37 พร้อมถกภาพปกสปอยล์มูฟวี่, พลัง *Code: Somnia*, ดีไซน์เข็มขัด *Phantom* vs *Storm*, ตัวร้ายสไตล์ *Dan Masamune*, ระดับ *กลอ (Gore)*, และข่าว *Kabuto 20th Inheritor of Heaven* / *Gavan Infinity* / *AFA Thailand 2026*
   - Watch Party EP 38–39 (`2026-06-15` [[stream-aiir6utpgu4]] `01:21:02`–`03:06:45`): ชำแหละพลัง *Kamen Rider Nox* ร่าง *Midnight Shadow*, กางทฤษฎี *The Lady*–*Phantom*–*Code: Somnia*–*Catastrophe*, เทียบฟูจิมิ–บากุกับ *Breaking Bad*, และเทียบองค์กร *Hundred* กับ *Foundation X* พร้อมเจาะตลาดโมเดลคิท *Blokees* (`00:45:12`–`00:50:04`) และข่าวลือ *Omegahorn* (`00:27:34`)
   - ชื่นชมคอนเซปต์เริ่มต้นและ Simulcast ระดับ Global (`2026-06-22` [[stream-rp8ahwoixti]] `00:17:35`) แต่เริ่มตั้งข้อสังเกตตั้งแต่ตอนที่ 40–45 ว่าองค์กรตัวร้ายดูธรรมดาเกินไปและทำไมตัวร้ายไม่เป็นไรเดอร์ (`2026-07-30` [[stream-6mm49gdpb1a]] `02:53:24`–`03:00:00`)
   - วิจารณ์การเขียนบทของ **ยูยะ ทากาฮาชิ (Yuya Takahashi)** ที่ช่วงหลังเน้นสเกลพลังระดับพระเจ้าแบบ *Evangelion* (`2026-06-22` [[stream-rp8ahwoixti]] `03:17:41`), ร่าง **Ex-Dream** โกงเกินเหตุ (`2026-08-18` [[stream-ueq_vpkzk4c]] `01:36:20`), การแบ่ง 4 Arc ที่โควต้าตอนไม่สมดุลจนปิด *Phantom* และ *The Lady* ห้วนในตอนที่ 49 (`2026-08-24` [[stream-gkut2ek_4gy]] `01:42:34`–`02:14:12`, ตัวอย่าง *Last Mission* / *Heart of Impact* / *Agent 8* `02:01:14`), รวมถึงดราม่ายอดวิว Bilibili จีน 100 ล้าน (`03:01:20`)
@@ -112,5 +120,14 @@ status: "active"
   - **Kakusei Hunter Omegahorn EP 16 & Project R.E.D. vs MCU**: ถกโมเดลโฆษณาแทรกของ *Heroes Cartoon Club* (`01:09:45`–`01:18:23`), Watch Party ตอนที่ 16 เจาะองค์ประกอบ *Omega Genome*, *Aza Zorth* และทฤษฎี *Kiriko* เป็น Android (`01:20:37`–`01:48:30`), ก่อนเทียบโครงสร้างจักรวาล *Project R.E.D.* กับ MCU และชี้ความเสี่ยงที่จะวนกลับไปเป็นรูปแบบ *Super Sentai* (`03:25:04`–`03:33:05`).
   - **Kamen Rider My-Th & Gavv**: เจาะฟอร์ม *Kirin Flame*, ทฤษฎีจำศีล 100 ปีของ *Fukashigi* กับสัตว์ 4 ทิศ, ของเล่น *DX X Rise Thrasher* / กลไกอ่านไข่ (`02:24:22`–`02:54:10`), สำรวจ *Red Store* ของ *Gavv*, และวิจารณ์การใช้ AI โฆษณา (*Kamen Rider Faiz* / 3 โมเดล AI) (`03:02:42`–`03:17:30`).
 - **เปิดตัว Project R.E.D. #3 *Tekka Superchef Mesiaga-Lade* & Watch Party ธ.ค. 2026 (`2026-12-06` [[stream-7bmvdkj2os0]])**:
-  - **Omegahorn EP 17 & My-Th EP 13**: ดู *Kakusei Hunter Omegahorn* EP 17 (การเมืองเมือง *Barsa*, *Egorgear*, และ *Eir & Al* กับ *Zetsu-Enkaku* `00:13:47`–`00:36:27`) ต่อด้วย *Kamen Rider My-Th* EP 13 (มุกเติมน้ำตาลล้อ *Tom and Jerry*, ไข่มังกรของ *Yuna*, และทฤษฎีเผ่า *Kijin* `00:43:35`–`01:30:01`).
+  - **Omegahorn EP 17 & My-Th EP 13**: ดู *Kakusei Hunter Omegahorn* EP 17 (การเมือง
+- **Watch Party ส่งท้ายปลายปี: *Ultraman Teo* EP 22, *Omegahorn* EP 18 & *My-Th* EP 14 (`2026-12-13` [[stream-s3c5xzg4mg8]])**:
+  - **ข่าวสารและของเล่น**: ติดตามความคืบหน้า *Project R.E.D.* #3 (*Tekka no Chōrinin Meshiagareide*), งาน *Tsuburaya Convention*, คอลแลบ *Batman × Kamen Rider Zero-One* (Grapple Gun / ShotRiser), และข่าววงการอนิเมะ/เกม (*Frieren*, *Silver Palace*, *Marvel Rivals* โหมด PvE).
+  - **3 โทคุสัปดาห์ที่ 13 ธ.ค.**: ดู *Ultraman Teo* ตอนที่ 22, *Kakusei Hunter Omegahorn* ตอนที่ 18, และ *Kamen Rider My-Th* ตอนที่ 14 พร้อมพูดถึง *Ghost Grateful Damashii*.เมือง *Barsa*, *Egorgear*, และ *Eir & Al* กับ *Zetsu-Enkaku* `00:13:47`–`00:36:27`) ต่อด้วย *Kamen Rider My-Th* EP 13 (มุกเติมน้ำตาลล้อ *Tom and Jerry*, ไข่มังกรของ *Yuna*, และทฤษฎีเผ่า *Kijin* `00:43:35`–`01:30:01`).
   - **Project R.E.D. #3 & ของเล่น/การ์ด**: เผยซีรีส์ลำดับที่ 3 *Tekka Superchef Mesiaga-Lade* (`鉄火ノ超理人 メシアガレイド` — ยอดพ่อครัว × ดาบ `01:37:42`–`02:03:45`), เนิฟเด็ค *Magiranger* ในแวนการ์ดไทย (`02:13:45`), แคสภาคไทย *Kabuto 20th* (`02:35:16`), *Hideo Kojima* กับ *Origin of Ultraman* (`02:51:06`), และ *52TOYS Iron Frontier* / ปัญหาไฟล์ CAD *Rising Freedom* (`03:11:37`–`03:41:12`).
+- **Watch Party สัปดาห์ที่ 20 ธ.ค. 2026 (`2026-12-20` [[stream-pa72znd1vns]])**:
+  - **ข่าวสารและของเล่น**: รีวิว *CSM King Rouzer*, *Geats IX* โมเดลจีน, งาน *Blokees*, เจาะลึก *Project R.E.D.* ธีมอาหาร (*Mesiaga-Lade*) และปมเชื่อมโยง **Aza Zorth**, ตัวอย่าง *Ultraman Teo The Movie: The Wrath of Menessias*, คดีลิขสิทธิ์ *Tsuburaya* vs *UMC* ในจีน, และข้อจำกัดลิขสิทธิ์ *Kamen Rider* ใน Roblox.
+  - **3 โทคุสัปดาห์ที่ 20 ธ.ค.**: ดู *Ultraman Teo* EP 23 (`01:55:36`–`02:31:33`, ปมตัวละคร **Yuna**), *Omegahorn* EP 28 / Project R.E.D. EP 19 (`02:34:42`–`03:00:52`, ร่างรวม 7 เขาปาฏิหาริย์ และฟอร์มใหม่ของ **Ibaru of Despair**), และ *Kamen Rider My-Th* EP 15 (`03:03:04`–`04:39:16`, ชุดใหม่ของ **Setsuaku**, ปม **อากาตุกะ**, เพลง *Joy to the World*, ตัวอย่างไรเดอร์คนที่ 3 และวิจารณ์ *Maou Driver* / กลยุทธ์ *Bandai*). ต่อเนื่องใน [[stream-7qhl9vk5wve]] (`01:15:57`) ที่แวะชม *Kamen Rider My-Th* ตอนล่าสุด.
+- **เปิดฉากองค์ 2 *Dinosaur Invasion* & *Galactica MY-TH* (`2026-12-27` [[stream-unec2o95ku8]])**:
+  - **ข่าวสาร & ของเล่น**: ไว้อาลัย **Tadashi Maezawa** ผู้ก่อตั้ง **Rainbow Zokei Kikaku** (`00:15:23`), ส่องร่างสุดยอด **Ultraman Teo Alithis** vs **Teo Kenos** + **Yapool Phantom** (`00:18:34`), ตัวอย่าง *Ultraman Teo* EP 24 (`00:27:09`, จบ 2 ม.ค. 2027), *Premium DX Shinobi Driver* (`00:41:35`), ข่าว **Super Sentai ย้ายผังทีวีไทยไปช่อง 5 (ททบ.5)** ปี 2027 (`00:47:17`), *Televi-kun* **Fire Salmon Frame** (`02:53:15`), ละครเวที **Musical Kamen Rider Gavv: Stomach Sweet Home** (`02:58:19`), **Den-O 20th × Beyblade X** (`03:06:54`), และตู้เกม **Ganba Legends** Patch 6 (`04:10:08`).
+  - **Watch Party**: ดู *Kakusei Hunter Omegahorn* EP 20 ฉายไทย (`00:53:17`–`01:17:43`, ล้าหลังญี่ปุ่น 2 ตอน) และ *Kamen Rider My-Th* EP 16 (`01:32:38`–`01:56:24`) ที่เปิดตัวอาวุธ **X Rise Thrasher** และไรเดอร์ฝ่ายที่ 3 (**Dinoza** / **Boar** / **Auroch**), ทดสอบ **DX Dibone Driver** (`02:25:00`, ตัด LED เหลือถ่าน 2 ก้อน), และส่องโปสเตอร์ทางการ **Kamen Rider Galactica MY-TH** (`03:59:50`).

@@ -9,7 +9,7 @@
 - **ตู้กาชาใหม่ (16 พ.ย. 2026):** **Dynamite Rikyu (ไดนาไมต์ ริคิว / เซ็น โนะ ริคิว ว่ายน้ำ / Cutie Koma)** — Foreigner 5★ (#487, QABBB, โฮกุ Buster ST ล้างบัฟป้องกัน & ตีพิเศษ `[Man]` + ทีมปะทะคำสาป)
 - **บัฟล่าสุด (18 พ.ย. 2026):** **Sen no Rikyu (เซ็น โนะ ริคิว / ยาย Berserker 5★)** อัปเกรดสกิล 3 เป็น `A+` (Quick แปะคำสาป + แจกบัฟตีพิเศษ `[Curse]` ทั้งทีม)
 - **ตัวละครอีเวนต์:** **Himiko and Iyo (ฮิมิโกะ และ อิโยะ)** Pretender 5★, **Saika Magoichi (ไซกะ มาโกอิจิ)** Rider 4★, **Matsunaga Hisahide (มัตสึนางะ ฮิซาฮิเดะ / ดันโจ)** Berserker 4★ Welfare
-- **คำศัพท์ ASR / สแลงช่อง:** `ยาย` / `ริคิว` = Sen no Rikyu / Dynamite Rikyu, `โคมะฮิเมะ` / `Cutie Koma` = Komahime, `MP/MP4` = NP/NP4 (โฮกุ), `ทำนา` = ฟาร์มเพชร/บอนด์/เรด
+- **คำศัพท์ ASR / สแลงช่อง:** `ยาย` / `ริคิว` = Sen no Rikyu / Dynamite Rikyu, `โคมะฮิเมะ` / `Cutie Koma` = Komahime, `โจรซานต้า` / `ซant้า` = โจน อาร์ค ซานต้า (Jeanne d'Arc Santa), `อมุสะ` / `อมกุศา` / `อากูสะ` = อามากุสะ (Amakusa), `MP/MP4` = NP/NP4 (โฮกุ), `ทำนา` = ฟาร์มเพชร/บอนด์/เรด, `Beauty White` = Build Divide -BRIGHT- (`ビルディバイド -ブライト-` คอลแลปการ์ดเกม), `ก๊อดดอฟ` = กอร์ดอล์ฟ (Goredolf), `ดาวิชิ` = ดา วินชี (Da Vinci), `การเรสซิส` = Rayshift, `Hoku` = โฮกุ (Noble Phantasm), `Verda` = Verdandi, `สฟิง` = สฟิงซ์ (Sphinx)
 
 ---
 
@@ -92,6 +92,10 @@
 - **Doomsday Archer (อาร์เชอร์แห่งวันสิ้นโลก)**: ชื่อชั่วคราวก่อนเปิดเผยตัวจริงของ Urðr ในบท Past Chaldea มิ.ย. 2026
 - **Kashin Koji (คาชิน โคจิ)**: Assassin 5★ ได้รับบัฟสกิล Mystic Eyes of Spider (22 ก.ย. 2026) เปลี่ยนเป็นติด Bound หมู่และชาร์จ NP สูงสุด 20% ต่อตัว
 - **Shuten-Doji Caster (ชูเทน โดจิ แคสเตอร์)**: Caster 4★ ได้รับการอัปเกรดสกิลช่วงก่อนอีเวนต์ฮาโลวีน ก.ย. 2026
+- **Marin (มาริน)**: เจ้าหน้าที่ฝ่ายเทคนิค/สต๊าฟของคาลเดีย (Chaldea Staff) สาวผมหางม้าสีน้ำตาล (ตัวละคร NPC ใน FGO)
+- **Tokiko (โทกิโกะ)**: บุตรแห่งกาลเวลา / ตัวละครสาวแว่นปริศนาในห้องสมุด Chaldea ของบท *Past Chaldea (one second after time)* (มิ.ย. 2026) มีพลังย้อนเวลาแก้ไขความทรงจำและเชื่อมโยงกับเทพีนอร์สสามพี่น้อง (Urd / Verdandi / Skuld)
+- **Xu Fu (สวีฝู / 徐福)**: ปรากฏตัวในงาน FGO Fes. 2026 (*Chaldea Academy*) ในดีไซน์ชุดใหม่ถือเลื่อยยนต์สีชมพู (ระวังแชตหลอกให้เพี้ยนเป็น Dante)
+- **Build Divide -BRIGHT- (ビルディバイド -ブライト-)**: เกมการ์ดที่คอลแลปกับ FGO (มักถูก ASR จับเพี้ยนเป็น `Beauty White`)
 
 ### ระบบเกมเพลย์ โหมดระดับสูง และคำศัพท์เฉพาะ (Core Systems & Lore)
 - **Past Chaldea (พาสต์ คาลเดีย)**: บทที่ 1 ของ Part 3 "one second after time" เดินทางย้อนกลับไปกู้ประวัติศาสตร์ ณ ออร์เลออง ศตวรรษที่ 15

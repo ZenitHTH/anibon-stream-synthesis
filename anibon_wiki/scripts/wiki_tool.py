@@ -84,17 +84,23 @@ def cmd_lint(_args: argparse.Namespace) -> int:
     for stem, p in pages.items():
         text = p.read_text(encoding="utf-8", errors="replace")
         for target in _WIKILINK_RE.findall(text):
-            slug = Path(target.strip()).stem
+            raw_t = target.strip()
+            slug = Path(raw_t).stem
             if not slug:
                 continue
-            if slug not in pages:
-                broken.append((p.relative_to(WIKI_ROOT), slug))
+            if "/" in raw_t:
+                target_ok = (WIKI_DIR / f"{raw_t}.md").is_file()
+            else:
+                target_ok = slug in pages
+            if not target_ok:
+                broken.append((p.relative_to(WIKI_ROOT), raw_t))
             elif slug != stem:
                 inbound[slug] = inbound.get(slug, 0) + 1
     core = {"index", "overview", "log"}
     orphans = [s for s, c in inbound.items() if c == 0 and s not in core]
     idx_text = (WIKI_DIR / "index.md").read_text(encoding="utf-8", errors="replace") if (WIKI_DIR / "index.md").is_file() else ""
-    unindexed = [s for s in pages if s not in core and f"[[{s}" not in idx_text]
+    indexed = {Path(t.strip()).stem for t in _WIKILINK_RE.findall(idx_text)}
+    unindexed = [s for s in pages if s not in core and s not in indexed]
     print(f"Checked {len(pages)} wiki pages.")
     print(f"  Broken wikilinks: {len(broken)}")
     for src, slug in broken:
@@ -106,16 +112,33 @@ def cmd_lint(_args: argparse.Namespace) -> int:
 
 def cmd_acquire_stream(args: argparse.Namespace) -> int:
     ws = Path(args.workspace).expanduser().resolve()
-    vid = args.video_id or ws.name.replace("youtube_", "").replace("_workspace", "")
+    vid = args.video_id or re.sub(r"^youtube_(.+?)_workspace.*$", r"\1", ws.name)
     ts_md = ws / "anibon_timestamps.md"
     all_txt = ws / "all_timestamps.txt"
     if not ts_md.is_file():
         print(f"Missing {ts_md}", file=sys.stderr)
         return 1
+    title, up_date = "", ""
+    for info_name in ("info.json", "info.info.json"):
+        info_p = ws / info_name
+        if info_p.is_file():
+            try:
+                info_d = json.loads(info_p.read_text(encoding="utf-8", errors="replace"))
+                raw_dt = str(info_d.get("upload_date") or "").strip()
+                if re.match(r"^\d{8}$", raw_dt):
+                    up_date = f"{raw_dt[:4]}-{raw_dt[4:6]}-{raw_dt[6:8]}"
+                elif raw_dt:
+                    up_date = raw_dt
+                title = str(info_d.get("title") or "").strip()
+                break
+            except Exception:
+                pass
     dest = RAW_DIR / "streams" / f"stream-{vid.lower()}.md"
     dest.parent.mkdir(parents=True, exist_ok=True)
     body = [
         f"# Raw Stream Snapshot: {vid}",
+        f"- Title: {title or f'ANIBON Stream {vid}'}",
+        f"- Upload Date: {up_date or 'unknown'}",
         f"- Acquired: {date.today().isoformat()}",
         f"- Workspace: `{ws}`",
         f"- YouTube: `https://www.youtube.com/watch?v={vid}`",
@@ -148,8 +171,9 @@ def cmd_acquire_git(args: argparse.Namespace) -> int:
     plan_txt = ""
     if args.plan and Path(args.plan).is_file():
         plan_txt = "\n## Implementation Plan\n" + Path(args.plan).read_text(encoding="utf-8", errors="replace")
+    trunc_note = f"\n\n> Truncated: showing first 60,000 of {len(log_out):,} characters." if len(log_out) > 60000 else ""
     dest.write_text(
-        f"# Raw Code Change Snapshot: {slug}\n- Revision Range: `{rev_range}`\n- Acquired: {date.today().isoformat()}\n{plan_txt}\n\n## Git Log & Diff\n```diff\n{log_out[:60000]}\n```\n",
+        f"# Raw Code Change Snapshot: {slug}\n- Revision Range: `{rev_range}`\n- Acquired: {date.today().isoformat()}\n{plan_txt}\n\n## Git Log & Diff\n```diff\n{log_out[:60000]}\n```{trunc_note}\n",
         encoding="utf-8",
     )
     print(f"Acquired git range {rev_range} -> {dest}")

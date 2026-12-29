@@ -1,7 +1,7 @@
 ---
-title: "Stream -BSKB3ytPuQ — ANIBON Stream -BSKB3ytPuQ"
+title: "Stream -BSKB3ytPuQ — ไปเรื่อย ดูประกาศเกม Ver. งาน Game Awards 2026 , อัพเดทใหม่ WuWa 4.0 + รางดาว 4.8"
 category: "source"
-updated: "2026-11-21"
+updated: "2026-12-20"
 video_id: "-BSKB3ytPuQ"
 upload_date: "unknown"
 tags: ["anibon", "anime-manga-cinema", "arknights", "cyberpunk", "deadlock", "fate-grand-order", "gacha-business-and-endgame-philosophy", "gta-6", "honkai-star-rail", "monster-hunter", "phantom-blade-zero", "re9-marathon-mewgenics", "stream", "thai-politics-and-economy", "vlogs-hardware-and-personal-life", "wuthering-waves"]
@@ -9,7 +9,7 @@ sources: []
 status: "active"
 ---
 
-# Stream `-BSKB3ytPuQ` — ANIBON Stream -BSKB3ytPuQ
+# Stream `-BSKB3ytPuQ` — ไปเรื่อย ดูประกาศเกม Ver. งาน Game Awards 2026 , อัพเดทใหม่ WuWa 4.0 + รางดาว 4.8
 
 - **Upload Date**: `unknown`
 - **YouTube URL**: `https://www.youtube.com/watch?v=-BSKB3ytPuQ`

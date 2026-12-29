@@ -1,9 +1,40 @@
 ---
 title: "Grand Theft Auto VI (GTA 6)"
 category: "game"
-updated: "2026-12-01"
+updated: "2026-12-14"
 tags: ["game", "rockstar", "gta-6", "aaa", "open-world", "goty"]
 sources:
+  - "[[stream--bskb3ytpuq]]"
+  - "[[stream-00z94nk_7ok]]"
+  - "[[stream-0otxy2_ti5u]]"
+  - "[[stream-2ydpc5g-dpy]]"
+  - "[[stream-7tpofoiphog]]"
+  - "[[stream-9r1buaxxkh4]]"
+  - "[[stream-_bsjlhjfilc]]"
+  - "[[stream-_qk87e-2rbo]]"
+  - "[[stream-asm-lj9ydl8]]"
+  - "[[stream-b6dg3jk6yjg]]"
+  - "[[stream-ccx7sw0dnmm]]"
+  - "[[stream-chdc68bjnno]]"
+  - "[[stream-cqll7dq35bw]]"
+  - "[[stream-f5fi3an-fjm]]"
+  - "[[stream-f_p0qclmfzi]]"
+  - "[[stream-gktr_gli-mg]]"
+  - "[[stream-htivjfannly]]"
+  - "[[stream-j7wp7eexlv4]]"
+  - "[[stream-jczbyduz464]]"
+  - "[[stream-lp_30fw8yhw]]"
+  - "[[stream-pchy1_k4eku]]"
+  - "[[stream-s27pvllgbww]]"
+  - "[[stream-soc6jzfd_j8]]"
+  - "[[stream-t9ffmkufmwk]]"
+  - "[[stream-tr9jozvysj8]]"
+  - "[[stream-u-wnhjsc4yc]]"
+  - "[[stream-uhfbfc3ds54]]"
+  - "[[stream-usszvrlzbxu]]"
+  - "[[stream-wbgsq9r5ueg]]"
+  - "[[stream-x9fj-5td6a0]]"
+  - "[[stream-yjljrzr2ffy]]"
   [
     "[[stream-wbgsq9r5ueg]]",
     "[[stream-chdc68bjnno]]",
@@ -75,11 +106,11 @@ status: "active"
 - **2026-11-18** — [[stream-0otxy2_ti5u]]: ส่อง GTA 6 คะแนน 99 แซง *Zelda: OoT*, จวกสองมาตรฐาน 30 FPS และปัญหาเฟรมเรตไม่นิ่ง, ดราม่าล่าแม่มดรีวิว, เทียบภาพกับ FiveM และฉาก Strip Club (`00:09:16`–`06:23:41`).
 - **2026-11-19** — [[stream-j7wp7eexlv4]]: ถกกระแส GTA 6 **วันวางขายวันแรก** — ข่าวลือพอร์ต PC, ข้อจำกัดเนื้อหารุนแรง, เทียบระบบ Criminal Profile กับ *Red Dead Redemption*, เตือนกระแสอวยเกินจริง, ชม Art Direction และเสนอแยกหมวดรางวัลเกม (`00:07:53`–`01:12:11`).
 - **Undated (`unknown`) — Stream `cQlL7DQ35bw`** ([[stream-cqll7dq35bw]]):
-  - **`00:23:10`–`00:38:27` — วิพากษ์กระแสรีวิว, ความย้อนแย้งของอิสระในเกม, และระยะเวลาการพัฒนา** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L8-L10)):
+  - **`00:23:10`–`00:38:27` — วิพากษ์กระแสรีวิว, ความย้อนแย้งของอิสระในเกม, และระยะเวลาการพัฒนา** ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md)):
     - เปรียบเทียบกระแสวิจารณ์ GTA 6 กับ *Cyberpunk 2077* ([[cyberpunk]]) เรื่องปัญหาเฟรมเรต และเทียบจังหวะเกมที่เนิบช้า (Slow Burn) กับ *Red Dead Redemption 2* (`00:23:10`–`00:28:19`).
     - ชำแหละความย้อนแย้งของ "อิสระในเกม" ที่ถูกจำกัดด้วยกรอบเนื้อเรื่องคู่รักและบริบททางสังคม/การเมือง (`00:30:45`).
     - เปรียบเทียบความเสี่ยงของโปรเจกต์ที่ใช้เวลาพัฒนายาวนานเกือบ 10 ปีของ GTA 6 กับอนิเมชั่น *Arcane* ของสตูดิโอ Fortiche ที่เมื่อจบแล้วมักเกิดเสียงแตก (`00:37:12`).
-  - **`03:03:08`–`03:07:45` — ข่าวกลุ่มแฮกเกอร์ Cyberleak ปล่อยไฟล์เกม GTA 6 ขนาด 200 GB** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L40)):
+  - **`03:03:08`–`03:07:45` — ข่าวกลุ่มแฮกเกอร์ Cyberleak ปล่อยไฟล์เกม GTA 6 ขนาด 200 GB** ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md)):
     - รายงานข่าวกลุ่มแฮกเกอร์ Cyberleak อ้างว่าปล่อยไฟล์เกม GTA 6 ขนาด 200 GB (ขาดเพียงไฟล์ `.exe` เข้าเกม) ลงอินเทอร์เน็ต พร้อมเตือนผู้ชมห้ามดาวน์โหลดไฟล์เถื่อนเด็ดขาดเพราะเสี่ยงโดนมัลแวร์แฮกเครื่อง.
   - **`05:08:54`–`05:10:40` — สปีดรัน GTA 6 ของ IShowSpeed**:
     - ชื่นชมความอึดของสตรีมเมอร์ IShowSpeed ที่ไลฟ์เล่น GTA 6 มาราธอน 2 วันติดโดยไม่นอนจนถึง Final Mission (99%).

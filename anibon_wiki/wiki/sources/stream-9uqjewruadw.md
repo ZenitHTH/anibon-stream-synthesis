@@ -53,3 +53,10 @@ status: "active"
 - `02:10:33` — [Talk] ปู่โบ๊ตกล่าวขอบคุณผู้ชมที่ติดตามโปรเจกต์ Live Reaction ของ Bleach และพูดถึงความประทับใจในการดูอนิเมะร่วมกัน
 - `02:17:08` — [Talk] สรุปภาพรวมการลงทุนของสตูดิโอ Pierrot และแผนการผลิตอนิเมะเรื่องอื่นๆ เช่น Naruto และ Kingdom
 - `02:19:32` — [Ending] ปู่โบ๊ตกล่าวขอบคุณผู้ชมและขอให้กดไลก์กดแชร์เพื่อเป็นกำลังใจ พร้อมกล่าวปิดไลฟ์สตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-9uqjewruadw.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-9uqjewruadw.json)
+- **Sampled**: `29/29` frames (`errors=0`, spans=`4`)
+- **Presence**: `at_desk`=28, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=28, `unknown`=1
+- **Emotion**: `calm_talking`=27, `joy_flex`=1, `unknown`=1

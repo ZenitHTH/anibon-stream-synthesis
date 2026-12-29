@@ -116,3 +116,10 @@ status: "active"
 - `08:07:25` — [Talk] ลุ้นวันขายจริง 24 มีนาคมปีหน้า เตือนอย่าตั้งค่าแรกเข้า 1,000 บาทแบบ Dear Days
 - `08:13:30` — [Donation] ขอบคุณผู้สนับสนุน ซูเปอร์แชท และรายชื่อเมมเบอร์ 2–5 ปีท้ายไลฟ์
 - `08:16:10` — [Ending] แจ้งเปลี่ยนชื่อคลิปสรุปประเด็นย้อนหลังและกล่าวราตรีสวัสดิ์ปิดไลฟ์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-yjljrzr2ffy.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-yjljrzr2ffy.json)
+- **Sampled**: `100/100` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=98, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=98, `unknown`=2
+- **Emotion**: `calm_talking`=96, `joy_flex`=2, `unknown`=2

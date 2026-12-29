@@ -1,6 +1,7 @@
 # Path of Exile 2 (PoE 2) Reference
 
 > **Visual Signature:** **Art:** Dark gothic isometric ARPG (grim fantasy Wraeclast, moody volumetric lighting, visceral blood/elemental VFX) | **HUD:** Bottom-left crimson HP globe + bottom-right blue Mana globe (with Spirit reservation arc above), bottom-center skill bar (with Weapon Set I/II indicators) & flask belt | **Trap:** Not *Diablo IV* (brighter cooldown-bar HUD, open-world mount) or *Path of Exile 1* (older UI, socketed gear gems).
+> **คำศัพท์ ASR:** `เล่นโพล` / `เข้าโพ` / `เล่นโพ` = **Path of Exile (PoE / PoE 2)** (ไม่ใช่โหมดในเกมอื่น)
 
 ---
 
@@ -110,3 +111,17 @@
   - **แท็บเงินตรา** = **Currency Stash Tab**.
   - **ชุดอาวุธ 1 / 2** = **Weapon Set I / II**.
   - **ค่ายเคลียร์เฟลล์ / ป่าเกรลวูด / แดนนักล่า** = **Clearfell Encampment / The Grelwood / The Hunting Grounds**.
+  - **บททดสอบแห่งเซเคมา** (*Trial of the Sekhemas* — ASR: `เชคมาเนีย`): **บททดสอบพละกำลัง**, **บททดสอบหลบหนี**, **น้ำพุวารีศักดิ์สิทธิ์** (Sacred Water), Affliction **เขี้ยวหิวโหย** (ASR: `Baphomet`).
+  - **บาลบาลา (Balbala, the Traitor)** (ASR: `บาล่าพวกทรยศ`); **มีดพระม่วง** (Chayula Monk dagger — ASR: `มีดมะม่วง`); **จอมเวทอสูร / เมกัส (Magus)** (Witch/Infernalist minion).
+  - **เคตซูลี (Ketzuli)** (ASR: `เคชูรีนักพดดับตะวัน`); **เทพซิน (Sin)** (ASR: `เทพชิน`); **Act 5 / Act 6** (ASR: `X5 / X6`).
+
+---
+
+## Stream Chronology & Play History
+
+### `2026-12-15` — [[stream-xr-q2he1re4]] (`ระวัง กองทัพน้าผี ของผมนะครับ 💀🔥`, 8h52m)
+1. **ประเด็นพูดคุย & ดราม่า**: เปิดไลฟ์พูดคุยดราม่าเปิดตัว *Silver Palace* (เสียงแตกในโซเชียล), ดราม่าสตรีมเมอร์ทำคอนเทนต์ฟาร์มกล่องใน *Silver Palace* จนโดนลิขสิทธิ์, เปรียบเทียบความคุ้มค่าการฟาร์ม *PoE 2* กับเกมกาชาที่มีระบบการันตี, ประสบการณ์โดนระงับ Facebook แล้วย้ายมาเล่น X, และเม้าท์มอยความหลอน SCP / *Backrooms*.
+2. **ปัญหา Hardware & Engine**: เกิดอาการเกมค้าง/หลุดออกจากแมพหลายจุดจากจำนวนมินเนี่ยนและ Object ในแผนที่เยอะเกินไป รวมถึงปัญหาเซิร์ฟเวอร์หลุดระหว่างเล่น.
+3. **ระบบเกม บิลด์ & อุปกรณ์**: เล่นสาย **กองทัพมินเนี่ยน / โครงกระดูก + ซอมบี้ (Witch)** บริหารพลังวิญญาณ (**Spirit**), อัปสกิลเสริม **Feeding Frenzy II**, โหนด **For Sacrifice**, ทดลองระบบจับมอนสเตอร์ในป่าดงดิบ, เทียบแพ็คสนับสนุนและซื้อ **Currency Stash Tab**, และสอนใช้เมนู Trade/Shop ในเกม.
+4. **การสำรวจ & เควสต์**: ลุยเนื้อเรื่อง Act 3 ถึง Act 5–6 และเข้าสู่ Endgame, จบเนื้อเรื่องบทที่ 3, เดินทางไปหา Alva ทำภารกิจ Kingsmarch, เกาะ Ngakanu (ครีบฉลาม) และเมืองท่า Arastas (ASR: `Arastra`), พร้อมเล่าประวัติเทพ **Sin** ผู้สร้าง Beast.
+5. **บอสและศึกสำคัญ**: ปะทะบอส **Ketzuli** (เคตซูลี นักบวชแห่งดวงอาทิตย์), เทียบความยากบอส Act 5 กับ Act 6, และบอสทาวไกร / พื้นที่เรือนจำและแมพท้ายเกม.

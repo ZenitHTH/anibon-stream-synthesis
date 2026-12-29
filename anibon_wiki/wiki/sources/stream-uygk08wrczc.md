@@ -34,3 +34,12 @@ status: "active"
 - ส่วนที่ 5: วิเคราะห์ธุรกิจเกม Open World กาชา เปรียบเทียบ Pickmos และถกประเด็นการเซ็นเซอร์สื่อจีน (`03:02:33`)
 - ส่วนที่ 6: ชมงานภาพ Arknights: Endfield วิเคราะห์คอมโบ Zhuang Fangyi และวิพากษ์ระบบสกินรถใน Wuthering Waves (`03:48:16`)
 - ส่วนที่ 7: เปิดกาชาตั๋วฟรีลุ้นตัวละครใหม่และกล่าวลาผู้ชมก่อนจบไลฟ์ (`05:01:30`)
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-uygk08wrczc.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-uygk08wrczc.json)
+- **Sampled**: `59/59` frames (`errors=0`, spans=`14`)
+- **Presence**: `at_desk`=57, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=57, `unknown`=2
+- **Emotion**: `calm_talking`=51, `joy_flex`=5, `shock`=1, `unknown`=2
+- **Notable Spans**:
+  - `00:52:33` (1f, ~5m00s) — `at_desk` / `shirt_on` / `shock`: กำลังพูดด้วยท่าทางตกใจ

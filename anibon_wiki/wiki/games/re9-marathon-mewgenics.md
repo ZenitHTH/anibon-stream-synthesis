@@ -1,9 +1,27 @@
 ---
 title: "Resident Evil Requiem (RE9), Marathon, Mewgenics & Indie/Console Showcase"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-18"
 tags: ["game", "capcom", "resident-evil", "re9", "bungie", "marathon", "mewgenics", "umigari", "lost-soul-aside", "tales-runner"]
 sources:
+  - "[[stream--bskb3ytpuq]]"
+  - "[[stream-2n1csgu82do]]"
+  - "[[stream-biowg1rscku]]"
+  - "[[stream-cgf29jergnu]]"
+  - "[[stream-e0e6vqszuoi]]"
+  - "[[stream-g5vuwyr8qw4]]"
+  - "[[stream-goji7k_j8ci]]"
+  - "[[stream-hcygeyr2imk]]"
+  - "[[stream-inkm5w4_vus]]"
+  - "[[stream-r1zeoqqkttk]]"
+  - "[[stream-s27pvllgbww]]"
+  - "[[stream-soc6jzfd_j8]]"
+  - "[[stream-vhsf4ov5mnm]]"
+  - "[[stream-vppwrhvrwxi]]"
+  - "[[stream-w854zl46pla]]"
+  - "[[stream-wijzq6dhgte]]"
+  - "[[stream-xr-q2he1re4]]"
+  - "[[stream-yunseoldciw]]"
   [
     "[[stream-2n1csgu82do]]",
     "[[stream-cgf29jergnu]]",
@@ -11,6 +29,8 @@ sources:
     "[[stream-wijzq6dhgte]]",
     "[[stream-biowg1rscku]]",
     "[[stream-vhsf4ov5mnm]]",
+    "[[stream-inkm5w4_vus]]",
+    "[[stream-vppwrhvrwxi]]",
     "[[stream-g5vuwyr8qw4]]",
     "[[stream-r1zeoqqkttk]]",
     "[[stream-s27pvllgbww]]",
@@ -49,6 +69,8 @@ status: "active"
 - **2026-02-25** — [[stream-wijzq6dhgte]]: รายงานข่าว *Tales Runner* คัมแบ็กแต่เกิดบั๊กลบไฟล์ผู้ใช้จน CEO ต้องออกมาขอโทษและแจก Zip Client พร้อมวิธีติดตั้ง (`00:01:24`, `03:30:36`, `03:38:33`).
 - **2026-02-27** — [[stream-biowg1rscku]]: รีวิว *RE9* (`03:27:00`), ขอบคุณโดเนทซื้อ *RE9* (`07:13:00`), และทดสอบเล่น *Marathon Server Slam* วิจารณ์ยอดคนเล่นลด, เทียบราคา *Arc Raiders* / *PUBG* / *Tarkov*, บ่นสีนีออนแสบตา ก่อนสลับไป [[deadlock]] (`03:50:00`, `06:18:00`–`07:45:00`).
 - **2026-04-28** — [[stream-vhsf4ov5mnm]]: วิเคราะห์ว่า *Destiny* / *Marathon* ของ Bungie ไม่รอดแน่นอน (`02:45:04`).
+- **2026-06-06** — [[stream-inkm5w4_vus]]: ชมตัวอย่าง *Resident Evil: Code Veronica* ใน Summer Game Fest (`00:33:45`) และวิจารณ์สไตล์อาร์ต *Marathon* ของ Bungie ใน State of Play ที่มองศัตรูยาก (`04:24:18`).
+- **2026-06-07** — [[stream-vppwrhvrwxi]]: เม้าท์มอยดราม่าระหว่างโปรเจกต์ *Marathon* กับ *Destiny 2* (`00:54:33`) และตื่นเต้นวันวางจำหน่าย *Beast of Reincarnation* (`08:57:11`).
 - **2026-07-13** — [[stream-g5vuwyr8qw4]]: พูดคุยเปรียบเทียบ [[uma-musume]] ปะทะ *Tales Runner* (`05:51:40`).
 - **2026-08-07** — [[stream-r1zeoqqkttk]]: บ่นระบบ Stealth ของ *Beast of Reincarnation* เทียบกับ *Lost Soul Aside* (`02:38:35`).
 - **2026-09-08** — [[stream-s27pvllgbww]]: แซวตัวอย่างหนัง *ธี่หยด 2* ว่ากลายพันธุ์เป็น *Resident Evil* ผสม *Doom* (`06:28:40`).

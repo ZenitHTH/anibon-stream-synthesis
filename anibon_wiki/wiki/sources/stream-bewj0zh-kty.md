@@ -88,3 +88,10 @@ status: "active"
 - `06:13:47` — [Ending] กล่าวขอบคุณผู้ชมและปิดไลฟ์พร้อมแซวผลบอลแมนยู
 - `06:19:33` — [Talk] เล่าเหตุการณ์คนแต่งคอสเพลย์เป็นลมในงาน Thailand Game Show เนื่องจากสภาพอากาศและเสียงที่ดังเกินไป
 - `06:24:02` — [Ending] กล่าวขอบคุณผู้ชมและปิดไลฟ์ พร้อมขออภัยเรื่องปัญหาอินเทอร์เน็ตที่ทำให้สตรีมกระตุก
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-bewj0zh-kty.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-bewj0zh-kty.json)
+- **Sampled**: `77/77` frames (`errors=0`, spans=`15`)
+- **Presence**: `at_desk`=9, `no_webcam`=68
+- **Wardrobe**: `shirt_on`=9, `unknown`=68
+- **Emotion**: `calm_talking`=8, `unknown`=69

@@ -182,3 +182,10 @@ status: "active"
 - `09:46:47` — [Review] ตีแผ่จุดด้อย Phantom Blade Zero ทั้งด้านงานอาร์ตที่ธรรมดาและ Progression เกมที่น่าเบื่อเมื่อเทียบกับ Black Myth: Wukong
 - `09:49:30` — [Review] วิจารณ์ระบบการสำรวจของ Phantom Blade Zero ที่ขาดความหลากหลายและเน้นการใช้ฉากซ้ำ
 - `09:54:17` — [Talk] พูดถึงเกม Burning Souls และความคาดหวังต่อทีมพัฒนา Nomadic ที่เป็นคนไทย
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-xeopuvprw60.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-xeopuvprw60.json)
+- **Sampled**: `120/120` frames (`errors=0`, spans=`16`)
+- **Presence**: `at_desk`=118, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=118, `unknown`=2
+- **Emotion**: `calm_talking`=111, `joy_flex`=5, `playful_tease`=1, `unknown`=3

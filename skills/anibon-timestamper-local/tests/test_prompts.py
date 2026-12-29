@@ -686,6 +686,86 @@ class TestPrompts(unittest.TestCase):
         self.assertIn("SECONDARY WORLD IDENTITY REFERENCE: tokusatsu-stream", wi)
         self.assertIn("Watch party", wi)
 
+    def test_prompts_include_livechat_priority_no_unverified_acronyms_joke_and_website_rules(self):
+        chunk = {
+            "_idx": 100,
+            "items": [{"timestamp": "03:46:37", "start": 13597.0, "text": "ทดสอบ"}],
+        }
+        rec = build_recursive_prompt(
+            chunk=chunk,
+            current_topic="WatchParty",
+            rolling_summary="Screen: WatchParty | Topic: test",
+            lang="th",
+            keyframes=[("04:23:04", "tile.jpg", None, "STORYBOARD SCREEN")],
+        )
+        self.assertIn("LIVECHAT SPELLING PRIORITY", rec)
+        self.assertIn("NEVER invent, guess, or abbreviate unverified acronyms", rec)
+        self.assertIn("comparison joke", rec)
+        self.assertIn("official game website, download/pre-register page", rec)
+        self.assertIn("official game websites/download/spec pages", rec)
+
+        grp = build_group_prompt(
+            chunks=[chunk],
+            group_idx=20,
+            prev_tail="",
+            lang="th",
+            signals_map={},
+            workspace=Path(self.tmp_dir.name),
+        )
+        self.assertIn("Prioritize LiveChat spellings", grp)
+        self.assertIn("unverified acronyms", grp)
+        self.assertIn("comparison joke", grp)
+
+    def test_recursive_prompt_guards_negation_reaction_and_final_outro(self):
+        chunk = {
+            "_idx": 207,
+            "items": [{"timestamp": "07:45:45", "start": 27945.0, "text": "ขอบคุณทุกคนมากครับ ฝันดี"}],
+        }
+        prompt = build_recursive_prompt(
+            chunk=chunk,
+            current_topic="คุยเรื่องข่าว",
+            rolling_summary="ข่าวทั่วไป",
+            lang="th",
+            total_chunks=209,
+        )
+        self.assertIn("OUTRO / FINAL CHUNKS RULE", prompt)
+        self.assertIn("MUST set is_continuation=false", prompt)
+        self.assertIn("NEGATION & REFUSAL GUARD", prompt)
+        self.assertIn("ปฏิเสธพูดซ้ำ", prompt)
+        self.assertIn("ข้ามประเด็น", prompt)
+        self.assertIn("ไม่เล่น", prompt)
+        self.assertIn("CONTINUOUS-SPEECH REACTION GUARD", prompt)
+        self.assertIn("NEVER copy an earlier trailer/title from Rolling Context Chain", prompt)
+
+    def test_non_final_chunk_omits_outro_rule(self):
+        chunk = {
+            "_idx": 50,
+            "items": [{"timestamp": "02:00:00", "start": 7200.0, "text": "คุยต่อ"}],
+        }
+        prompt = build_recursive_prompt(
+            chunk=chunk,
+            current_topic="คุยต่อ",
+            rolling_summary="คุยต่อ",
+            lang="th",
+            total_chunks=209,
+        )
+        self.assertNotIn("OUTRO / FINAL CHUNKS RULE", prompt)
+
+    def test_partial_number_remake_guard_and_garbled_trigger(self):
+        chunk = {
+            "_idx": 194,
+            "items": [{"timestamp": "07:16:36", "start": 26196.0, "text": "SO นั่นรีเมคอ่ะ 4 รีเมค มาพร้อมกับ expedition 33"}],
+        }
+        prompt = build_recursive_prompt(
+            chunk=chunk,
+            current_topic="วิเคราะห์ข่าว Xbox",
+            rolling_summary="Screen: Browser | Topic: วิเคราะห์ข่าว Xbox",
+            lang="th",
+            total_chunks=255,
+        )
+        self.assertIn("NEVER guess a high-frequency franchise purely from a partial number+word clue", prompt)
+        self.assertIn("ambiguous '<short token> รีเมค/ภาค <N>'", prompt)
+
 
 if __name__ == "__main__":
     unittest.main()

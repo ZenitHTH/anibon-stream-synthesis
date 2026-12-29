@@ -1,0 +1,1008 @@
+{
+  "video_id": "NGRVT9TZUzI",
+  "source": "local_webcam_chunk",
+  "model": "google/gemma-4-26b-a4b-qat",
+  "step_sec": 300,
+  "paused": false,
+  "summary": {
+    "sampled_frames": 98,
+    "ok_frames": 98,
+    "errors": 0,
+    "presence": {
+      "no_webcam": 3,
+      "at_desk": 95
+    },
+    "wardrobe": {
+      "unknown": 3,
+      "shirt_on": 95
+    },
+    "emotion": {
+      "unknown": 3,
+      "calm_talking": 90,
+      "joy_flex": 4,
+      "playful_tease": 1
+    }
+  },
+  "events": [
+    {
+      "sec": 0,
+      "ts": "00:00:00",
+      "file": "wc_000000.jpg",
+      "presence": "no_webcam",
+      "wardrobe": "unknown",
+      "emotion": "unknown",
+      "note": "ไม่พบภาพ Pu Boat ในเฟรมนี้",
+      "conf": 1.0
+    },
+    {
+      "sec": 530,
+      "ts": "00:08:50",
+      "file": "wc_000530.jpg",
+      "presence": "no_webcam",
+      "wardrobe": "unknown",
+      "emotion": "unknown",
+      "note": "เป็นภาพอนิเมะ ไม่ใช่ภาพจากกล้องเว็บแคม",
+      "conf": 1.0
+    },
+    {
+      "sec": 845,
+      "ts": "00:14:05",
+      "file": "wc_000845.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อลายสีดำชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 1221,
+      "ts": "00:20:21",
+      "file": "wc_001221.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายการ์ตูนสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 1559,
+      "ts": "00:25:59",
+      "file": "wc_001559.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายการ์ตูน กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 1876,
+      "ts": "00:31:16",
+      "file": "wc_001876.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "สวมเสื้อสีดำลายกราฟิกสีชมพู กำลังยิ้ม",
+      "conf": 1.0
+    },
+    {
+      "sec": 2233,
+      "ts": "00:37:13",
+      "file": "wc_002233.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังยิ้ม",
+      "conf": 1.0
+    },
+    {
+      "sec": 2571,
+      "ts": "00:42:51",
+      "file": "wc_002571.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 2880,
+      "ts": "00:48:00",
+      "file": "wc_002880.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 3258,
+      "ts": "00:54:18",
+      "file": "wc_003258.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 3598,
+      "ts": "00:59:58",
+      "file": "wc_003598.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 3907,
+      "ts": "01:05:07",
+      "file": "wc_003907.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 4221,
+      "ts": "01:10:21",
+      "file": "wc_004221.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังมองกล้อง",
+      "conf": 1.0
+    },
+    {
+      "sec": 4564,
+      "ts": "01:16:04",
+      "file": "wc_004564.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 4897,
+      "ts": "01:21:37",
+      "file": "wc_004897.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพูขาว",
+      "conf": 1.0
+    },
+    {
+      "sec": 5210,
+      "ts": "01:26:50",
+      "file": "wc_005210.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 5518,
+      "ts": "01:31:58",
+      "file": "wc_005518.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 5833,
+      "ts": "01:37:13",
+      "file": "wc_005833.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 6149,
+      "ts": "01:42:29",
+      "file": "wc_006149.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อฮู้ดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 6493,
+      "ts": "01:48:13",
+      "file": "wc_006493.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 6806,
+      "ts": "01:53:26",
+      "file": "wc_006806.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 7120,
+      "ts": "01:58:40",
+      "file": "wc_007120.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 7471,
+      "ts": "02:04:31",
+      "file": "wc_007471.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 7784,
+      "ts": "02:09:44",
+      "file": "wc_007784.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 8122,
+      "ts": "02:15:22",
+      "file": "wc_008122.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "สวมเสื้อลายสีดำชมพู กำลังยิ้มดีใจ",
+      "conf": 1.0
+    },
+    {
+      "sec": 8425,
+      "ts": "02:20:25",
+      "file": "wc_008425.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 8725,
+      "ts": "02:25:25",
+      "file": "wc_008725.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 9062,
+      "ts": "02:31:02",
+      "file": "wc_009062.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 9362,
+      "ts": "02:36:02",
+      "file": "wc_009362.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 9664,
+      "ts": "02:41:04",
+      "file": "wc_009664.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 9991,
+      "ts": "02:46:31",
+      "file": "wc_009991.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 10321,
+      "ts": "02:52:01",
+      "file": "wc_010321.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 10670,
+      "ts": "02:57:50",
+      "file": "wc_010670.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 11005,
+      "ts": "03:03:25",
+      "file": "wc_011005.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 11336,
+      "ts": "03:08:56",
+      "file": "wc_011336.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 11636,
+      "ts": "03:13:56",
+      "file": "wc_011636.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 11959,
+      "ts": "03:19:19",
+      "file": "wc_011959.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 12309,
+      "ts": "03:25:09",
+      "file": "wc_012309.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 12617,
+      "ts": "03:30:17",
+      "file": "wc_012617.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 12935,
+      "ts": "03:35:35",
+      "file": "wc_012935.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 13262,
+      "ts": "03:41:02",
+      "file": "wc_013262.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 13570,
+      "ts": "03:46:10",
+      "file": "wc_013570.jpg",
+      "presence": "no_webcam",
+      "wardrobe": "unknown",
+      "emotion": "unknown",
+      "note": "ไม่พบภาพกล้องเว็บแคม",
+      "conf": 1.0
+    },
+    {
+      "sec": 13883,
+      "ts": "03:51:23",
+      "file": "wc_013883.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 14209,
+      "ts": "03:56:49",
+      "file": "wc_014209.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู",
+      "conf": 1.0
+    },
+    {
+      "sec": 14552,
+      "ts": "04:02:32",
+      "file": "wc_014552.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังยิ้ม",
+      "conf": 0.9
+    },
+    {
+      "sec": 14865,
+      "ts": "04:07:45",
+      "file": "wc_014865.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 15165,
+      "ts": "04:12:45",
+      "file": "wc_015165.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 15498,
+      "ts": "04:18:18",
+      "file": "wc_015498.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 15798,
+      "ts": "04:23:18",
+      "file": "wc_015798.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 16108,
+      "ts": "04:28:28",
+      "file": "wc_016108.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 16430,
+      "ts": "04:33:50",
+      "file": "wc_016430.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 16758,
+      "ts": "04:39:18",
+      "file": "wc_016758.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู",
+      "conf": 1.0
+    },
+    {
+      "sec": 17093,
+      "ts": "04:44:53",
+      "file": "wc_017093.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 17443,
+      "ts": "04:50:43",
+      "file": "wc_017443.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 17770,
+      "ts": "04:56:10",
+      "file": "wc_017770.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 18084,
+      "ts": "05:01:24",
+      "file": "wc_018084.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 18418,
+      "ts": "05:06:58",
+      "file": "wc_018418.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 18736,
+      "ts": "05:12:16",
+      "file": "wc_018736.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "joy_flex",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังยิ้ม",
+      "conf": 1.0
+    },
+    {
+      "sec": 19036,
+      "ts": "05:17:16",
+      "file": "wc_019036.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 19364,
+      "ts": "05:22:44",
+      "file": "wc_019364.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 19666,
+      "ts": "05:27:46",
+      "file": "wc_019666.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู",
+      "conf": 1.0
+    },
+    {
+      "sec": 19980,
+      "ts": "05:33:00",
+      "file": "wc_019980.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 20280,
+      "ts": "05:38:00",
+      "file": "wc_020280.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 20586,
+      "ts": "05:43:06",
+      "file": "wc_020586.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 20945,
+      "ts": "05:49:05",
+      "file": "wc_020945.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 21300,
+      "ts": "05:55:00",
+      "file": "wc_021300.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 21656,
+      "ts": "06:00:56",
+      "file": "wc_021656.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 22036,
+      "ts": "06:07:16",
+      "file": "wc_022036.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 22344,
+      "ts": "06:12:24",
+      "file": "wc_022344.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 22650,
+      "ts": "06:17:30",
+      "file": "wc_022650.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "playful_tease",
+      "note": "สวมเสื้อลายสีดำชมพู กำลังยิ้มและยกแขนขึ้น",
+      "conf": 1.0
+    },
+    {
+      "sec": 22974,
+      "ts": "06:22:54",
+      "file": "wc_022974.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำ กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 23274,
+      "ts": "06:27:54",
+      "file": "wc_023274.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 23574,
+      "ts": "06:32:54",
+      "file": "wc_023574.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 23903,
+      "ts": "06:38:23",
+      "file": "wc_023903.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 24224,
+      "ts": "06:43:44",
+      "file": "wc_024224.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 24527,
+      "ts": "06:48:47",
+      "file": "wc_024527.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อลายสีชมพูดำ กำลังเอามือแตะปาก",
+      "conf": 0.9
+    },
+    {
+      "sec": 24836,
+      "ts": "06:53:56",
+      "file": "wc_024836.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 25145,
+      "ts": "06:59:05",
+      "file": "wc_025145.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 25545,
+      "ts": "07:05:45",
+      "file": "wc_025545.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 25866,
+      "ts": "07:11:06",
+      "file": "wc_025866.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังเอามือจับศีรษะ",
+      "conf": 0.9
+    },
+    {
+      "sec": 26223,
+      "ts": "07:17:03",
+      "file": "wc_026223.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 26552,
+      "ts": "07:22:32",
+      "file": "wc_026552.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 26893,
+      "ts": "07:28:13",
+      "file": "wc_026893.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 27197,
+      "ts": "07:33:17",
+      "file": "wc_027197.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อลายสีดำชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 27538,
+      "ts": "07:38:58",
+      "file": "wc_027538.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อลายสีชมพูดำ กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 27861,
+      "ts": "07:44:21",
+      "file": "wc_027861.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อลายกราฟิกสีดำชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 28218,
+      "ts": "07:50:18",
+      "file": "wc_028218.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 28531,
+      "ts": "07:55:31",
+      "file": "wc_028531.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 28832,
+      "ts": "08:00:32",
+      "file": "wc_028832.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 29175,
+      "ts": "08:06:15",
+      "file": "wc_029175.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 29510,
+      "ts": "08:11:50",
+      "file": "wc_029510.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 29838,
+      "ts": "08:17:18",
+      "file": "wc_029838.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 30163,
+      "ts": "08:22:43",
+      "file": "wc_030163.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 30511,
+      "ts": "08:28:31",
+      "file": "wc_030511.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 30811,
+      "ts": "08:33:31",
+      "file": "wc_030811.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำลายสีชมพู กำลังพูดคุย",
+      "conf": 1.0
+    },
+    {
+      "sec": 31133,
+      "ts": "08:38:53",
+      "file": "wc_031133.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู กำลังพูดคุย",
+      "conf": 0.9
+    },
+    {
+      "sec": 31494,
+      "ts": "08:44:54",
+      "file": "wc_031494.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อยืดสีดำลายกราฟิกสีชมพู",
+      "conf": 1.0
+    },
+    {
+      "sec": 31819,
+      "ts": "08:50:19",
+      "file": "wc_031819.jpg",
+      "presence": "at_desk",
+      "wardrobe": "shirt_on",
+      "emotion": "calm_talking",
+      "note": "สวมเสื้อสีดำ กำลังยิ้มให้กล้อง",
+      "conf": 1.0
+    }
+  ]
+}

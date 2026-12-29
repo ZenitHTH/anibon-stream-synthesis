@@ -1,7 +1,7 @@
 ---
-title: "Stream e0E6VqsZUoI — ANIBON Stream e0E6VqsZUoI"
+title: "Stream e0E6VqsZUoI — ผม เกลียด Wo Long ... แต่เพราะ สามก๊ก เลยเล่นต่อ ..."
 category: "source"
-updated: "2026-11-21"
+updated: "2026-12-20"
 video_id: "e0E6VqsZUoI"
 upload_date: "unknown"
 tags: ["anibon", "fate-grand-order", "gacha-business-and-endgame-philosophy", "genshin-impact", "pokemon", "re9-marathon-mewgenics", "stream", "wo-long"]
@@ -9,7 +9,7 @@ sources: []
 status: "active"
 ---
 
-# Stream `e0E6VqsZUoI` — ANIBON Stream e0E6VqsZUoI
+# Stream `e0E6VqsZUoI` — ผม เกลียด Wo Long ... แต่เพราะ สามก๊ก เลยเล่นต่อ ...
 
 - **Upload Date**: `unknown`
 - **YouTube URL**: `https://www.youtube.com/watch?v=e0E6VqsZUoI`

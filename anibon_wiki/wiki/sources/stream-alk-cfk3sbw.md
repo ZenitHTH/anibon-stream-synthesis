@@ -74,3 +74,10 @@ status: "active"
 - `03:57:31` — [Reaction] หัวร้อนพ่ายแพ้โหมด Schemacraft และอธิบายกลไกเด้งเลือดของ T Corp
 - `04:05:45` — [Talk] กล่าวขอบคุณผู้ชมท้ายไลฟ์และสรุปมุมมองเบต้า Schemacraft
 - `04:08:08` — [Ending] อำลาผู้ชมหลังจบไลฟ์ Limbus Company พร้อมนัดไลฟ์ข่าวและดิจิมอน
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-alk-cfk3sbw.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-alk-cfk3sbw.json)
+- **Sampled**: `50/50` frames (`errors=0`, spans=`6`)
+- **Presence**: `at_desk`=49, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=49, `unknown`=1
+- **Emotion**: `calm_talking`=47, `joy_flex`=1, `playful_tease`=1, `unknown`=1

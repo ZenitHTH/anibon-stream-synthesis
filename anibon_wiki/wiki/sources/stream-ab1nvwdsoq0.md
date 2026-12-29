@@ -124,3 +124,10 @@ status: "active"
 - `10:01:50` — [Death] บ่นเอฟเฟกต์ไฟบดบังการมองเห็นจนพลาดท่าแพ้หัวหน้าผู้คุมอนันการ
 - `10:08:31` — [Gameplay] ส่องอาวุธใหม่ คอนต้าตกเพลิง หลังปะทะหัวหน้าผู้คุมอนันการ
 - `10:14:11` — [Ending] กล่าวขอบคุณผู้ชมและปิดไลฟ์สตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-ab1nvwdsoq0.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-ab1nvwdsoq0.json)
+- **Sampled**: `124/124` frames (`errors=0`, spans=`16`)
+- **Presence**: `at_desk`=119, `no_webcam`=5
+- **Wardrobe**: `shirt_on`=119, `unknown`=5
+- **Emotion**: `calm_talking`=114, `joy_flex`=4, `playful_tease`=1, `unknown`=5

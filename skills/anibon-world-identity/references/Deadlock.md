@@ -102,9 +102,65 @@
 | **โบรคเกอร์ / เดอะ โบรคเกอร์** | **The Broker (เดอะ โบรคเกอร์)** | ร้านค้าไอเทมต้องสาป Cursed Items |
 | **อัพโฟโล / อ้าวโฟโล** | **Abrams (เอแบรห์มส์)** | มักมาคู่กับคำว่า "สายต่อย", "ดูดเลือด", "Parry" |
 | **วันติกเซ็น / เซเลส** | **Vindicta (วินดิกต้า)** | มักมาคู่กับคำว่า "ยืนที่สูง", "บิน", "สไนเปอร์", "กระโดด" |
-| **ซิลเวอร์ / ชิลเวอร์** | **Shiv (ชิฟ)** | มักมาคู่กับคำว่า "ปามีด", "เลือดไหล", "มีด" |
+| **ชิลเวอร์ / (ซิลเวอร์ ในบริบทปามีดเลือดไหล)** | **Shiv (ชิฟ)** | มักมาคู่กับคำว่า "ปามีด", "เลือดไหล", "มีด" *(ระวังสับสนกับฮีโร่ใหม่ชื่อ **Silver**)* |
+| **ซิลเวอร์ (ในบริบทฮีโร่/สกินใหม่)** | **Silver (ซิลเวอร์)** | ฮีโร่จาก Playtest / Hero Labs — อย่าเหมารวมเป็น Shiv |
 | **หนู / น้องหนู** | **Mo & Krill (โม แอนด์ คริลล์)** | ตัวแทงก์ดำดิน พ่นทราย และมีบัฟสะท้อนดาเมจ |
 | **กอร์เซเวน / เซเลส** | **Seven (เซเว่น)** | ฮีโร่สายฟ้า ปล่อยพายุอัลติกว้าง |
 | **ดายนามอง / ดายนาโม** | **Dynamo (ไดนาโม)** | ฮีโร่เปิดไฟต์ ดูดรวบ Singularity |
-| **เด็ดลอง / เลนลอง** | **Deadlock (เดดล็อก)** | ชื่อเกมหลัก |
+| **เด็ดลอง / เลนลอง / Deadl็อก** | **Deadlock (เดดล็อก)** | ชื่อเกมหลัก |
 | **ปู่บอท** | **ปู่โบ๊ต (Boat)** | ชื่อสตรีมเมอร์ ANIBON Official |
+| **Secret chชนี build** | **Secret Chinese build** | มีมบิลด์จีนสุดปั่นในคอมมูนิตี้ Deadlock |
+| **การ์ด Canon** | **Glass Cannon** | ชื่อไอเทมใน Deadlock *(อย่าแทนด้วยคำว่า แคนอน)* |
+| **Deadl็อน / Deock** | **Deadlock (เดดล็อก)** | รูปคำเพี้ยนจาก Whisper ในสตรีม `NGRVT9TZUzI` |
+| **Infั** | **Infernus (อินเฟอร์นัส)** | ชื่อฮีโร่สายไฟเผา (อย่าปล่อยเป็นคำตัดสั้น) |
+| **Diptor** | **Drifter (ดริฟเตอร์)** | ฮีโร่เลนเหลือง (*York*) |
+| **War Stone / วาร Stone** | **Warp Stone** | ไอเทมกดใช้วาร์ปสูง + Bullet Resist |
+| **Phantom Strikes** | **Phantom Strike** | ไอเทมกดใช้ล้วงตัวบิน (เอกพจน์ ไม่ใช่สกิล) |
+| **แรดมัน** | **Lash มัน** | อย่าแทน `Radม` ด้วย `Lash` เพราะกินตัว `ม` จาก `มัน` |
+
+---
+
+## 🎮 Stream Chronology & Play History
+
+- **2026-12-25** (`d9WcOfxy35Q` — *โบ๊ต เมื่อไหร่จะเป็นโปร เกม Deadlock จ้ะ ?*):
+  - **1. ประเด็นเมต้า, Mod & ไอเทมเทศกาล**: ถกเมต้าสโนว์บอล (*Seven* ฟาร์มไว), แนะนำ **Better Build** Mod & **Deadlock Mod Manager / Mods Store** (`00:15:18`, `00:20:15`), วิเคราะห์ **Nurse Harrow** (ซัพพอร์ตยิงเพื่อนเพื่อฮีล, เทียบสกิล 3 Headshot กับ *Paradox*, เก็บปลิงยาก), **Deadman Danny** (อัลติถูกเนิร์ฟ), **Venator** (บาทหลวงสายแครี่เอาตัวรอดเก่ง), **Abrams vs Billy**, **Mina** (หลุดเมต้าเพราะเปราะ), และไอเทมคริสต์มาส **The Broker (Ghost of Christmas Present)** (ใส่ได้สูงสุด 4 ชิ้น, สุ่มรับชิ้นแรกฟรี, `00:43:56`, `00:59:33`–`01:13:35`, `02:00:48`).
+  - **2. ปัญหาเครื่อง / เกม**: เจอจังหวะเกมค้างกลางไฟต์แมตช์ 3 (`02:46:30`), ขึ้นป๊อปอัป `GAME IS PAUSED by Rekus` (`02:50:23`), และล็อบบี้ก่อนหน้าแมตช์ 3 ถูกยกเลิก (`02:18:53`).
+  - **3. บิลด์ & สกินม็อด**: ทดลอง **Secret Chinese / Build `958121`** (*Nurse Harrow* สายหมัด "Immortal", `02:58:53`–`03:02:24`), ม็อดสกิน *Lady Geist* (*Silver Wolf* HSR), ม็อดสกิน *Paradox* (*Agnes Tachyon*), และจอ Pre-Roll *Haru Urara*.
+  - **4. ผลการแข่งขัน (4 แมตช์ — ชนะ 3 แพ้ 1)**:
+    - Match 1 (`00:51:34`–`01:28:38`): **Lady Geist** → **WIN (`HIDDEN KING Victory`)**
+    - Match 2 (`01:30:36`–`02:08:13`): **Paradox** → **WIN (`ARCHMOTHER Victory`)** (แย่งกล่องคริสต์มาสใต้ดินบริเวณหอระฆัง, *Paige* แจกโล่ 3 คน)
+    - Match 3 (`02:23:00`–`02:55:12`): **Nurse Harrow** → **WIN (`ARCHMOTHER Victory`)** (บุก Mid Boss `02:42:04`)
+    - Match 4 (`03:05:47`–`03:42:50`): **Nurse Harrow (`Build 958121`)** → **LOSS (`HIDDEN KING Defeat`)** (ปะทะ *Calico* + *Viscous*, ฉีกดันป้อมสวน 6 คน `03:31:04`)
+  - **5. Confirmed ASR Drift Notes**: `Venetor` → *Venator*, `Villey` → *Billy*, `Deerman` → *Doorman*, `Mod.Store` → *Mods Store (Mod Manager)*, `Santa's Workshop` → *The Broker (Ghost of Christmas Present)*, `Did Bill make nurse horority` → hallucination of *"This Build Makes Nurse Harrow Immortal!"*, `Silver Harส` → hero *Silver* + `ส` (not *Silver Palace*).
+
+- **2026-12-26** (`NGRVT9TZUzI` — *โบ๊ตล็อค*, `08:54:45`):
+  - **1. ประเด็นพูดคุย, อีเวนต์ & ข่าวเกม**: แจ้งแผนไลฟ์ฉุกเฉินหลัง **EasyDonate** โดนโจมตีไซเบอร์ (`00:09:43`, โชว์โพสต์ X `@anibonphuboat` ตอนปิดไลฟ์ `08:54:11`), คุยระบบแบน *Ranked Beta Season 2* (`00:32:08`), แนะนำและเปิด **Deadlock Mod Manager** (`00:42:52`, `02:22:26`), บ่น *Kelvin* โดนเนิร์ฟ (`03:02:34`) และ *Viscous* (`03:42:21`), แซว **Riot Games** ปรับกล่อง Hextech กาชา (`04:29:26`), เล่าข่าว **Steam** จ้าง **Sumsub** ยืนยันตัวตนนักพัฒนา (`04:59:41`), เทียบ *Limbus Company* (`05:06:23`), วิเคราะห์ไอเทมล้างดีบัฟรับมือ *Infernus*/*Shiv* (`05:30:08`), เช็กกล่องของขวัญ **Gifts from Santa 2026** หน้าต้นคริสต์มาส (25 ธ.ค. – 13 ม.ค., `06:18:11`), แซวโฆษณา *Monomax* แมนยูอันดับ 20 และ *Harry Potter* ที่ 1 (`07:33:52`).
+  - **2. ปัญหา Hardware / Network / เกม**: หลุดช่วงโหลดเข้าแมตช์ 1 สลับจาก *Silver Wolf* เป็น *Silver* (`00:45:03`), เน็ตหลุด/กระตุกจนหยุดรอ 2 ครั้ง (`00:51:28`, `01:11:20`), เมาส์มีปัญหา (`03:15:23`, `06:25:14`), มินิแมปใหญ่เกินไป (`03:07:21`), เกมแล็กจนหน้าจอค้างกระตุกกลางไฟต์ (`03:54:27`), รอคิวหาห้อง 3 นาที (`08:13:20`–`08:21:15`).
+  - **3. ระบบเกม บิลด์ & สกินม็อด**: คลังม็อดใน **Deadlock Mod Manager** (`Alf` over *Silver*, `Dream Journey` over *Nurse Harrow*, `Silver Wolf` over *Lady Geist*, `Agnes Tachyon` over *Paradox*, `Pikachu` over *Seven*, `Nakayama Festa` over *Wraith*, `Better Builds`), มีม **Secret Chinese Build** หมอฉีดสเตียรอยด์ (`02:15:44`), บิลด์ **Piggy's Support Harrow** (`02:52:54`), ส่องสถิติ *Silver Wolf* (5 เล่น 4 ชนะ) และชมม็อด *Violet* เพลงอัลติมิกุ (`05:07:52`), ส่องบิลด์ **C9 Saiah** (`07:26:58`), สรุปข้อเสีย *Nurse Harrow* ฟาร์มเงินยากถ้าไม่ค่อยได้คิล (`08:51:49`).
+  - **4. การแข่งขัน & บอส (12 แมตช์ — ชนะ 8 แพ้ 4)**: คอลตี *Mid Boss* (`01:31:55`, `02:07:17`, `06:10:59`), ไล่รุมเก็บ *Deadman Danny* (`05:57:01`):
+    - M1 (`~00:45:03`–`01:37:30`): **Silver** (`Alf`) → **LOSS (`HIDDEN KING Defeat`)**
+    - M2 (`~01:41:44`–`02:15:22`): **Nurse Harrow** (`Dream Journey`) → **WIN (`ARCHMOTHER Victory`)**
+    - M3 (`~02:23:21`–`02:56:45`): **Nurse Harrow** (`Dream Journey`) → **LOSS (`HIDDEN KING Defeat`)**
+    - M4 (`~03:06:43`–`03:39:45`): **Silver** (`Alf`) → **WIN (`HIDDEN KING Victory`)**
+    - M5 (`~03:44:00`–`04:20:45`): **Silver** (`Alf`) → **WIN (`ARCHMOTHER Victory`)**
+    - M6 (`~04:25:16`–`05:01:10`): **Silver** (`Alf`) → **WIN (`ARCHMOTHER Victory`)**
+    - M7 (`~05:10:13`–`05:40:15`): **Silver** (`Alf`) → **LOSS (`ARCHMOTHER Defeat`)**
+    - M8 (`~05:44:10`–`06:17:30`): **Paradox** (`Agnes Tachyon`) → **WIN (`ARCHMOTHER Victory`)**
+    - M9 (`~06:24:30`–`06:54:00`): **Lady Geist** (`Silver Wolf`) → **WIN (`ARCHMOTHER Victory`)**
+    - M10 (`~06:59:53`–`07:32:08`): **Nurse Harrow** (`Dream Journey`) → **WIN (`HIDDEN KING Victory`)**
+    - M11 (`~07:39:45`–`08:09:30`): **Nurse Harrow** (`Dream Journey`) → **WIN (`HIDDEN KING Victory`)**
+    - M12 (`~08:22:49`–`08:50:00`): **Nurse Harrow** (`Dream Journey`) → **LOSS (`HIDDEN KING Defeat`)**
+  - **5. Confirmed ASR Drift Notes**: `Secret chชนี build` → *Secret Chinese build* (not *Secretly build*), `การ์ด Canon` → *Glass Cannon* (not *แคนอน*), `deลอ` (removed short prefix trap), `โate` (removed short suffix trap), `Silver Wolฟ` / `silverรวูฟ` → *Silver Wolf*, `hฮอลidิay` → *Holliday*, `Infั` → *Infernus*, `Deadl็อน` / `Deock` → *Deadlock*.
+
+- **2026-12-28** (`Yf-yVgfk0ww` — *โบ๊ต เริ่ม GIT GUD (นิดเดียว) ในเกม Deadlock*, `04:53:24`):
+  - **1. ประเด็นพูดคุย, มีม & ดราม่า**: เปิดไลฟ์อธิบายความหมาย *Get Good* (`00:06:53`), คุยดีไซน์/ลอร์ *Grey Talon*, *Shiv*, *Drifter* (`00:13:37`), แซว **Solomon** สายวางหมากเบียวเหมือน *อายาโนะโคจิ* (`00:58:58`, สกิล *Setup Bishop*, *Rook Battery*), Dual-track เชียร์ **แมนยู** พ้นโซนตกชั้น/นำ 2–0 ระหว่างแมตช์ 3 (`01:53:23`, `02:04:35`), เล่าลอร์ *Lash* แพ้ *Bebop* (`02:36:06`), ขอบคุณ **พี่โปจิ** เรดผู้ชมช่วงดึก (`03:54:13`) จนยอดคนดูพุ่งทะลุ **200 คน** (`04:04:18`).
+  - **2. ปัญหาเครื่อง / เกม / โหลดม็อด**: บ่นโหลดม็อด *Abrams* นานก่อนลงแมตช์ 5 (`03:17:26`), ผู้เล่นหลุดเกมเพราะเน็ตเน่า (`03:45:53`).
+  - **3. บิลด์, ไอเทม & สกินม็อด**: ถกความคุ้มค่า *Toxic Bullet* สำหรับ *Nurse Harrow* (`00:19:39`), ส่องบิลด์ **Saiah Harrow** ในหน้า *Build Browser* (`02:12:29`), ประโยชน์ **Warp Stone** เพิ่ม *Bullet Resist* & วาร์ปสูง (`02:17:45`), ฝึกเทคนิค *Shoulder Charge* ของ *Abrams* เลี้ยวอัดกำแพง (`03:24:43`), วิธีใช้ **Phantom Strike** + **Warp Stone** ล้วงตัวบิน (`03:28:11`), ใช้ **Secret Chinese build** (`03:02:58`); สกินม็อด: *Nijisanji* ผมฟ้า (*Paradox*), **LeBron James / Space Jam #6** (*Abrams*), **Maomao** (*Nurse Harrow*), *Dream Journey* (เลือกใน Roster).
+  - **4. ผลการแข่งขัน (6 แมตช์ — 6–0 ไร้พ่าย)**:
+    - M1 (`~00:20:30`–`00:50:18`): **Paradox** (default) → **WIN (`HIDDEN KING Victory`, `29:42`)**
+    - M2 (`~00:57:00`–`01:27:35`): **Paradox** (Nijisanji mod) → **WIN (`ARCHMOTHER Victory`, `30:04+`)**
+    - M3 (`~01:30:00`–`02:07:28`): **Paradox** (Nijisanji mod) → **WIN (`ARCHMOTHER` vs `HIDDEN KING`, `37:03`)**
+    - M4 (`~02:19:00`–`03:05:45`): **Paradox** (Nijisanji mod) → **WIN (`HIDDEN KING Victory`, `46:44`)**
+    - M5 (`~03:30:20`–`03:59:45`): **Abrams** (`LeBron James #6` mod) → **WIN (`HIDDEN KING Victory`, `28:48`)**
+    - M6 (`~04:07:50`–`04:48:00`): **Nurse Harrow** (`Maomao` mod, ร่วมทีม *Deadman Danny*) → **WIN (`ARCHMOTHER Victory`, `40:07`)**
+  - **5. Confirmed ASR Drift Notes**: `Diptor` → *Drifter*, `War Stone` → *Warp Stone*, `Phantom Strikes` → *Phantom Strike* (item), ลบ `deadl็อเรา`/`theล็อ` → *Deadlock* และ `Radม` → *Lash* ออกจาก `garbled_replacements.json`.

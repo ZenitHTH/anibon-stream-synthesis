@@ -306,6 +306,138 @@ class TestSignalDetector(unittest.TestCase):
             self.assertTrue(any("petit_planet.md" in f for f in c2_files))
             self.assertTrue(any("mindseye.md" in f for f in c2_files))
 
+    def test_phoenix_blocked_in_stage1_and_single_keyword_cannot_bleed_tokusatsu(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            (ws / "info.json").write_text(
+                json.dumps({"title": "Watch Party - Tokusatsu", "tags": ["Tokusatsu"]}, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            (chunks / "chunk_00.txt").write_text(
+                "ดูมาสค์ไรเดอร์ ร่างสุดยอด แปลงร่าง ไรเดอร์",
+                encoding="utf-8",
+            )
+            (chunks / "chunk_01.txt").write_text(
+                "ยูนะเป็นฟีนิกซ์ ฟีนิกซ์มีเรื่องตายแล้วเกิดใหม่ ฟีนิกซ์",
+                encoding="utf-8",
+            )
+            discovered = discover_reference_games()
+            self.assertNotIn("phoenix", discovered)
+            self.assertNotIn("ฟีนิกซ์", discovered)
+            signals = detect_signals_for_chunks(ws)
+            self.assertIn("tokusatsu_project_red", (signals["chunk_01"]["best_file"] or "").lower())
+            self.assertNotIn("ฟีนิกซ์", signals["chunk_01"]["matched_keywords"])
+
+    def test_generic_play_words_do_not_carryover_game_into_talk_chunks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            (chunks / "chunk_00.txt").write_text(
+                "เล่น Genshin Impact เปิดกาชา Fontaine", encoding="utf-8"
+            )
+            (chunks / "chunk_01.txt").write_text(
+                "พูดถึงซีรีส์ Harry Potter และนักแสดงที่มารับบทเล่นเป็น Snape ในเกมการเมือง",
+                encoding="utf-8",
+            )
+            (chunks / "chunk_02.txt").write_text(
+                "วิเคราะห์เรื่อง Harry Potter ต่อว่าเล่นบทนี้เหมาะไหม เกมนี้ดราม่าเยอะ",
+                encoding="utf-8",
+            )
+            signals = detect_signals_for_chunks(ws)
+            self.assertIn("genshin_impact", (signals["chunk_00"]["best_file"] or "").lower())
+            self.assertIsNone(signals["chunk_01"]["best_file"])
+            self.assertIsNone(signals["chunk_02"]["best_file"])
+
+    def test_two_consecutive_generic_lull_chunks_drop_carryover_even_after_streak(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            (chunks / "chunk_00.txt").write_text(
+                "เล่น Genshin Impact เปิดกาชา Fontaine", encoding="utf-8"
+            )
+            (chunks / "chunk_01.txt").write_text(
+                "กลับมาเล่น Genshin Impact ใน Fontaine ต่อ", encoding="utf-8"
+            )
+            (chunks / "chunk_02.txt").write_text(
+                "เล่นเกมนี้ต่อ", encoding="utf-8"
+            )
+            (chunks / "chunk_03.txt").write_text(
+                "พูดถึงซีรีส์ Harry Potter และนักแสดงที่มารับบทเล่นเป็น Snape ในเกมการเมือง",
+                encoding="utf-8",
+            )
+            signals = detect_signals_for_chunks(ws)
+            self.assertIn("genshin_impact", (signals["chunk_02"]["best_file"] or "").lower())
+            self.assertIsNone(signals["chunk_03"]["best_file"])
+
+    def test_thai_short_standing_crit_does_not_match_christian_or_christmas(self):
+        from signal_detector import filter_standing_gaming_words
+
+        _, standing = filter_standing_gaming_words("คริสเตียน วันคริสต์มาสนี้ คริสRedฟield")
+        self.assertNotIn("คริ", standing)
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            (chunks / "chunk_00.txt").write_text(
+                "เล่น Genshin Impact เปิดกาชา Fontaine", encoding="utf-8"
+            )
+            (chunks / "chunk_01.txt").write_text(
+                "พูดถึง Harry Potter และนักแสดงคริสเตียนกับวันคริสต์มาสนี้",
+                encoding="utf-8",
+            )
+            (chunks / "chunk_02.txt").write_text(
+                "ดู Harry Potter วันคริสต์มาสกับคริสRedฟield",
+                encoding="utf-8",
+            )
+            signals = detect_signals_for_chunks(ws)
+            self.assertIn("genshin_impact", (signals["chunk_00"]["best_file"] or "").lower())
+            self.assertNotIn("คริ", signals["chunk_01"]["standing_keywords"])
+            self.assertNotIn("คริ", signals["chunk_02"]["standing_keywords"])
+            self.assertIsNone(signals["chunk_01"]["best_file"])
+            self.assertIsNone(signals["chunk_02"]["best_file"])
+
+    def test_channel_tag_yugioh_does_not_lock_late_anchors_across_unrelated_chunks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            (ws / "info.json").write_text(json.dumps({
+                "title": "ข่าวเกม Summer Game Fest",
+                "description": "สตรีมข่าวเกม",
+                "tags": ["ยูกิโอ ปู่โบ๊ต", "อนิเมะ"],
+            }, ensure_ascii=False), encoding="utf-8")
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            for i in range(7):
+                (chunks / f"chunk_{i:02d}.txt").write_text(
+                    "สวัสดีครับ ดูข่าวเกม Summer Game Fest กันต่อเลย", encoding="utf-8"
+                )
+            signals = detect_signals_for_chunks(ws)
+            self.assertIsNone(signals["chunk_06"]["best_file"])
+
+    def test_ambiguous_tokens_do_not_hijack_to_unrelated_games(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp)
+            chunks = ws / "chunks"
+            chunks.mkdir()
+            (chunks / "chunk_00.txt").write_text(
+                "ดู Zenless Zone Zero 3.0 ตัวละครแปลงร่าง ลูเซีย ลีโน่", encoding="utf-8"
+            )
+            (chunks / "chunk_01.txt").write_text(
+                "พูดถึง Ace Combat 8 และเกม Saber Interactive กับ until dawn ใน State of Play",
+                encoding="utf-8",
+            )
+            signals = detect_signals_for_chunks(ws)
+            c0 = (signals["chunk_00"]["best_file"] or "").lower()
+            self.assertNotIn("tokusatsu_project_red", c0)
+            self.assertNotIn("eternal_return", c0)
+            self.assertNotIn("arknights_endfield", c0)
+            c1 = (signals["chunk_01"]["best_file"] or "").lower()
+            self.assertNotIn("tokusatsu_project_red", c1)
+            self.assertNotIn("dawn_of_war", c1)
+
 
 if __name__ == "__main__":
     unittest.main()

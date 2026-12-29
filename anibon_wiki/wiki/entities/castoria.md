@@ -26,4 +26,4 @@ status: "active"
 - **2026-11-11 — [[stream-yunseoldciw]] (`03:38:24`)**: เสนอทางเลือกการใช้ Double Castoria (2 กวิ้นแคส) ร่วมกับ 2 ราชินีเพื่อจัดการเวฟแรกให้ [[aoko-aozaki]].
 - **2026-11-16 — [[stream-tr9jozvysj8]] (`01:14:13`)**: แนะนำแคสทอเรียให้ผู้เล่นใหม่เพื่อความง่ายในการเล่น FGO.
 - **2026-11-18 — [[stream-0otxy2_ti5u]] (`05:58:38`)**: ลุ้นดาเมจแคสทอเรียปะทะบอสพร้อมพยายามยื้อเทิร์นในการเล่น FGO.
-- **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`03:47:15`–`03:50:12`)** ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L48)): ทดสอบจัดทีมเล่น [[aoko-aozaki]] คู่กับแคสทอเรียและ Koyanskaya of Light เพื่อรีดดาเมจสูงสุด.
+- **Undated (Ingested 2026-11-21) — [[stream-cqll7dq35bw]] (`03:47:15`–`03:50:12`)** ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md)): ทดสอบจัดทีมเล่น [[aoko-aozaki]] คู่กับแคสทอเรียและ Koyanskaya of Light เพื่อรีดดาเมจสูงสุด.

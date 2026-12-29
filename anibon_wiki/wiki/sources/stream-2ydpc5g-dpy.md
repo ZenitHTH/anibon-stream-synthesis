@@ -242,3 +242,10 @@ status: "active"
 - `06:12:53` — [สไตล์การทำปกช่อง] เปรียบเทียบการทำภาพปกคลิปของตัวเองกับ AI โดยเน้นเรื่องเอกลักษณ์และสไตล์เฉพาะตัวของช่อง
 - `06:23:43` — [Closing] กล่าวลาผู้ชมและขอบคุณผู้สนับสนุน (Donation)
 - `06:24:02` — [Reflection] พูดถึงประเด็นการใช้ AI ในงานศิลปะกับศักยภาพและความภูมิใจของมนุษย์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-2ydpc5g-dpy.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-2ydpc5g-dpy.json)
+- **Sampled**: `78/78` frames (`errors=0`, spans=`14`)
+- **Presence**: `at_desk`=73, `no_webcam`=5
+- **Wardrobe**: `shirt_on`=73, `unknown`=5
+- **Emotion**: `calm_talking`=68, `joy_flex`=5, `unknown`=5

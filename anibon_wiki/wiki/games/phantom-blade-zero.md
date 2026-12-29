@@ -1,10 +1,29 @@
 ---
 title: "Phantom Blade Zero (แฟนทอม เบลด ซีโร่)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-18"
 tags: ["game", "s-game", "phantom-blade-zero", "action-rpg", "kungfupunk", "wuxia", "pc"]
 sources:
+  - "[[stream--bskb3ytpuq]]"
+  - "[[stream-9r1buaxxkh4]]"
+  - "[[stream-ab1nvwdsoq0]]"
+  - "[[stream-ag__-wh2uai]]"
+  - "[[stream-b6dg3jk6yjg]]"
+  - "[[stream-b810i3ozh5g]]"
+  - "[[stream-d0bhzy-ze2o]]"
+  - "[[stream-inkm5w4_vus]]"
+  - "[[stream-j7wp7eexlv4]]"
+  - "[[stream-jccaqz_inr0]]"
+  - "[[stream-l8zesf2u_eq]]"
+  - "[[stream-lp_30fw8yhw]]"
+  - "[[stream-mcpyupv_d_y]]"
+  - "[[stream-pn-9jhuiq60]]"
+  - "[[stream-s-gq6duu0vs]]"
+  - "[[stream-xbtocdurz_y]]"
+  - "[[stream-xeopuvprw60]]"
+  - "[[stream-yunseoldciw]]"
   [
+    "[[stream-inkm5w4_vus]]",
     "[[stream-ag__-wh2uai]]",
     "[[stream-xbtocdurz_y]]",
     "[[stream-jccaqz_inr0]]",
@@ -45,6 +64,7 @@ status: "active"
 
 ## Chronological Stream History
 
+- **2026-06-06** — [[stream-inkm5w4_vus]]: ส่องข้อมูล *Phantom Blade Zero* ใน State of Play ยืนยันลงขายบน Steam และกด Wishlist (`04:04:23`, `04:56:24`).
 - **2026-08-20** — [[stream-ag__-wh2uai]]: ส่องตัวอย่าง *Phantom Blade Zero* แอ็กชันเดือดและแซวแชทที่ถามว่าลง Switch ไหม (`01:17:10`).
 - **2026-10-24** — [[stream-xbtocdurz_y]]: พรีวิวตัวอย่าง *Phantom Blade Zero* และเล่าความคาดหวังต่อบรรยากาศเกม (`06:20:06`, `06:25:00`).
 - **2026-10-26** — [[stream-jccaqz_inr0]]: ส่องเกมเพลย์และกระแสความคาดหวังก่อนวันเปิดตัว (`03:16:54`).

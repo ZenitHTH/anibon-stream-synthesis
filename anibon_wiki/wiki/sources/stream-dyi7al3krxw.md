@@ -13,7 +13,7 @@ status: "active"
 
 - **YouTube**: `https://www.youtube.com/watch?v=dYI7AL3kRXw`
 - **วันที่ไลฟ์**: `2026-12-08` · **ความยาว**: `9 ชม. 41 นาที` (`259` chunks, `91` curated timestamps)
-- **Raw Snapshot**: [[raw/streams/stream-dyi7al3krxw]]
+- **Raw Snapshot**: [Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-dyi7al3krxw.md)
 
 ## สรุปไฮไลท์สำคัญ
 - **ข่าววงการอนิเมะ & เกม (`00:12:35`–`02:41:12`)**: รายงานข่าวการเสียชีวิตของ **อ.จุน มาเอดะ (Jun Maeda)** วัย 51 ปี, ถกโหวต **Players' Voice** (*GTA 6* และคู่แข่ง), ส่อง **Rewinding Cadence** (เปิดในงาน AGF), **Ananta**, กระแส *Dota 2* PvE ทะลุ 1 ล้านคน, *Magical Princess*, และแนะนำหนัง **Ramayana: Rise of a Legend**.
@@ -24,3 +24,12 @@ status: "active"
 
 ## หน้าหลักที่เชื่อมโยง
 - [[variety-and-indie-games]] · [[gacha-business-and-endgame-philosophy]] · [[anime-manga-cinema]]
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-dyi7al3krxw.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-dyi7al3krxw.json)
+- **Sampled**: `109/109` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=107, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=107, `unknown`=2
+- **Emotion**: `calm_talking`=104, `joy_flex`=2, `shock`=1, `unknown`=2
+- **Notable Spans**:
+  - `09:09:17` (1f, ~5m00s) — `at_desk` / `shirt_on` / `shock`: กำลังพูดด้วยท่าทางตกใจ

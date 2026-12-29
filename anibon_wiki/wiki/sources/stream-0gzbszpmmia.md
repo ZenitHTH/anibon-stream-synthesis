@@ -88,3 +88,10 @@ status: "active"
 - `05:56:16` — [Death] พลาดท่าตายในเกม Deadlock
 - `06:09:35` — [Gameplay] ฟาร์ม Souls และดันเลนช่วงท้ายเกม Deadlock
 - `06:31:22` — [Ending] ปู่โบ๊ตขอบคุณผู้ชมและกล่าวปิดสตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-0gzbszpmmia.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-0gzbszpmmia.json)
+- **Sampled**: `79/79` frames (`errors=0`, spans=`10`)
+- **Presence**: `at_desk`=77, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=77, `unknown`=2
+- **Emotion**: `calm_talking`=74, `joy_flex`=3, `unknown`=2

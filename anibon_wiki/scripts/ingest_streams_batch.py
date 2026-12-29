@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+from datetime import date
 from pathlib import Path
 from typing import Dict, List, Tuple
 
@@ -14,7 +15,19 @@ WIKI_ROOT = Path(__file__).resolve().parents[1]
 RAW_STREAMS = WIKI_ROOT / "raw" / "streams"
 WIKI_SOURCES = WIKI_ROOT / "wiki" / "sources"
 _SECTION_RE = re.compile(r"^\s*ส่วนที่\s*(\d+)\s*[:：]\s*(.+)$")
-_STAMP_RE = re.compile(r"^(?:-?\s*\*\*)?(\d{2}:\d{2}:\d{2})(?:\*\*)?\s*-\s*(.+)$")
+_STAMP_RE = re.compile(r"^(?:-\s*)?(?:\*\*|`)?(\d{1,2}:\d{2}:\d{2})(?:\*\*|`)?\s*[—–-]\s*(.+)$")
+_ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+_PROTECTED_SLUGS = frozenset({"stream-cqll7dq35bw"})
+
+
+def _is_curated_source(path: Path) -> bool:
+    if path.stem in _PROTECTED_SLUGS:
+        return True
+    if not path.is_file():
+        return False
+    head = path.read_text(encoding="utf-8", errors="replace")[:500]
+    cm = re.search(r'^category:\s*"?([^"\n]+?)"?\s*$', head, re.M)
+    return bool(cm and cm.group(1).strip() != "source")
 
 
 def _extract_meta(curated: str, slug: str) -> dict:
@@ -60,7 +73,7 @@ def _render_source_page(meta: dict, cats: Dict[str, List[str]], sections: List[s
         "---",
         f'title: "Stream {meta["vid"]} — {meta["title"]}"',
         'category: "source"',
-        'updated: "2026-11-21"',
+        f'updated: "{date.today().isoformat()}"',
         f'video_id: "{meta["vid"]}"',
         f'upload_date: "{meta["date"]}"',
         f"tags: {json.dumps(all_tags, ensure_ascii=False)}",
@@ -111,7 +124,7 @@ def main() -> int:
         sections, stamps = _parse_sections_and_stamps(curated)
 
         out_path = WIKI_SOURCES / f"{slug}.md"
-        if slug != "stream-cqll7dq35bw" and (args.overwrite or not out_path.is_file()):
+        if not _is_curated_source(out_path) and (args.overwrite or not out_path.is_file()):
             out_path.write_text(_render_source_page(meta, cats, sections, stamps, raw_path), encoding="utf-8")
             written += 1
 
@@ -130,13 +143,14 @@ def main() -> int:
         for cat in cats["games"] + cats["entities"] + cats["topics"]:
             category_buckets.setdefault(cat, []).append(row)
 
+    date_key = lambda r: r["date"] if _ISO_DATE_RE.match(r["date"]) else ""
     for cat, rows in sorted(category_buckets.items()):
-        rows_sorted = sorted(rows, key=lambda r: r["date"], reverse=True)
+        rows_sorted = sorted(rows, key=date_key, reverse=True)
         out_pack = packs_dir / f"{cat}.json"
         out_pack.write_text(json.dumps(rows_sorted, ensure_ascii=False, indent=2), encoding="utf-8")
 
     (packs_dir / "_all_streams.json").write_text(
-        json.dumps(sorted(manifest_rows, key=lambda r: r["date"], reverse=True), ensure_ascii=False, indent=2),
+        json.dumps(sorted(manifest_rows, key=date_key, reverse=True), ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
     print(f"Processed {len(manifest_rows)} raw streams | newly written source pages: {written} | category packs: {len(category_buckets)}")

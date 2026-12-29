@@ -1,17 +1,17 @@
 ---
-title: "Stream t9FFmKUfmWk — ANIBON Stream t9FFmKUfmWk"
+title: "Stream t9FFmKUfmWk — ไปเรื่อย ไม่มีแผน Ver. มั่วไปก่อน แล้วเมาต่อ 🕺🏻🍸"
 category: "source"
-updated: "2026-11-21"
+updated: "2026-12-20"
 video_id: "t9FFmKUfmWk"
-upload_date: "unknown"
+upload_date: "2026-12-09"
 tags: ["anibon", "arknights", "gacha-business-and-endgame-philosophy", "genshin-impact", "gta-6", "nikke", "stream", "thai-politics-and-economy", "vlogs-hardware-and-personal-life", "wuthering-waves", "zelda"]
 sources: []
 status: "active"
 ---
 
-# Stream `t9FFmKUfmWk` — ANIBON Stream t9FFmKUfmWk
+# Stream `t9FFmKUfmWk` — ไปเรื่อย ไม่มีแผน Ver. มั่วไปก่อน แล้วเมาต่อ 🕺🏻🍸
 
-- **Upload Date**: `unknown`
+- **Upload Date**: `2026-12-09`
 - **YouTube URL**: `https://www.youtube.com/watch?v=t9FFmKUfmWk`
 - **Files**: [Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-t9ffmkufmwk.md)
 
@@ -111,3 +111,10 @@ status: "active"
 - `07:54:45` — [Gameplay] สรุปฉากจบและพูดคุยถึงความคุ้มค่าของเกม Drunken Goddess Reflux ราคา 69 บาท
 - `07:59:18` — [Story] เล่าเนื้อเรื่องการปิดผนึกนรกและความหมายของโลกแห่งความจริงในเกม Drunken Goddess Reflux
 - `08:06:17` — [Ending] กล่าวลาผู้ชมและแจ้งข่าวการเมืองที่จะมีในวันรัฐธรรมนูญ
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-t9ffmkufmwk.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-t9ffmkufmwk.json)
+- **Sampled**: `89/89` frames (`errors=0`, spans=`16`)
+- **Presence**: `at_desk`=86, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=86, `unknown`=3
+- **Emotion**: `calm_talking`=79, `joy_flex`=6, `playful_tease`=1, `unknown`=3

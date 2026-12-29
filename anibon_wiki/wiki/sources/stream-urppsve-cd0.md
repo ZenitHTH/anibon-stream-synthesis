@@ -115,3 +115,12 @@ status: "active"
 - `09:14:40` — [Gameplay] ปรับกลยุทธ์เลือกตัวละครลด Defense Level เพื่อแก้ทางบอสและทดสอบดาเมจ
 - `09:21:26` — [Victory] เคลียร์ด่าน Floor 13 (No Grace of Star) สำเร็จและกล่าวขอบคุณผู้ชม
 - `09:22:44` — [Ending] กล่าวขอบคุณผู้ชม ปิดท้ายสตรีมหลังจบด่าน และขอตัวไปพักผ่อน
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-urppsve-cd0.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-urppsve-cd0.json)
+- **Sampled**: `114/114` frames (`errors=0`, spans=`11`)
+- **Presence**: `at_desk`=111, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=111, `unknown`=3
+- **Emotion**: `calm_talking`=107, `joy_flex`=3, `shock`=1, `unknown`=3
+- **Notable Spans**:
+  - `06:45:00` (1f, ~5m00s) — `at_desk` / `shirt_on` / `shock`: สวมเสื้อสีดำ ทำท่าตกใจเอามือปิดปาก

@@ -70,3 +70,12 @@ status: "active"
 - `03:19:04` — [Talk] เม้าท์มอยเรื่องความยากของเกม Pokémon Scarlet/Violet (Rical R) และการเตรียมตัวเล่น Wuthering Waves
 - `03:23:57` — [Reaction] บ่นเรื่องโหมดทายการ์ดที่ยากเกินไปจนต้องเดาสุ่ม
 - `03:27:01` — [Talk] เม้าท์มอยเรื่องเกม Pokémon และ Minecraft บน Nintendo Switch
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-k3x6byycyiu.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-k3x6byycyiu.json)
+- **Sampled**: `43/43` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=41, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=41, `unknown`=2
+- **Emotion**: `calm_talking`=38, `joy_flex`=2, `shock`=1, `unknown`=2
+- **Notable Spans**:
+  - `02:35:00` (1f, ~5m00s) — `at_desk` / `shirt_on` / `shock`: สวมเสื้อสีดำ ทำท่าตกใจ

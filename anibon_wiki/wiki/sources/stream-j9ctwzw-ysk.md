@@ -58,3 +58,10 @@ status: "active"
 - `04:52:33` — [Gameplay] เล่นเกม One in 8 Billion ช่วงท้าย: ตัวละครเกษียณและมีทรัพย์สินมหาศาล
 - `04:53:34` — [Talk] สรุปสถิติตัวละครที่เดินทางรอบโลก 7 แห่ง ก่อนจบซีรีส์เกม One in 8 Billion
 - `04:53:50` — [Ending] ปู่โบ๊ตกล่าวขอบคุณผู้ชมและปิดไลฟ์เตรียมตัวไปไลฟ์ดู BLEACH: TYBW ต่อ
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-j9ctwzw-ysk.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-j9ctwzw-ysk.json)
+- **Sampled**: `59/59` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=58, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=58, `unknown`=1
+- **Emotion**: `calm_talking`=55, `joy_flex`=3, `unknown`=1

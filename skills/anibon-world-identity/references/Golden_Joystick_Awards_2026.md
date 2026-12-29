@@ -67,7 +67,7 @@ Reference for `anibon-world-identity` and `anibon-timestamper-local` when stream
 | **Star Wars: Zero Company** | PC GOTY | Nominated for PC GOTY |
 | **Cult of the Lamb: Woolhaven** | Best Game Expansion | Nominated for Best Game Expansion (ASR trap: `C of RAM` / `Call of Ruin`) |
 | **Mixtape** | Best Indie / Best Soundtrack | Nominated for Best Indie Game (with Publisher) and Best Soundtrack |
-| **Palworld** | Still Playing (PC & Console) | Nominated for Still Playing Award (PC & Console) (ASR trap: `Power`) |
+| **Palworld** | Still Playing (PC & Console) | Nominated for Still Playing Award (PC & Console) |
 | **Cairn** | Best Indie / Showcase | Indie climbing survival game covered during the broadcast |
 | **Broadcast Showcases & Premieres** | Trailers / Showcases | *Extreminus*, *Hope in the City*, *The Road of Dust and Sorrow*, *The Sound of Fury* |
 | **Grand Theft Auto VI (จีทีเอ 6)** | Ineligible (Nov 19, 2026) | Missed late-October cutoff; releasing Nov 19, 2026 |

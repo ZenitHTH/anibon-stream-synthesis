@@ -81,3 +81,10 @@ status: "active"
 - `04:40:55` — [Talk] ส่องสมุด Pokedex สะสมมอนสเตอร์กว่า 200 ตัวใน Azur Promilia
 - `04:47:20` — [Donation] ขอบคุณผู้สนับสนุน โดเนท และสมาชิกท้ายสตรีม
 - `04:48:08` — [Ending] ขอบคุณผู้ชมและขอตัวพักเบรกไปขึ้นไลฟ์ Limbus Company
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-r9h_wkty-b8.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-r9h_wkty-b8.json)
+- **Sampled**: `58/58` frames (`errors=0`, spans=`6`)
+- **Presence**: `at_desk`=55, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=55, `unknown`=3
+- **Emotion**: `calm_talking`=54, `joy_flex`=1, `unknown`=3

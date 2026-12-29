@@ -1,9 +1,23 @@
 ---
 title: "Kamen Rider Zeztz (มาสค์ไรเดอร์ เซสซึ)"
 category: "entity"
-updated: "2026-12-10"
+updated: "2026-12-17"
 tags: ["entity", "tokusatsu", "kamen-rider", "zeztz", "watch-party"]
-sources: ["[[stream-w8vufeulgqi]]", "[[stream-aiir6utpgu4]]", "[[stream-rp8ahwoixti]]", "[[stream-ueqoifssy2y]]", "[[stream-pu_unvhygdc]]", "[[stream-6mm49gdpb1a]]", "[[stream-ox-pnz84mc8]]", "[[stream-uzr_uziyh84]]", "[[stream-ueq_vpkzk4c]]", "[[stream-gkut2ek_4gy]]", "[[stream-ayykwvskysi]]", "[[stream-spc1u4mdnfc]]"]
+sources:
+  - "[[stream-6mm49gdpb1a]]"
+  - "[[stream-aiir6utpgu4]]"
+  - "[[stream-ayykwvskysi]]"
+  - "[[stream-gkut2ek_4gy]]"
+  - "[[stream-noqqludhi64]]"
+  - "[[stream-ox-pnz84mc8]]"
+  - "[[stream-pu_unvhygdc]]"
+  - "[[stream-rp8ahwoixti]]"
+  - "[[stream-spc1u4mdnfc]]"
+  - "[[stream-ueq_vpkzk4c]]"
+  - "[[stream-ueqoifssy2y]]"
+  - "[[stream-ui9qxpetnaa]]"
+  - "[[stream-uzr_uziyh84]]"
+  - "[[stream-w8vufeulgqi]]"
 status: "active"
 ---
 
@@ -19,6 +33,7 @@ status: "active"
 
 ## Chronological Appearances (`ปู่โบ๊ต`)
 - **2026-04-23 — [[stream-w8vufeulgqi]] (`00:01:17`+)**: เปิดไลฟ์พูดคุยข่าวร่างสุดยอดของ Zeztz และจัด Watch Party ตอนที่ 31.
+- **2026-06-01 — [[stream-noqqludhi64]] (`00:43:46`–`01:41:50`)**: Watch Party ตอนที่ 37 พร้อมถกข่าวสารมาสค์ไรเดอร์/ภาพปกสปอยล์มูฟวี่, เปรียบเทียบดีไซน์เข็มขัด *Phantom* vs *Storm*, ตัวร้ายสไตล์ *Dan Masamune*, ระดับ *กลอ (Gore)*, และข่าว *Kabuto 20th* / *Gavan Infinity* / *AFA Thailand 2026*.
 - **2026-06-15 — [[stream-aiir6utpgu4]] (`01:21:02`–`03:06:45`)**: Watch Party ตอนที่ 38–39 (Kamen Rider Nox ร่าง *Midnight Shadow*, *Phantom Gore Nightmare*, *The Lady* ปะทะ *Sieg*), กางทฤษฎี *Code: Somnia* / *Catastrophe* / *Nem* จากอนาคต, เทียบความสัมพันธ์ฟูจิมิ–บากุกับ *Breaking Bad*, และเทียบองค์กร *Hundred* กับ *Foundation X*.
 - **2026-06-22 — [[stream-rp8ahwoixti]] (`00:01:43`, `00:17:35`, `01:37:10`, `02:27:50`, `03:00:00`)**: เทียบการฉาย Simulcast ระดับ Global วิเคราะห์ของเล่นปืนสีทอง 9,000 เยนและหุ่นแรงค์ S/A จัด Watch Party ตอนที่ 40 และวิเคราะห์แนวคิดโลกคู่ขนานกับโลกแห่งความฝัน.
 - **2026-07-06 — [[stream-ueqoifssy2y]] (`00:25:38`, `00:27:01`, `01:04:38`, `01:08:28`)**: Watch Party พากย์สดตอนที่ 42 "Devour" รีแอ็กชันความจริงของ ZEZTZ Driver กับบากุ และคุยข่าวหนังโรงกับละครเวที *Zeztz Final Stage*.

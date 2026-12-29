@@ -451,6 +451,43 @@ class TestGarbledCollector(unittest.TestCase):
             )
             self.assertEqual(ugd.import_from_notes_json({}, notes_path), 0)
 
+    def test_rejects_phonetically_unrelated_canonical_bleed_from_misaligned_whisper(self):
+        from process.garbled_grounding import GroundingContext, is_grounded_target
+
+        ctx = GroundingContext(
+            known_canonical_terms=frozenset({"avengers: doomsday", "fate/extra record", "robert downey jr."}),
+            stream_glossary_terms=frozenset({"avengers: doomsday", "fate/extra record", "robert downey jr."}),
+        )
+        # Misaligned whisper does NOT contain target and garbled ASCII has low similarity to target
+        self.assertFalse(
+            is_grounded_target(
+                "Avengers: Doomsday",
+                "คุยเรื่องหนังในการตลาด",
+                ctx,
+                garbled="Aner being",
+                chunk="chunk_13",
+            )
+        )
+        self.assertFalse(
+            is_grounded_target(
+                "Fate/EXTRA Record",
+                "วางแผนอะไรอยู่",
+                ctx,
+                garbled="exra recค",
+                chunk="chunk_86",
+            )
+        )
+        # Close phonetic corruption still passes
+        self.assertTrue(
+            is_grounded_target(
+                "Avengers: Doomsday",
+                "พูดถึงหนัง",
+                ctx,
+                garbled="Avengure Doom Day",
+                chunk="chunk_09",
+            )
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

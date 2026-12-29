@@ -1,29 +1,31 @@
 ---
 title: "Anibon Stream & Engineering Wiki — Master Index"
 category: "index"
-updated: "2026-11-21"
+updated: "2026-12-29"
 tags: ["index", "catalog"]
 status: "active"
 ---
 
 # Anibon Stream & Engineering Wiki — Master Index
 
-- **Total Knowledge Base**: `250` Livestreams | `35` Games | `25` Entities | `6` Topics | `22` Engineering Docs | `4` Code Snapshots
+- **Total Knowledge Base**: `278` Livestreams | `37` Games | `25` Entities | `8` Topics | `22` Engineering Docs | `4` Code Snapshots
 - **High-Level Synthesis**: [[overview]]
 - **Operation Log**: [[log]]
 - **Schema & Rules**: [CLAUDE.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/CLAUDE.md) | [AGENTS.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/AGENTS.md)
 
 ---
 
-## 1. Thematic Topics (`wiki/topics/` — 6)
+## 1. Thematic Topics (`wiki/topics/` — 8)
 - [[anime-manga-cinema]] — อุตสาหกรรมอนิเมะ มังงะ ภาพยนตร์ และการวิเคราะห์สื่อบันเทิงญี่ปุ่น-เอเชีย
+- [[behaviors-queue]] — Behaviors Backfill Queue (จัดเรียงคิวทำ Behaviors)
+- [[boat-behaviors]] — พฤติกรรมหน้ากล้องปู่โบ๊ต (Observed Behaviors Index)
 - [[gacha-business-and-endgame-philosophy]] — โมเดลธุรกิจเกมกาชา ระบบหอ Endgame ตลาด Red Ocean และปรัชญาการยอมรับความจริง
 - [[live-mai-lap-documentary]] — LIVE (ไม่) ลับ & สารคดี: ประวัติศาสตร์ อาชญากรรม ดราม่าสังคม และมหากาพย์รามายณะ
 - [[thai-politics-and-economy]] — สถานการณ์การเมืองไทย ภูมิรัฐศาสตร์อาเซียน กฎหมาย และวิกฤตโครงสร้างเศรษฐกิจ-การศึกษา
 - [[tokusatsu-watch-party]] — Tokusatsu Watch Party: Kamen Rider, Ultraman, Project R.E.D. และตลาดของเล่น Bandai
 - [[vlogs-hardware-and-personal-life]] — Vlogs อีเวนต์ IRL ฮาร์ดแวร์ (Switch 2) คดีโดนโกง และชีวิตส่วนตัวของปู่โบ๊ต
 
-## 2. Games & Franchises (`wiki/games/` — 35)
+## 2. Games & Franchises (`wiki/games/` — 37)
 - [[arknights]] — Arknights & Arknights: Endfield
 - [[azur-promilia]] — Azur Promilia (อาซูร์ โพรมีเลีย)
 - [[blue-archive]] — Blue Archive (บลูอาร์ไคฟ์)
@@ -32,6 +34,7 @@ status: "active"
 - [[cyberpunk]] — Cyberpunk 2077 & Cyberpunk: Edgerunners
 - [[deadlock]] — Deadlock (เดดล็อก)
 - [[digimon-alysion]] — Digimon Alysion (Digimon Card Game Digital)
+- [[fate-extra-record]] — Fate/Extra Record
 - [[fate-grand-order]] — Fate/Grand Order (FGO)
 - [[fire-emblem]] — Fire Emblem (ไฟร์ เอมเบลม)
 - [[genshin-impact]] — Genshin Impact (เกนชิน)
@@ -50,6 +53,7 @@ status: "active"
 - [[reverse-1999]] — Reverse: 1999
 - [[roblox]] — Roblox
 - [[sekiro]] — Sekiro: Shadows Die Twice (เซกิโร)
+- [[silver-palace]] — Silver Palace (ซิลเวอร์ พาเลซ)
 - [[teamfight-tactics]] — Teamfight Tactics (TFT)
 - [[the-sims]] — The Sims (เดอะซิมส์)
 - [[uma-musume]] — Uma Musume: Pretty Derby (สาวม้า)
@@ -120,17 +124,31 @@ status: "active"
 - [[code-change-stage5-guards-fgo-np-2026-11-25]] — Code Change: Stage 5 Guards, FGO --with-np & Wiki Search (dev vs origin/main 532fdee)
 - [[code-change-visual-signatures-summary-2026-12-02]] — Code Change: 960x540 Storyboard, Visual Signatures, Summary Overhaul & Test Fixes (2026-12-02)
 
-## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 250, Newest First)
+## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 278, Newest First)
 
 | Upload Date | Wiki Page | Stream Title |
 | :---: | :--- | :--- |
-| `unknown` | [[stream-x16nphflihs]] | Stream x16nPHFLiHs — ANIBON Stream x16nPHFLiHs |
-| `unknown` | [[stream-t9ffmkufmwk]] | Stream t9FFmKUfmWk — ANIBON Stream t9FFmKUfmWk |
-| `unknown` | [[stream-okuwdfrgbce]] | Stream oKuWDFRGBcE — ANIBON Stream oKuWDFRGBcE |
-| `unknown` | [[stream-hvcutcq_as0]] | Stream HVCutcQ_aS0 — ANIBON Stream HVCutcQ_aS0 |
-| `unknown` | [[stream-e0e6vqszuoi]] | Stream e0E6VqsZUoI — ANIBON Stream e0E6VqsZUoI |
-| `unknown` | [[stream-09pxncszzki]] | Stream 09PxNCsZzkI — ANIBON Stream 09PxNCsZzkI |
-| `unknown` | [[stream--bskb3ytpuq]] | Stream -BSKB3ytPuQ — ANIBON Stream -BSKB3ytPuQ |
+| `2026-12-28` | [[stream-yf-yvgfk0ww]] | โบ๊ต เริ่ม GIT GUD (นิดเดียว) ในเกม Deadlock |
+| `2026-12-27` | [[stream-unec2o95ku8]] | เปิดฉากองค์ 2 ศึกสามก๊ก ของ GALACTICA MY-TH 🦖 + Watch Party - Tokusatsu - สัปดาห์ที่ 27 ธันวาคม 2026 |
+| `2026-12-26` | [[stream-ngrvt9tzuzi]] | Stream NGRVT9TZUzI (2026-12-26 — โบ๊ตล็อค) |
+| `2026-12-25` | [[stream-lioraevn4ak]] | Stream lioraevN4ak (2026-12-25 — ฉลองคริสต์มาสปีนี้ 🎄 ด้วยเวอร์ชั่นใหม่ของ Snape ดำ ?! - Watch Party Harry Potter HBO Ep.1 & 2) |
+| `2026-12-25` | [[stream-d9wcofxy35q]] | Stream d9WcOfxy35Q (2026-12-25 — โบ๊ต เมื่อไหร่จะเป็นโปร เกม Deadlock จ้ะ ?) |
+| `2026-12-24` | [[stream-jjpdem5wd4w]] | ไปเรื่อย ไม่มีแผน Ver. ดูข่าวบ้าง ไม่งั้นตัดนะคะ ! |
+| `2026-12-23` | [[stream-i5lenggfrw4]] | Stream i5LENGGfRW4 (2026-12-23 — ไปเรื่อย ไม่มีแผน Ver. ผู้ใหญ่ตัวเหม็น 🤮) |
+| `2026-12-23` | [[stream-3jh5iyfq5lq]] | ไปเรื่อย ไม่มีแผน Ver. มอบความรักให้ รางดาว , แอบแวะ CZN |
+| `2026-12-21` | [[stream-uxxx1x07eow]] | Stream UXxX1x07eow (2026-12-21 — ปู่โบ๊ต ไปกระทืบ Shinji ใน Fate/Extra Record - #2) |
+| `2026-12-20` | [[stream-pa72znd1vns]] | ยอดนักปรุง สู่สนามรบ 🍳 กับ ปลายปีสุดดุเดือด 🔥 + Watch Party - Tokusatsu - สัปดาห์ที่ 20 ธันวาคม 2026 |
+| `2026-12-20` | [[stream-7qhl9vk5wve]] | นอนไม่หลับ แมนยูแพ้ นั่งเล่น Silver Palace |
+| `2026-12-19` | [[stream-ie1n3vdx0fg]] | ไปเรื่อย ไม่มีแผน Ver. ดราม่าเปิดตัว วังเงิน, Jump Festa '27 วันแรก, ประเด็น แปลนิยายเว็บ Re:Zero |
+| `2026-12-18` | [[stream-nwvojkl0vas]] | Stream nWvOjkL0Vas (2026-12-18 — ปู่โบ๊ต ลองเล่น Fate/Extra Record) |
+| `2026-12-17` | [[stream-s9xsyqpo1ki]] | Stream s9XSYqPo1kI — ลูกสาวผมโตแล้ว |
+| `2026-12-17` | [[stream-lkkskh9qbv0]] | Stream LkkSkH9QBv0 — รีวิว Doomsday Ver. ชอบ Ramayana มากกว่า |
+| `2026-12-16` | [[stream-tvcmexe_vw0]] | Stream tVcmeXE_VW0 — ไปเรื่อย ไม่มีแผน Ver. ข่าวแปลกๆ มีมากมาย แต่ ข่าวประเสริฐต้องพระเยซู |
+| `2026-12-14` | [[stream-jczbyduz464]] | Stream jCZbyDUZ464 — ปู่โบ๊ต ลองเล่น Silver Palace |
+| `2026-12-13` | [[stream-s3c5xzg4mg8]] | Stream s3C5xzG4mG8 — เนื้อเรื่องเข้มข้น 👽 ช่วงปลายปี 🔊 กับ 3 โทคุ 🐀 Watch Party - Tokusatsu - สัปดาห์ที่ 13 ธันวาคม 2026 |
+| `2026-12-13` | [[stream-4vy0xetrntk]] | Stream 4vy0XetRNtk — ปู่โบ๊ต กลับมาเล่น POE 2 ในปี 2026 |
+| `2026-12-11` | [[stream-09pxncszzki]] | Stream 09PxNCsZzkI — ใจฟูววว์ 💙 |
+| `2026-12-09` | [[stream-t9ffmkufmwk]] | Stream t9FFmKUfmWk — ไปเรื่อย ไม่มีแผน Ver. มั่วไปก่อน แล้วเมาต่อ 🕺🏻🍸 |
 | `2026-12-08` | [[stream-dyi7al3krxw]] | ไปเรื่อย ไม่มีแผน Ver. ข่าวก็เยอะ เกมก็แยะ เทพก็เมา 🥴🍷 |
 | `2026-12-07` | [[stream-grsoaqopaeq]] | Stream gRsoAqoPAeQ — อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง |
 | `2026-12-06` | [[stream-uygk08wrczc]] | Stream UYgk08WrcZc — ทำนา 🧑🏻‍🌾 เพื่อแมวรัสเซีย 🐈‍⬛💥 |
@@ -151,7 +169,7 @@ status: "active"
 | `2026-11-22` | [[stream-uql-sexvuve]] | Stream uQl-SEXvUVE — วายร้ายใหม่ ภัยอันตรายที่ซ่อนอยู่ ของ 3 โทคุ + Watch Party - Tokusatsu - สัปดาห์ที่ 22 พฤศจิกา 2026 |
 | `2026-11-22` | [[stream-soc6jzfd_j8]] | Stream soc6jzFD_j8 — ไปเรื่อย ไม่มีแผน Ver. ประเด็น ดีไซน์ ตลค. ใน Endfield และ กาชาอื่นๆ , อัพเดท วาไรตี้ เรื่อยเปื่อย |
 | `2026-11-21` | [[stream-f_p0qclmfzi]] | Stream F_P0QCLMFZI — ไปเรื่อย ไม่มีแผน Ver. อะไรก็ได้ ที่ไม่ใช่ GTA VI - วันที่ 3 |
-| `2026-11-21` | [[stream-cqll7dq35bw]] | Stream cQlL7DQ35bw — การเมือง ม็อบ Gen Z, GTA 6, ZZZ 3.4 x HSR Collab, Azur Promilia, Limbus, FGO อาโอโกะ & NP5 ริคิว |
+| `2026-11-20` | [[stream-cqll7dq35bw]] | Stream cQlL7DQ35bw — การเมือง ม็อบ Gen Z, GTA 6, ZZZ 3.4 x HSR Collab, Azur Promilia, Limbus, FGO อาโอโกะ & NP5 ริคิว |
 | `2026-11-19` | [[stream-j7wp7eexlv4]] | Stream J7wP7EExLV4 — ไปเรื่อย ไม่มีแผน Ver. อะไรก็ได้ ที่ไม่ใช่ GTA VI |
 | `2026-11-18` | [[stream-0otxy2_ti5u]] | Stream 0oTxY2_ti5U — ทำนา เพื่อ ยาย 👵🏻 \| ANIBON |
 | `2026-11-17` | [[stream-b6dg3jk6yjg]] | Stream b6Dg3jk6yJg — ไปเรื่อย ไม่มีแผน Ver. เมะ AI Malfoy คุณภาพสูง |
@@ -345,7 +363,16 @@ status: "active"
 | `2026-06-17` | [[stream-vrypqgcdrje]] | Stream VryPQgcdRjE — ปู่โบ๊ต ลองเล่น Pokémon Champions |
 | `2026-06-16` | [[stream-cjyxhzxxuke]] | ปู่โบ๊ต ลองเปิดโลก Souls-Like RPG เกม Minecraft |
 | `2026-06-15` | [[stream-aiir6utpgu4]] | Stream aiir6utpgU4 — เพราะว่าเขาคือ นาง (นาย) เอกที่แท้จริง ของซีรีย์นี้ 🌑 + Watch Party : Kamen Rider Zeztz ตอนที่ 38-39 |
+| `2026-06-12` | [[stream-okuwdfrgbce]] | Stream oKuWDFRGBcE — ⚪⚫ |
 | `2026-06-11` | [[stream-zk0msvusevi]] | Stream zk0MSVUSevI — เคลียร์เกม นั่งคุยข่าวทั่วไป และ บ่นอยากกินไก่ทอด 🐔🧊 |
+| `2026-06-10` | [[stream-_bsjlhjfilc]] | Stream _bSjLhJFIlc — ทำไมช่วงนี้ โบ๊ตไม่ยอมมาไลฟ์ 😡🧊 |
+| `2026-06-08` | [[stream-rgkg_sjtzya]] | Stream rgkG_SjTzyA — SlopTuber ไม่ทำคอนเทนต์ มัวแต่ติด Breaking Bad 😤🧊 |
+| `2026-06-07` | [[stream-vppwrhvrwxi]] | Stream VPPwRHVrwXI — ไปเรื่อย ไม่มีแผน Ver. มหกรรมเล่น Demo , เช็คข่าวเกม ต้นเดือน 6 เพิ่มเติม , นั่งรอ PEAK ในงาน XBOX |
+| `2026-06-06` | [[stream-inkm5w4_vus]] | Stream iNKM5w4_Vus (2026-06-06 — ข่าวเกมมมมมมมมมมมม กูตามไม่ทัน ...) |
+| `2026-06-05` | [[stream-n2lbaz3hgzw]] | LIVE (ไม่) ลับ - แอนิเมชัน AI ทุน 16000 บาท |
+| `2026-06-03` | [[stream-v43rot4mila]] | 1 วิ หลังเวลา - วันที่ 1 |
+| `2026-06-02` | [[stream-z8g-pfm8igg]] | อู้ ... อีกแล้วหรอโบ๊ต ?! |
+| `2026-06-01` | [[stream-noqqludhi64]] | Stream nOQqLuDHi64 — Watch Party : Kamen Rider Zeztz ตอนที่ 37 |
 | `2026-05-23` | [[stream-i7opp2rmfsg]] | Stream i7oPp2RmfSg — รางวัลอนิเมะ ' ถูกลืม ' มากที่สุดแห่งปี 2025 |
 | `2026-04-28` | [[stream-vhsf4ov5mnm]] | Stream VHsF4Ov5MnM — ไปเรื่อย มีแต่กาชา Ver. ไล่ตามข่าว เกมต่างๆ , DRIP ใหม่ของ ZZZ , ทรมานใน FGO , 7 ปี ของ Arknights \| ANIBON |
 | `2026-04-24` | [[stream-2curilieeng]] | Stream 2CURiliEeng — 📌 ส่วนที่ 1: Genshin & ZZZ News and Gameplay |
@@ -374,3 +401,8 @@ status: "active"
 | `2025-09-01` | [[stream-vslygzbnjuc]] | Stream vSlYgzBnJuc — โดดเรียนมาเม้าท์มอยการเมือง 3 ก๊ก \| ANIBON |
 | `2025-08-12` | [[stream-iyufnybnjze]] | Stream IyUfNYbNJzE — LIVE ()  - |
 | `2025-01-30` | [[stream-wbgsq9r5ueg]] | Stream wBGSQ9R5UEg — LIVE (ไม่) ลับ - อวสาน มาเฟีย FiveM \| ANIBON |
+| `unknown` | [[stream-xr-q2he1re4]] | Stream xr-q2hE1Re4 — ระวัง กองทัพน้าผี ของผมนะครับ 💀🔥 |
+| `unknown` | [[stream-x16nphflihs]] | Stream x16nPHFLiHs — ปู่โบ๊ต กลับมาทรมาน ใน Hollow Knight: Silksong - Sea of Sorrow |
+| `unknown` | [[stream-hvcutcq_as0]] | stream-hvcutcq_as0 |
+| `unknown` | [[stream-e0e6vqszuoi]] | Stream e0E6VqsZUoI — ผม เกลียด Wo Long ... แต่เพราะ สามก๊ก เลยเล่นต่อ ... |
+| `unknown` | [[stream--bskb3ytpuq]] | Stream -BSKB3ytPuQ — ไปเรื่อย ดูประกาศเกม Ver. งาน Game Awards 2026 , อัพเดทใหม่ WuWa 4.0 + รางดาว 4.8 |

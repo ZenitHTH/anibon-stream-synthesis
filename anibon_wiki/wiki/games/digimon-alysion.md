@@ -3,7 +3,7 @@ title: "Digimon Alysion (Digimon Card Game Digital)"
 category: "game"
 updated: "2026-12-08"
 tags: ["game", "card-game", "digimon", "bandai", "gacha"]
-sources: ["[[stream-sxlnd2ovv0k]]", "[[stream-asm-lj9ydl8]]", "[[stream-grsoaqopaeq]]"]
+sources: ["[[stream-asm-lj9ydl8]]", "[[stream-dususlkj_ws]]", "[[stream-grsoaqopaeq]]", "[[stream-sxlnd2ovv0k]]"]
 status: "active"
 ---
 

@@ -40,9 +40,11 @@ anibon_wiki/
   AGENTS.md                     # Schema & instructions (Codex / Universal Agent)
 ```
 
-### Markdown-Only Mode (Default in Antigravity)
+### Markdown-Only Mode & `nvk/llm-wiki` Compatibility (Default in Antigravity)
 - Antigravity does not run InfraNodus MCP / `ontology-generator` graph workflows; maintain `anibon_wiki` as **pure Markdown + Obsidian `[[wikilinks]]`** (per `nvk/llm-wiki`).
 - Do NOT require updating `infranodus/full-wiki-ontology.md` or calling InfraNodus uploads during ingest, query, or lint. Existing `infranodus/*.md` files remain optional read-only Markdown snapshots.
+- **Root `nvk/llm-wiki` v1.0.0 compatibility files:** `config.md`, `schema.md`, `_index.md`, `raw/_index.md`, `output/_index.md`, and root `log.md` enable `wiki-query` and `bin/llm-wiki schema status` without altering `anibon_wiki`'s custom folders (`raw/streams/`, `raw/code-changes/`, `wiki/games/`, `wiki/entities/`, `wiki/engineering/`).
+- **Linter guard:** Always run `python3 anibon_wiki/scripts/wiki_tool.py lint` (NOT `bin/llm-wiki lint --fix`) on `anibon_wiki` so custom folders are preserved.
 
 ---
 

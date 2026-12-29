@@ -126,3 +126,10 @@ status: "active"
 - `09:41:46` — [Gameplay] เดือดจัดกับคอนโทรลของ Valor Mortis ที่กระโดดและโหนสลิงหลบท่าบอสไม่ทำงานตามมือ
 - `09:51:42` — [Gameplay] สับแหลกระบบฮิตบ็อกซ์และไฟบนพื้นของบอส Slaughtermill ที่มองไม่เห็นจนตายซ้ำซาก
 - `09:56:58` — [Ending] ฟิวส์ขาดด่ากราดบอส Slaughtermill และระบบคอนโทรลสุดแย่ก่อนประกาศเทเกมปิดไลฟ์ทันที
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-b810i3ozh5g.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-b810i3ozh5g.json)
+- **Sampled**: `120/120` frames (`errors=0`, spans=`17`)
+- **Presence**: `at_desk`=111, `no_webcam`=9
+- **Wardrobe**: `shirt_on`=111, `unknown`=9
+- **Emotion**: `calm_talking`=106, `joy_flex`=4, `playful_tease`=1, `unknown`=9

@@ -119,3 +119,10 @@ status: "active"
 - `08:52:41` — [Gameplay] สำรวจรายละเอียดการสร้างและบัฟของหมู่บ้าน (Village)
 - `09:01:12` — [Reaction] โวยวายเมื่อหมู่บ้านเปลี่ยนเป็นหมู่ผีสิงและโดนแวมไพร์บุกโจมตี
 - `09:08:26` — [Ending] ขอบคุณผู้สนับสนุนและกล่าวลาปิดไลฟ์หลังเล่นยาวนานกว่า 5 ชั่วโมง
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-f_p0qclmfzi.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-f_p0qclmfzi.json)
+- **Sampled**: `110/110` frames (`errors=0`, spans=`12`)
+- **Presence**: `at_desk`=103, `no_webcam`=7
+- **Wardrobe**: `shirt_on`=103, `unknown`=7
+- **Emotion**: `calm_talking`=101, `joy_flex`=2, `unknown`=7

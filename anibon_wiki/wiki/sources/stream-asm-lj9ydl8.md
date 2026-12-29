@@ -101,3 +101,10 @@ status: "active"
 - `07:03:09` — [Gacha] เปิดแพ็คการ์ดและลุ้นรับการ์ดระดับสูงใน Selection Pack
 - `07:17:45` — [Reaction] โวยลั่นเมื่อโดนแชทแซวนินทาเรื่องดวงดีที่เปิดได้ไทฟอน
 - `07:25:46` — [Ending] กล่าวขอบคุณผู้ชมและแจ้งช่องทางส่งประเด็นพูดคุยก่อนจบสตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-asm-lj9ydl8.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-asm-lj9ydl8.json)
+- **Sampled**: `86/86` frames (`errors=0`, spans=`10`)
+- **Presence**: `at_desk`=82, `no_webcam`=4
+- **Wardrobe**: `shirt_on`=82, `unknown`=4
+- **Emotion**: `calm_talking`=81, `joy_flex`=1, `unknown`=4

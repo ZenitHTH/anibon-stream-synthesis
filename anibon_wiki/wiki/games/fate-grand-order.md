@@ -1,9 +1,122 @@
 ---
 title: "Fate/Grand Order (FGO)"
 category: "game"
-updated: "2026-12-03"
+updated: "2026-12-25"
 tags: ["game", "type-moon", "fgo", "gacha", "turn-based"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-fggsrmsn1-k]]", "[[stream-chdc68bjnno]]", "[[stream-y3b5i2uqbqg]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-py_cl9rniem]]", "[[stream-brkwd55okik]]", "[[stream-cgf29jergnu]]", "[[stream-wijzq6dhgte]]", "[[stream-biowg1rscku]]", "[[stream-f2gqb7wfvj8]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-_qk87e-2rbo]]", "[[stream-uhfbfc3ds54]]", "[[stream-2scoaderiu4]]", "[[stream-h8yw6zszeme]]", "[[stream-8x6hbiqqs3i]]", "[[stream-aundcm3qzqo]]", "[[stream-pchy1_k4eku]]", "[[stream-jbmn0_qfhga]]", "[[stream-xgz6npkvvbm]]", "[[stream-g5vuwyr8qw4]]", "[[stream-vvzdnpjqdom]]", "[[stream-iqt2r7wa_za]]", "[[stream-ereif-uygkw]]", "[[stream-kcmw6yc3zi8]]", "[[stream-j2c52spnmse]]", "[[stream-eks7vrlwyyw]]", "[[stream-kcfkhrhqfva]]", "[[stream-vforj0ybxfw]]", "[[stream-dchunu4fbxq]]", "[[stream-ppmkimyqeye]]", "[[stream-6mm49gdpb1a]]", "[[stream-rtpds5w1_xo]]", "[[stream-p5ma0a_ees0]]", "[[stream-5krg43lxj20]]", "[[stream-jemtzhojn9s]]", "[[stream-njn2zwndkeu]]", "[[stream-r1zeoqqkttk]]", "[[stream-uzr_uziyh84]]", "[[stream-nb5ddz5xfse]]", "[[stream-w0bmqwlx4z4]]", "[[stream-d5ra1gdfthw]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-rmtoyaj2zbi]]", "[[stream-ccx7sw0dnmm]]", "[[stream-ag__-wh2uai]]", "[[stream-wsonitq1iqm]]", "[[stream-k1qauv35gv8]]", "[[stream-mjgd2xw8tlg]]", "[[stream-usszvrlzbxu]]", "[[stream-ld_snqd-xda]]", "[[stream-vwu3sjkfx6g]]", "[[stream-yicmpt1sxxk]]", "[[stream-a3inbyms-jq]]", "[[stream-k090wcizhje]]", "[[stream-ysyf91lqde4]]", "[[stream-pmfdxsv7zca]]", "[[stream-xuwfdydy0u8]]", "[[stream-uhmlc-sxvvg]]", "[[stream-swtn-x-raz4]]", "[[stream-0gzbszpmmia]]", "[[stream-okdcjaxdnsw]]", "[[stream-kgu4f_azoxe]]", "[[stream-a9pi2auvjag]]", "[[stream-2ydpc5g-dpy]]", "[[stream-mcgrhdbjxlu]]", "[[stream-aukf6rlyt04]]", "[[stream-dsljwepe2pa]]", "[[stream-jduuyrfqwss]]", "[[stream-dhinvifhksq]]", "[[stream-l-ibfdrobqq]]", "[[stream-d0bhzy-ze2o]]", "[[stream-bewj0zh-kty]]", "[[stream-mcpyupv_d_y]]", "[[stream-ab1nvwdsoq0]]", "[[stream-xeopuvprw60]]", "[[stream-u-wnhjsc4yc]]", "[[stream-yunseoldciw]]", "[[stream-eqck2ptuht0]]", "[[stream-9snd3dmvshs]]", "[[stream-tr9jozvysj8]]", "[[stream-b6dg3jk6yjg]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]", "[[stream-asm-lj9ydl8]]"]
+sources:
+  - "[[stream--bskb3ytpuq]]"
+  - "[[stream-00z94nk_7ok]]"
+  - "[[stream-0gzbszpmmia]]"
+  - "[[stream-0otxy2_ti5u]]"
+  - "[[stream-2curilieeng]]"
+  - "[[stream-2n1csgu82do]]"
+  - "[[stream-2scoaderiu4]]"
+  - "[[stream-2ydpc5g-dpy]]"
+  - "[[stream-4vy0xetrntk]]"
+  - "[[stream-5krg43lxj20]]"
+  - "[[stream-5p4kccqxigc]]"
+  - "[[stream-6mm49gdpb1a]]"
+  - "[[stream-7-4jzpb0nok]]"
+  - "[[stream-8x6hbiqqs3i]]"
+  - "[[stream-9snd3dmvshs]]"
+  - "[[stream-_bsjlhjfilc]]"
+  - "[[stream-_qk87e-2rbo]]"
+  - "[[stream-a3inbyms-jq]]"
+  - "[[stream-a9pi2auvjag]]"
+  - "[[stream-ab1nvwdsoq0]]"
+  - "[[stream-ag__-wh2uai]]"
+  - "[[stream-asm-lj9ydl8]]"
+  - "[[stream-aukf6rlyt04]]"
+  - "[[stream-aundcm3qzqo]]"
+  - "[[stream-b6dg3jk6yjg]]"
+  - "[[stream-bewj0zh-kty]]"
+  - "[[stream-biowg1rscku]]"
+  - "[[stream-brkwd55okik]]"
+  - "[[stream-ccx7sw0dnmm]]"
+  - "[[stream-cgf29jergnu]]"
+  - "[[stream-chdc68bjnno]]"
+  - "[[stream-cjyxhzxxuke]]"
+  - "[[stream-cqll7dq35bw]]"
+  - "[[stream-d0bhzy-ze2o]]"
+  - "[[stream-d5ra1gdfthw]]"
+  - "[[stream-dchunu4fbxq]]"
+  - "[[stream-dhinvifhksq]]"
+  - "[[stream-dsljwepe2pa]]"
+  - "[[stream-dyi7al3krxw]]"
+  - "[[stream-e0e6vqszuoi]]"
+  - "[[stream-eks7vrlwyyw]]"
+  - "[[stream-eqck2ptuht0]]"
+  - "[[stream-ereif-uygkw]]"
+  - "[[stream-f2gqb7wfvj8]]"
+  - "[[stream-fggsrmsn1-k]]"
+  - "[[stream-fxv2zfvlut8]]"
+  - "[[stream-g5vuwyr8qw4]]"
+  - "[[stream-gpn1xljs72m]]"
+  - "[[stream-h8yw6zszeme]]"
+  - "[[stream-hcyqx3l3dk0]]"
+  - "[[stream-ie1n3vdx0fg]]"
+  - "[[stream-inkm5w4_vus]]"
+  - "[[stream-iqt2r7wa_za]]"
+  - "[[stream-j2c52spnmse]]"
+  - "[[stream-jbmn0_qfhga]]"
+  - "[[stream-jduuyrfqwss]]"
+  - "[[stream-jemtzhojn9s]]"
+  - "[[stream-k090wcizhje]]"
+  - "[[stream-k1qauv35gv8]]"
+  - "[[stream-kcfkhrhqfva]]"
+  - "[[stream-kcmw6yc3zi8]]"
+  - "[[stream-kgu4f_azoxe]]"
+  - "[[stream-l-ibfdrobqq]]"
+  - "[[stream-ld_snqd-xda]]"
+  - "[[stream-mcgrhdbjxlu]]"
+  - "[[stream-mcpyupv_d_y]]"
+  - "[[stream-mjgd2xw8tlg]]"
+  - "[[stream-nb5ddz5xfse]]"
+  - "[[stream-njn2zwndkeu]]"
+  - "[[stream-nwvojkl0vas]]"
+  - "[[stream-okdcjaxdnsw]]"
+  - "[[stream-okuwdfrgbce]]"
+  - "[[stream-oxjvq_28098]]"
+  - "[[stream-p5ma0a_ees0]]"
+  - "[[stream-pchy1_k4eku]]"
+  - "[[stream-pmfdxsv7zca]]"
+  - "[[stream-pnchj_cbzoo]]"
+  - "[[stream-pno1mz_qd3i]]"
+  - "[[stream-ppmkimyqeye]]"
+  - "[[stream-py_cl9rniem]]"
+  - "[[stream-r1zeoqqkttk]]"
+  - "[[stream-rgkg_sjtzya]]"
+  - "[[stream-rmtoyaj2zbi]]"
+  - "[[stream-rtpds5w1_xo]]"
+  - "[[stream-s9xsyqpo1ki]]"
+  - "[[stream-soc6jzfd_j8]]"
+  - "[[stream-swtn-x-raz4]]"
+  - "[[stream-tr9jozvysj8]]"
+  - "[[stream-tvcmexe_vw0]]"
+  - "[[stream-u-wnhjsc4yc]]"
+  - "[[stream-uc2g_ceenca]]"
+  - "[[stream-uhfbfc3ds54]]"
+  - "[[stream-uhmlc-sxvvg]]"
+  - "[[stream-usszvrlzbxu]]"
+  - "[[stream-uzr_uziyh84]]"
+  - "[[stream-v43rot4mila]]"
+  - "[[stream-vforj0ybxfw]]"
+  - "[[stream-vhsf4ov5mnm]]"
+  - "[[stream-vvzdnpjqdom]]"
+  - "[[stream-vwu3sjkfx6g]]"
+  - "[[stream-w0bmqwlx4z4]]"
+  - "[[stream-wijzq6dhgte]]"
+  - "[[stream-wsonitq1iqm]]"
+  - "[[stream-xe0ojsyun2a]]"
+  - "[[stream-xeopuvprw60]]"
+  - "[[stream-xgz6npkvvbm]]"
+  - "[[stream-xuwfdydy0u8]]"
+  - "[[stream-y3b5i2uqbqg]]"
+  - "[[stream-yicmpt1sxxk]]"
+  - "[[stream-yjljrzr2ffy]]"
+  - "[[stream-ysyf91lqde4]]"
+  - "[[stream-yunseoldciw]]"
+  - "[[stream-z_trtd0budk]]"
 status: "active"
 ---
 
@@ -44,17 +157,18 @@ status: "active"
   - `00:27:02`, `00:32:53` (`01-12`) — วิเคราะห์ประเด็นไลฟ์ FGO บทจบโดน Aniplex ยิงลิขสิทธิ์สไตรค์ช่อง และเทียบการเขียนบท HSR vs FGO.
   - `02:51:00`, `04:30:32` (`02-25`) — เทียบอนิเมะ *FGO Camelot* vs *Arknights* และยก *Mashu* เป็นตัวละครกาชาที่เสียเงินมากสุด.
   - `01:03:00`–`02:42:00` (`03-11`) — ยก **"FGO คือ Minecraft ของวงการกาชา ไม่มีเกมไหนสู้"**.
-- **2026-04-28** — [[stream-vhsf4ov5mnm]] (*ส่วนที่ 3 & 6*), **2026-06-18** — [[stream-hcyqx3l3dk0]], **2026-06-20** — [[stream-00z94nk_7ok]]
+- **2026-04-28** — [[stream-vhsf4ov5mnm]] (*ส่วนที่ 3 & 6*), **2026-06-03** — [[stream-v43rot4mila]], **2026-06-18** — [[stream-hcyqx3l3dk0]], **2026-06-20** — [[stream-00z94nk_7ok]]
   - `00:15:44`, `03:18:25`–`03:50:28`, `08:33:01` (`04-28`) — ทรมานใน FGO เพชรหมดเกลี้ยงก่อนตู้, แนะนำทีม *BB Summer* ล็อคการ์ด, และวิจารณ์การผสมเซอร์แวนต์มั่วจนเดา True Name ไม่ได้.
+  - `00:07:15`–`07:28:34` (`06-03`, `1 วิ หลังเวลา - วันที่ 1`, `94` stamps) — ส่อง *Chaldea Academy* (`11th Anniversary` ชุดประธานนักเรียน [[morgan|Morgan]], *Xu Fu* ถือเลื่อยยนต์), คอลแลปการ์ด *Build Divide -BRIGHT-*, ปรับแอนิเมชัน *David*, ลุยบท **Past Chaldea** (*Tokiko*, *Murasaki Shikibu*, *Bedivere*, *Goredolf* โผล่เควสล็อกปาร์ตี้, เปิดศึกเทพีนอร์ส **Urd / Verdandi / Skuld**, *Trismegistus*, *Lost Room*, *U-Olga Marie*).
   - `00:28:53`–`01:28:20` (`06-20`) — ชื่นชมที่ไม่ต้องไถฟีดรายวัน แนะนำปลด Ascension 4 เก็บเพชร และยก Foreigner แรงสุดให้โก๊ะกับ *Kukulkan*.
 
 ### 2026-07 – 2026-08 (คอลแลบ HSR x Fate, ฉลองครบรอบ 11 ปี & อีเวนต์ว่ายน้ำ Lilith)
 - **2026-07-01** — [[stream-_qk87e-2rbo]], **2026-07-02** — [[stream-uhfbfc3ds54]], **2026-07-03** — [[stream-2scoaderiu4]], **2026-07-13** — [[stream-g5vuwyr8qw4]]
-  - `00:27:36`–`01:29:32` (`07-01`) — ชมอาร์ต Grand Class, ส่อง *Gray* และ *Olga Marie* ร่างเด็ก, คุยแนวทางการออกแบบตัวละคร Femboy และรอ *Fate/Extra Record*.
+  - `00:27:36`–`01:29:32` (`07-01`) — ชมอาร์ต Grand Class, ส่อง *Gray* และ *Olga Marie* ร่างเด็ก, คุยแนวทางการออกแบบตัวละคร Femboy และรอ [[fate-extra-record|Fate/Extra Record]].
   - `02:11:15`–`03:52:00` (`07-03`) — คุยขอบเขตลิขสิทธิ์ Fate/stay night กับ FGO, เชื่อมโยง lore Fate กับต้นไม้จินตภาพ miHoYo, และดราม่าเปิด Discord FGO Global วันแรกพัง (`07-02` `04:48:38`).
   - `00:32:53`, `01:08:18` (`07-13`) — วิเคราะห์ประเด็น Aniplex ยิงลิขสิทธิ์ไลฟ์บทจบ และแซวแฟนเกมกลับคำอวยบทจบ Ordeal Call.
 - **2026-07-24** — [[stream-kcmw6yc3zi8]] & [[stream-j2c52spnmse]] (`คอลแลบ HSR 4.4 x Fate`)
-  - `03:36:00`–`03:55:51`, `09:07:16`–`09:12:02` (`kcmw6yc3zi8`) — วิเคราะห์พารามิเตอร์ของโซโลมอนใน FGO, การเลื่อน *Fate/Extra Record*, และแนะนำมือใหม่เข้าจักรวาล Fate ผ่าน *Fate/Samurai Remnant*.
+  - `03:36:00`–`03:55:51`, `09:07:16`–`09:12:02` (`kcmw6yc3zi8`) — วิเคราะห์พารามิเตอร์ของโซโลมอนใน FGO, การเลื่อน [[fate-extra-record|Fate/Extra Record]], และแนะนำมือใหม่เข้าจักรวาล Fate ผ่าน *Fate/Samurai Remnant*.
 - **2026-08-01** — [[stream-p5ma0a_ees0]] & **2026-08-02** — [[stream-jemtzhojn9s]] (`11 ปีแล้ว ... เมื่อไหร่ Fate Grand Order จะจบครับพรี่ ?`)
   - `00:05:35`–`00:37:30` (`08-01`) — ส่องปก Famitsu ชุดว่ายน้ำ (*Count Monte Cristo*), วิเคราะห์สถิติ Grand Servant, โอกาสเปิดตัวหงอคง และทฤษฎีบท 3 ฟอกขาว *Beast* กับ *Marisbury*.
   - `00:04:30`–`00:50:29` (`08-02`) — ไลฟ์ฉลอง **ครบรอบ 11 ปี FGO**: ระบบ Stat Fou 3000, รับชม FGO FES *Chaldea Academy*, ตะลึง PV อนิเมะพิเศษ *Emiya* ฉลอง 11 ปี และแซวนักพากย์คอสเพลย์บนเวที.
@@ -89,7 +203,7 @@ status: "active"
   - `00:36:52`–`04:48:05` (`11-14`) — ถกประเด็นเพศเซอร์แวนต์, จินตนาการดีไซน์วีรชนรุ่นแรกแห่งแมรี่จัวส์ในเกม FGO (ตามแนวทาง `masking-royal-news`), ทฤษฎีแกรนด์เบอร์เซอร์เกอร์, และดีไซน์แปลกสุดอย่าง *Xiang Yu* กับ *Edison*.
   - `03:40:31` (`11-15`) & `00:32:20`–`05:07:44` (`11-16`) — พักเกมอื่นมาส่องและกรี๊ดลั่นกับการเปิดตัว **Summer Sen no Rikyu (Dynamite Rikyu [Foreigner])** ([[sen-no-rikyu]]), บ่นไม่ได้รีรัน *Lord Logres* อยากได้ NP4, และเจาะลึกดีเทลชุดบิสซูต.
   - `01:33:46`–`04:49:45` (`11-18`) — บ่น FGO รีรันริคิว Berserker พร้อมบัฟสกิล 3 ดักคนเปิดร่าง Foreigner, แนะนำงบทำจอก 120, เหวอโดนบอสซัดร่วงกลางอ่านโดเนท, และแนะนำแอป FGA บน Android.
-- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L45-L96))
+- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md))
   - **`03:34:15`–`04:21:25` — การปรับสกิลเซิร์ฟ JP ของอาโอโกะและอลิซ & วิเคราะห์สมดุลคลาส**:
     - วิเคราะห์การอัปเกรดสกิลเซิร์ฟ JP ของ [[aoko-aozaki]] (เพิ่มดาวและ Magic Bullet ให้เทิร์นแรกมีดาเมจโดยไม่ต้องพึ่งตัวสลับระเบิด) และ *Alice Kuonji* ต้อนรับหนัง *Mahoutsukai no Yoru (ราตรีของจอมเวท)* เข้าฉาย (`03:34:15`, `03:41:47`).
     - ทดสอบจัดทีม [[aoko-aozaki]] ร่วมกับ [[castoria]] และ *Koyanskaya of Light* ชี้จุดอ่อนที่เกจ NP ขาดช่วง (`03:47:15`–`04:06:34`); วิจารณ์คลาส **Pretender** เก่งกว่า Foreigner; ตะลึงดาเมจ 4★ *Utsumi Erice (Lancer)* ตี Servant ติดสาปแรงทะลุ 200,000+ และถกโอกาส *Emiya* ร่าง 5 ดาว (`04:21:25`).
@@ -100,3 +214,6 @@ status: "active"
 - **2026-11-30** — [[stream-asm-lj9ydl8]] (`ไปเรื่อย ไม่มีแผน Ver. เซเลบี และ ลิมบัส`):
   - `04:12:48`, `04:21:47` — เทียบฐานผู้เล่น [[limbus-company]] กับ FGO และการยอมรับจากผู้เล่นใหม่ (และวิเคราะห์หนังโรง Type-Moon เทียบ *Heaven's Feel* ที่ `04:08:40`). *(หมายเหตุ: ช่วง `03:25:09`, `03:36:26` ในไฟล์เดิมมี ASR เพี้ยนเป็น FGO แต่ตามเสียงจริงใน `chunk_96` คือข่าว Heaven Burns Red)*
 - **2026-12-01** — [[stream-yjljrzr2ffy]] (`ไปเรื่อย ไม่มีแผน Ver. Nexon เปิดศึก Dynamis One...`): โดเนทถามสีผมลับของ *Katou Danzou* (`02:25:32`), เทียบโมเดลแบ่งหุ้นของ Type-Moon กับ [[project-moon]] (`05:06:00`), และเจาะตารางรายได้ FGO ขึ้นอันดับ 1 ญี่ปุ่นจากแพตช์ซัมเมอร์และยอดเติมในจีน (`05:35:25`).
+- **2026-12-13** — [[stream-4vy0xetrntk]] (`ปู่โบ๊ต กลับมาเล่น POE 2 ในปี 2026`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-4vy0xetrntk.md)): เจาะลึกอัปเดตสกิล 3 *Atalante Alter (อตาลันต้า อัลเตอร์)* (`00:19:15`), ตัวละครแจก *อามาคุสะ ชิโร่ ซานต้า* เอาใจแม่ยก (`00:26:36`), จุดอ่อนคลาส Lancer (`00:40:38`), กลยุทธ์การตลาดเจาะกลุ่มผู้หญิงและตลาดญี่ปุ่นของ FGO (`00:55:01`), และตู้คริสต์มาส *โจนดาร์กอัลเตอร์ซานต้า* ที่เข้าตรงวันฉาย *Avengers: Doomsday* (`00:47:23`, `00:59:59`).
+- **2026-12-16** — [[stream-tvcmexe_vw0]] (`ไปเรื่อย ไม่มีแผน Ver. ข่าวแปลกๆ...`): เทียบเหตุผลที่ FGO เลี่ยงใช้วีรชนยุคใหม่เพื่อตัดปัญหาลิขสิทธิ์กับกรณี [[project-moon]] (`02:19:07`).
+- **2026-12-17** — [[stream-s9xsyqpo1ki]] (`ลูกสาวผมโตแล้ว`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_s9XSYqPo1kI_workspace/anibon_timestamps.md)): วิเคราะห์ตัวแจก *อามากุสะ ซานต้า* (4★) และ *โจน อาร์ค ซานต้า* เทียบ *Melusine (Ruler)* (`00:06:38`–`00:24:46`), อนาคตแฟรนไชส์ FGO, กำหนดการ *Extra Record Demo* (`00:38:06`), โอกาสสกิล *มัตสึนางะ ดันโจ*, และบ่นอีเวนต์ปลดรายวันจนต้องสลับไปเกมอื่น (`00:43:55`, `00:56:02`).

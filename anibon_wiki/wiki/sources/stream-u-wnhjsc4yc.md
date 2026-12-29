@@ -89,3 +89,10 @@ status: "active"
 - `06:22:55` — [Talk] ตีแผ่พฤติกรรมคุกคามทางเพศในคอมมูนิตี้คอสเพลย์และ VTuber เพื่อเตือนสติให้เห็นคุณค่าในตัวเอง
 - `06:31:32` — [Talk] ชี้แนวทางรับมือการคุกคามทางเพศออนไลน์และรู้ทันกับดักจิตวิทยาการปั่นหัว
 - `06:41:06` — [Ending] กล่าวปิดไลฟ์พร้อมขอบคุณผู้ชมและผู้สนับสนุนที่ร่วมติดตามรับชม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-u-wnhjsc4yc.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-u-wnhjsc4yc.json)
+- **Sampled**: `82/82` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=80, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=80, `unknown`=2
+- **Emotion**: `calm_talking`=77, `joy_flex`=3, `unknown`=2

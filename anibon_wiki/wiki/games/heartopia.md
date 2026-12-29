@@ -4,6 +4,9 @@ category: "game"
 updated: "2026-11-21"
 tags: ["game", "xd-entertainment", "heartopia", "the-lands", "cozy", "life-sim", "pc"]
 sources:
+  - "[[stream-4wtekzrpkm4]]"
+  - "[[stream-aayd6tu9puy]]"
+  - "[[stream-vusxnct6ur8]]"
   [
     "[[stream-aayd6tu9puy]]",
     "[[stream-vusxnct6ur8]]",

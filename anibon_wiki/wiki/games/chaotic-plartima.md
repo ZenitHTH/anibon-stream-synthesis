@@ -30,5 +30,5 @@ status: "active"
 ### 2026-11
 - **2026-11-08** — [[stream-u-wnhjsc4yc]] (`ไปเรื่อย ไม่มีแผน Ver. อะไรก็ได้ ที่ไม่ใช่ข่าวบุ๋ม` — *ส่วนที่ 2*)
   - `00:57:59` — ส่องเกม *Trickcal Fatima* (*Chaotic Plartima*) เวอร์ชัน Alpha Build ที่ถูกพูดถึงว่าดุเดือด.
-- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L44))
+- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md))
   - `03:21:35`–`03:28:48` — รับชมคลิปพาทัวร์ยานอวกาศและโดมหมู่บ้านของเกมใหม่จากทีมผู้สร้าง *Trickcal Revive* ที่เปลี่ยนจากธีมแฟนตาซีแก้มย้วยมาเป็นธีมไซไฟอวกาศและเรียกตัวละครว่า **"Star Children (เหล่าเด็กๆ / บุตรแห่งดวงดารา)"**; วิเคราะห์ระบบจัดทีม 5 คนแนว Idle Turn-based ฟาร์มอัตโนมัติคล้าย [[nikke]] และบริหารโดม/ออกเดทกับตัวละครจิบิ; ที่เวลา `03:26:58` หยิบประเด็นชื่อ *Star Children* จากนิยายไซไฟ *All Tomorrows* มาเทียบและแนะคำแปลไทยว่า "เหล่าบุตรแห่งดวงดารา".

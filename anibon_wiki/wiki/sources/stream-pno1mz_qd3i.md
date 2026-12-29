@@ -116,3 +116,12 @@ status: "active"
 - `08:24:46` — [Gameplay] ดีใจลั่นเมื่อชนะการต่อสู้และวางแผนจัดทีมตัวละคร
 - `08:33:21` — [Talk] ขอบคุณผู้ชมและพูดคุยสรุปจบการเล่น TFT ของวันนี้
 - `08:35:22` — [Ending] กล่าวขอบคุณผู้ชมและขออนุญาตจบการสตรีม TFT ของวันนี้
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-pno1mz_qd3i.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-pno1mz_qd3i.json)
+- **Sampled**: `97/97` frames (`errors=0`, spans=`10`)
+- **Presence**: `at_desk`=94, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=94, `unknown`=3
+- **Emotion**: `calm_talking`=91, `joy_flex`=1, `playful_tease`=1, `shock`=1, `unknown`=3
+- **Notable Spans**:
+  - `00:42:50` (1f, ~5m00s) — `at_desk` / `shirt_on` / `shock`: กำลังพูดด้วยท่าทางตกใจ

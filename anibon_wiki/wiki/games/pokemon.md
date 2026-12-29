@@ -4,6 +4,81 @@ category: "game"
 updated: "2026-12-09"
 tags: ["game", "nintendo", "game-freak", "pokemon", "rpg", "pvp", "radical-red", "pokemon-champions"]
 sources:
+  - "[[stream-00z94nk_7ok]]"
+  - "[[stream-2n1csgu82do]]"
+  - "[[stream-2scoaderiu4]]"
+  - "[[stream-3_-zytbrnj8]]"
+  - "[[stream-4wtekzrpkm4]]"
+  - "[[stream-4xtcolidlaw]]"
+  - "[[stream-5krg43lxj20]]"
+  - "[[stream-5zirxojsj8i]]"
+  - "[[stream-6mm49gdpb1a]]"
+  - "[[stream-7sdukdnlwj0]]"
+  - "[[stream-9qiyvktogos]]"
+  - "[[stream-_qk87e-2rbo]]"
+  - "[[stream-_vtjek70qm8]]"
+  - "[[stream-a3inbyms-jq]]"
+  - "[[stream-aprudy5z-ps]]"
+  - "[[stream-asm-lj9ydl8]]"
+  - "[[stream-b-cy_jpzwmu]]"
+  - "[[stream-bewj0zh-kty]]"
+  - "[[stream-biowg1rscku]]"
+  - "[[stream-cgf29jergnu]]"
+  - "[[stream-chdc68bjnno]]"
+  - "[[stream-cjyxhzxxuke]]"
+  - "[[stream-d5ra1gdfthw]]"
+  - "[[stream-dgqcyobwwii]]"
+  - "[[stream-dususlkj_ws]]"
+  - "[[stream-e0e6vqszuoi]]"
+  - "[[stream-ereif-uygkw]]"
+  - "[[stream-g5vuwyr8qw4]]"
+  - "[[stream-gktr_gli-mg]]"
+  - "[[stream-gpn1xljs72m]]"
+  - "[[stream-h5fmovaergw]]"
+  - "[[stream-h8yw6zszeme]]"
+  - "[[stream-hcpy_jptzdo]]"
+  - "[[stream-hcyqx3l3dk0]]"
+  - "[[stream-hmkhnwgjoz4]]"
+  - "[[stream-htivjfannly]]"
+  - "[[stream-jjlklxm2mwq]]"
+  - "[[stream-ju_1lkqffdu]]"
+  - "[[stream-jvmsti2xqre]]"
+  - "[[stream-k1qauv35gv8]]"
+  - "[[stream-k3x6byycyiu]]"
+  - "[[stream-kcfkhrhqfva]]"
+  - "[[stream-ldzb2ocskuw]]"
+  - "[[stream-leevgshuxek]]"
+  - "[[stream-lp_30fw8yhw]]"
+  - "[[stream-lwuo8q2-2i8]]"
+  - "[[stream-mjgd2xw8tlg]]"
+  - "[[stream-njn2zwndkeu]]"
+  - "[[stream-okdcjaxdnsw]]"
+  - "[[stream-oxjvq_28098]]"
+  - "[[stream-p5ma0a_ees0]]"
+  - "[[stream-pnchj_cbzoo]]"
+  - "[[stream-pno1mz_qd3i]]"
+  - "[[stream-rp8ahwoixti]]"
+  - "[[stream-s27pvllgbww]]"
+  - "[[stream-tarxqe-d4ui]]"
+  - "[[stream-tr9jozvysj8]]"
+  - "[[stream-ueq_vpkzk4c]]"
+  - "[[stream-uhfbfc3ds54]]"
+  - "[[stream-ui9qxpetnaa]]"
+  - "[[stream-usszvrlzbxu]]"
+  - "[[stream-uygk08wrczc]]"
+  - "[[stream-vhsf4ov5mnm]]"
+  - "[[stream-vppwrhvrwxi]]"
+  - "[[stream-vrypqgcdrje]]"
+  - "[[stream-wijzq6dhgte]]"
+  - "[[stream-x9fj-5td6a0]]"
+  - "[[stream-xbtocdurz_y]]"
+  - "[[stream-xigpnmlnwek]]"
+  - "[[stream-xr-q2he1re4]]"
+  - "[[stream-yjljrzr2ffy]]"
+  - "[[stream-yo0jhfjqvna]]"
+  - "[[stream-z_trtd0budk]]"
+  - "[[stream-zhn9yxzt3iy]]"
+  - "[[stream-zk0msvusevi]]"
   [
     "[[stream-2n1csgu82do]]",
     "[[stream-3_-zytbrnj8]]",
@@ -13,6 +88,7 @@ sources:
     "[[stream-wijzq6dhgte]]",
     "[[stream-biowg1rscku]]",
     "[[stream-vhsf4ov5mnm]]",
+    "[[stream-vppwrhvrwxi]]",
     "[[stream-hcyqx3l3dk0]]",
     "[[stream-vrypqgcdrje]]",
     "[[stream-yo0jhfjqvna]]",
@@ -107,6 +183,7 @@ status: "active"
 - **2026-02-25** — [[stream-wijzq6dhgte]]: วางคิวติดตาม Pokémon Direct (`03:49:46`).
 - **2026-02-27** — [[stream-biowg1rscku]]: วิเคราะห์ *Pokémon Legends: Z-A* ก่อนงานครบรอบ 30 ปี (`03:36:48`), ตั้งตารอ *Pokémon Champions* ระบบ PvP เทิร์นเบส (`03:46:00`), ขอ Gen 10 อย่ากั๊ก (`03:51:00`), รับชม Pokémon 30th Anniversary Direct (`04:00:39`), ข่าว *Pokémon Champions* ลง Switch เมษายน (`04:03:32`), *Pokémon Crossing* (แนวสร้างเมือง) (`04:16:36`), และ *Pokémon Gen 10: Winds and Waves* ธีมทะเลปี 2027 (`04:21:03`).
 - **2026-04-28** — [[stream-vhsf4ov5mnm]]: อัปเดตข่าว *Pokémon Champions* เตรียมลงมือถือเดือนหน้า (`03:44:54`).
+- **2026-06-07** — [[stream-vppwrhvrwxi]]: ตื่นเต้นข่าว *Pokémon Champions* ที่กำลังจะเปิดตัวใน *Future Games Show* (`03:18:38`) และส่องวันวางจำหน่ายเกม *Beast of Reincarnation* ของ Game Freak ใน *PC Gaming Show* (`08:57:11`).
 - **2026-06-17** — [[stream-vrypqgcdrje]] (`ปู่โบ๊ต ลองเล่น Pokémon Champions`): ประเดิมเล่น *Pokémon Champions* สาย F2P ผ่าน **LD Player 14 Beta**, ศึกษา *Roster Ranch* / *Battle Pass Canary* (`00:00:00`–`02:08:05`), ปั้น `อิรุกะแมน (Palafin)` + `เก็งกา (Gengar)` + `ไคริว (Dragonite)` + `ยาบาโซฉะ (Sinistcha)` (`Rage Powder` ฮีลทีม) + `เพลิปเปอร์ (Pelipper)` (`00:51:45`–`05:59:36`), ก่อนไต่ Ranked M-3 ปะทะ `อิกคาเนซูมิ (Maushold)` / `นิมเฟีย (Sylveon)` / `ซาร์ฟโก (Gholdengo)` ด้วย `เมกะฮัซซัม (Mega Scizor)` (`06:08:18`–`07:45:55`).
 - **2026-06-18** — [[stream-hcyqx3l3dk0]]: เปิดไลฟ์แซวสภาพตัวเองหลังติดโปเกมอนและเล่าความสนุกของการเล่นบน PC (`00:04:33`, `00:07:31`).
 - **2026-06-19** — [[stream-yo0jhfjqvna]] (`ปู่โบ๊ต ติดเกม Pokémon Champions`): สุ่มกาชาได้ **ไชนี่โฮรุโด (`Diggersby`) เรต 1/500** (`00:16:14`), ปิดดีลหิน `เมกาเนียม (Meganium)` + `ยาบาโซฉะ (Sinistcha)` (`00:48:55`), เรียนรู้โบนัส **STAB** และจูนบิลด์ *"Potential Man"* `อิรุกะแมน (Palafin)` (`Wave Crash` + `Ice Punch`) คู่ `เพลิปเปอร์ (Pelipper)` จนทะยานขึ้น **แรงค์ 2** (`01:18:05`–`02:49:43`).

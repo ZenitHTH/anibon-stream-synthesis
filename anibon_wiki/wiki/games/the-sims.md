@@ -4,6 +4,10 @@ category: "game"
 updated: "2026-11-21"
 tags: ["game", "ea", "maxis", "the-sims", "life-sim", "pc"]
 sources:
+  - "[[stream-aayd6tu9puy]]"
+  - "[[stream-k090wcizhje]]"
+  - "[[stream-n8jsfrxhkru]]"
+  - "[[stream-pn-9jhuiq60]]"
   [
     "[[stream-aayd6tu9puy]]",
     "[[stream-n8jsfrxhkru]]",

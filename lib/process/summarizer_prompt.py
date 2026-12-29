@@ -55,7 +55,8 @@ CAVEMAN SUMMARY HEADER RECIPE (8-16 words / <= 95 Thai characters):
 - Synthesize ONE crisp thematic headline covering the **2–3 main topics/games** inside `Range` — NEVER copy-paste or truncate raw timestamp lines, and NEVER repeat generic actions (`"วางแผนจัดทีม..., เลือกไอเทม... และวิเคราะห์การจัดทีม"`).
 - Example Good: `ติดตั้ง Google Antigravity แก้บั๊ก Vanguard เข้า TFT และช็อกราคาการ์ดจอ RTX 5070 Ti`
 - Example Bad: `เล่ารายละเอียดการคอลแลป Fortnite, เฮลั่นเมื่อ AI และ โวยลั่นเมื่อเห็นราคาการ์ดจอ RTX` (truncated & disjointed)
-- Start directly with a Thai action verb or exact topic noun (ห้ามขึ้นต้นด้วยคำว่า 'ปู่โบ๊ต'). Keep exact game/character proper nouns.
+- Start directly with a Thai action verb or exact topic noun (ห้ามขึ้นต้นด้วยคำว่า 'ปู่โบ๊ต'). Keep exact game/character proper nouns and complete Thai spelling (ห้ามตัดคำแหว่งหรือสะกดตกหล่น เช่น 'ส่วนให' -> 'ส่วนใหญ่', 'ขาดแคล' -> 'ขาดแคลน').
+- CROSS-PART CANONICALIZATION: If the same game/entity appears across TIMESTAMPS with inconsistent or garbled spellings (e.g. a clipped/typo variant vs. the fuller/verified title or sequel number in TIMESTAMPS/Stream Title), unify all Part summaries to the single fuller/verified canonical spelling.
 - PURE THAI SUMMARY TEXT ONLY (no English translations in parentheses, no `- Good.`, no `[Tag]`).
 
 Format strictly as:

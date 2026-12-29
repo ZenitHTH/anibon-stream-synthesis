@@ -85,3 +85,10 @@ status: "active"
 - `05:07:29` — [Talk] ทำความรู้จักตำนานนารายณ์ 10 ปาง และรำลึกแอนิเมชันไทย รามาวตาร
 - `05:10:49` — [Talk] สรุปภาพรวมมหากาพย์รามายณะและย้ำเดิมพันครั้งใหญ่ของ T-Series ในจักรวาลอินเดีย
 - `05:15:17` — [Ending] กล่าวขอบคุณผู้ชม คุณอาจิไซ และผู้โดเนท นัดเจอภาคต่อรามายณะอีก 2 ปีพร้อมแจ้งไลฟ์เกมพรุ่งนี้
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-ydfva1njrjc.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-ydfva1njrjc.json)
+- **Sampled**: `64/64` frames (`errors=0`, spans=`6`)
+- **Presence**: `at_desk`=61, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=61, `unknown`=3
+- **Emotion**: `calm_talking`=60, `joy_flex`=1, `unknown`=3

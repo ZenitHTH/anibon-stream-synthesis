@@ -1,17 +1,17 @@
 ---
-title: "Stream 09PxNCsZzkI — ANIBON Stream 09PxNCsZzkI"
+title: "Stream 09PxNCsZzkI — ใจฟูววว์ 💙"
 category: "source"
-updated: "2026-11-21"
+updated: "2026-12-20"
 video_id: "09PxNCsZzkI"
-upload_date: "unknown"
+upload_date: "2026-12-11"
 tags: ["anibon", "limbus-company", "stream", "thai-politics-and-economy"]
 sources: []
 status: "active"
 ---
 
-# Stream `09PxNCsZzkI` — ANIBON Stream 09PxNCsZzkI
+# Stream `09PxNCsZzkI` — ใจฟูววว์ 💙
 
-- **Upload Date**: `unknown`
+- **Upload Date**: `2026-12-11`
 - **YouTube URL**: `https://www.youtube.com/watch?v=09PxNCsZzkI`
 - **Files**: [Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-09pxncszzki.md)
 
@@ -58,3 +58,12 @@ status: "active"
 - `03:01:18` — [Talk] เล่าแผนการกดดันเมียนมาร์และเปิดพิกัดเหมืองขยะพิษ 30 แห่ง
 - `03:07:48` — [Talk] อัปเดตผลกระทบของข่าวสารหนูในน้ำปลาร้าต่อร้านส้มตำและการปรับพฤติกรรมผู้บริโภค
 - `03:11:15` — [Talk] ชำแหละสถิติการอภิปรายไม่ไว้วางใจจากเว็บไซต์ ไม่ไว้วางใจ.org โดยเน้นไปที่พฤติกรรมของพรรคเพื่อไทย
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-09pxncszzki.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-09pxncszzki.json)
+- **Sampled**: `36/36` frames (`errors=0`, spans=`3`)
+- **Presence**: `at_desk`=36
+- **Wardrobe**: `shirt_on`=36
+- **Emotion**: `angry`=1, `calm_talking`=35
+- **Notable Spans**:
+  - `01:53:18` (1f, ~5m00s) — `at_desk` / `shirt_on` / `angry`: กำลังพูดด้วยท่าทางโกรธหรือจริงจัง

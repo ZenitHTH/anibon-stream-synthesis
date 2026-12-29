@@ -94,3 +94,10 @@ status: "active"
 - `04:10:13` — [News] พูดคุยประเด็นสถานการณ์น้ำท่วมและการระบายน้ำช่วงท้ายไลฟ์
 - `04:14:35` — [Talk] วิเคราะห์มุมมองเรื่องตลาดโมเดลค่ายจีน (โมจีน) และผลกระทบต่อ Bandai
 - `04:17:04` — [Talk] ขอบคุณและสนับสนุนการนำเข้าคอนเทนต์ Tokusatsu ถูกลิขสิทธิ์ของ Cartoon Club
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-hxowywzijgu.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-hxowywzijgu.json)
+- **Sampled**: `52/52` frames (`errors=0`, spans=`7`)
+- **Presence**: `at_desk`=52
+- **Wardrobe**: `shirt_on`=52
+- **Emotion**: `calm_talking`=48, `joy_flex`=4

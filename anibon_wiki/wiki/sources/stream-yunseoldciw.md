@@ -134,3 +134,12 @@ status: "active"
 - `10:26:32` — [Talk] บ่นเรื่องโดนสปอย Vision Quest หนักมากจนอยากรีบไปดูให้จบ
 - `10:34:41` — [Gacha] ฉลองสุ่มได้ Talulah ในเกม Arknights พร้อมโชว์ความสำเร็จในหน้าจอ
 - `10:35:43` — [Ending] กล่าวขอบคุณผู้ชมและอำลาปิดท้ายไลฟ์สตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-yunseoldciw.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-yunseoldciw.json)
+- **Sampled**: `128/128` frames (`errors=0`, spans=`17`)
+- **Presence**: `at_desk`=125, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=125, `unknown`=3
+- **Emotion**: `angry`=1, `calm_talking`=119, `joy_flex`=4, `playful_tease`=1, `unknown`=3
+- **Notable Spans**:
+  - `10:35:00` (1f, ~5m00s) — `at_desk` / `shirt_on` / `angry`: สวมเสื้อสีดำ กำลังทำหน้าโกรธ

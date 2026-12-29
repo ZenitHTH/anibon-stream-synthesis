@@ -264,6 +264,9 @@ fi
 if [[ -n "$VIDEO_URL" ]]; then
     PROC_ARGS+=(--video-url "$VIDEO_URL")
 fi
+if [[ "${SCAN_BEHAVIORS:-0}" == "1" ]]; then
+    PROC_ARGS+=(--scan-behaviors)
+fi
 if [[ ${#EXTRA_ARGS[@]} -gt 0 ]]; then
     PROC_ARGS+=("${EXTRA_ARGS[@]}")
 fi

@@ -1,9 +1,39 @@
 ---
 title: "The Legend of Zelda (เซลด้า)"
 category: "game"
-updated: "2026-11-21"
+updated: "2026-12-18"
 tags: ["game", "nintendo", "zelda", "botw", "totk", "oot", "action-adventure", "switch-2"]
 sources:
+  - "[[stream--9tzwgn1g8g]]"
+  - "[[stream-0otxy2_ti5u]]"
+  - "[[stream-1m3uohd8eum]]"
+  - "[[stream-2ydpc5g-dpy]]"
+  - "[[stream-9r1buaxxkh4]]"
+  - "[[stream-_bsjlhjfilc]]"
+  - "[[stream-_i66r2bk5pa]]"
+  - "[[stream-a9pi2auvjag]]"
+  - "[[stream-bewj0zh-kty]]"
+  - "[[stream-bv5ywlad1nc]]"
+  - "[[stream-d0bhzy-ze2o]]"
+  - "[[stream-d5ra1gdfthw]]"
+  - "[[stream-gkut2ek_4gy]]"
+  - "[[stream-htivjfannly]]"
+  - "[[stream-jjlklxm2mwq]]"
+  - "[[stream-kgu4f_azoxe]]"
+  - "[[stream-lwuo8q2-2i8]]"
+  - "[[stream-mcpyupv_d_y]]"
+  - "[[stream-mjgd2xw8tlg]]"
+  - "[[stream-nwvojkl0vas]]"
+  - "[[stream-pmfdxsv7zca]]"
+  - "[[stream-rmtoyaj2zbi]]"
+  - "[[stream-s-gq6duu0vs]]"
+  - "[[stream-s27pvllgbww]]"
+  - "[[stream-soc6jzfd_j8]]"
+  - "[[stream-t9ffmkufmwk]]"
+  - "[[stream-usszvrlzbxu]]"
+  - "[[stream-w854zl46pla]]"
+  - "[[stream-x9fj-5td6a0]]"
+  - "[[stream-zznwhgi16so]]"
   [
     "[[stream-d5ra1gdfthw]]",
     "[[stream-rmtoyaj2zbi]]",
@@ -79,3 +109,4 @@ status: "active"
 - **2026-11-02** — [[stream-mcpyupv_d_y]]: แซวความโหดของ *BotW* ที่ทำให้ตายเกิน 200 ครั้งระหว่างสตรีม [[phantom-blade-zero]] (`01:49:51`).
 - **2026-11-07** — [[stream-s-gq6duu0vs]]: แจ้งเตรียมสลับเกมกลับไปเล่น *BotW* (`09:44:59`).
 - **2026-11-18** — [[stream-0otxy2_ti5u]]: ส่องคะแนนรีวิว [[gta-6]] ที่ได้ 99 แซงหน้า *Zelda: OoT* พร้อมจวกประเด็นสองมาตรฐานเฟรมเรต 30 FPS (`00:09:16`).
+- **2026-12-18** — [[stream-nwvojkl0vas]]: เปรียบเทียบขนาดไฟล์เดโม [[fate-extra-record|Fate/Extra Record]] กับ *The Legend of Zelda: Breath of the Wild* (`03:12:13`).

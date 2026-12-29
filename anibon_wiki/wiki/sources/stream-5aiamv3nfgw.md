@@ -55,3 +55,10 @@ status: "active"
 - `07:32:01` — [Talk] วิเคราะห์ความล้นของแฟรนไชส์ Cookie Run: ปู่โบ๊ตวิจารณ์การขยายตัวที่มากเกินไปจนขาดจุดเด่น และตั้งคำถามถึงความจำเป็นในการทำสื่อหลากหลายรูปแบบ เช่น Movie, การ์ดเกม หรือเกมแยก
 - `07:36:42` — [Talk] สรุปประเด็นการทำคอนเทนต์ตามกระแส: ปู่โบ๊ตวิเคราะห์ว่าบางโปรเจกต์เน้นทำเพื่อสร้างกระแสในโซเชียลมากกว่าคุณภาพเนื้อหาที่น่าสนใจจริงๆ
 - `07:48:00` — [Greeting] ปู่โบ๊ตกล่าวขอบคุณผู้ชมและบอกลาเพื่อจบไลฟ์สตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-5aiamv3nfgw.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-5aiamv3nfgw.json)
+- **Sampled**: `83/83` frames (`errors=0`, spans=`10`)
+- **Presence**: `at_desk`=82, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=82, `unknown`=1
+- **Emotion**: `calm_talking`=78, `joy_flex`=4, `unknown`=1

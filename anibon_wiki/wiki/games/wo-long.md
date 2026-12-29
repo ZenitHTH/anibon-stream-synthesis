@@ -3,7 +3,7 @@ title: "Wo Long: Fallen Dynasty (โว่หลง)"
 category: "game"
 updated: "2026-12-11"
 tags: ["game", "team-ninja", "koei-tecmo", "wo-long", "three-kingdoms", "soulslike", "action", "pc"]
-sources: ["[[stream-hvcutcq_as0]]", "[[stream-e0e6vqszuoi]]"]
+sources: ["[[stream-vppwrhvrwxi]]", "[[stream-hvcutcq_as0]]", "[[stream-e0e6vqszuoi]]"]
 status: "active"
 ---
 
@@ -29,5 +29,6 @@ status: "active"
 
 ## Chronological Stream History
 
+- **2026-06-07** — [[stream-vppwrhvrwxi]]: **ส่องข่าว *Wo Long 2: Wings of Ember* ในช่วง Xbox/PC Showcases** — เซอร์ไพรส์ข่าว/ตัวอย่างภาคต่อ *Wo Long 2* ธีมศึกผาแดงพร้อมย้อนรำลึกความโหดของ *Wo Long* ภาคแรก (`06:50:12`–`07:07:16`).
 - **2026-06-13** — [[stream-hvcutcq_as0]]: **ปลุกไฟเบียวสามก๊ก กลับมาเล่น Wo Long วันแรก** — เล่นตั้งแต่สร้างตัวละคร, ปะทะเสือสมิง, Zhang Liang, เตียวโป้, เตียวก๊ก (Zhang Jiao), เสือซุนเกี๋ยน, เตียวเหยียง (Zhang Rang), ลิโป้ (Lu Bu) ร่างปีศาจม้า และติดบอส Taotie (เทาเที่ย) จนตี 4 ครึ่ง (`00:00:41`–`09:58:13`).
 - **2026-06-14** — [[stream-e0e6vqszuoi]]: **จบเกมหลัก Wo Long + ลุย DLC Battle of Zhongyuan** — ปราบ Taotie, Lu Bu ร่างปีศาจม้า, Xiahou Dun, Zhang Liao, Yan Liang & Wen Chou, Liu Bei, Yuan Shao (ศึกกัวต๋อ), Yu Ji / Embodiment of Demonic Qi และ Blindfolded Boy ก่อนลุยต่อ DLC ปราบ General of Heaven's Illusion และติดบอส Dian Wei จนปิดไลฟ์ (`00:09:03`–`11:38:32`).

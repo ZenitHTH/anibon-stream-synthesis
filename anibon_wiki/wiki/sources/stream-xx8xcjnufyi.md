@@ -37,3 +37,10 @@ status: "active"
 - ส่วนที่ 5: วิเคราะห์ระบบสตรีมมิ่งและลิขสิทธิ์เกม พร้อมเล่นเกมอูโน่โชว์ความสนุก (`04:34:31`)
 - ส่วนที่ 6: สำรวจฟีเจอร์ AI ชงกาแฟและวงดนตรีในเกม พร้อมพูดคุยระบบแลกของขวัญ (`05:15:00`)
 - ส่วนที่ 7: เล่าระบบฟาร์มและผ่อนบ้านในเกม วิเคราะห์โมเดลรายได้ และกล่าวลาผู้ชม (`06:00:28`)
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-xx8xcjnufyi.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-xx8xcjnufyi.json)
+- **Sampled**: `82/82` frames (`errors=0`, spans=`6`)
+- **Presence**: `at_desk`=81, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=81, `unknown`=1
+- **Emotion**: `calm_talking`=79, `joy_flex`=2, `unknown`=1

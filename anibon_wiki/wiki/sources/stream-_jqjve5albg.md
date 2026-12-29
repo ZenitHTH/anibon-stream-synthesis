@@ -44,3 +44,10 @@ status: "active"
 - `04:40:34` — [Reaction] โวยลั่นเมื่อระบบกังหันน้ำทำงานผิดพลาดจนเกิดความวุ่นวาย
 - `07:33:04` — [Gameplay] ผ่านด่านและเตรียมทำแกงส้ม
 - `07:46:32` — [Ending] ขอบคุณผู้ชมและกล่าวลาปิดสตรีมอย่างเป็นทางการ
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-_jqjve5albg.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-_jqjve5albg.json)
+- **Sampled**: `94/94` frames (`errors=0`, spans=`18`)
+- **Presence**: `at_desk`=85, `no_webcam`=9
+- **Wardrobe**: `shirt_on`=85, `unknown`=9
+- **Emotion**: `calm_talking`=83, `joy_flex`=2, `unknown`=9

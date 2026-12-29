@@ -59,3 +59,10 @@ status: "active"
 - `06:27:01` — [Talk] ปู่โบ๊ตสรุปบทเรียนชีวิตพนักงานราชการใน The City ที่มีอายุยืนยาวถึง 90 ปี
 - `06:33:31` — [Talk] ปู่โบ๊ตกล่าวปิดไลฟ์สตรีมและขอบคุณผู้ชมที่ติดตามการจำลองชีวิตใน The City
 - `06:31:31` — [Ending] ปู่โบ๊ตกล่าวขอบคุณทุกคนและปิดไลฟ์สตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-o8d4bpcva9s.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-o8d4bpcva9s.json)
+- **Sampled**: `79/79` frames (`errors=0`, spans=`11`)
+- **Presence**: `at_desk`=76, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=76, `unknown`=3
+- **Emotion**: `calm_talking`=72, `joy_flex`=4, `unknown`=3

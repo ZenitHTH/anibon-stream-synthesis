@@ -47,14 +47,14 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "jiyan", "จี้หยาน", "shorekeeper", "ชอร์คีปเปอร์", "camellya", "คาเมลเลีย", "xiangli yao", "เซียงลี่เหยา",
         "cantarella", "คันตาเรลล่า", "suoming", "ซั่วหมิง", "hsin", "ซิน", "qingxiao", "jingran",
         "cartethyia", "คาร์เทเธีย", "hiyuki", "ฮิยูกิ", "aemeath", "เอมีธ", "chisa", "ชิสะ",
-        "echo", "tacet field", "sonance sphere",
+        "tacet field", "sonance sphere",
     ],
     "Zenless_Zone_Zero.md": [
         "zenless zone zero", "zenless", "zzz", "new eridu", "bangboo",
         "hollow zero", "โหมดทาคอฟ", "โหมดทาคอ", "โหมดทกอฟ", "เขาวงกตทาคอฟ", "deadly assault",
         "polychrome", "โพลีโครม", "โรลฟรี", "โรฟี", "โลฟรี", "โลขอทาน", "กราฟก้า",
         "proxies", "proxy", "inter-knot",
-        "phoenix", "ฟีนิกซ์", "severian", "เซเวเรียน", "claret", "คลาเร็ต", "roxy", "ร็อกซี่",
+        "phoenix reffaella", "severian", "claret", "roxy", "ร็อกซี่",
         "sunbringer", "ซันบริงเกอร์", "ซันเกอร์", "สringer", "สingเกอร์", "สิเกอร์", "springer", "สปริงเกอร์", "สปริเกอร์",
         "remielle", "remielle dan", "เรมิเอล", "เริเอล", "ลเมล", "เป็นลเมล", "ลเมลดิ",
         "krampus", "roscaelifer", "eldreda", "lindverne", "dracaene",
@@ -92,20 +92,26 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "neuvillette", "นิววิลเล็ต", "arlecchino", "อาร์เลคคิโน", "navia", "นาเวีย",
         "skirk", "สเกิร์ก", "escoffier", "เอสคอฟฟิเยร์", "ineffa", "อิเนฟฟา", "nefer", "เนเฟอร์", "columbina", "โคลัมบินา", "varka", "วาร์กา",
     ],
+    "Fate_Extra_Record.md": [
+        "fate/extra record", "fate extra record", "fate extra", "moon cell", "se.ra.ph",
+        "tsukumihara", "hakuno", "ฮาคุโนะ", "ชินจิ มาโต้", "รานี ที่ 8", "rani viii",
+        "francis drake", "ฟรานซิส เดรก", "โคโตมิเนะ", "ซากุระ มาโตะ", "sakura matou",
+        "code cast", "โค้ดแคสต์", "chain shock", "pulse bullet",
+    ],
     "references/stream/fgo-knowledge.md": [
         "fate grand order", "fgo", "chaldea", "servant", "noble phantasm", "saint quartz",
-        "grand servant", "grand score", "grand substitute", "tamamo", "ทามาโมะ", "ciel",
+        "grand servant", "grand score", "grand substitute", "tamamo", "ทามาโมะ",
         "mahoutsukai no yoru", "mahoyo", "มาโฮโย", "ราตรีจอมเวท", "ราตรีของจอมเวท",
     ],
     "Deadlock.md": [
-        "deadlock", "patron", "trooper", "mid boss", "flex slot", "spirit power",
+        "deadlock", "patron", "mid boss", "flex slot", "spirit power",
         "abrams", "เอแบรห์มส์", "bebop", "บีบ็อป", "dynamo", "ไดนาโม", "grey talon", "เกรย์ ทาลอน",
         "haze", "infernus", "อินเฟอร์นัส", "ivy", "ไอวี่", "kelvin", "เคลวิน",
         "lady geist", "เลดี้ ไกส์ต", "lash", "แลช", "mcginnis", "แม็กกินนิส", "mirage", "มิราจ",
         "mo & krill", "โม แอนด์ คริลล์", "paradox", "พาราด็อกซ์", "pocket", "พ็อกเก็ต",
-        "seven", "เซเว่น", "shiv", "ชิฟ", "vindicta", "วินดิกต้า", "viscous", "วิสคัส",
+        "shiv", "ชิฟ", "vindicta", "วินดิกต้า", "viscous", "วิสคัส",
         "warden", "วอร์เดน", "wraith", "เรธ", "yamato", "ยามาโตะ",
-        "violet", "nurse harrow",
+        "nurse harrow",
         "เดดล็อก", "เดดล็อค", "baba yaga", "yamato", "abrams", "shiv", "infernus",
     ],
     "Sekiro_Shadows_Die_Twice.md": [
@@ -136,7 +142,7 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
         "heaven burns red", "heaven ber", "พี่เวบ", "มาเอดะ จุน", "ไมดาจุน", "maeda jun",
     ],
     "Pokemon_PvP.md": [
-        "pokemon", "โปเกมอน", "pikachu", "pokedex", "pvp",
+        "pokemon", "โปเกมอน", "pikachu", "pokedex",
     ],
     "Pokemon_Radical_Red.md": [
         "radical red", "pokemon radical red",
@@ -159,7 +165,7 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
     ],
     "Zelda_Breath_of_the_Wild.md": [
         "zelda", "breath of the wild", "botw", "tears of the kingdom", "totk", "เซลด้า",
-        "link", "ไฮรูล", "hyrule", "sheikah", "ชีคาห์", "korok", "โคโรค", "calamity ganon",
+        "ไฮรูล", "hyrule", "sheikah", "ชีคาห์", "korok", "โคโรค", "calamity ganon",
     ],
     "Dinoblade.md": [
         "dinoblade", "ไดโนเบลด", "ไดโนเสาร์คาบดาบ", "t-rex",
@@ -201,7 +207,7 @@ GAME_SPECIAL_WORDS: dict[str, list[str]] = {
     ],
     "Phantom_Blade_Zero.md": [
         "phantom blade zero", "phantom blade", "pbz", "แฟนทอม เบลด", "แฟนทอมเบลด",
-        "soul", "โซล", "kungfupunk", "กังฟูพังก์", "ชุยหมิง", "chui ming",
+        "kungfupunk", "กังฟูพังก์", "ชุยหมิง", "chui ming",
         "ภาคีไร้นาม", "ผู้ฝืนลิขิตสวรรค์", "ดาบชำรุดรอยสนิม", "ไป๋ชื่อเลี่ยน", "ฉือไป๋เหลียน",
         "พญางูสังเวยวิญญาณ", "chi bai lian", "จอมกระบี่คลั่ง", "เจ้าสาวขาว",
         "สำนักทวนธารา", "หุบผาธาราโศก", "ถ้ำลับอุโมงค์", "เสี้ยนเอ๋อ",
@@ -352,6 +358,7 @@ COMMON_CHARACTER_NAMES_BLACKLIST: set[str] = {
     "sara", "ซาร่า", "elena", "เอเลน่า", "maria", "มาเรีย", "clara", "คลาร่า",
     "diana", "ไดอาน่า", "lily", "ลิลี่", "anna", "แอนนา", "rebecca", "รีเบคก้า",
     "rana", "รานะ", "hsin", "ซิน",
+    "ลูเซีย", "ลูเซียร์", "ลีโน่",
 }
 
 AMBIGUOUS_SINGLE_TOKENS: set[str] = {
@@ -360,6 +367,8 @@ AMBIGUOUS_SINGLE_TOKENS: set[str] = {
     "fair", "convention", "book", "stream", "online", "project", "chronicle",
     "soul", "โซล", "villager", "ชาวบ้าน", "เวฟ", "เฮซ", "ไทฟอน", "heaven", "phantom",
     "family", "burning", "trees", "loop", "valor", "golden", "fire", "honkai",
+    "phoenix", "ฟีนิกซ์", "dawn", "sand", "violet",
+    "studio", "silver", "dragon",
 }
 
 GENERIC_GAMING_STANDING_WORDS: set[str] = {
@@ -407,7 +416,7 @@ _EXTENDED_CHAR_REPEAT_RE = EXTENDED_CHAR_REPEAT_RE
 SPECIFIC_TOKU_KEYWORDS: set[str] = {
     "คาเมนไรเดอร์", "มาสค์ไรเดอร์", "คาเมน ไรเดอร์", "เซนไต", "ซุปเปอร์เซนไต",
     "อุลตร้าแมน", "gavv", "geats", "gotchard", "boonboomger", "king-ohger",
-    "เฮนชิน", "เข็มขัดแปลงร่าง", "เข็มขัดไรเดอร์", "แปลงร่าง", "โทคุซัตสึ", "โทคุสะสึ", "ไคจู",
+    "เฮนชิน", "เข็มขัดแปลงร่าง", "เข็มขัดไรเดอร์", "โทคุซัตสึ", "โทคุสะสึ", "ไคจู",
     "โอเมก้าฮอร์น", "โอเมก้าหอน", "เกียบัน", "เอ็นคาคุ", "อีโมเกียร์", "จีรอสโซ่", "จิรโซ่",
 }
 

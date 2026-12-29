@@ -115,5 +115,11 @@ Whenever updating phonetic replacements or expanding domain knowledge in this pl
    - **Multi-Format Chunk Support**:
      - Chunk cleaners (`clean_garbled_english.py`) must support `.txt` chunks in addition to `.json` and `.xml`.
 
+## Wiki-First Navigation (`anibon_wiki`)
+
+- For cross-file architecture, pipeline flows, past streams, or entity/game history, start with `anibon_wiki/_index.md` or `anibon_wiki/wiki/index.md` (or `python3 anibon_wiki/scripts/wiki_tool.py search "<query>"`), then verify exact `file:lines` in source before editing.
+- Prefer the `wiki-query` skill for read-only lookups; use `batch_search`/`read_file` directly for exact symbol lookup and bug hunting.
+- Keep `python3 anibon_wiki/scripts/wiki_tool.py lint` as the structural linter (do **not** run `bin/llm-wiki lint --fix` on `anibon_wiki`).
+
 
 

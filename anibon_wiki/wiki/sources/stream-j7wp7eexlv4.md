@@ -103,3 +103,13 @@ status: "active"
 - `07:21:05` — [Donation] ขอบคุณผู้สนับสนุนและซูเปอร์แชทพร้อมขออภัยเรื่องจัดคิวเกม
 - `07:25:34` — [Talk] อ้อนลาผู้ชมก่อนแอบส่องข่าวม็อบ Gen Z
 - `07:26:05` — [Ending] กล่าวราตรีสวัสดิ์ขอบคุณผู้ชมและปิดไลฟ์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-j7wp7eexlv4.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-j7wp7eexlv4.json)
+- **Sampled**: `90/90` frames (`errors=0`, spans=`15`)
+- **Presence**: `at_desk`=86, `no_webcam`=4
+- **Wardrobe**: `shirt_on`=86, `unknown`=4
+- **Emotion**: `calm_talking`=81, `joy_flex`=3, `shock`=2, `unknown`=4
+- **Notable Spans**:
+  - `04:25:00` (1f, ~5m00s) — `at_desk` / `shirt_on` / `shock`: สวมเสื้อสีดำ กำลังทำหน้าตกใจ
+  - `05:15:00` (1f, ~5m00s) — `at_desk` / `shirt_on` / `shock`: สวมเสื้อสีดำ ทำท่าเอามือปิดปาก

@@ -78,3 +78,10 @@ status: "active"
 - `08:04:32` — [Talk] สำรวจหาทางไปต่อใน Phantom Blade Zero พร้อมสมเพชอันดับ UCL ของแมนยู
 - `08:13:11` — [Gameplay] อธิบายระบบแผนที่และการวาร์ปผ่านกระดิ่งใน Phantom Blade Zero
 - `08:23:20` — [Boss] ย้อนกลับมาท้าประลองบอส หุ่นมารสามพักตร์ อีกครั้งปิดท้ายสตรีม
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-l8zesf2u_eq.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-l8zesf2u_eq.json)
+- **Sampled**: `102/102` frames (`errors=0`, spans=`8`)
+- **Presence**: `at_desk`=100, `no_webcam`=2
+- **Wardrobe**: `shirt_on`=100, `unknown`=2
+- **Emotion**: `calm_talking`=97, `joy_flex`=3, `unknown`=2

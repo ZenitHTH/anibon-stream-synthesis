@@ -3,7 +3,14 @@ title: "อาเธอเรีย เพนดรากอน (Artoria Pendrag
 category: "entity"
 updated: "2026-11-21"
 tags: ["entity", "character", "fgo", "hsr", "type-moon", "saber"]
-sources: ["[[stream-kcmw6yc3zi8]]", "[[stream-jemtzhojn9s]]", "[[stream-nb5ddz5xfse]]", "[[stream-mjgd2xw8tlg]]", "[[stream-tr9jozvysj8]]"]
+sources:
+  - "[[stream-jemtzhojn9s]]"
+  - "[[stream-kcmw6yc3zi8]]"
+  - "[[stream-mjgd2xw8tlg]]"
+  - "[[stream-nb5ddz5xfse]]"
+  - "[[stream-tr9jozvysj8]]"
+  - "[[stream-ueq_vpkzk4c]]"
+  - "[[stream-ymfjdsqwk6i]]"
 status: "active"
 ---
 

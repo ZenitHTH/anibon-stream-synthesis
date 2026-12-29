@@ -100,3 +100,10 @@ status: "active"
 - `06:53:05` — [Talk] สรุปภาพรวมราชินีฮิมิโกะและแจ้งนัดหมายเปิดตู้ใหม่วันจันทร์
 - `06:55:20` — [Donation] อ่านรายชื่อผู้สนับสนุนโดเนทและกล่าวขอบคุณผู้ชมท้ายไลฟ์
 - `06:56:08` — [Ending] กล่าวขอบคุณปิดไลฟ์และอำลาผู้ชมเข้านอน
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-eqck2ptuht0.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-eqck2ptuht0.json)
+- **Sampled**: `84/84` frames (`errors=0`, spans=`17`)
+- **Presence**: `at_desk`=77, `no_webcam`=7
+- **Wardrobe**: `shirt_on`=77, `unknown`=7
+- **Emotion**: `calm_talking`=72, `joy_flex`=5, `unknown`=7

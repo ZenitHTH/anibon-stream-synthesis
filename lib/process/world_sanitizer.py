@@ -50,7 +50,7 @@ VERB_ROTATION_POOLS: Dict[str, List[str]] = {
     "วิเคราะห์": ["เจาะลึก", "ชำแหละ", "ถกประเด็น", "กางทฤษฎี", "ตีแผ่", "ส่อง", "เช็ค", "คาดการณ์"],
     "วิพากษ์": ["ชำแหละ", "ตีแผ่", "สับ", "ถกประเด็น", "เจาะลึก", "แซว", "รีวิว"],
     "อึ้ง!": ["ขนลุก!", "ไฮป์หนักมาก!", "ตะลึง!", "เดือดจัด!", "เซอร์ไพรส์!"],
-    "พูดถึง": ["เม้าท์มอย", "แวะคุย", "เล่าเบื้องหลัง", "อัปเดต", "รำลึก"],
+    "พูดถึง": ["เม้าท์มอย", "แวะคุย", "เอ่ยถึง", "คุยเรื่อง", "พาดพิง"],
 }
 
 _TS_LINE_RE = re.compile(r"^(\d{2}:\d{2}:\d{2}\s*-\s*(?:\[[^\]]+\])+\s*)(.+)$")
@@ -133,10 +133,14 @@ def ensure_outro_timestamp(timestamps_text: str, last_chunk_text: str) -> str:
         return timestamps_text
 
     lines = timestamps_text.rstrip().splitlines()
+    last_ts_idx = None
     for i in range(len(lines) - 1, -1, -1):
         line = lines[i].strip()
         if re.match(r"^\d{2}:\d{2}:\d{2}\s*-\s*\[.*?\]", line):
-            if any(re.search(pat, line) for pat in FAREWELL_PATTERNS) or any(w in line for w in ["ปิดไลฟ์", "ปิดสตรีม", "บอกลา"]):
+            last_ts_idx = i
+            if any(re.search(pat, line) for pat in FAREWELL_PATTERNS) or any(
+                w in line for w in ["ปิดไลฟ์", "ปิดสตรีม", "จบไลฟ์", "จบสตรีม", "บอกลา", "กล่าวลา"]
+            ):
                 lines[i] = re.sub(r"\[(Greeting|Talk|Chat|Donation)\]", "[Ending]", line)
                 return "\n".join(lines) + "\n"
             break
@@ -147,6 +151,9 @@ def ensure_outro_timestamp(timestamps_text: str, last_chunk_text: str) -> str:
 
     all_ts = re.findall(r"\((\d{2}:\d{2}:\d{2})\)", last_chunk_text)
     outro_ts = all_ts[-1] if all_ts else "99:99:99"
+    if last_ts_idx is not None and lines[last_ts_idx].strip().startswith(outro_ts):
+        lines[last_ts_idx] = re.sub(r"\[(Greeting|Talk|Chat|Donation)\]", "[Ending]", lines[last_ts_idx])
+        return "\n".join(lines) + "\n"
     outro_line = f"{outro_ts} - [Ending] กล่าวขอบคุณทุกคนและปิดไลฟ์สตรีม\n"
     return f"{timestamps_text.rstrip()}\n{outro_line}"
 

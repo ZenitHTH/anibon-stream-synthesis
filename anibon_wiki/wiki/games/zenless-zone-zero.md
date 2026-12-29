@@ -1,9 +1,58 @@
 ---
 title: "Zenless Zone Zero (ZZZ)"
 category: "game"
-updated: "2026-12-08"
+updated: "2026-12-18"
 tags: ["game", "hoyoverse", "zzz", "gacha", "action"]
-sources: ["[[stream-2n1csgu82do]]", "[[stream-chdc68bjnno]]", "[[stream-7-4jzpb0nok]]", "[[stream-uc2g_ceenca]]", "[[stream-xe0ojsyun2a]]", "[[stream-py_cl9rniem]]", "[[stream-brkwd55okik]]", "[[stream-2curilieeng]]", "[[stream-vhsf4ov5mnm]]", "[[stream-hcyqx3l3dk0]]", "[[stream-00z94nk_7ok]]", "[[stream-gpn1xljs72m]]", "[[stream-z_trtd0budk]]", "[[stream-8x6hbiqqs3i]]", "[[stream-xgz6npkvvbm]]", "[[stream-s7zu1xllxb8]]", "[[stream-kcfkhrhqfva]]", "[[stream-rtpds5w1_xo]]", "[[stream-njn2zwndkeu]]", "[[stream-ox-pnz84mc8]]", "[[stream-w0bmqwlx4z4]]", "[[stream-fxv2zfvlut8]]", "[[stream-5p4kccqxigc]]", "[[stream-ag__-wh2uai]]", "[[stream-lwuo8q2-2i8]]", "[[stream-s27pvllgbww]]", "[[stream-w854zl46pla]]", "[[stream-usszvrlzbxu]]", "[[stream-aprudy5z-ps]]", "[[stream-pmfdxsv7zca]]", "[[stream-swtn-x-raz4]]", "[[stream-0gzbszpmmia]]", "[[stream-a9pi2auvjag]]", "[[stream-l-ibfdrobqq]]", "[[stream-xbtocdurz_y]]", "[[stream-d0bhzy-ze2o]]", "[[stream-9r1buaxxkh4]]", "[[stream-0otxy2_ti5u]]", "[[stream-cqll7dq35bw]]", "[[stream-grsoaqopaeq]]"]
+sources:
+  - "[[stream-00z94nk_7ok]]"
+  - "[[stream-0gzbszpmmia]]"
+  - "[[stream-0otxy2_ti5u]]"
+  - "[[stream-2curilieeng]]"
+  - "[[stream-2n1csgu82do]]"
+  - "[[stream-5p4kccqxigc]]"
+  - "[[stream-7-4jzpb0nok]]"
+  - "[[stream-8x6hbiqqs3i]]"
+  - "[[stream-9r1buaxxkh4]]"
+  - "[[stream-a9pi2auvjag]]"
+  - "[[stream-ag__-wh2uai]]"
+  - "[[stream-aprudy5z-ps]]"
+  - "[[stream-brkwd55okik]]"
+  - "[[stream-chdc68bjnno]]"
+  - "[[stream-cqll7dq35bw]]"
+  - "[[stream-d0bhzy-ze2o]]"
+  - "[[stream-f_p0qclmfzi]]"
+  - "[[stream-fxv2zfvlut8]]"
+  - "[[stream-gpn1xljs72m]]"
+  - "[[stream-grsoaqopaeq]]"
+  - "[[stream-hcyqx3l3dk0]]"
+  - "[[stream-inkm5w4_vus]]"
+  - "[[stream-jczbyduz464]]"
+  - "[[stream-kcfkhrhqfva]]"
+  - "[[stream-l-ibfdrobqq]]"
+  - "[[stream-lwuo8q2-2i8]]"
+  - "[[stream-njn2zwndkeu]]"
+  - "[[stream-okuwdfrgbce]]"
+  - "[[stream-ox-pnz84mc8]]"
+  - "[[stream-oxjvq_28098]]"
+  - "[[stream-pmfdxsv7zca]]"
+  - "[[stream-py_cl9rniem]]"
+  - "[[stream-rgkg_sjtzya]]"
+  - "[[stream-rtpds5w1_xo]]"
+  - "[[stream-s27pvllgbww]]"
+  - "[[stream-s7zu1xllxb8]]"
+  - "[[stream-soc6jzfd_j8]]"
+  - "[[stream-swtn-x-raz4]]"
+  - "[[stream-uc2g_ceenca]]"
+  - "[[stream-usszvrlzbxu]]"
+  - "[[stream-uygk08wrczc]]"
+  - "[[stream-vhsf4ov5mnm]]"
+  - "[[stream-w0bmqwlx4z4]]"
+  - "[[stream-w854zl46pla]]"
+  - "[[stream-xbtocdurz_y]]"
+  - "[[stream-xe0ojsyun2a]]"
+  - "[[stream-xgz6npkvvbm]]"
+  - "[[stream-z_trtd0budk]]"
+  - "[[stream-zk0msvusevi]]"
 status: "active"
 ---
 
@@ -44,7 +93,9 @@ status: "active"
 - **2026-04-28** — [[stream-vhsf4ov5mnm]]
   - `00:18:11`–`00:19:58`, `08:26:05` — ส่อง ZZZ 3.0 ร่างใหม่ของแบงบู และวิจารณ์เนื้อเรื่องช่วงหลังที่เฉือนแนวแฮกเกอร์ดั้งเดิม.
 
-### 2026-06 – 2026-07 (ZZZ 3.1, ฟาร์ม Hollow Zero & วิจารณ์ดีไซน์ 3D)
+### 2026-06 – 2026-07 (ZZZ 3.0–3.1, ฟาร์ม Hollow Zero & วิจารณ์ดีไซน์ 3D)
+- **2026-06-06** — [[stream-inkm5w4_vus]] (`ข่าวเกมมมมมมมมมมมม กูตามไม่ทัน ...`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_iNKM5w4_Vus_workspace/anibon_timestamps.md#L56-L60))
+  - `03:01:18`–`03:26:39` — เปิดดูรายการพิเศษ *ZZZ 3.0 "A Sleeper's Confession"*, วิเคราะห์เนื้อเรื่อง *Ramiel*, ฮือฮางานอาร์ต *Yixuan (ยี่ฉวน)*, ระบบเกราะแดง-เกราะม่วง/แพร์รี่, และวิจารณ์ดีไซน์ตัวละครกางเกงขาสั้น.
 - **2026-06-12** — [[stream-okuwdfrgbce]] (`⚪⚫` — *ส่วนที่ 2–5*)
   - `00:39:46`–`03:32:33` — จัดทีมลง *Shiyu Defense* ห้องที่ 2, ทดสอบสกิลเคาน์เตอร์และหัวเสียจังหวะฟันปาดไม่โดนดาเมจ (`00:59:31`), ทำเควสไต่ปราสาท *Bangboo* (`01:38:48`–`02:48:18`), ลุยคอมโบมอเตอร์ไซค์ (`03:25:55`), และบ่นตู้รีรัน/หลุดเรท.
 - **2026-06-11** — [[stream-zk0msvusevi]] (`เคลียร์เกม นั่งคุยข่าวทั่วไป และ บ่นอยากกินไก่ทอด 🐔🧊` — *ส่วนที่ 2, 4 & 5*)
@@ -89,11 +140,11 @@ status: "active"
 - **2026-11-01** — [[stream-9r1buaxxkh4]] & **2026-11-18** — [[stream-0otxy2_ti5u]]
   - `01:09:52` (`11-01`) — รีแอคผล Popular Vote ที่ WuWa ปาดหน้า ZZZ และ [[nikke]].
   - `01:21:02` (`11-18`) — เม้าท์ความเคลื่อนไหวของ ZZZ.
-- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_cQlL7DQ35bw_workspace/anibon_timestamps.md#L24-L32))
+- **ไม่ระบุวันที่ (นำเข้า 2026-11-21)** — [[stream-cqll7dq35bw]] (`Stream cQlL7DQ35bw`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-cqll7dq35bw.md))
   - **`01:42:52`–`02:39:08` — ไลฟ์พิเศษอัปเดตเวอร์ชัน 3.4 "The Finality of the Day"**:
     - **Void Hunter [[sunbringer]]** (`01:46:53`, `01:56:25`, `02:09:14`): ธาตุไฟสายประจัญบานแบบ **3-in-1** สลับ 3 ร่างในตัวเดียว (`Elda` ร่างตัวโต, ร่างทวินเทล, และ `Draconia` ร่างตัวเล็กที่เป็นพี่ใหญ่) พร้อม W-Engine *Dragon Fly Mirage*.
     - **คอลแลบ [[honkai-star-rail]]** (`01:49:28`, `02:03:52`–`02:17:30`): [[robin]] แจกฟรีเฟสแรกสายซัพพอร์ตประจัญบานคู่ [[sunbringer]] พร้อมสกิน/W-Engine; [[kafka]] เข้าตู้ปีใหม่ 1 ม.ค. สาย Disorder เล่นคู่ *Vivian* และ *Yuzuha* (ชมดีไซน์และอนิเมชันดึงดูดกว่าในรางดาว); *Pom-Pom* โผล่อีเวนต์ปาร์ตี้และมินิเกมถ่ายรูป.
     - **แผนสุ่ม & โหมดใหม่** (`02:03:39`, `02:21:57`, `02:39:08`): วางแผนเปย์ *Evelyn* คู่ *Astra Yao* รวมถึงเก็บเพชรเปิด [[sunbringer]] และ [[kafka]]; วิจารณ์โหมด Extraction ใหม่สะสมความร้อนสลับเอเจนต์ว่าคล้าย Currency Wars และชื่นชมคอลแลบ *DJMAX Respect V* เพื่อการกุศล.
   - **`01:59:41`, `05:31:49`, `05:38:54`–`05:51:14` — แพลตฟอร์ม & เกมเพลย์จริง**: บ่นเล่น PC / iPhone 14 Pro Max เริ่มเหนื่อยและเฟรมตก อยากให้พอร์ตลง Switch 2; เข้าเกมสำรวจแผนฝึกพิเศษของ [[sunbringer]], บ่นจังหวะสลับตัวช้าของ *เย่ ชุนกวง (Ye Shunguang)* (`05:47:55`), และเช็กอัลบั้มศักยภาพของ *Jane Doe* / [[ellen-joe]] / *Koleda*.
-- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_gRsoAqoPAeQ_workspace/anibon_timestamps.md#L9-L41)):
+- **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-grsoaqopaeq.md)):
   - `00:35:53`–`03:14:23` — ลงเล่นโหมด **Hollow Zero Extraction (E.O.L. / โหมดทาคอฟ Season 04)** ยาวกว่า 2.5 ชม. ทั้งเก็บเควส *Golden Bangboo*, *ศูนย์วิจัย Dark Water*, คำนวณกำไร-All-in ไอเทมระดับ Z ใน *เจ้าแห่งการประมูล* ปลด Achievement, คราฟต์ชุดต้านการกัดกร่อน, อัปฐาน *Porcelloy*, วางแผนสุ่ม [[kafka]], และชม *Severian* ว่าน่าเล่นยาว.

@@ -83,3 +83,10 @@ status: "active"
 - `05:33:22` — [Talk] ชำแหละตารางแข่งแมนยูที่ต้องเจอกับคริสตัล พาเลซ และความเสี่ยงในการตกชั้น
 - `05:38:34` — [Talk] ขอบคุณผู้ชมและแจ้งแผนการสตรีมในวันอาทิตย์
 - `05:46:40` — [Ending] ขอบคุณผู้ชมและเชิญชวนกดไลก์กดแชร์เพื่อเป็นกำลังใจ
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-ju_1lkqffdu.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-ju_1lkqffdu.json)
+- **Sampled**: `65/65` frames (`errors=0`, spans=`13`)
+- **Presence**: `at_desk`=61, `no_webcam`=4
+- **Wardrobe**: `shirt_on`=61, `unknown`=4
+- **Emotion**: `calm_talking`=55, `joy_flex`=6, `unknown`=4

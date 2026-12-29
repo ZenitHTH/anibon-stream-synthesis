@@ -90,3 +90,10 @@ status: "active"
 - `04:58:38` — [Talk] เล่าแผนการพักจาก ZZZ เพื่อไปลองเล่นเกม Neverness to Everness
 - `05:02:16` — [Talk] เม้าท์มอยเกมแนวชมวิวที่ไม่เน้นการแข่งขันแต่เน้นความชิลและบรรยากาศ
 - `05:02:29` — [Ending] จบไลฟ์
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-zk0msvusevi.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-zk0msvusevi.json)
+- **Sampled**: `61/61` frames (`errors=0`)
+- **Presence**: `at_desk`=24, `no_webcam`=37
+- **Wardrobe**: `shirt_on`=24, `unknown`=37
+- **Emotion**: `calm_talking`=24, `unknown`=37

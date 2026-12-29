@@ -172,3 +172,10 @@ status: "active"
 - `07:36:55` — [Talk] พูดถึง Girls' Frontline และการเปลี่ยนผ่านไปสู่โปรเจกต์ใหม่
 - `07:39:51` — [Talk] วิเคราะห์การใช้ Princess Principal เป็นตัวชี้วัด
 - `07:42:42` — [Chat] ปู่โบ๊ตกล่าวขอบคุณผู้ชมและเตรียมปิดไลฟ์เพื่อไปดูเรทช่องอื่นต่อ
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-mcgrhdbjxlu.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-mcgrhdbjxlu.json)
+- **Sampled**: `93/93` frames (`errors=0`, spans=`14`)
+- **Presence**: `at_desk`=86, `no_webcam`=7
+- **Wardrobe**: `shirt_on`=86, `unknown`=7
+- **Emotion**: `calm_talking`=83, `joy_flex`=3, `unknown`=7

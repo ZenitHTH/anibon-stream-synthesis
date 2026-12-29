@@ -73,3 +73,10 @@ status: "active"
 - `03:36:23` — [Talk] ถกปัญหาลิขสิทธิ์ Power Rangers กับ Hasbro และอนาคตชื่อแบรนด์ Sentai
 - `03:45:25` — [Talk] สรุปความประทับใจต่อ Project R.E.D. และการทดลองใหม่ของ Toei
 - `03:50:11` — [Ending] ขอบคุณผู้ชมกับแขกรับเชิญ Discord และนัดดูโทคุซัทสึ 3 เรื่องสัปดาห์หน้า
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-uql-sexvuve.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-uql-sexvuve.json)
+- **Sampled**: `47/47` frames (`errors=0`, spans=`6`)
+- **Presence**: `at_desk`=46, `no_webcam`=1
+- **Wardrobe**: `shirt_on`=46, `unknown`=1
+- **Emotion**: `calm_talking`=43, `joy_flex`=3, `unknown`=1

@@ -152,3 +152,10 @@ status: "active"
 - `06:59:44` — [Talk] บ่นเรื่องดราม่าและขอบคุณโดเนทพร้อมโชว์ผลชนะบอส
 - `07:00:42` — [Reaction] ช็อกกับคำสาป NP4
 - `07:03:11` — [Reaction] ชะงักนิ่งและอุทานด้วยความตกใจเมื่อเห็นพลังของศัตรู
+
+## Observed Behaviors (Local Gemma 4)
+- **Raw Log**: [stream-tr9jozvysj8.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-tr9jozvysj8.json)
+- **Sampled**: `85/85` frames (`errors=0`, spans=`14`)
+- **Presence**: `at_desk`=82, `no_webcam`=3
+- **Wardrobe**: `shirt_on`=82, `unknown`=3
+- **Emotion**: `calm_talking`=77, `joy_flex`=4, `unknown`=4
