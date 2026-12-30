@@ -374,6 +374,7 @@
       "บุ๊กเวิม"
     ],
     "Ascension": [
+      "Asension",
       "เปรดens"
     ],
     "Assassin": [
@@ -571,6 +572,7 @@
       "บัซerกอร",
       "avengจอร",
       "คerเกอร",
+      "เบerกอร",
       "cerกอ"
     ],
     "Bethesda": [
@@ -880,6 +882,9 @@
       "Butter Brave Change",
       "Butter Brave Chain"
     ],
+    "butterfly effect": [
+      "butัterflyeffect"
+    ],
     "Calamity": [
       "คalิumอน",
       "คamy"
@@ -889,6 +894,9 @@
     ],
     "Calendar": [
       "คend"
+    ],
+    "calibrate": [
+      "calibrรต"
     ],
     "Call Center": [
       "คซentตอ"
@@ -1047,6 +1055,9 @@
       "Jigawa",
       "จิกาวะ"
     ],
+    "Chinese": [
+      "Chinesี"
+    ],
     "Chisukumi": [
       "ชิซumิ"
     ],
@@ -1085,6 +1096,7 @@
       "Class Scoriot่ะ",
       "คลาสกore",
       "คักอเซอ",
+      "คัสกore",
       "คสกore",
       "คกore"
     ],
@@ -1301,7 +1313,7 @@
       "crิical"
     ],
     "Critical Damage": [
-      "คริเคalดาเมจ"
+      "คตรdisเปค"
     ],
     "Cross Dress": [
       "Cross Rส"
@@ -1414,11 +1426,13 @@
       "ซอมicเ"
     ],
     "Deadlock": [
+      "Deathadล็อ",
       "Deadl็อก",
       "Deadl็อน",
       "Deadl็อ",
       "Deadlog",
       "dead็อก",
+      "Dadล็อ",
       "deล็อ",
       "deลอก",
       "Deock"
@@ -1800,7 +1814,8 @@
     ],
     "Endfield": [
       "\\bNFIL\\b",
-      "nฟfield"
+      "nฟfield",
+      "Nfield"
     ],
     "Endfield (Arknights: Endfield)": [
       "อฟีลด์"
@@ -2546,7 +2561,8 @@
       "ฮัชเฉรี่ร็ค"
     ],
     "headshot": [
-      "Headชot"
+      "Headชot",
+      "Headsot"
     ],
     "Heal": [
       "Healล",
@@ -2788,7 +2804,9 @@
       "อินustry"
     ],
     "Inferno": [
-      "inferินferno"
+      "inferินferno",
+      "เรทinfnัอ่",
+      "อีฟnoน"
     ],
     "Infernus": [
       "Infั"
@@ -3287,7 +3305,8 @@
     ],
     "Looper": [
       "looperร์",
-      "หลูoper"
+      "หลูoper",
+      "loูop"
     ],
     "Lopunny": [
       "โรบันนี่"
@@ -3521,8 +3540,14 @@
     "mentality": [
       "mนary"
     ],
+    "Mercurial Magnum": [
+      "MerคียalMagnนั่ม"
+    ],
     "Mercy for the Scoured": [
       "Mercy for the School"
+    ],
+    "Merlin": [
+      "Merine"
     ],
     "Merlin (Prototype)": [
       "Merlินหญิง"
@@ -4853,6 +4878,9 @@
     "Sentai": [
       "เซนไตing"
     ],
+    "Sentinel": [
+      "เซนtinเนล"
+    ],
     "Sequel Pre": [
       "ซวลพีquล"
     ],
@@ -5361,6 +5389,7 @@
       "Storพ"
     ],
     "Story": [
+      "storอี่",
       "สตอี่"
     ],
     "Stranger Than Heaven": [
@@ -6086,9 +6115,6 @@
     "Viktor": [
       "\\bVictor\\b"
     ],
-    "Vindicta": [
-      "วันติกเซ็น"
-    ],
     "Vintage Henshin": [
       "Vintage เchin"
     ],
@@ -6133,6 +6159,7 @@
       "perกิ"
     ],
     "Warden": [
+      "วอเดen",
       "wดen"
     ],
     "Warlock: Dungeons & Dragons": [
@@ -6634,8 +6661,7 @@
     ],
     "ชูตเตอร์": [
       "shoเตอร์",
-      "shoตอร",
-      "shpต"
+      "shoตอร"
     ],
     "ชูตเอาต์": [
       "ชo out"
@@ -7748,7 +7774,6 @@
     ],
     "แบลงซ์": [
       "บาanceซ",
-      "บาance",
       "แlance",
       "แance"
     ],
@@ -7800,9 +7825,6 @@
     "แอเรีย": [
       "areเรีย",
       "areaีย"
-    ],
-    "แอ็ก": [
-      "แack"
     ],
     "แอ็กเซสซอรี่": [
       "accessorี่"

@@ -30,7 +30,7 @@ status: "active"
 
 ## Observed Behaviors (Local Gemma 4)
 - **Raw Log**: [stream-lioraevn4ak.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-lioraevn4ak.json)
-- **Sampled**: `62/62` frames (`errors=0`)
+- **Sampled**: `62/62` frames (`errors=0`, spans=`12`)
 - **Presence**: `at_desk`=61, `no_webcam`=1
 - **Wardrobe**: `shirt_on`=61, `unknown`=1
 - **Emotion**: `calm_talking`=56, `joy_flex`=4, `playful_tease`=1, `unknown`=1

@@ -1,5 +1,12 @@
 # Anibon Stream & Engineering Wiki — Operation Log
 
+## [2026-12-30] acquire & ingest | Stream `OphlilfL5hI` (`2026-12-28` — รักแท้ของโบ๊ต ใน Deadlock)
+- Acquired `~/youtube_OphlilfL5hI_workspace` (`94` curated timestamps / `7` parts, `08:56:11`, Stage 5 visually audited via 18 keyframes) → `raw/streams/stream-ophlilfl5hi.md`.
+- Scanned Stage 5.1 webcam behaviors (`100/100` frames, `errors=0`) → `raw/behaviors/stream-ophlilfl5hi.json` & rebuilt `wiki/topics/boat-behaviors.md` (`97` streams, `7,603/7,603` frames).
+- Created source page [[stream-ophlilfl5hi]].
+- Updated [[deadlock]] (`22 -> 23`), [[overview]] (`279 -> 280` streams), and [Deadlock.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Deadlock.md).
+- Cleaned poisoned dict entries and added multi-core UTF-8 script-boundary pre-clean scanner + bounded loop (`lib/process/preclean_scanner.py`, `lib/process/preclean_loop.py`, `scripts/preclean_chunks.py`).
+
 ## [2026-12-24] acquire & ingest | Stream `3jh5Iyfq5LQ` (`2026-12-23` — ไปเรื่อย ไม่มีแผน Ver. มอบความรักให้ รางดาว , แอบแวะ CZN)
 - Acquired `~/youtube_3jh5Iyfq5LQ_workspace` (`95` curated timestamps, `07:24:33`, Stage 5 visually audited) → `raw/streams/stream-3jh5iyfq5lq.md`.
 - Created source page [[stream-3jh5iyfq5lq]].
@@ -352,3 +359,8 @@
   - HLS 480p (`3`): `x16nPHFLiHs` (`119/119`), `zk0MSVUSevI` (`61/61`), `eSygd9M-cD8` (`91/91`).
   - Note: `n2lBaZ3hgzw` is marked **Private video** on YouTube (unavailable for HLS scan without cookies).
 - Rebuilt [[boat-behaviors]] via `build_behaviors_index.py` (`95` behavior logs), updated [[overview]] (`277 -> 278` streams), rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-29] ingest (historical backfill) | Added `stream-xm3qbavjk_g` (`2026-06-04` 1 วิ หลังเวลา - วันที่ 2) & Knowledge Updates
+- Updated knowledge base (historical backfill — current live-service patch untouched): added channel nicknames & ASR guards (`เมียงู` = *Ibuki-Douji Summer*, `ตันก๋ง`/`Tango` = *Chen Gong*, `อาโอโกะ` = *Aoko Aozaki*, `โฟ` = *Fou*, `อัซราเอล` *Past Chaldea* meme, `Lord Logres`, `Xu Fu`) to `skills/anibon-world-identity/references/Fate_Grand_Order.md`; cleaned 10 poisoned auto-imports in `resources/garbled_replacements.json` (`shpต`, `อัชriเอล`, `บีastคาเดียน`, `บาance`, `Gen Gate`, `สish star`, `Grand Cavo`, `Tristus`, `แอ็ก`, `ramaru x`).
+- Acquired `raw/streams/stream-xm3qbavjk_g.md` and created [[stream-xm3qbavjk_g]] (`94` stamps / `8` parts, `260` raw).
+- Chronologically inserted `[[stream-xm3qbavjk_g]]` into [[fate-grand-order]] (`93 -> 94`), updated [[overview]] (`278 -> 279` streams, preserving `2026-12-28` latest date), rebuilt `wiki/index.md` + `world_identity.db`, and verified `wiki_tool.py lint`.

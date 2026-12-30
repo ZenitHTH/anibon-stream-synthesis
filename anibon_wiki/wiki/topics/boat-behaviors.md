@@ -1,7 +1,7 @@
 ---
 title: "พฤติกรรมหน้ากล้องปู่โบ๊ต (Observed Behaviors Index)"
 category: "topic"
-updated: "2026-12-29"
+updated: "2026-12-30"
 tags: ["topic", "behaviors", "gemma4", "webcam", "archive"]
 sources:
   - "[[stream-09pxncszzki]]"
@@ -65,6 +65,7 @@ sources:
   - "[[stream-o8d4bpcva9s]]"
   - "[[stream-okdcjaxdnsw]]"
   - "[[stream-okuwdfrgbce]]"
+  - "[[stream-ophlilfl5hi]]"
   - "[[stream-oxjvq_28098]]"
   - "[[stream-pa72znd1vns]]"
   - "[[stream-pn-9jhuiq60]]"
@@ -91,6 +92,7 @@ sources:
   - "[[stream-vppwrhvrwxi]]"
   - "[[stream-x16nphflihs]]"
   - "[[stream-xeopuvprw60]]"
+  - "[[stream-xm3qbavjk_g]]"
   - "[[stream-xr-q2he1re4]]"
   - "[[stream-xx8xcjnufyi]]"
   - "[[stream-ydfva1njrjc]]"
@@ -104,7 +106,7 @@ status: "active"
 
 # พฤติกรรมหน้ากล้องปู่โบ๊ต (Observed Behaviors Index)
 
-- **Scanned Streams**: `95` | **Frames**: `7393/7393` ok
+- **Scanned Streams**: `97` | **Frames**: `7603/7603` ok
 - **Coverage Date Range**: `2026-06-01..2026-12-28`
 - **Raw Logs**: `/Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors`
 
@@ -112,7 +114,7 @@ status: "active"
 | Metric | Spans | Frames | Est. Duration |
 |---|---:|---:|---:|
 | ถอดเสื้อ (`shirt_off`) | 0 | 0 | 0s |
-| ช็อก / ตกใจ (`shock`) | 10 | 11 | 55m16s |
+| ช็อก / ตกใจ (`shock`) | 12 | 13 | 1h05m |
 | อึ้งค้าง (`stunned_freeze`) | 1 | 1 | 5m00s |
 | โกรธ / เดือด (`angry`) | 2 | 2 | 10m00s |
 | แอ็กชัน/ท่าทางแรง (`physical_act`) | 0 | 0 | 0s |
@@ -120,13 +122,14 @@ status: "active"
 | นอนบนเตียง (`lying_on_bed`) | 0 | 0 | 0s |
 
 ## Global Frame Distribution
-- **Presence**: `at_desk`=7022, `empty_chair_afk`=1, `no_webcam`=370
-- **Wardrobe**: `shirt_on`=7022, `unknown`=371
-- **Emotion**: `angry`=2, `calm_talking`=6681, `joy_flex`=305, `playful_tease`=18, `shock`=11, `stunned_freeze`=1, `unknown`=375
+- **Presence**: `at_desk`=7229, `empty_chair_afk`=1, `no_webcam`=373
+- **Wardrobe**: `shirt_on`=7229, `unknown`=374
+- **Emotion**: `angry`=2, `calm_talking`=6879, `joy_flex`=312, `playful_tease`=18, `shock`=13, `stunned_freeze`=1, `unknown`=378
 
 ## Notable Events
 
-### ช็อก / ตกใจ (`shock`) (10 spans)
+### ช็อก / ตกใจ (`shock`) (12 spans)
+- **2026-12-28** · [[stream-ophlilfl5hi]] · [05:15:43](https://www.youtube.com/watch?v=OphlilfL5hI&t=18943) (`1f`, ~5m00s) — สวมเสื้อสีดำ กำลังเอามือปิดหน้า
 - **2026-12-17** · [[stream-s9xsyqpo1ki]] · [02:07:02](https://www.youtube.com/watch?v=s9XSYqPo1kI&t=7622) (`1f`, ~5m00s) — กำลังอ้าปากค้างด้วยความตกใจ
 - **2026-12-08** · [[stream-dyi7al3krxw]] · [09:09:17](https://www.youtube.com/watch?v=dYI7AL3kRXw&t=32957) (`1f`, ~5m00s) — กำลังพูดด้วยท่าทางตกใจ
 - **2026-12-06** · [[stream-uygk08wrczc]] · [00:52:33](https://www.youtube.com/watch?v=UYgk08WrcZc&t=3153) (`1f`, ~5m00s) — กำลังพูดด้วยท่าทางตกใจ
@@ -137,6 +140,7 @@ status: "active"
 - **2026-11-06** · [[stream-pn-9jhuiq60]] · [08:45:00](https://www.youtube.com/watch?v=PN-9JHUiq60&t=31500) (`1f`, ~5m00s) — สวมเสื้อสีดำ ทำท่าเอามือปิดปาก
 - **2026-09-27** · [[stream-k3x6byycyiu]] · [02:35:00](https://www.youtube.com/watch?v=K3X6bYYCYiU&t=9300) (`1f`, ~5m00s) — สวมเสื้อสีดำ ทำท่าตกใจ
 - **2026-06-08** · [[stream-rgkg_sjtzya]] · [00:00:00–00:05:16](https://www.youtube.com/watch?v=rgkG_SjTzyA&t=0) (`2f`, ~10m16s) — กำลังพูดด้วยท่าทางตกใจ; กำลังแสดงอาการตกใจอย่างรุนแรง
+- **2026-06-04** · [[stream-xm3qbavjk_g]] · [00:47:14](https://www.youtube.com/watch?v=Xm3QBavjK_g&t=2834) (`1f`, ~5m00s) — สวมเสื้อยืดสีดำ กำลังอ้าปากตกใจ
 
 ### อึ้งค้าง (`stunned_freeze`) (1 spans)
 - **2026-10-07** · [[stream-okdcjaxdnsw]] · [05:00:00](https://www.youtube.com/watch?v=OKDcJaXdnsw&t=18000) (`1f`, ~5m00s) — สวมเสื้อลายสีสันสดใส ทำท่าตกใจ
@@ -152,6 +156,7 @@ status: "active"
 | Date | Stream | Sampled | Spans | shirt_off | AFK/Bed |
 |---|---|---:|---:|---:|---:|
 | `2026-12-28` | [[stream-yf-yvgfk0ww]] | `55/55` | `5` | `0` | `0` |
+| `2026-12-28` | [[stream-ophlilfl5hi]] | `100/100` | `12` | `0` | `0` |
 | `2026-12-27` | [[stream-unec2o95ku8]] | `48/48` | `6` | `0` | `0` |
 | `2026-12-26` | [[stream-ngrvt9tzuzi]] | `98/98` | `12` | `0` | `0` |
 | `2026-12-25` | [[stream-lioraevn4ak]] | `62/62` | `12` | `0` | `0` |
@@ -241,6 +246,7 @@ status: "active"
 | `2026-06-08` | [[stream-rgkg_sjtzya]] | `58/58` | `7` | `0` | `0` |
 | `2026-06-07` | [[stream-vppwrhvrwxi]] | `107/107` | `16` | `0` | `0` |
 | `2026-06-06` | [[stream-inkm5w4_vus]] | `60/60` | `13` | `0` | `0` |
+| `2026-06-04` | [[stream-xm3qbavjk_g]] | `110/110` | `12` | `0` | `0` |
 | `2026-06-03` | [[stream-v43rot4mila]] | `85/85` | `16` | `0` | `0` |
 | `2026-06-02` | [[stream-z8g-pfm8igg]] | `43/43` | `8` | `0` | `0` |
 | `2026-06-01` | [[stream-noqqludhi64]] | `32/32` | `5` | `0` | `0` |

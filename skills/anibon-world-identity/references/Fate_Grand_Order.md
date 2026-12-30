@@ -97,6 +97,16 @@
 - **Xu Fu (สวีฝู / 徐福)**: ปรากฏตัวในงาน FGO Fes. 2026 (*Chaldea Academy*) ในดีไซน์ชุดใหม่ถือเลื่อยยนต์สีชมพู (ระวังแชตหลอกให้เพี้ยนเป็น Dante)
 - **Build Divide -BRIGHT- (ビルディバイド -ブライト-)**: เกมการ์ดที่คอลแลปกับ FGO (มักถูก ASR จับเพี้ยนเป็น `Beauty White`)
 
+### ชื่อเล่นประจำช่อง & กับดัก ASR (`v43RoT4mIlA` / `Xm3QBavjK_g`, มิ.ย. 2026)
+- **Ibuki-Douji Summer (เมียงู / เมียงูว่ายน้ำ)**: Berserker 5★ ชุดว่ายน้ำ (`伊吹童子`) — *อย่าสับสนกับ Mélusine*
+- **Chen Gong (ตันก๋ง)**: Caster 2★ (`陳宮`) — ASR: `Tango`, `ตันโก่ง`
+- **Aoko Aozaki (อาโอโกะ)**: ASR: `อาโกะ`
+- **Fou (โฟ)**: Beast IV / Primate Murder — ในบริบทเนื้อเรื่องที่มีเขา ASR ชอบเพี้ยนเป็น `FGO`
+- **Azrael (อัซราเอล)**: สะกดด้วย `ซ` (ไม่ใช่ `ส`) — มุกบท *Past Chaldea*: อ้างนอกขอบเขตงาน (`私の仕事の範疇にはいない`) ไม่ช่วยสู้ *Urd*
+- **Lord Logres (ลอร์ด โลเกรส)**: Collection No. 461 — ASR: `Lorgues (โลเกส)`
+- **Xu Fu (สวีฝู)**: ASR: `สู้ฝู`
+- **Poisoned ASR guards (`Xm3QBavjK_g`)**: ห้ามแทน `shpต` → `ชูตเตอร์` (คือ `Chapter`), `อัชriเอล` → `Astraea: Oratio` (คือ `Azrael`), `บีastคาเดียน` → `Beast of Reincarnation` (คือ `Beast Chaldea`), `สish star` → `Starseed` (คือ `Space Ishtar`)
+
 ### ระบบเกมเพลย์ โหมดระดับสูง และคำศัพท์เฉพาะ (Core Systems & Lore)
 - **Past Chaldea (พาสต์ คาลเดีย)**: บทที่ 1 ของ Part 3 "one second after time" เดินทางย้อนกลับไปกู้ประวัติศาสตร์ ณ ออร์เลออง ศตวรรษที่ 15
 - **Grand Substitute Battle (แกรนด์ ซับสติทิวท์)**: ศึกบอสและเรดท้าทายเงื่อนไขพิเศษ (`冠位名代戦` เช่น Extra-only ของ Tamamo Aria) เพื่อปลดล็อกขยายสล็อต Extra Class Grand Servant จาก 2 เป็น 4 ช่อง

@@ -21,6 +21,7 @@ sources:
   - "[[stream-l00khggzmig]]"
   - "[[stream-ngrvt9tzuzi]]"
   - "[[stream-okdcjaxdnsw]]"
+  - "[[stream-ophlilfl5hi]]"
   - "[[stream-pn-9jhuiq60]]"
   - "[[stream-qoeh-xyxlqg]]"
   - "[[stream-qtiglurpn8e]]"
@@ -97,3 +98,4 @@ status: "active"
 - **2026-12-25** — [[stream-d9wcofxy35q]]: จัดเต็ม 4 แมตช์ (ชนะ 3 แพ้ 1) ส่อง *Mods Store* / *Better Build*, ถกเมต้า *Seven* / *Nurse Harrow* / *Deadman Danny* / *Venator* / *Abrams vs Billy* / *Mina*, ลุยแมตช์ 1 *Lady Geist* (ม็อด *Silver Wolf*, WIN `01:28:38`), แมตช์ 2 *Paradox* (ม็อด *Agnes Tachyon*, *The Broker: Ghost of Christmas Present*, WIN `02:08:13`), แมตช์ 3 *Nurse Harrow* (บุก *Mid Boss*, WIN `02:55:12`), และแมตช์ 4 *Nurse Harrow* บิลด์ `958121` สายหมัด "Immortal" (LOSS `03:42:50`).
 - **2026-12-26** — [[stream-ngrvt9tzuzi]]: มาราธอนเกือบ 9 ชม. (`08:54:45`, **12 แมตช์ ชนะ 8 แพ้ 4**) แจ้งแผนฉุกเฉินหลัง *EasyDonate* โดนโจมตีไซเบอร์, คุยแบน *Ranked Beta Season 2*, โชว์คลังม็อด **Deadlock Mod Manager** (`Alf`, `Dream Journey`, `Silver Wolf`, `Agnes Tachyon`, `Pikachu`, `Nakayama Festa`), บิลด์ *Piggy's Support Harrow* / `C9 Saiah` / มีม *Secret Chinese Build*, เช็กกล่อง *Gifts from Santa 2026*, แซว *Riot Games* Hextech กาชา และข่าว *Steam*/*Sumsub*.
 - **2026-12-28** — [[stream-yf-yvgfk0ww]]: ฟอร์มเทพ **6–0 ไร้พ่าย** (`04:53:24`: `Paradox` ×4, `Abrams` สกิน **LeBron James #6** ×1, `Nurse Harrow` สกิน **Maomao** ร่วมทีม *Deadman Danny* ×1), ถก *Solomon* (*Setup Bishop*, *Rook Battery*), *Saiah Harrow* build, *Warp Stone* / *Phantom Strike*, ฝึก *Shoulder Charge*, Dual-track เชียร์ **แมนยู** พ้นโซนตกชั้น/นำ 2–0, และรับเรด **พี่โปจิ** ดันคนดูทะลุ **200 คน**.
+- **2026-12-28** — [[stream-ophlilfl5hi]]: มาราธอน **08:56:11** (`94` stamps) เน้น *Viper/Vyper* (*Spell Slinger*, *Unstoppable*, *Spiritual Overflow + Mercurial Magnum \$4,800*, ทดลองยิงทะลุกำแพง), เช็กกราฟ *Infernus* ต้องสงสัยโปร (`Afterburn: 41,205`), *Nurse Harrow* MVP (`Godseven777`, `21 assists`, `150k healing`), แพตช์ Parry *Baba* stomp, ตู้ *Sinner's Sacrifice*, เปิด *Mods Store* ค้น **`fgo`** (*Shuten Doji Violet*, *Artoria Lancer*, *Kotomine/Gilgamesh*), ม็อด *Rem* และอุปกรณ์สั่นตามดาเมจ (*Kermit Vyper*), พร้อมไอเดียจัดทัวร์นาเมนต์ชิงเงินรางวัลของช่อง.

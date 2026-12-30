@@ -1,14 +1,14 @@
 ---
 title: "Anibon Stream & Engineering Wiki — Master Index"
 category: "index"
-updated: "2026-12-29"
+updated: "2026-12-30"
 tags: ["index", "catalog"]
 status: "active"
 ---
 
 # Anibon Stream & Engineering Wiki — Master Index
 
-- **Total Knowledge Base**: `278` Livestreams | `37` Games | `25` Entities | `8` Topics | `22` Engineering Docs | `4` Code Snapshots
+- **Total Knowledge Base**: `280` Livestreams | `37` Games | `25` Entities | `8` Topics | `22` Engineering Docs | `4` Code Snapshots
 - **High-Level Synthesis**: [[overview]]
 - **Operation Log**: [[log]]
 - **Schema & Rules**: [CLAUDE.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/CLAUDE.md) | [AGENTS.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/AGENTS.md)
@@ -124,11 +124,12 @@ status: "active"
 - [[code-change-stage5-guards-fgo-np-2026-11-25]] — Code Change: Stage 5 Guards, FGO --with-np & Wiki Search (dev vs origin/main 532fdee)
 - [[code-change-visual-signatures-summary-2026-12-02]] — Code Change: 960x540 Storyboard, Visual Signatures, Summary Overhaul & Test Fixes (2026-12-02)
 
-## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 278, Newest First)
+## 6. ANIBON Livestream Catalog (`wiki/sources/stream-*.md` — 280, Newest First)
 
 | Upload Date | Wiki Page | Stream Title |
 | :---: | :--- | :--- |
 | `2026-12-28` | [[stream-yf-yvgfk0ww]] | โบ๊ต เริ่ม GIT GUD (นิดเดียว) ในเกม Deadlock |
+| `2026-12-28` | [[stream-ophlilfl5hi]] | รักแท้ของโบ๊ต ใน Deadlock |
 | `2026-12-27` | [[stream-unec2o95ku8]] | เปิดฉากองค์ 2 ศึกสามก๊ก ของ GALACTICA MY-TH 🦖 + Watch Party - Tokusatsu - สัปดาห์ที่ 27 ธันวาคม 2026 |
 | `2026-12-26` | [[stream-ngrvt9tzuzi]] | Stream NGRVT9TZUzI (2026-12-26 — โบ๊ตล็อค) |
 | `2026-12-25` | [[stream-lioraevn4ak]] | Stream lioraevN4ak (2026-12-25 — ฉลองคริสต์มาสปีนี้ 🎄 ด้วยเวอร์ชั่นใหม่ของ Snape ดำ ?! - Watch Party Harry Potter HBO Ep.1 & 2) |
@@ -370,6 +371,7 @@ status: "active"
 | `2026-06-07` | [[stream-vppwrhvrwxi]] | Stream VPPwRHVrwXI — ไปเรื่อย ไม่มีแผน Ver. มหกรรมเล่น Demo , เช็คข่าวเกม ต้นเดือน 6 เพิ่มเติม , นั่งรอ PEAK ในงาน XBOX |
 | `2026-06-06` | [[stream-inkm5w4_vus]] | Stream iNKM5w4_Vus (2026-06-06 — ข่าวเกมมมมมมมมมมมม กูตามไม่ทัน ...) |
 | `2026-06-05` | [[stream-n2lbaz3hgzw]] | LIVE (ไม่) ลับ - แอนิเมชัน AI ทุน 16000 บาท |
+| `2026-06-04` | [[stream-xm3qbavjk_g]] | 1 วิ หลังเวลา - วันที่ 2 |
 | `2026-06-03` | [[stream-v43rot4mila]] | 1 วิ หลังเวลา - วันที่ 1 |
 | `2026-06-02` | [[stream-z8g-pfm8igg]] | อู้ ... อีกแล้วหรอโบ๊ต ?! |
 | `2026-06-01` | [[stream-noqqludhi64]] | Stream nOQqLuDHi64 — Watch Party : Kamen Rider Zeztz ตอนที่ 37 |

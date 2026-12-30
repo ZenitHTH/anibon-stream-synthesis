@@ -25,3 +25,6 @@ Historical and ongoing ingest/lint entries live in [wiki/log.md](wiki/log.md). T
 ## [2026-12-29] ingest & behaviors | Completed `JjPDem5wd4w` & `n2lBaZ3hgzw` + 10 Webcam Behavior Scans (`95` total)
 - Added `raw/streams/stream-jjpdem5wd4w.md`, `wiki/sources/stream-jjpdem5wd4w.md`, `wiki/sources/stream-n2lbaz3hgzw.md` (`278/278` parity), updated `wiki/overview.md` (`278` streams).
 - Logged `errors=0` webcam behavior JSONs for 10 streams (`lioraevN4ak`, `d9WcOfxy35Q`, `NGRVT9TZUzI`, `UNEC2O95kU8`, `Yf-yVgfk0ww`, `JjPDem5wd4w`, `v43RoT4mIlA`, `x16nPHFLiHs`, `zk0MSVUSevI`, `eSygd9M-cD8`; `n2lBaZ3hgzw` is Private on YouTube), rebuilt `wiki/topics/boat-behaviors.md` + `wiki/index.md`, and verified `wiki_tool.py lint`.
+
+## [2026-12-29] ingest (historical backfill) | Added `stream-xm3qbavjk_g` (`2026-06-04` 1 วิ หลังเวลา - วันที่ 2)
+- Acquired `raw/streams/stream-xm3qbavjk_g.md`, created `wiki/sources/stream-xm3qbavjk_g.md`, updated `wiki/games/fate-grand-order.md` (`93 -> 94`), `wiki/overview.md` (`279` streams, kept `2026-12-28` latest), enriched `Fate_Grand_Order.md` nicknames/ASR guards, cleaned 10 poisoned rules in `garbled_replacements.json`, rebuilt `wiki/index.md`, and verified `wiki_tool.py lint`.

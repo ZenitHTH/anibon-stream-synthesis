@@ -28,7 +28,7 @@ def _boundary_chars(pat: str) -> str | None:
     if not _ASCII_ALNUM_RE.search(pat):
         return None
     if _THAI_RE.search(pat):
-        return _BOUNDARY_CHARS
+        return _BOUNDARY_CHARS if len(pat) <= 6 else _ASCII_BOUNDARY_CHARS
     return _ASCII_BOUNDARY_CHARS if len(pat) <= 6 else None
 
 
@@ -89,6 +89,12 @@ def compile_mapping_entries(mappings: list[dict] | tuple) -> list[tuple[re.Patte
 
     _MAPPINGS_CACHE[cache_key] = compiled
     return compiled
+
+
+def clear_replacements_cache() -> None:
+    """Invalidate cached replacement patterns after dictionary updates on disk."""
+    _CACHE.clear()
+    _MAPPINGS_CACHE.clear()
 
 
 def load_replacements(path: Path | None = None) -> list[tuple[re.Pattern, str]]:

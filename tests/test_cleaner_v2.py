@@ -101,6 +101,13 @@ class TestCleanerV2(unittest.TestCase):
         self.assertEqual(clean_text("เทกะsuperชฟช", mixed), "เทกะsuperชฟช")
         self.assertEqual(clean_text("เทกะsuperชฟช"), "เทกะsuperชฟช")
 
+    def test_long_mixed_pattern_matches_inside_spaceless_thai(self):
+        from common.cleaner import compile_mapping_entries
+        compiled = compile_mapping_entries([{"correct": "Deadlock", "patterns": ["Deadl็อ"]}])
+        cleaned, count = clean_text_with_count("มีdeadl็อตรงนั้น", compiled)
+        self.assertEqual(cleaned, "มี Deadlock ตรงนั้น")
+        self.assertEqual(count, 1)
+
 
 if __name__ == "__main__":
     unittest.main()

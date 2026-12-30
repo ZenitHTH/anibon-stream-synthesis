@@ -164,3 +164,7 @@
     - M5 (`~03:30:20`–`03:59:45`): **Abrams** (`LeBron James #6` mod) → **WIN (`HIDDEN KING Victory`, `28:48`)**
     - M6 (`~04:07:50`–`04:48:00`): **Nurse Harrow** (`Maomao` mod, ร่วมทีม *Deadman Danny*) → **WIN (`ARCHMOTHER Victory`, `40:07`)**
   - **5. Confirmed ASR Drift Notes**: `Diptor` → *Drifter*, `War Stone` → *Warp Stone*, `Phantom Strikes` → *Phantom Strike* (item), ลบ `deadl็อเรา`/`theล็อ` → *Deadlock* และ `Radม` → *Lash* ออกจาก `garbled_replacements.json`.
+- **2026-12-28** (`OphlilfL5hI` — *รักแท้ของโบ๊ต ใน Deadlock*, `08:56:11`):
+  - **1. ประเด็นหลัก & การเล่น**: ยอมรับเริ่มติด *Viper/Vyper* (`07:42:40`), วิเคราะห์ Stamina & slide shooting (`07:47:29`), คอมโบ **Spiritual Overflow + Mercurial Magnum (\$4,800)** (`07:50:19`), *Infernus* ต้องสงสัยโปร (`Afterburn: 41,205`, `03:49:02`), *Nurse Harrow* MVP (`Godseven777`, `21 assists`, `150k healing`, `05:05:50`), อัปเดตแพตช์ Parry *Baba* stomp (`05:10:33`), *Sinner's Sacrifice* bonus timing & ขายของผิดที่ (`01:02:44`, `08:40:20`).
+  - **2. Mods Store**: *Uma Musume* mods (`01:45:52`), ค้น **`fgo`** (*Shuten Doji Violet*, *Artoria Lancer*, *Kotomine/Gilgamesh*, `07:03:47`), ม็อด *Rem* และอุปกรณ์สั่นตามดาเมจ (*Kermit Vyper*, `07:07:30`–`07:10:35`).
+  - **5. Confirmed ASR Drift Notes**: `MerคียalMagnนั่ม` → *Mercurial Magnum*, `Chinesี` → *Chinese*, `เซนtinเนล` → *Sentinel*, `วอเดen` → *Warden*, `Deathadล็อ`/`Dadล็อ` → *Deadlock*, `อีฟnoน` → *Infernus*; ลบกับดัก `Seven`/`เซเว่น`, `Grave`/`เกรฟ`, `Merical Magnum`, `object damage` → *Critical Damage* ออกจาก `garbled_replacements.json`.

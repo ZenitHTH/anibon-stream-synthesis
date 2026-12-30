@@ -42,7 +42,7 @@ updated: "2026-12-28"
 
 ## Observed Behaviors (Local Gemma 4)
 - **Raw Log**: [stream-yf-yvgfk0ww.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-yf-yvgfk0ww.json)
-- **Sampled**: `55/55` frames (`errors=0`)
+- **Sampled**: `55/55` frames (`errors=0`, spans=`5`)
 - **Presence**: `at_desk`=53, `no_webcam`=2
 - **Wardrobe**: `shirt_on`=53, `unknown`=2
 - **Emotion**: `calm_talking`=51, `joy_flex`=2, `unknown`=2

@@ -111,6 +111,7 @@ sources:
   - "[[stream-xeopuvprw60]]"
   - "[[stream-xgz6npkvvbm]]"
   - "[[stream-xuwfdydy0u8]]"
+  - "[[stream-xm3qbavjk_g]]"
   - "[[stream-y3b5i2uqbqg]]"
   - "[[stream-yicmpt1sxxk]]"
   - "[[stream-yjljrzr2ffy]]"
@@ -157,9 +158,10 @@ status: "active"
   - `00:27:02`, `00:32:53` (`01-12`) — วิเคราะห์ประเด็นไลฟ์ FGO บทจบโดน Aniplex ยิงลิขสิทธิ์สไตรค์ช่อง และเทียบการเขียนบท HSR vs FGO.
   - `02:51:00`, `04:30:32` (`02-25`) — เทียบอนิเมะ *FGO Camelot* vs *Arknights* และยก *Mashu* เป็นตัวละครกาชาที่เสียเงินมากสุด.
   - `01:03:00`–`02:42:00` (`03-11`) — ยก **"FGO คือ Minecraft ของวงการกาชา ไม่มีเกมไหนสู้"**.
-- **2026-04-28** — [[stream-vhsf4ov5mnm]] (*ส่วนที่ 3 & 6*), **2026-06-03** — [[stream-v43rot4mila]], **2026-06-18** — [[stream-hcyqx3l3dk0]], **2026-06-20** — [[stream-00z94nk_7ok]]
+- **2026-04-28** — [[stream-vhsf4ov5mnm]] (*ส่วนที่ 3 & 6*), **2026-06-03** — [[stream-v43rot4mila]], **2026-06-04** — [[stream-xm3qbavjk_g]], **2026-06-18** — [[stream-hcyqx3l3dk0]], **2026-06-20** — [[stream-00z94nk_7ok]]
   - `00:15:44`, `03:18:25`–`03:50:28`, `08:33:01` (`04-28`) — ทรมานใน FGO เพชรหมดเกลี้ยงก่อนตู้, แนะนำทีม *BB Summer* ล็อคการ์ด, และวิจารณ์การผสมเซอร์แวนต์มั่วจนเดา True Name ไม่ได้.
   - `00:07:15`–`07:28:34` (`06-03`, `1 วิ หลังเวลา - วันที่ 1`, `94` stamps) — ส่อง *Chaldea Academy* (`11th Anniversary` ชุดประธานนักเรียน [[morgan|Morgan]], *Xu Fu* ถือเลื่อยยนต์), คอลแลปการ์ด *Build Divide -BRIGHT-*, ปรับแอนิเมชัน *David*, ลุยบท **Past Chaldea** (*Tokiko*, *Murasaki Shikibu*, *Bedivere*, *Goredolf* โผล่เควสล็อกปาร์ตี้, เปิดศึกเทพีนอร์ส **Urd / Verdandi / Skuld**, *Trismegistus*, *Lost Room*, *U-Olga Marie*).
+  - `00:01:15`–`09:47:16` (`06-04`, `1 วิ หลังเวลา - วันที่ 2`, `94` stamps) — ปิดบท **Past Chaldea** (*Mash Paladin*, *Miss Crane*, *Fou* ร่าง *Beast*, *Trismegistus* ยุคจูราสสิก, *Koyanskaya of Light* คู่ *Draco*, *Urðr*, มุก **อัซราเอล (Azrael)** โยนงานไม่ช่วยสู้ *Urd*, *Grand Battle* *Urd Archer* เลือด 2 ล้าน & *Quest Clear* `06:17:35`, ฉากซึ้ง *Dr. Roman*); รีวิว **Lord Logres**, *Tiamat ว่ายน้ำ* NP1 พอ (*Alter Ego* NP3), **Ibuki-Douji ว่ายน้ำ (เมียงู)** คู่ *Castoria*, *Space Ishtar* Quick NP, *Aoko Aozaki*, และ **ตันก๋ง (Chen Gong)**.
   - `00:28:53`–`01:28:20` (`06-20`) — ชื่นชมที่ไม่ต้องไถฟีดรายวัน แนะนำปลด Ascension 4 เก็บเพชร และยก Foreigner แรงสุดให้โก๊ะกับ *Kukulkan*.
 
 ### 2026-07 – 2026-08 (คอลแลบ HSR x Fate, ฉลองครบรอบ 11 ปี & อีเวนต์ว่ายน้ำ Lilith)

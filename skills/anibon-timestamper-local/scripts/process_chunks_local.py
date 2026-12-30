@@ -178,6 +178,8 @@ def build_argument_parser() -> argparse.ArgumentParser:
     ap.add_argument("--whisper-bin", default=None)
     ap.add_argument("--whisper-model", default=None)
     ap.add_argument("--no-garbled-collector", action="store_true")
+    ap.add_argument("--preclean-loop", action="store_true", help="Opt-in: run multi-core pre-timestamp garbled cleanup loop before Pass 1")
+    ap.add_argument("--preclean-max-rounds", type=int, default=2, help="Max rounds for --preclean-loop")
     ap.add_argument("--vision-verify", action="store_true")
     ap.add_argument("--reaction-verify", action="store_true", default=REACTION_VERIFY, help="Enable Pass 1 live webcam closeup fallback when video source exists")
     ap.add_argument("--post-reaction-verify", action="store_true", help="Opt-in: run post-Pass-1 (Pass 2) webcam reaction onset verification")
@@ -505,6 +507,19 @@ def _run_active_pipeline(ctx: _PipelineContext) -> None:
         mappings, _, clean_enabled = _prepare_transcript_mappings(ctx.workspace)
         if clean_enabled:
             clean_workspace_chunks(ctx.workspace)
+        if getattr(ctx.args, "preclean_loop", False):
+            from process.garbled_collector import GarbledCollectorOptions
+            from process.preclean_loop import LoopConfig, run_preclean_loop
+            opts = GarbledCollectorOptions(
+                video_file=getattr(ctx.args, "video_file", None),
+                video_url=getattr(ctx.args, "video_url", None),
+                endpoint=ctx.args.endpoint,
+                llm_model=ctx.model,
+            )
+            run_preclean_loop(
+                ctx.workspace,
+                LoopConfig(max_rounds=int(getattr(ctx.args, "preclean_max_rounds", 2)), collector_options=opts),
+            )
         signals_map = _load_or_detect_signals(ctx.workspace, getattr(ctx.args, "lock_topic", False))
         glossary = _load_or_discover_glossary(
             ctx.workspace, signals_map, ctx.world_identity_dir, ctx.args.no_knowledge_reader

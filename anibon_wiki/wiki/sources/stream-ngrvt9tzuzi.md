@@ -47,7 +47,7 @@ status: "active"
 
 ## Observed Behaviors (Local Gemma 4)
 - **Raw Log**: [stream-ngrvt9tzuzi.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/behaviors/stream-ngrvt9tzuzi.json)
-- **Sampled**: `98/98` frames (`errors=0`)
+- **Sampled**: `98/98` frames (`errors=0`, spans=`12`)
 - **Presence**: `at_desk`=95, `no_webcam`=3
 - **Wardrobe**: `shirt_on`=95, `unknown`=3
 - **Emotion**: `calm_talking`=90, `joy_flex`=4, `playful_tease`=1, `unknown`=3
