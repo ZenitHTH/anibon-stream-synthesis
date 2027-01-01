@@ -96,7 +96,8 @@ def _calibration_rules() -> str:
         "slump_on_desk, show_prop_to_cam, praying_bow) or getting up to lie_on_bed = physical_act (accepted; truthful Thai). "
         "If chair AND bed are empty with no gag = empty_chair_afk (never fabricate [Reaction]).\n"
         "5) Expressive gestures while explaining builds, lore, or farming = keep Draft tag (Talk/Gameplay/Review) and concrete entities; use [Reaction] only when an acute gasp/rage/shock is primary.\n"
-        "6) Webcam speaker is ALWAYS Pu Boat ('ปู่โบ๊ต') — start Thai description with a verb (never start with 'ปู่โบ๊ต'), write Pokémon as 'ชื่อไทย (English Name)', never invent ungrounded names/subtitles from noisy ASR, and snap to earliest shock/audio onset rather than later explanation."
+        "6) Mid-speech open-mouth guard: NEVER classify a single open-mouth frame during continuous normal speech as shock/stunned_freeze ('อ้าปากค้าง'/'ตกตะลึง'/'อึ้ง') — verify temporal motion across consecutive frames (recoil, sustained freeze, or body shift) plus vocal/audio cue; if the speaker is just talking with wide mouth articulation, return emotion_class='calm_talking' and keep Draft tag (e.g. [Talk]).\n"
+        "7) Webcam speaker is ALWAYS Pu Boat ('ปู่โบ๊ต') — start Thai description with a verb (never start with 'ปู่โบ๊ต'), write Pokémon as 'ชื่อไทย (English Name)', never invent ungrounded names/subtitles from noisy ASR, and snap to earliest shock/audio onset rather than later explanation."
     )
 
 

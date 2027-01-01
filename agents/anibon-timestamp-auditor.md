@@ -51,10 +51,11 @@ You are the post-run **Stage 5** quality auditor for `anibon-timestamper-local` 
    - Any `[Gameplay]` tag (verify whether ปู่โบ๊ต is actually playing a game vs. sarcastically joking `"เล่น <Game>"` while watching a video/trailer).
    - Multi-game/trailer showcase segments, generic placeholder titles, clipped Thai words (`ส่วนให`, `ขาดแคล`), truncated section headers, or repetitive opening verbs (`ส่อง` > 15%).
 
-### Step 2: Visual Grounding (3x3 Keyframe Contact Sheets)
+### Step 2: Visual Grounding (3x3 Keyframe Contact Sheets + Motion-Sequence Emotion Check)
 1. For up to 9–18 flagged timestamps, resolve the nearest `storyboard_frames` from `<workspace>/enrichment/chunk_*.json` (or `frames/chunk_tiles/`, `frames/slides_clean/`, or `video_720p.mp4`).
 2. Assemble `<= 2` `3x3` JPEG contact sheets using `ffmpeg` (`scale=480:270` + `xstack=inputs=9`) and inspect them via `read_file`.
-3. Confirm on-screen game/anime titles, MyAnimeList/YouTube/X pages, announcement banners (e.g., `Summer Game Fest`), and actual gameplay vs. video playback.
+3. **Motion-Sequence Emotion Verification (MANDATORY for `[Reaction]` & emotion verbs):** Never judge speaker emotion from a single still frame (an open mouth mid-speech often looks like jaw-drop/shock). For any stamp claiming `อ้าปากค้าง`, `ตกตะลึง`, `อึ้ง`, `ช็อก`, `เหวอ`, `ชะงักนิ่ง`, or `หัวร้อน`, extract a short moving video clip or multi-frame webcam filmstrip (`[-2s, +3s]` at 2–3 fps from `video_720p.mp4`) and check motion + audio/transcript context together. If the speaker is just talking normally with wide mouth articulation (no recoil, freeze, or acute exclamation), downgrade `[Reaction]` → `[Talk]` and replace the exaggerated emotion verb with a neutral verb.
+4. Confirm on-screen game/anime titles, MyAnimeList/YouTube/X pages, announcement banners (e.g., `Summer Game Fest`), and actual gameplay vs. video playback.
 
 ### Step 3: Surgical Rewrite, Dual-File Sync & Gate Verification
 1. Edit `<workspace>/anibon_timestamps.md` using `edit_file` to fix all confirmed errors (titles, `[Tag]`, section headers, Thai spelling/clipping, verb diversity).

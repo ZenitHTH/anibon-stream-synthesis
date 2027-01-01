@@ -395,8 +395,8 @@ DUPE_TIER_RE = re.compile(
 # ── ASR & Audio Noise Regular Expressions ─────────────────────────────────
 
 NOISE_BRACKET_RE = re.compile(
-    r"\[(?:เพลง|ดนตรี|เสียงดนตรี|เสียงปรบมือ|เสียงหัวเราะ|หัวเราะ|เสียงเอฟเฟกต์|Music|Applause|Laughter|Cheering)\]|"
-    r"\((?:เพลง|ดนตรี|เสียงดนตรี|เสียงปรบมือ|เสียงหัวเราะ|หัวเราะ|เสียงเอฟเฟกต์|Music|Applause|Laughter|Cheering)\)",
+    r"\[(?:เพลง|ดนตรี|เสียงดนตรี|เสียงปรบมือ|เสียงหัวเราะ|หัวเราะ|เสียงเอฟเฟกต์|เสียงหายใจอ้าปากค้าง|เสียงหายใจ|เสียงถอนหายใจ|เสียงร้องไห้|Music|Applause|Laughter|Cheering|Gasp|Sigh|Breathing|Groan|Crying|Snort)\]|"
+    r"\((?:เพลง|ดนตรี|เสียงดนตรี|เสียงปรบมือ|เสียงหัวเราะ|หัวเราะ|เสียงเอฟเฟกต์|เสียงหายใจอ้าปากค้าง|เสียงหายใจ|เสียงถอนหายใจ|เสียงร้องไห้|Music|Applause|Laughter|Cheering|Gasp|Sigh|Breathing|Groan|Crying|Snort)\)",
     flags=re.IGNORECASE,
 )
 SPEAKER_MARKER_RE = re.compile(r"(?:^|\s)(?:>>+|>>>+)\s*")
