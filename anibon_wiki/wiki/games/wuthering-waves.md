@@ -1,9 +1,10 @@
 ---
 title: "Wuthering Waves (WuWa)"
 category: "game"
-updated: "2026-12-19"
+updated: "2026-12-30"
 tags: ["game", "kuro-games", "wuthering-waves", "wuwa", "gacha", "open-world"]
 sources:
+  - "[[stream-tfg4f21d8xk]]"
   - "[[stream--bskb3ytpuq]]"
   - "[[stream-00z94nk_7ok]]"
   - "[[stream-0gzbszpmmia]]"
@@ -184,3 +185,5 @@ status: "active"
   - `01:28:59`–`02:03:46`, `03:10:08`–`04:17:09` — ส่อง Launcher ใหม่, สับ Performance เทียบ *Arknights: Endfield*, เหตุผลที่ถอยจากด้อม, ชำแหละ UI ใหม่ + คอสตูมโรเวอร์, และเจาะลึกการล้างทรัพยากรลดพื้นที่ 40 GB.
 - **2026-12-11** — [[stream--bskb3ytpuq]] (`ไปเรื่อย ดูประกาศเกม Ver. งาน Game Awards 2026 , อัพเดทใหม่ WuWa 4.0 + รางดาว 4.8`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream--bskb3ytpuq.md)):
   - `00:41:09`, `00:56:15`, `02:06:42` — ส่องอัปเดต *Wuthering Waves 4.0*, วิเคราะห์ปัญหา Performance วันแรกและระบบโหลดโซนแยกเทียบ *Fontaine*, และเล่าเนื้อเรื่องเมือง *New Federation* แนวเผด็จการความเท่าเทียม.
+- **2026-12-29** — [[stream-tfg4f21d8xk]] (`ไปเรื่อย ไม่มีแผน Ver. อัพเดท Endfield 2.0 , ข่าวอนิเมะช่วง C109 , เมะ AI เถื่อน Yaiba , ภาษีคนโสด`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-tfg4f21d8xk.md)):
+  - `02:53:15` — ส่องตัวละครใหม่ **`Amethyst`** ใน *Wuthering Waves 4.1* (ยืนยันชื่อจากหน้าจอ).

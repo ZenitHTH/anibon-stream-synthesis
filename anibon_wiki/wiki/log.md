@@ -1,5 +1,24 @@
 # Anibon Stream & Engineering Wiki — Operation Log
 
+## [2027-01-01] acquire & ingest | Stream `8L0GKgh67Jk` (`2026-12-31` — ลาก่อน 2026, FGO Aozaki Touko, Master Duel, Digimon Alysion)
+- Acquired `~/youtube_8L0GKgh67Jk_workspace` (`188` curated timestamps / `17` parts, `09:20:45`, Stage 5 visually audited via 18 keyframes) → `raw/streams/stream-8l0gkgh67jk.md`.
+- Created source page [[stream-8l0gkgh67jk]] (`283` total streams, `379` cataloged pages, `wiki_tool.py lint`: `0` broken / `0` orphans / `0` unindexed).
+- Updated [Fate_Grand_Order.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Fate_Grand_Order.md), [Digimon_Alysion.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Digimon_Alysion.md), [Yu_Gi_Oh.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Yu_Gi_Oh.md).
+- Updated [garbled_replacements.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/resources/garbled_replacements.json) (`2,294` mappings: `Melty Blood: Type Lumina`, `Aozaki Touko`, `DragonSword Awakening`) and rebuilt FTS5 bundle (`3` files indexed, `2,061` entities, `0` warnings).
+
+## [2026-12-31] acquire & ingest | Stream `jXqlkNd_liM` (`2026-12-30` — ZZZ 3.5, Snape ดำ, FGO, Zombies Aren't Real)
+- Acquired `~/youtube_jXqlkNd_liM_workspace` (`112` curated timestamps / `9` parts, `08:52:52`, Stage 5 visually audited via 22 keyframes) → `raw/streams/stream-jxqlknd_lim.md`.
+- Created source page [[stream-jxqlknd_lim]] (`282` total streams, `378` cataloged pages, `wiki_tool.py lint`: `0` broken / `0` orphans / `0` unindexed).
+- Updated [Zombies_Arent_Real.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Zombies_Arent_Real.md) (new), [INDEX.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/INDEX.md), [Defilade.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Defilade.md), [Zenless_Zone_Zero.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Zenless_Zone_Zero.md), [Harry_Potter_HBO.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Harry_Potter_HBO.md), [Fate_Grand_Order.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Fate_Grand_Order.md).
+- Updated [garbled_replacements.json](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/resources/garbled_replacements.json) (`2,291` mappings: `Zombies Aren't Real`, `Shimada Fumikane`, `Oberon`) and rebuilt FTS5 bundle (`2,061` entities, `0` warnings).
+
+## [2026-12-30] acquire & ingest | Stream `TfG4F21d8xk` (`2026-12-29` — Endfield 2.0, C109, Yaiba AI, ภาษีคนโสด)
+- Acquired `~/youtube_TfG4F21d8xk_workspace` (`102` curated timestamps / `11` parts, `08:04:01` edited VOD, Stage 5 visually audited via contact sheets) → `raw/streams/stream-tfg4f21d8xk.md`.
+- Created source page [[stream-tfg4f21d8xk]].
+- Updated [[arknights]] (`43 -> 44`), [[limbus-company]] (`60 -> 61`), [[wuthering-waves]] (`60 -> 61`), [[anime-manga-cinema]] (`151 -> 152`), and [[overview]] (`280 -> 281` streams).
+- Updated [Arknights_Endfield.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Arknights_Endfield.md), [Limbus_Company.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Limbus_Company.md), and [Wuthering_Waves.md](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/skills/anibon-world-identity/references/Wuthering_Waves.md).
+- Confirmed 0 of the 12 Stage 5 flagged `garbled_notes.json` patterns polluted `resources/garbled_replacements.json`.
+
 ## [2026-12-30] acquire & ingest | Stream `OphlilfL5hI` (`2026-12-28` — รักแท้ของโบ๊ต ใน Deadlock)
 - Acquired `~/youtube_OphlilfL5hI_workspace` (`94` curated timestamps / `7` parts, `08:56:11`, Stage 5 visually audited via 18 keyframes) → `raw/streams/stream-ophlilfl5hi.md`.
 - Scanned Stage 5.1 webcam behaviors (`100/100` frames, `errors=0`) → `raw/behaviors/stream-ophlilfl5hi.json` & rebuilt `wiki/topics/boat-behaviors.md` (`97` streams, `7,603/7,603` frames).

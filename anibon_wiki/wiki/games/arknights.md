@@ -1,9 +1,10 @@
 ---
 title: "Arknights & Arknights: Endfield"
 category: "game"
-updated: "2026-12-19"
+updated: "2026-12-30"
 tags: ["game", "hypergryph", "yostar", "arknights", "endfield", "gacha", "tower-defense"]
 sources:
+  - "[[stream-tfg4f21d8xk]]"
   - "[[stream--bskb3ytpuq]]"
   - "[[stream-00z94nk_7ok]]"
   - "[[stream-0gzbszpmmia]]"
@@ -161,3 +162,5 @@ status: "active"
   - `02:27:45`–`02:56:33` — ลุยเควส *Waffles to the Rescue* ของ Kay และบอสเห็ด *Malignant Mycelium* / *Malignant Hyphal Mass* ก่อนสำรวจ *Yinglung Pass* และเปิดกาชาตั๋วฟรี (`04:42:18`, `05:01:30`).
 - **2026-12-07** — [[stream-grsoaqopaeq]] (`อู้ ... เพราะ โบ๊ตกลับมาติด เกมกาชา อีกครั้ง`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-grsoaqopaeq.md)):
   - `03:28:45`–`03:35:05` — เปิดกล่องวัสดุ *Tachyon Screening Lattice* อัปสกิล Rank 9 และ Artificing ให้ **Zhuang Fangyi (เจ๊จวง)** เต็ม ก่อนลงเคลียร์ด่าน **Withered Sea: Agony Stage 2**.
+- **2026-12-29** — [[stream-tfg4f21d8xk]] (`ไปเรื่อย ไม่มีแผน Ver. อัพเดท Endfield 2.0 , ข่าวอนิเมะช่วง C109 , เมะ AI เถื่อน Yaiba , ภาษีคนโสด`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-tfg4f21d8xk.md)):
+  - `00:29:25`–`02:38:19` — Watch Party *Arknights: Endfield Anniversary Celebration & Version 2.0 Preview Special Program*: ฮือฮา **M3 (Mon3tr)** กลายร่าง (`00:32:21`), *Zero Directive* (`00:38:23`), *Patriot* (`00:41:22`), พื้นที่ใหม่ *Pilgrim's Canyon* (`00:43:04`), ชุดใหม่ *Perlica*, ยาน **Rhodes Island**, ระบบตีอัตโนมัติ (Auto), ตู้กาชา 2 ตู้และการันตี 6 ดาว/เลือกอาวุธ 6 ดาว, รางวัลครบรอบ & *Wuling Dam*, คอลแลป *Wandering Earth 3* (`02:13:04`), และพรีวิว **2.1** ดินแดนหิมะ + ระบบตกปลา (`02:18:26`–`02:19:22`).

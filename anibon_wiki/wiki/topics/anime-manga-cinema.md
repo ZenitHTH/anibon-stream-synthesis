@@ -1,9 +1,10 @@
 ---
 title: "อุตสาหกรรมอนิเมะ มังงะ ภาพยนตร์ และการวิเคราะห์สื่อบันเทิงญี่ปุ่น-เอเชีย"
 category: "topic"
-updated: "2026-12-20"
+updated: "2026-12-30"
 tags: ["topic", "anime", "manga", "cinema", "bleach", "one-piece", "mappa", "godzilla", "ramayana"]
 sources:
+  - "[[stream-tfg4f21d8xk]]"
   - "[[stream--9tzwgn1g8g]]"
   - "[[stream--bskb3ytpuq]]"
   - "[[stream-0gzbszpmmia]]"
@@ -258,6 +259,10 @@ status: "active"
   - `00:12:35`–`00:18:15` — รายงานข่าวการเสียชีวิตของ **อ.จุน มาเอดะ (Jun Maeda)** วัย 51 ปี พร้อมไว้อาลัยผลงานที่สร้างมาอย่างยาวนาน.
   - `02:41:12`, `03:37:44`–`04:11:07` — แนะนำ *Ramayana: Rise of a Legend* และเจาะลึกแอนิเมชันเกาหลีเหนือ *Squirrel and Hedgehog (Dalam-iwa Goseumdochi)* กับประเด็นการแฝงตัวรับจ้างทำอนิเมะหาเงินเข้าประเทศ.
   - `06:18:25`, `06:32:19`–`07:05:10` — พูดถึง *Godzilla Minus Zero* / *Supernova* และวิจารณ์เทรลเลอร์ *Harry Potter* HBO ทั้งโทนเรื่อง อุปกรณ์เวทมนตร์ และการปรากฏตัวของ *Peeves*.
+- **C109, *Next Gridman Project*, *RuriDragon*, ดราม่า AI *Yaiba* & *ยัน* (`2026-12-29` [[stream-tfg4f21d8xk]])**:
+  - `02:42:00`–`03:16:55` — ส่องกระแส *Trickcal* ใน Comiket C109, ประเด็น Tracing ในวงการอนิเมะ, **Tsuburaya ประกาศ `Next Gridman Project` โดย `TriF Studio`** (`03:04:38`), และชำแหละปัญหา Sunrise / Trigger.
+  - `03:59:28`–`04:10:29` — รับชมทีเซอร์ **`RuriDragon (รูริดรากอน)`** โดย **Kyoto Animation** (ฉาย Fall 2027) และพูดถึง *Shikanoko*.
+  - `04:17:44`–`06:43:18` — วิพากษ์กรณีตอนจบ **ดาบพิฆาตอสูร (Kimetsu no Yaiba / Yaiba)** ฉบับ AI ฉายฟรีบน X (ชาวเน็ตเรียกร้อง Shueisha ฟ้อง), กฎหมายลิขสิทธิ์ AI, *One Punch Man 3* (`04:39:00`), เทียบความเร็ว AI กับ ufotable, *Avengers: Doomsday*, ดราม่า *Asmongold*, ดูตัวอย่างแอนิเมชัน AI ไทยเรื่อง **`"ยัน"`** (`05:57:46`), และเทียบเสน่ห์แอนิเมชันมนุษย์ใน **`Clara & The Below`** & **`RuriDragon`** กับงาน AI (`06:43:18`).
 - **บันทึกภาพยนตร์ & ลำดับการดู Fate (`2026-06-10` [[stream-_bsjlhjfilc]])**:
   - `00:12:48`–`00:19:09`, `01:32:29`–`01:52:56` — คุยซีรีส์ *Breaking Bad* ซีซัน 2, หนัง *Backrooms*, *Whalefall*, *Obsession*, *Star Wars* และ *Masters of the Universe*; พร้อมแนะนำลำดับการดู *Fate Series* (*Samurai Remnant*) และความคาดหวังต่อ *Mahoyo* / Type-Moon.
 - ***Avengers: Doomsday*, *The Hunt for Gollum*, *Narnia*, *Harry Potter* HBO & *Hexed* (`2026-12-16` [[stream-tvcmexe_vw0]])**:

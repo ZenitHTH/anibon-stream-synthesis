@@ -1,9 +1,10 @@
 ---
 title: "Limbus Company"
 category: "game"
-updated: "2026-12-19"
+updated: "2026-12-30"
 tags: ["game", "project-moon", "limbus-company", "gacha", "story-driven"]
 sources:
+  - "[[stream-tfg4f21d8xk]]"
   - "[[stream-00z94nk_7ok]]"
   - "[[stream-09pxncszzki]]"
   - "[[stream-0gzbszpmmia]]"
@@ -172,3 +173,5 @@ status: "active"
   - `02:13:20`–`02:28:51` — ชำแหละดราม่าลิขสิทธิ์งานเขียนของ [[project-moon]] ใน *Library of Ruina* ที่ซื้อลิขสิทธิ์และให้เครดิตอาจารย์ Jang Eun-ho พร้อมตอบปมกล่าวหา Kim Ji-hoon.
 - **2026-12-17** — [[stream-s9xsyqpo1ki]] (`ลูกสาวผมโตแล้ว`) ([anibon_timestamps.md](file:///Users/zenithth/youtube_s9XSYqPo1kI_workspace/anibon_timestamps.md#L31-L40)):
   - `01:33:07`, `01:45:54`, `01:58:30` — เปิดเล่นแก้เหงาหาของรางวัลช่วงรอ *Steam Winter Sale* และพูดถึงบัฟ **Synergy** ใหม่ที่ส่งผลต่อหลายทีม.
+- **2026-12-29** — [[stream-tfg4f21d8xk]] (`ไปเรื่อย ไม่มีแผน Ver. อัพเดท Endfield 2.0 , ข่าวอนิเมะช่วง C109 , เมะ AI เถื่อน Yaiba , ภาษีคนโสด`) ([Raw Snapshot](file:///Users/zenithth/.gemini/config/plugins/anibon-stream-synthesis/anibon_wiki/raw/streams/stream-tfg4f21d8xk.md)):
+  - `02:09:47`, `03:20:39`, `03:40:30` — เทียบความยากกับ *Arknights: Endfield*, ถกดราม่าแฟนคลับโยงตัวละคร *NTE*, และรับชมทีเซอร์ทางการ **`Chapter 10.5 - Raindrops Keep Falling on My Head`**.
