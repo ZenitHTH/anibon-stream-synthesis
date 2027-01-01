@@ -103,6 +103,9 @@
 - **Aoko Aozaki (อาโอโกะ)**: ASR: `อาโกะ`
 - **Fou (โฟ)**: Beast IV / Primate Murder — ในบริบทเนื้อเรื่องที่มีเขา ASR ชอบเพี้ยนเป็น `FGO`
 - **Azrael (อัซราเอล)**: สะกดด้วย `ซ` (ไม่ใช่ `ส`) — มุกบท *Past Chaldea*: อ้างนอกขอบเขตงาน (`私の仕事の範疇にはいない`) ไม่ช่วยสู้ *Urd*
+- **Shimada Fumikane (อาจารย์ชิมาดะ ฟุมิกาเนะ)**: นักออกแบบตัวละคร *Strike Witches* / *Galatea* (`jXqlkNd_liM`, `02:14:05`) — ASR: `ชิมะฟุเนะ` → **ชิมาดะ ฟุมิกาเนะ**
+- **Chica Umino (อาจารย์อุมิโนะ ชิกะ / `@CHICAUMINO`, 羽海野チカ)**: ผู้วาด **Oberon (โอเบรอน)** (`jXqlkNd_liM`, `02:15:54`) — ASR: `อุเบรอน` → **Oberon**
+- **Aozaki Touko (อาโอซากิ โทโกะ / 蒼崎橙子)**: New Year 2027 5★ **Caster** (`8L0GKgh67Jk`, `04:47:44–06:07:08`) — ร่าง `Space Devil`, สกิลเปลี่ยนเอฟเฟกต์ตามสีโฮกุ/ก๊อปปี้เอฟเฟกต์โฮกุ, True Magic, ทีมยิงด้วย Chen Gong (ตันก๋ง), GSSR ปีใหม่ 2027 แยกตามสีโฮกุ/เป้าหมาย (`Typhon Ephemeros`, `Indra`, `Caren`, `Artemis`) · อย่าสับสนกับน้องสาว **Aoko Aozaki (อาโอโกะ)** หรือ NPC **Tokiko (โทกิโกะ)** · ASR: `โทโกะ อซากิ`, `โทกิโกะ (Tokoyo)` → **Aozaki Touko**
 - **Lord Logres (ลอร์ด โลเกรส)**: Collection No. 461 — ASR: `Lorgues (โลเกส)`
 - **Xu Fu (สวีฝู)**: ASR: `สู้ฝู`
 - **Poisoned ASR guards (`Xm3QBavjK_g`)**: ห้ามแทน `shpต` → `ชูตเตอร์` (คือ `Chapter`), `อัชriเอล` → `Astraea: Oratio` (คือ `Azrael`), `บีastคาเดียน` → `Beast of Reincarnation` (คือ `Beast Chaldea`), `สish star` → `Starseed` (คือ `Space Ishtar`)

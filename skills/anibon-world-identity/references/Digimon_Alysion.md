@@ -46,5 +46,6 @@ Reference for Anibon Official streams featuring *Digimon Alysion* (Digimon Card 
 ## Stream Appearances
 - `SxLnD2ovV0k` (2026-11-29) — First full stream (~5.5 hrs): packs, deckbuilding, Ranked.
 - `AsM-Lj9yDL8` (2026-11-30) — Late-stream farming & Daemon encounter (`06:31:10`–`06:45:10`).
+- `8L0GKgh67Jk` (2026-12-31) — New Year pack & fortune draw, massive rewards, red ticket (any-banner) gacha pull (`09:02:15`–`09:08:34`), plus *Digimon Card Game* return talk (`08:57:45`–`09:00:00`).
 
 Context: `โทกุซึส` → `โทคุซัตสึ (Tokusatsu)`; `Evolu` → `Evolve`.

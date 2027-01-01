@@ -29,3 +29,6 @@
 ## 🎴 กติกาแพ็คและคำศัพท์ Master Duel (Pack & Economy Rules)
 - **Selection Pack:** แพ็คจำกัดเวลาที่การ์ด UR/SR ออก **ตรงเรทหน้าตู้เท่านั้น (ไม่หลุดเรท)** ต่างจาก Secret Pack ที่ครึ่งซ้ายสุ่มจาก Master Pack
 - **Master Pack / Legacy Pack / Forbidden Pack:** การ์ด UR ฟรีจาก Legacy Pack หรืออีเวนต์พิเศษ (เช่น การ์ดแบนอย่าง *Elder Entity Norden*) ไม่สามารถ Dismantle เป็นแต้ม CP-UR ได้
+
+## 📅 บันทึกการเล่นล่าสุด (Stream Play History)
+- `8L0GKgh67Jk` (2026-12-31) — เปิดแพ็ก **New Year Special Collection** ลุ้น UR มังงะแรร์, ทดสอบ/เปิดได้การ์ด **Mirror Force** ใบใหม่ (ใช้จากมือได้) (`08:41:38`–`08:55:32`).

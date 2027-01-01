@@ -16,6 +16,7 @@
 | 4.0 (22 ธ.ค. 2026) | **Anna (แอนนา)** | Fusion / Rectifier | Phase I (22 ธ.ค. 2026) ขุนนางกอธิคธีมกุหลาบ อาวุธประจำตัว *Nightmare's Desire* รีรัน Aemeath & Mornye + รีรันอำลาคอลแลบ *Cyberpunk: Edgerunners* |
 | 4.0 (14 ม.ค. 2027) | **Lucielle (ลูซิเอล)** | Spectro / Pistols | Phase II (14 ม.ค. 2027) สาวหูแมวปืนคู่ อาวุธประจำตัว *Meow* รีรัน Qingxiao & Denia |
 | 4.x (ทีเซอร์ 7 ตัวละคร) | **Anna, Lucielle, Cairn, Gordia, I.YA, Simulsys, April** | - | 7 Resonators ที่เปิดตัวโปรไฟล์การ์ดสำหรับเนื้อหา 4.x ตลอดปี |
+| 4.1 (สตรีม `TfG4F21d8xk`, 29 ธ.ค. 2026) | **Amethyst** | - | ตัวละครใหม่ที่ปรากฏในตัวอย่างบนหน้าจอ (`02:53:15`) — ASR Trap: `Amiz` |
 
 ---
 

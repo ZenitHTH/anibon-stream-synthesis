@@ -173,3 +173,7 @@
 * **ระบบเกม บิลด์ & อุปกรณ์:** สุ่มได้ E.G.O `[HE]` **Shadow-vested Bladesinger [看影揮刀]** ของ Meursault และกดการันตี **`[The House of Spiders: The Thumb Nursefather] Rodion`**, บ่นความจำเป็นของระดับ **Uptie 4**, ทดลองใช้ **Blade Lineage Mentor Meursault** ผสาน E.G.O ใหม่, สกิล *Mook Workshop / Dokkaebi Arm* ของ **Aeng-du**, และ E.G.O Gift **Crushed Wooden Manacle** `[Tier II]`
 * **การสำรวจ & เควสต์:** ร่วมทีม **LCD** (**Moses**, **Ezra**) และ **Aeng-du** สืบคดี Photo Lab และห้องมืดเขต 14 ก่อนเจาะเข้า Mirror Dungeon จิตใจของ **Bamboo-hatted Kim** เปิดโปงเบื้องหลัง **Salpippyeo Agroindustries (S Corp.)** และเหตุสังหารหมู่เพลิงสีฟ้ากลางลานคฤหาสน์
 * **บอสและศึกสำคัญ:** ปะทะ **Reticent N Corp. Class 2 Staff** (`Investigation Order` / `Nailhead Strike`), **Flash Phenomenon - Projector (LU-14-37)**, **Flash Phenomenon - Im Gyeong-eop (LU-14-37)** (`Oxsplitter`), และศึกดวลดาบสุดท้ายของ **Bamboo-hatted Kim** (`Fugitive` / `Brand - No [奴]` / `Yield My Flesh to Claim Their Bones`) ปะทะ **Im Gyeong-eop** ในด่าน `9.5-26 The Subject`
+
+### Stream Log (29 ธ.ค. 2026 — `TfG4F21d8xk`)
+* **Chapter 10.5 Teaser (`03:40:30`):** รับชมทีเซอร์ทางการ `[Limbus Company - Teaser] Chapter 10.5 - Raindrops Keep Falling on My Head`
+* **Community & Comparisons:** เทียบความยากกับ *Arknights: Endfield* (`02:09:47`) และถกดราม่าแฟนคลับ *Limbus Company* โยงตัวละคร *Neverness to Everness (NTE)* (`03:20:39`)
