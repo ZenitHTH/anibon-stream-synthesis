@@ -102,7 +102,8 @@ Controlled A/B across 5 multimodal chunks (`22.5 min`, 25 Storyboard keyframes, 
 
 - **`audio.cpp` (`100.115.25.30:8080`)**: Set `AUDIOCPP_URL="http://100.115.25.30:8080/v1/tasks/run"` and `USE_AUDIOCPP=1` (or pass `--audiocpp-url` to `scripts/enrich_chunks.py`).
 - **`whisper.cpp` (`100.115.25.30:8082`)**: Set `WHISPER_ENDPOINT="http://100.115.25.30:8082/inference"` for both `enrich_chunks.py` and Stage 3 `whisper_dispatcher.py`.
-- **Crash / VRAM Contention Check**: Probe `GET http://100.115.25.30:8082/` and test one `audio_slices/cluster_*.wav` via `curl -F file=@...` if Stage 3 logs curl exit `56`/`28`. When `whisper-server` shares 16GB VRAM with LM Studio (`google/gemma-4-12b-qat`), transient crash/restarts can drop early slices (`cluster_000`–`002`); if `8082` remains down, omit `WHISPER_ENDPOINT` to fall back to local `whisper-cli` (`ggml-large-v3-turbo.bin`).
+- **Separate-GPU Rule (Do NOT Unload LM Studio)**: On `100.115.25.30`, **`lm-studio` (`:1234`) and `whisper.cpp` (`:8082`) run on separate GPUs** — **do NOT** unload the LM Studio model before running `whisper.cpp`. Only P100 jobs (`enrich_chunks`, `process_chunks_local`, `summarizer`, `scan_behaviors`) must never overlap with each other.
+- **Crash / Reachability Check**: Probe `GET http://100.115.25.30:8082/` and test one `audio_slices/cluster_*.wav` via `curl -F file=@...` if Stage 3 logs curl exit `56`/`28`. If `8082` remains down, omit `WHISPER_ENDPOINT` to fall back to local `whisper-cli` (`ggml-large-v3-turbo.bin`).
 
 ## 4. Multimodal Storyboard Tuning (`--multimodal-chunks`)
 
