@@ -31,9 +31,8 @@ All commands run from plugin root (`anibon-stream-synthesis`). Shared utilities 
 |---|---|---|
 | **1. Prepare & Chunk** | `scripts/prepare_video.py` | Downloads subtitles, storyboards, chunks (`--keep-silent-chunks`), `--live-chat`, `mood_555.json`. |
 | **2. Prep-First Enrichment** | `scripts/enrich_chunks.py`, `lib/process/chunk_enrichment.py` | Pre-caches `enrichment/chunk_NN.json` (tiles, webcam crops, Shazam/audio/whisper) (`--no-enrich` to skip). |
-| **2.5 Clean & Glossary** | `lib/process/audit.py`, `lib/process/knowledge/` | Applies `garbled_replacements.json` + `default_mappings.json`, writes `signals.json` + `entity_glossary.json`. |
+| **2.5 Clean, Pre-Pass Garbled Loop & Glossary** | `lib/process/preclean_loop.py`, `preclean_scanner.py`, `garbled_collector.py`, `audit.py` | Applies dicts, loops `Clean -> UTF-8 Scan -> whisper.cpp -> LLM Resolve -> Dict Sync` (`--preclean-loop` default ON for auto-transcripts; `--no-preclean-loop` skips), then writes `signals.json` + `entity_glossary.json`. |
 | **3. Pass 1 Segmentation** | `skills/anibon-timestamper-local/scripts/process_chunks_local.py`, `control_chunks_local.py` | Feeds tiles, webcam sheets, song/transcript/livechat, and World Identity via `lib/chunk/state.py` → `all_timestamps.txt`. |
-| **4. Garbled Collector** | `lib/process/garbled_collector.py`, `scripts/whisper_dispatcher.py` | Slices `garbled_notes_raw/` via `whisper.cpp`, updates `garbled_replacements.json`, cleans `all_timestamps.txt` & `chunks/`. |
 | **5. Pass 2 Summary & Gates** | `lib/process/summarizer.py`, `byte_cap.py`, `parity_gates.py` | Prunes essential stamps (~40–60), assembles 4–6 parts (`<= 20`L/`<= 3,500B`) → `anibon_timestamps.md`. |
 | **5.1 Behavior Scan (opt-in)** | `skills/anibon-timestamper-local/scripts/scan_behaviors.py`, `lib/video/hls_source.py` | Crops `320×320` webcams via `lib/video/chunk_webcam.py` (local or HLS `480p` `231`), logs `presence`/`wardrobe`/`emotion` → `anibon_wiki/raw/behaviors/`. |
 | **5.5 Edited VOD Shift** | `scripts/reconcile_edited_stream.py` | Detects YouTube Studio trims via 1000Hz FFT and shifts timestamps. |
@@ -99,8 +98,8 @@ python3 skills/anibon-timestamper-local/scripts/control_chunks_local.py ~/youtub
 - **Remote Endpoint Guard**: Warm-probe `curl -sS -m 5 http://100.115.25.30:1234/v1/models` first (`resolve_endpoint()` uses a `1.0s` TCP timeout).
 - **Knowledge-Gated Exa Search (`--knowledge-gate`)**: Turn-1 unknown detection + Exa `deep` search (`EXA_API_KEY`) → `knowledge_gate_log.jsonl`.
 
-### 4. Garbled Collector & Stage 5.1 Behavior Scan
-Runs `whisper.cpp` on `garbled_notes_raw/` before Pass 2 summarization (`--no-garbled-collector` skips). Standalone Stage 5.1 scan (cropped webcams only — never full-frame guesses):
+### 4. Pre-Pass Garbled Loop & Stage 5.1 Behavior Scan
+Runs `Clean -> Scan -> whisper.cpp -> LLM Resolve -> Dict Sync` **before** Pass 1 (`--preclean-loop` on by default for auto-transcripts; `--no-preclean-loop` skips). The legacy post-Pass-1 garbled pass has been removed. Standalone Stage 5.1 scan (cropped webcams only — never full-frame guesses):
 
 ```bash
 python3 -X utf8 skills/anibon-timestamper-local/scripts/scan_behaviors.py ~/youtube_<VIDEO_ID>_workspace --write-wiki --rebuild-index

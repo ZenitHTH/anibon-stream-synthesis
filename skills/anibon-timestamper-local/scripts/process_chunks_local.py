@@ -177,8 +177,8 @@ def build_argument_parser() -> argparse.ArgumentParser:
     ap.add_argument("--video-url", default=None)
     ap.add_argument("--whisper-bin", default=None)
     ap.add_argument("--whisper-model", default=None)
-    ap.add_argument("--no-garbled-collector", action="store_true")
-    ap.add_argument("--preclean-loop", action="store_true", help="Opt-in: run multi-core pre-timestamp garbled cleanup loop before Pass 1")
+    ap.add_argument("--preclean-loop", dest="preclean_loop", action="store_true", default=True, help="Run multi-core pre-timestamp garbled cleanup loop before Pass 1 (default: on)")
+    ap.add_argument("--no-preclean-loop", dest="preclean_loop", action="store_false", help="Skip pre-timestamp garbled cleanup loop")
     ap.add_argument("--preclean-max-rounds", type=int, default=2, help="Max rounds for --preclean-loop")
     ap.add_argument("--vision-verify", action="store_true")
     ap.add_argument("--reaction-verify", action="store_true", default=REACTION_VERIFY, help="Enable Pass 1 live webcam closeup fallback when video source exists")
@@ -492,6 +492,25 @@ def _run_lyrics_resolution(workspace: Path, model: str, args: argparse.Namespace
         log_warn("lyrics", f"auto-lyrics resolution skipped: {exc}")
 
 
+def _run_preclean_stage(workspace: Path, model: str, args: argparse.Namespace) -> None:
+    """Run bounded pre-timestamp garbled cleanup loop before signal detection and Pass 1."""
+    from process.garbled_collector import GarbledCollectorOptions
+    from process.preclean_loop import LoopConfig, run_preclean_loop
+
+    opts = GarbledCollectorOptions(
+        video_file=getattr(args, "video_file", None),
+        video_url=getattr(args, "video_url", None),
+        whisper_bin=getattr(args, "whisper_bin", None),
+        whisper_model=getattr(args, "whisper_model", None),
+        endpoint=args.endpoint,
+        llm_model=model,
+    )
+    run_preclean_loop(
+        workspace,
+        LoopConfig(max_rounds=int(getattr(args, "preclean_max_rounds", 2)), collector_options=opts),
+    )
+
+
 def _run_active_pipeline(ctx: _PipelineContext) -> None:
     """Execute pre-timestamp prep first, then mappings, signals, glossary, and Pass 1 runner."""
     configure_lm_think_logging(
@@ -507,19 +526,8 @@ def _run_active_pipeline(ctx: _PipelineContext) -> None:
         mappings, _, clean_enabled = _prepare_transcript_mappings(ctx.workspace)
         if clean_enabled:
             clean_workspace_chunks(ctx.workspace)
-        if getattr(ctx.args, "preclean_loop", False):
-            from process.garbled_collector import GarbledCollectorOptions
-            from process.preclean_loop import LoopConfig, run_preclean_loop
-            opts = GarbledCollectorOptions(
-                video_file=getattr(ctx.args, "video_file", None),
-                video_url=getattr(ctx.args, "video_url", None),
-                endpoint=ctx.args.endpoint,
-                llm_model=ctx.model,
-            )
-            run_preclean_loop(
-                ctx.workspace,
-                LoopConfig(max_rounds=int(getattr(ctx.args, "preclean_max_rounds", 2)), collector_options=opts),
-            )
+        if getattr(ctx.args, "preclean_loop", False) and is_youtube_auto_transcript(ctx.workspace):
+            _run_preclean_stage(ctx.workspace, ctx.model, ctx.args)
         signals_map = _load_or_detect_signals(ctx.workspace, getattr(ctx.args, "lock_topic", False))
         glossary = _load_or_discover_glossary(
             ctx.workspace, signals_map, ctx.world_identity_dir, ctx.args.no_knowledge_reader
